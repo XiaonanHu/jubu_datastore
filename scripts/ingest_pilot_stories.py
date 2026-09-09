@@ -22,7 +22,10 @@ which was run ad hoc and never committed -- this is that pass, written down):
   4. Mints an opaque 6-hex uniqueness token, collision-checked against the
      library and against this run. Nothing downstream parses it -- group by
      topic + depth, never by reading the filename.
-  5. Rewrites id to story.{topic}.age{band}.d{n}.{provenance}.{hash6} and
+  5. Finalizes id as story.{topic}.age{band}.d{n}.{provenance}.{hash6},
+     ADOPTING the 6-hex token the builder already minted (so a story keeps one
+     identity from build through library; mints fresh only on collision or a
+     hand-authored file with no token), and
      writes {topic}__age{band}__d{n}__{provenance}__{hash6}.json.
   6. Appends depth (top level, last key) and build_record.library_ingest
      (last key of build_record), matching the shape of the existing 86.
@@ -110,6 +113,23 @@ def mint_hash6(taken: set[str]) -> str:
         if token not in taken:
             taken.add(token)
             return token
+
+
+def adopt_or_mint_hash6(story: dict[str, Any], taken: set[str]) -> str:
+    """Keep the story's build-time identity when we can.
+
+    The builder mints a 6-hex token into a provisional id
+    (staging.{topic}.age{band}.{hash6}); adopt that token so a story keeps ONE
+    identity from build through the library, and only mint a fresh one when the
+    story carries no usable token or that token is already taken. Falls back to
+    mint_hash6 for hand-authored files and older runs.
+    """
+    incoming = str(story.get("id", ""))
+    tail = incoming.rsplit(".", 1)[-1]
+    if re.fullmatch(r"[0-9a-f]{6}", tail) and tail not in taken:
+        taken.add(tail)
+        return tail
+    return mint_hash6(taken)
 
 
 def existing_hashes() -> set[str]:
@@ -208,7 +228,7 @@ def ingest_one(
     topic = topic_id.split(".")[-1]
     band = band_token(story["age_band"])
     depth = args.depth
-    token = mint_hash6(taken)
+    token = adopt_or_mint_hash6(story, taken)
 
     dropped, scrubbed = prune_slots(story)
     story["id"] = f"story.{topic}.{band}.d{depth}.{args.provenance}.{token}"
