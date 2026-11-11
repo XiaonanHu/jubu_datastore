@@ -32,6 +32,7 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 OUT_DIR = REPO_ROOT / "story_definitions" / "preview" / "pilot_site"
 EXPLORER_HTML = REPO_ROOT / "story_definitions" / "preview" / "story_explorer.html"
 AUDIO_MANIFEST = REPO_ROOT / "story_definitions" / "audio_manifest.json"
+PARENT_DESCRIPTIONS = REPO_ROOT / "story_definitions" / "parent_descriptions.json"
 
 # Split markers for the single inline <script> in the built explorer.
 # split/join only — no regex, no .replace() (see STORY_EXPLORER_SPEC.md).
@@ -147,8 +148,17 @@ def story_audio_field(
     return audio_field
 
 
+def load_parent_descriptions() -> dict[str, str]:
+    """One-sentence parent-facing descriptions, keyed by story id (optional file)."""
+    if not PARENT_DESCRIPTIONS.exists():
+        return {}
+    data = json.loads(PARENT_DESCRIPTIONS.read_text(encoding="utf-8"))
+    return {k: v for k, v in data.get("descriptions", {}).items() if isinstance(v, str) and v.strip()}
+
+
 def build_parent_data(stories: list[dict[str, Any]]) -> dict[str, Any]:
     registry = bse.load_default_registry()
+    descriptions = load_parent_descriptions()
     audio_manifest = load_audio_manifest()
     topics: dict[str, str] = {}
     out_stories: list[dict[str, Any]] = []
@@ -189,6 +199,7 @@ def build_parent_data(stories: list[dict[str, Any]]) -> dict[str, Any]:
         parent_story = {
             "id": story["id"],
             "title": story["title"],
+            **({"description": descriptions[story["id"]]} if story["id"] in descriptions else {}),
             "age_band": story["age_band"],
             "topic": topic_id,
             "depth": story["depth"],
