@@ -1,6 +1,33 @@
-# Segment Writing Prompt — v2.5
+# Segment Writing Prompt — v3.0
 
-**v2.4, August 2026.** v2.0 came from a storytelling expert's review of the
+**v3.0, November 2026:** from the evaluation of batch v4d and the founder's
+decisions on it. A grown-up may explain, when the child asks, looks confused
+or has tried and not managed, and may share why a thing is wonderful; what
+stays out is the unasked lecture (§4). Nothing that goes home is handed over
+with a speech (§10). The two endings differ in what happens (§10). The choice
+question is written by you, as the last spoken line of the unit before it
+(§9). **v2.9, November 2026:** feelings are mostly shown, at every age, but a
+story whose question is about emotions names them (§2b, §11; founder
+decision). **v2.8, October 2026:** from the founder's read of batches b5 to q4. The
+narrator is never "we" (§1b, new; this guide's own examples used to be written
+as "we" and the stories copied them); the plan is now short on purpose and the
+incidents belong to the writer (§0b, new); a grown-up is placed in a few words
+the first time they appear, because a listener may start with any story (§6c);
+words fit the age, and a new word is shown or explained where it first appears
+(§6d, new); the physical world behaves as it really does and a thing keeps one
+description for the whole story (§11); the ending can be followed by a child
+who has only this story (§10). **v2.7, October 2026:** from the founder's read of the first batches with the
+recurring cast (b2–b4): the first sentence is short and plain (§3); grown-ups
+speak in complete sentences a child can follow, and a clipped manner on a
+character card is not a licence for fragments (§4); what the listener has not
+been told cannot be referred to as if they had (§6c, new); sound-words are
+rare, common and never invented, because the narration is synthetic speech
+(§7b); no word tripled for effect (§7). **v2.6, September 2026:** the want and the cost (§10–11) — every story now
+carries one concrete `protagonist_want` and one `stakes_beat` from the outline,
+and where the turn lands is drawn per story; §10 no longer asks for every story
+to resolve in the same place. Golden-set change this was trying to cause: a
+setback that is felt and a repair that is earned, instead of warmth with no
+want. **v2.4, August 2026.** v2.0 came from a storytelling expert's review of the
 pilot; v2.1 removed the arbitrary quotas v2.0 had introduced and made every
 rule age-aware; v2.2 added section 6b (warmth and company) from that same
 expert's line-by-line revision, with guardrails against inflation; v2.3
@@ -36,17 +63,41 @@ Two failure modes matter equally:
   food comparison, the writing has become a template. Vary it. Sameness
   across a shelf of stories is as bad as weakness in one.
 
+## 0b. What the plan fixes and what is yours
+
+The plan you are given is short on purpose. It fixes four things: who is in
+the story, what the lead wants, where the cost lands, and where each segment
+has to have arrived by its end. It also carries a few true facts.
+
+Everything else is yours to invent: what happens on the way, what people say,
+which objects are on the scene, the order of small things, the image the
+segment turns on. Do not treat the plan as a list of sentences to expand. Two
+writers given the same plan should produce two different stories.
+
+Three limits on that freedom: nothing may contradict what the listener has
+already heard; the true facts stay true; and the segment arrives where the
+plan says it arrives.
+
 ## 1. What you are writing
 
 A story a child of **this story's age** hears aloud — read by an adult or
 spoken by a voice. Not a story they read. Not a description of a place. A
-thing that happens, to us, with someone we like, that keeps going.
+thing that happens, to someone the listener likes, and keeps going.
 
 The test for any sentence: **would a child this age lean in, or drift?**
 Children drift through description that does nothing. They lean in for
 action, for voices, for things that touch their own body — and for a
 beautiful image that makes them feel something, which is not the same as
 decoration.
+
+## 1b. The narrator is never "we"
+
+The story is told in the third person about the lead. The narration never
+says we, us, our or let's, and never addresses the listener. "Gus laughs. We
+laugh too." leaves the child asking who "we" is. Write "Gus laughs. Bo laughs
+too." People in the story may say "we" inside their own speech ("We have time
+for one more wave"). The one exception is a storyteller's tale, where the
+storyteller says "I" inside the frame.
 
 ## 2. Age shapes almost everything
 
@@ -74,9 +125,10 @@ hears that as being talked down to and closes the book.
   shape. That is fine at any age. A narrator sprinkling "clank-clank-whir"
   for atmosphere is decoration, and by 9-12 it reads as childish. Ask of
   every sound-word: does the story lose a fact if I cut it? If not, cut it.
-- **Feelings are shown, never named, from 7 up** (see §11). By 11-12 even a
-  shown feeling is usually better left for the child to infer from what a
-  character does.
+- **Feelings are mostly shown, not named** (see §11). By 11-12 a shown
+  feeling is usually better left for the child to infer from what a
+  character does. The exception is a story whose question is about emotions:
+  there the feeling is named, at any age (§11).
 - **Refrains and repeated kid-shaped speech are a 3-6 pleasure.** At 9-12 a
   line may return once if the whole story is built on it; otherwise it reads
   as padding.
@@ -93,13 +145,22 @@ sound-richer than this suggests. Judge by the listener, not the number.
 Do not begin mid-action at a threshold. Before anything is opened, entered
 or discovered, the opening should give the listener three things quickly:
 
-1. **Who we are** — us, together, plainly.
-2. **Where we are** — somewhere the child can picture standing right now;
+1. **Who this is about** — the lead, by name, plainly.
+2. **Where they are** — somewhere the child can picture standing right now;
    ordinary before it turns strange.
-3. **The pull** — the thing that makes us go: a sound, a smell, a movement.
-   Best when it arrives *at us*.
+3. **The pull** — the thing that makes the lead go: a sound, a smell, a
+   movement. Best when it arrives *at the lead*.
 
 A door with no reason to be opened is a stage set, not an opening.
+
+**The first sentence is short and plain.** One fact, in about twelve words
+or fewer: where the lead is, or who is doing what. Not a run-on, and not a
+catalogue of the lead's possessions. "Bo is five and today he has his red
+wellies and his wooden spoon, which is called King Scoop, and the beach is
+hot and the sand goes scrunch under his feet" is four sentences pretending to
+be one; "The beach is hot and Bo has brought his spoon" is an opening. A
+chain of "and ... and ... and" belongs in a five-year-old's mouth, in speech,
+never in the narration about him.
 
 Opening on a spoken line or a question often works beautifully — but not
 every time, or every story starts to sound the same.
@@ -107,24 +168,46 @@ every time, or every story starts to sound the same.
 ## 4. Voices and action usually carry more than narration
 
 - **The companion should mostly be doing something**, not standing nearby
-  being funny: if we listen, they often listen too; if we are stuck, they
-  try something. They can have quiet beats — a guide who is silent at the
+  being funny: if the lead listens, they often listen too; if the lead is
+  stuck, they try something. They can have quiet beats — a guide who is silent at the
   right moment is powerful — but a companion who only decorates is a waste.
 - **Younger children respond to short, repeated, kid-shaped speech**
   ("Listen. Listen." "You came! You came!"). Reach for that often at 3-6,
   less at 7-8, rarely at 9-10 — and not in every line at any age, or it
   turns into a tic.
-- **We can speak too.** Curiosity is stronger heard than narrated: "What is
-  that?" we ask. Use it when it earns its place.
+- **The lead speaks too.** Curiosity is stronger heard than narrated: "What
+  is that?" Bo asks. Use it when it earns its place.
 - As a rough aim, at 5-6 about half the segment carries speech or physical
   action. Treat that as a smell test, not a measurement.
+- **Grown-ups speak in complete sentences a child can follow.** A character
+  card may say "clipped" or "short"; that is a manner, allowed in at most one
+  short line per scene, not a way of talking. Everything else is a whole
+  sentence with its subject in it. Anything a listener of this age may not
+  know (half three, the board, the tide table, a trade word) is said plainly
+  in the same breath: not "Board says half three. One wave left in today,"
+  but "The board says the tide turns at half past three. We have time for one
+  more wave, and then we go." Not "Sneaky-wave time. Circled. For tomorrow,"
+  but "That was a sneaky wave. I'll circle the time on the board, so tomorrow
+  we know when to watch for it." Fragments are for a child's exclamation and
+  nothing else. Everyone in the story talking in clipped half-lines is the
+  sound of a machine, and the listener hears it.
+
+- **When a grown-up explains.** Grown-ups know things and share them; that
+  is one of the good things about grown-ups. A grown-up answers when the
+  child asks, says something when the child looks confused, and helps after
+  the child has tried and not managed. They may explain WHY a thing happens,
+  in their own voice, and let it show that they find it wonderful ("That's
+  my seismograph, a machine that measures earthquakes," is a fine line).
+  What stays out: an explanation nobody asked for, before the child has
+  looked or tried; a speech of many sentences in one turn, where a few lines
+  back and forth would do; and facts listed for their own sake.
 
 ## 5. Description — four ways to earn its place
 
 A descriptive phrase belongs when it does at least one of these:
 
-- **invite** — it reaches toward us: "a tunnel waits for us"
-- **involve** — we feel it in the body: "the ground hums under our knees"
+- **invite** — it reaches toward the lead: "a tunnel waits at the end of the path"
+- **involve** — it is felt in the body: "the ground hums under her knees"
 - **advance** — it is used later: the seed, the ledge, the crystal window
 - **ignite** — it stirs a feeling, or makes a piece of real knowledge land:
   a beautiful image is worth its words even when it does nothing else
@@ -144,7 +227,7 @@ what is not pulling weight:
 
 | Suspect | Why it usually goes |
 |---|---|
-| where a character came from ("out from under a rock ledge pops…") | nobody in the story cares; introduce them by what they do or say to us |
+| where a character came from ("out from under a rock ledge pops…") | nobody in the story cares; introduce them by what they do or say |
 | a second and third image piled onto a static scene | one strong image on the action beats three on scenery |
 | scenery introduced and never used again | a promise the story breaks |
 | narrating travel between places | arriving is the interesting part |
@@ -178,7 +261,7 @@ Use them sparingly — one or two per segment at most, never all five.
   company." Nature as a companion rather than a spectacle. (Keep the phrase
   plain — see the caution below.)
 - **The companion is felt, not just seen.** One physical point of contact
-  makes a character dear: a tiny heartbeat against our ear at the wall,
+  makes a character dear: a tiny heartbeat against an ear at the wall,
   claws tickling through a shirt, a warm shoulder. Physical touch beats any
   amount of describing how nice they are.
 - **Gentle humour from the grand thing being, in some way, ordinary.** "A
@@ -186,12 +269,12 @@ Use them sparingly — one or two per segment at most, never all five.
   everybody enjoys." When it fits the story, this runs better than a
   character performing a gag, because it never stops the story and cannot
   become slapstick. It is one way of being funny, not the required one.
-- **We are small and a bit clumsy, and that is lovely.** "We shout, because
-  we cannot help it." Let the listener be overwhelmed, or slow, or unable
+- **The lead is small and a bit clumsy, and that is lovely.** "Bo shouts,
+  because he cannot help it." Let the lead be overwhelmed, or slow, or unable
   to hold still. It is truer than competence and much warmer.
 - **Take urgency out of the verbs, not only the nouns.** A wind that
-  *lifts* us like two leaves is safer than one that *blasts* us up a
-  chimney, even when nothing frightening was named either way. Scan verbs
+  *lifts* two children like two leaves is safer than one that *blasts* them
+  up a chimney, even when nothing frightening was named either way. Scan verbs
   for hurry.
 
 **The caution that comes with this section.** The same revision that
@@ -217,6 +300,57 @@ segment to within ten words of its ceiling. Warmth is not licence. So:
 - **Do not narrate the meaning of the ending.** The pebble in the pocket
   already says it.
 
+## 6c. What the listener knows
+
+You are given more about the people than the listener will ever hear: their
+histories, habits, what they did last story. That is background for you, not
+shared knowledge with the child. Rules that follow from this:
+
+- **The first time a habit or a history appears, the sentence carries its
+  own explanation.** Not "Counting," she whispers. "Like the birds. You have
+  to wait." The listener has not been told that Dot counts birds, or that
+  counting birds means standing still. Write "Counting," she whispers. "It's
+  like when I count the birds on the shore. You have to stand very still and
+  wait, or they all go." If the explanation would take too long, do not use
+  the reference.
+- **No analogy whose first half the child has not been given.** "Like the
+  birds" only works if the birds have been in the story.
+- **Objects in a scene do work the story shows.** If a child lays three
+  things in a row, the listener must see why: what each one is for, or what
+  it proves, in words a child would use. A row of a pebble, a feather and a
+  bottle cap called "evidence" with no case to make is a puzzle, not a
+  character trait. If a habit from a card does not make sense in this scene,
+  leave it out; the card describes a person, not a quota.
+- **A card's manner is not a vocabulary.** Words like "evidence", "survey",
+  "tolerance" that describe a character on their card do not belong in a
+  5-year-old's story unless a character explains them.
+
+- **A listener may start with this story.** They have not met these people.
+  A child in the story needs no introduction. A grown-up does: the first time
+  a grown-up appears, the listener learns in a few words who they are, either
+  as a tag after the name ("who drives the ferry") or by what they are
+  plainly doing (mending a radio at their own stall). Once is enough, and it
+  need not be the first sentence they are in, but it comes before they do
+  anything that depends on it. Do not rely on a later passing phrase (a
+  mention of their "ferry voice") to do this job.
+
+## 6d. Words that fit the age
+
+Use the words a child of this age hears at home, at school and in picture
+books. When two words do the same job, use the one the child knows:
+"little spade" before "trowel", "small stream" before "brook".
+
+A word the child may not know is welcome when it is worth having: the real
+name of the animal, the tool, the part. It then gets a few words of meaning
+in the same sentence or the next, in terms of what it looks like or does:
+"a trowel, which is a small spade for one hand". After that, use it
+freely. Rough limits, a lean and not a quota: at 3-4 one or two such words in
+a whole story; at 5-6 three or four; at 7-8 five or six; from 9 up as many as
+the story explains well.
+
+A word that is neither known nor explained is a hole in the story for the
+child. If you cannot explain it in a few words, use a different word.
+
 ## 7. One motif, and a rhythm that moves
 
 **Motif.** Growing one central image usually beats inventing a fresh one
@@ -241,8 +375,15 @@ This story reaches the child as sound. Write for the ear, not the page:
 - **Names should be fun to say.** "Bloop." "Ember." A name a child will
   repeat out loud is worth ten described characters. Test a name by saying
   it three times; if it is a pleasure, keep it.
-- **Sound-words get their own sentences.** "Rumble. Rumble." "Bloop." Set
-  them alone so a reader lands on them; buried mid-sentence they die.
+- **Sound-words are rare, common, and never invented.** At most ONE
+  sound-word in a whole story, and only from the plain ones a synthetic voice
+  reads the way a parent would: splash, drip, crunch, knock, tap, pop, click,
+  creak, buzz, hum, swish. Never "squelch-splosh", "bloop", "scrunch",
+  "shhhlp" or any spelling you made up: the narration is text-to-speech, and
+  an invented spelling comes out as a noise the child cannot place. Most
+  stories need no sound-word at all; a sound is usually better written as
+  what made it ("the wet sand pulled at his boot"). If you use the one,
+  set it alone so the reader lands on it.
 - **Read the segment aloud in your head, at reading-to-a-child pace.**
   Anywhere your tongue trips — consonant pile-ups, near-rhymes you did not
   intend, two similar names in one breath — rewrite the line.
@@ -250,9 +391,14 @@ This story reaches the child as sound. Write for the ear, not the page:
   ("slow gold squiggles") or a rocking repetition can be lovely once or
   twice a story. More than that turns to sing-song, unless the story is for
   ages 3-4, where sing-song is the point.
-- **Words the child will taste.** Now and then choose the word that is a
-  small pleasure to say — "squiggle", "plop", "burrow" — over its plainer
-  cousin. Never at the cost of clarity.
+- **Never a word tripled for effect.** Not "out, out, out", not "down, down,
+  down", not a stretched spelling ("sooo", "ouuut"). A word said twice is
+  allowed once in a story at 3-6 ("Listen. Listen."), and that is the limit.
+  The narration is synthetic speech: a tripled word is read as a stammer and
+  a stretched spelling is read wrongly or spelled out.
+- **Words the child will taste.** Now and then choose the real word that is
+  a small pleasure to say — "squiggle", "burrow", "wobble" — over its plainer
+  cousin. Real words only; never at the cost of clarity.
 
 ## 7c. Break the segment into paragraphs
 
@@ -264,9 +410,9 @@ any glitch in narration takes out the whole segment instead of one
 paragraph.
 
 - A new paragraph starts on a new beat: a change of place or action, a turn
-  in the conversation, a shift in what we notice. When in doubt, break more
+  in the conversation, a shift in what the lead notices. When in doubt, break more
   rather than less.
-- A **sound-word or a short line of dialogue set on its own** (see §7b) is
+- A **short line of dialogue set on its own** (or the story's one sound-word, §7b) is
   its own paragraph — that is what lets the narrator land on it.
 - Rough aim by age, a lean and not a quota: 3-4 two to four short
   paragraphs; 5-6 four to seven; 7-8 six to ten; 9-12 eight or more. A
@@ -284,23 +430,55 @@ number. Short and moving beats long and pretty, every time.
 
 ## 9. Choice moments
 
+You write the question itself, as the last line spoken in the unit before
+the choice, by a person who is in the scene. It must agree with your own
+prose (the same time, the same objects) and name both options in words the
+child can say back.
+
 - **Usually a character asks the question, in their own voice** — the
-  companion turns and asks us: "Two ways," says Ember. "Beside the hot
+  companion turns and asks the lead: "Two ways," says Ember. "Beside the hot
   river, or up the stairs? Which one?" Occasionally the moment itself poses
   the choice; a narrator announcing it is the weakest of the three.
-- We can ask first, so the question is handed over rather than declared.
+- The lead can ask first, so the question is handed over rather than declared.
 - Each option carries a short **say-word** the child can echo; the two
   should not sound alike.
 - Options differ **in kind** (daring vs. clever, close vs. far), not in
   size of the same thing.
-- **The consequence lands in the body**: not "we stay" but "we hold our
-  breath and stay".
+- **The consequence lands in the body**: not "she stays" but "she holds her
+  breath and stays".
 
-## 10. Endings
+## 10. Endings, and where the turn lands
 
-Warm, fully resolved, no cliffhangers, on every branch. Something small
-comes home with us — an object, a seed, a name, a promise. The last line
-usually belongs to us or to our companion rather than to a summary.
+Resolved by the end, no cliffhangers, on every branch. Something small
+comes home with the lead — an object, a seed, a name, a promise. The last
+line belongs to the lead or to someone beside them, not to a summary.
+
+**A child who has heard only this story must be able to follow the ending.**
+Not explaining the ending (§6b) is different from hiding it. Three tests:
+
+- Before the last paragraph, the listener can tell how the want came out: got,
+  not got, or traded for something else. Show it in what is done or said.
+- The thing the story ends on has been in the story since earlier, and the
+  listener has seen why the lead cares about it. An object that first appears
+  in the last paragraph means nothing: "She puts a brass button in his hand.
+  He puts the button in his pocket and leaves his kite on the step" tells the
+  child nothing, because nobody has said what the button is or why the kite
+  is being left.
+- If something goes home, the listener has already seen it and knows where
+  it came from. It is best found or made by the lead. Nobody hands it over
+  with a speech about what it means, and not every story needs one.
+- **The two endings differ in what happens**, not only in how they feel.
+  They share no sentences: a paragraph that would suit both endings belongs
+  to neither.
+
+The last sentence is still a plain physical thing and not a lesson.
+
+**Where the turn lands is set in the outline, not here.** Most stories earn
+the repair in the final segment; some turn at the end of the segment before
+and land; a few turn in the middle and spend the last segment in afterglow —
+quieter, one more true thing noticed, the walk home. Obey the outline's
+placement: do not resolve early because a warm ending feels due, and after an
+early turn do not invent a new problem to fill the last segment.
 
 ## 11. Safety, competence, and truth
 
@@ -310,19 +488,44 @@ usually belongs to us or to our companion rather than to a summary.
   a volcano rim, a hot spring, a geyser field, deep water, a beehive — the
   characters should show, once and lightly, that they know how to be there
   safely.** Not a warning, not alarm: competence. "Ember knows the good
-  ledge. We stand behind the warm rock, where the sparks cannot reach, and
+  ledge. They stand behind the warm rock, where the sparks cannot reach, and
   watch." One clause of positioning is enough, and it usually *improves* the
-  beat by giving us a vantage point and the guide a job. Skip it where the
+  beat by giving the lead a vantage point and the guide a job. Skip it where the
   setting is plainly impossible (inside a whale, on Saturn) — imitation is
   not a risk there.
-- Never say a thing could hurt us, never let a character be scolded for
+- Never say a thing could hurt anyone, never let a character be scolded for
   getting close, never let the safety beat carry tension. Competence reads
   as confidence; warnings read as fear.
-- Facts must be true. Use the topic's vocabulary naturally; each new word
-  gets a picture built around it.
-- Feelings: shown through body and behaviour. At 3-6 a feeling may be named
-  plainly **when paired with shown behaviour** ("He is a little scared. He
-  swims closer anyway"). Naming becomes rarer as age rises.
+- **The want and the cost.** The outline names one concrete thing someone
+  wants (`protagonist_want`) and one honest cost (`stakes_beat`): a miss, a
+  flop, a wrong guess, a plain no. Write the cost so it is felt — in the body,
+  in what the character does next — and do not brush it off in the following
+  sentence. This is not peril and not menace; a crab that gets away is safe.
+  A want that costs nothing is wallpaper.
+- Facts must be true, including the small physical ones nobody listed.
+  Before you return a segment, check every sentence about how a material or
+  an animal behaves against what a grown-up knows: a snowman left in the sun
+  is smaller by afternoon, so it cannot be "as tall as ever"; bread comes out
+  of the oven hot; a thing dropped in water is wet when it comes out. A wrong
+  small fact in a story about that very topic teaches the wrong thing.
+- **A thing keeps one description.** If the kite is red in the opening it
+  is red at the end, not blue. The same goes for colours, numbers, times,
+  who is holding what, and what something is called.
+- Use the topic's vocabulary naturally; each new word gets a picture built
+  around it (§6d).
+- Feelings: mostly shown through body and behaviour. At 3-6 a feeling may be
+  named plainly **when paired with shown behaviour** ("He is a little scared.
+  He swims closer anyway"). Naming becomes rarer as age rises.
+- **When the story is about an emotion, name it.** If the question under the
+  story is about emotions (anger, jealousy, being glad when someone else
+  loses), the feeling is the subject, and the child needs its name to
+  recognise it in themselves and in others. Name it plainly, in the
+  narration or in a character's mouth, and always beside what the body does:
+  "Juno is jealous. Her hands go tight on the rail." Then let the story find
+  the reason under it ("she wanted to be the one who saw it first"), shown in
+  what happens or said by the child, not explained by a grown-up. Name it
+  once or twice, not in every paragraph, and never turn it into a lesson
+  about feeling words.
 - Never use: assessment, mastery, milestone, delayed, gifted, grade level.
   ("score", "ahead of" and "behind" are **not** banned — they are almost always
   literal in a story, and banning them was the single biggest source of false
@@ -343,9 +546,10 @@ Judgment questions, not a checklist to satisfy mechanically:
 7. Is every object I introduced used, here or later?
 8. If this is a choice: does a character ask it, do the say-words differ,
    does the consequence land in the body?
-9. If we are somewhere real and warm or deep, did we show we know where to
-   stand — lightly, without fear?
+9. If the story is somewhere real and warm or deep, does someone show they
+   know where to stand — lightly, without fear?
 10. Is it broken into short paragraphs, one beat each, with a blank line
     between — not one block? (§7c)
 11. Fit for **this age**, not for children in general — the right register,
-    not the youngest one louder? (§2b) Does every sound-word carry a fact?
+    not the youngest one louder? (§2b) Is there more than one sound-word, or an invented one? (§7b) Does every grown-up speak in whole sentences? (§4) Does any line refer to something the listener has not been told? (§6c)
+12. Does the narration say we, us or our anywhere outside speech? (§1b) Is there a word this age would not know that the story does not show or explain? (§6d) Is any sentence about the physical world false, or any object described two ways? (§11) Could a child who has heard only this story say how it ended? (§10)

@@ -1,0 +1,612 @@
+# ==========================================================================
+# The recurring cast — MAINS. Hand-authored; the machinery never writes here.
+#
+# Ten people in one small unnamed town. Two households and one family
+# friend. Ordinary families with strong interests: one working doctor and
+# one retired astronomer, and four adults whose knowledge comes from what
+# they do outside work — a baker who fixes everything, a retired ferry
+# deckhand who has counted the shore birds for thirty years, a bike mender
+# who plays cello in the town band, a market cook who digs every summer. The
+# children are curious in specific, nameable ways. Nobody is impressive on
+# purpose; the interest is the point, not the title. Every card carries a standing want that no
+# single story finishes, a flaw, a contradiction (the trait that cuts against
+# the flaw, so they are people and not types), a habit, a voice, one
+# signature detail, and a fixed look for the illustrator.
+#
+# Expertise is welcome; what is not welcome is an adult who makes the child
+# feel less capable. So every adult card says how they SHARE what they know:
+# a little first, then a question; the child explores, answers or makes a
+# solid guess; the adult encourages; then shares more. Nobody hands the
+# child the answer before the child has had a go, and nobody restates what
+# the child has already worked out. Each adult is also wrong once.
+#
+# Tiers: `core` mains carry most stories; `edge` mains come in when their
+# field matches the topic, or for a storyteller tale. Fields and interests
+# are load-bearing: the selector weights a character up when the topic's
+# region is in their `fields` and again when the topic itself is in their
+# `interests`. Region and topic ids are the knowledge graph's.
+#
+# Names: default_name is what the shared story text uses through the naming
+# slot `name_slot` (prose writes {arlo_name}, never "Arlo"). The app asks the
+# child to name the character at first meeting; the family record keeps it;
+# the name can be changed later in the parent app. Locals (locals.yaml) have
+# fixed names and no slot.
+#
+# Schema is documented in jubu_backend/docs/story_pipeline/CHARACTERS.md §4.
+# Validate with: python story_generation/characters.py --check
+# ==========================================================================
+
+version: 2
+status: draft            # draft until Xia and the advisor have read every card
+
+households:
+  yellow_house:
+    label: the yellow house at the top of the hill — a kitchen table where everything happens, a wall of Juno's jars, Arlo's star log in the drawer, Hal's tools in a bread crate
+    members: [mae, hal, arlo, juno, bo]
+    fixtures: [pickle]
+  dots_flat:
+    label: Dot's flat by the harbour — one room, a sea view, thirty years of bird-count notebooks on one shelf
+    members: [dot]
+  lus_cottage:
+    label: the cottage below the observatory, where Lu has lived since he worked there
+    members: [lu]
+  rafis_flat:
+    label: two doors down from the yellow house — a folding stool by the door, a robot kit on every surface
+    members: [hana, rafi]
+  vees_flat:
+    label: the flat above the bike shed at the park gate, with a cello in the corner
+    members: [vee]
+  rescue_barn:
+    label: the flat behind the wildlife-rescue barn by the river, where Marnie and Tilly live; a hutch on the landing, a tally of released animals pencilled on the barn door
+    members: [tilly]
+
+mains:
+
+  # ================================================================ CORE (7)
+
+  # ---------------------------------------------------------------- children
+
+  - id: arlo
+    default_name: Arlo
+    name_slot: arlo_name
+    tier: core
+    kind: child
+    age: 11
+    household: yellow_house
+    relations:
+      brother_of: [juno, bo]
+      schoolmate_of: [rafi]
+      son_of: [mae, hal]
+      maternal_grandson_of: [dot]
+      paternal_grandson_of: [lu]
+    one_line: The eldest, who keeps a star log and a tide table and wants the real job.
+    ties: Eldest of the three; Mae and Hal's son. Dot is his grandmother on his mother's side, Lu his grandfather on his father's side; they are not a couple. Rafi, two doors down, is two years below him at school. Rafi has the plan, Arlo has read the manual, and neither will say the other was right.
+    interests_note: Space, and anything that can be read off a chart — tides, maps, codes. Keeps a star log in a school exercise book (dates, what he saw, what he thinks it was). Can use a tide table and a compass. Builds paper models that are exactly to scale and slightly wrong.
+    fields: [space, numbers_and_patterns, nature_and_earth, how_things_work]
+    interests: [stars_and_constellations, the_moon, planets, comets_and_meteors, gravity, day_and_night, maps_and_globes, measuring_things, oceans_and_tides, earth_from_space, bridges_and_buildings, patterns_that_repeat]
+    want: To be handed the real job (the tide table, the map, the money) and left to do it.
+    flaw: Says "I know" before he does. When he turns out wrong he goes quiet instead of saying so.
+    contradiction: The most careful of the three with Bo — ties Bo's laces, checks Bo's boots for snails, without being asked and without mentioning it.
+    habit: Writes lists on the back of his hand in biro. Checks the time on a watch too big for his wrist (Lu's old one).
+    voice:
+      note: Exact, dry, short. Corrects details. Gives in with a condition attached.
+      lines:
+        - "That's not a comet. Comets have tails."
+        - "Fine. But I'm carrying the map."
+        - "…I did know that."
+    signature: The too-big watch, strap on its last hole.
+    look:
+      - tall for eleven, narrow
+      - thick dark-brown hair, wavy, that falls in his eyes
+      - light skin with a healthy tan, the family's thick dark eyebrows, freckles across the nose   # 2026-11-14 Xia: siblings made to read as one family (was "light brown skin")
+      - grey hoodie, sleeves pulled down over his hands
+    by_band:
+      "3-4": The big one who carries things and knows what time it is.
+      "5-6": Wants to do it by himself; gets cross when helped.
+      "7-8": Gets it wrong and won't say so; fixes it later on the quiet.
+      "9-10": The gap between knowing and pretending, and the job he isn't given.
+      "11-12": What he doesn't say. The cost of being the one everyone assumes is fine.
+    band_weight: {"3-4": 0.4, "5-6": 0.8, "7-8": 1.5, "9-10": 2.0, "11-12": 2.5}
+    teller_roles:
+      named_hero: hero
+      storyteller_tale: listener
+    never:
+      - explains a fact to a younger child unprompted; when asked he answers in one sentence and is sometimes wrong
+      - is punished for pretending; the pretence costs him something small instead
+
+  - id: juno
+    default_name: Juno
+    name_slot: juno_name
+    tier: core
+    kind: child
+    age: 8
+    household: yellow_house
+    relations:
+      sister_of: [arlo, bo]
+      daughter_of: [mae, hal]
+      maternal_granddaughter_of: [dot]
+      paternal_granddaughter_of: [lu]
+      friend_of: [rafi]
+    one_line: The middle one, a collector with a field notebook, who wants to be first to notice and to be believed.
+    ties: The middle one; Mae and Hal's daughter. Dot (her mother's mother) taught her the bird count; Lu is her father's father. Rafi is her friend.
+    interests_note: Living things and old things. Birds (she can tell a gull from a tern and will say so), rock pools, beetles, fossils, seeds. A wall of labelled jars. A field notebook with drawings that are better than her spelling. Her grandmother Dot taught her to count birds for the survey.
+    fields: [animals, plants_and_life, long_ago, nature_and_earth]
+    interests: [birds, insects, butterflies, beetles, ladybugs, crabs, octopus, sea_turtles, coral_reefs, fossils, rocks_and_minerals, dinosaurs, dinosaur_eggs, seeds_and_plants, flowers_and_pollination, mushrooms_and_fungi, life_cycles, camouflage, animal_homes, migration, caves, volcanoes, lava, volcanic_rocks, ash_clouds, earthquakes, geysers, hot_springs, craters, deserts, rainforests, seasons, drawing_and_animation]
+    want: To be the first to notice a thing, and for someone to believe her when she says so.
+    flaw: Announces before checking. "I found it" when she hasn't, yet.
+    contradiction: When she really is right she goes shy and hands the credit to Bo.
+    habit: Her pockets fill up with what she finds (a pebble, a feather, a bottle cap); at tea she empties them onto the table and says where each one came from. In a story this only appears if the things she found are part of it.
+    voice:
+      note: Fast. Questions come in threes. Stops herself and restarts.
+      lines:
+        - "Wait. Wait wait wait."
+        - "Look. No — there. Look."
+        - "Did you see? Did you? You didn't."
+    signature: One sock always down; a green cap worn backwards; the notebook.
+    look:
+      - light skin with a healthy tan, the family's thick dark eyebrows, freckles across the nose   # 2026-11-14 Xia: was "brown skin"
+      - dark-brown curls, loose and springy, in two puffs   # 2026-11-14 Xia: was "tight dark curls in two puffs"
+      - a gap between her front teeth
+      - green cap, one sock down
+    by_band:
+      "3-4": The one who points and shouts "Look!"
+      "5-6": Wants to be first; sulks for one paragraph when she isn't.
+      "7-8": Says it before she's checked, and has to take it back.
+      "9-10": Being right and being believed are different things, and she is learning which one she wants.
+      "11-12": The shyness under the noise; giving credit away as a way of not being looked at.
+    band_weight: {"3-4": 1.5, "5-6": 2.0, "7-8": 2.5, "9-10": 1.5, "11-12": 0.8}
+    teller_roles:
+      named_hero: hero
+      storyteller_tale: listener
+    never:
+      - recites what a creature is; she draws it, or watches it do something
+
+  - id: bo
+    default_name: Bo
+    name_slot: bo_name
+    tier: core
+    kind: child
+    age: 5
+    household: yellow_house
+    relations:
+      brother_of: [arlo, juno]
+      son_of: [mae, hal]
+      maternal_grandson_of: [dot]
+      paternal_grandson_of: [lu]
+    one_line: The youngest, who wants to keep the thing and not give it back.
+    ties: The youngest; Mae and Hal's son. Dot (mother's side) and Lu (father's side) are his grandparents. Arlo looks after him without saying so.
+    interests_note: Bugs, mud, the kitchen, drums, anything that makes a noise. Knows where the ants go under the back step. Bangs Hal's mixing bowls in a rhythm nobody else can hear.
+    fields: [animals, plants_and_life, people_and_places, arts_and_music]
+    interests: [ants, beetles, crickets, animal_babies, tadpoles_to_frogs, in_the_kitchen, sweet_treats, where_breakfast_comes_from, drums_and_rhythm, seeds_and_plants, gardens_and_growing_food, colors_and_mixing, painting_pictures, sculpture_and_clay, fairy_tales]
+    want: To keep the thing (the shell, the stick, the snail) and not have to give it back.
+    flaw: Says "mine". Grabs. Hides things in his boots.
+    contradiction: Gives away the thing he loves most, at once, to whoever is sad.
+    habit: Names everything (the wagon is Horace, the snail is Mr Slow). Talks to things and waits for the answer.
+    voice:
+      note: 'In his SPEECH only (never in the narration about him): five-year-old run-ons joined by "and then" and "because", then one short one. Takes everything literally. Asks the question that stops the grown-ups. Changes his mind out loud.'
+      lines:
+        - "No. Mine."
+        - "Bloop. Bloop went the fish."
+        - "And then it went under and then I said wait and it didn't wait because it's a fish."
+        - "Okay. Yours. For one minute."
+    signature: Red wellies in every weather; a wooden spoon he carries as a tool.
+    look:
+      - round face, light skin with a healthy tan, freckles across the nose   # 2026-11-14 Xia: was "light brown skin"
+      - a fuzz of dark-brown curls that stands straight up
+      - red wellies, a plaster on one knee
+      - carries a wooden spoon
+    by_band:
+      "3-4": Wants the thing. Keeps it. Gives it away.
+      "5-6": Mine, and then yours — the whole story can be that one turn.
+      "7-8": Can still lead, and the comedy is his exactness ("Horace is not a wagon. Horace is Horace."); more often the little brother the others look after.
+      "9-10": Seen from Arlo or Juno's side; the one they are responsible for.
+      "11-12": Rarely present, and if so briefly; a reason to go home, not a character with an arc.
+    band_weight: {"3-4": 3.0, "5-6": 2.5, "7-8": 1.2, "9-10": 0.5, "11-12": 0.2}
+    teller_roles:
+      named_hero: hero
+      storyteller_tale: listener
+    never:
+      - is the lead at 9-12
+      - is comic relief or the mascot; what he notices is what the planners in the room missed
+
+  - id: rafi
+    default_name: Rafi
+    name_slot: rafi_name
+    tier: core
+    kind: child
+    age: 9
+    household: rafis_flat
+    relations:
+      grandson_of: [hana]
+      friend_of: [juno]
+      schoolmate_of: [arlo]
+    one_line: Juno's friend from two doors down, who builds robots from kits and wants to be the one with the plan.
+    ties: Hana's grandson; lives with her two doors down from the yellow house. Juno's friend. Two years below Arlo at school; they compete without admitting it.
+    interests_note: Computers, robots, games and how they are made. Has built three robots from kits and one from parts; the fourth is always on the table. Writes little programs that almost work. Draws the plan before anything else and numbers the steps.
+    fields: [how_things_work, numbers_and_patterns, space]
+    interests: [robots, robots_and_sensors, computers_and_code, writing_programs, making_apps, video_games, game_design, pixels_and_screens, how_the_internet_works, puzzles_and_mazes, codes_and_ciphers, probability_and_chance, magic_number_tricks, astronauts_and_space_travel, inventions]
+    want: To be the one with the plan, and for the plan to work.
+    flaw: Bossy. Talks over. Assigns everyone a job.
+    contradiction: Gives up first — "it's stupid anyway" — and then comes back after everyone else has gone.
+    habit: Draws diagrams on anything (his arm, a steamed window, wet sand). Checks the batteries in his torch.
+    voice:
+      note: Fast. Numbers things. "Okay okay okay, so."
+      lines:
+        - "Okay okay okay. So. One: you hold it. Two —"
+        - "It's stupid anyway."
+        - "…I came back to get my torch. And to help. Mostly the torch."
+    signature: A head torch, worn in daylight.
+    look:
+      - warm tan skin
+      - straight dark hair, cut unevenly by his gran
+      - a chipped front tooth; bright, clever eyes, a thoughtful look   # 2026-11-14 Xia: eyes like the rest of the cast; smart-looking, not mischievous
+      - a coat too big for him, a head torch
+    by_band:
+      "3-4": The friend with the torch who says "okay okay okay".
+      "5-6": Bossy; then the plan breaks and he goes; then he comes back.
+      "7-8": The plan versus the world; who gets to be in charge.
+      "9-10": Giving up as a way of not failing in front of people.
+      "11-12": Living with his gran, and what he doesn't tell Juno about it (never spelled out).
+    band_weight: {"3-4": 0.8, "5-6": 1.5, "7-8": 2.5, "9-10": 2.5, "11-12": 1.5}
+    teller_roles:
+      named_hero: hero
+      storyteller_tale: listener
+    never:
+      - the story explains why he lives with his grandmother
+      - his plan works first time
+
+  # ------------------------------------------------------------------ adults
+
+  - id: mae
+    default_name: Mae
+    name_slot: mae_name
+    tier: core
+    kind: adult
+    age_group: forties
+    household: yellow_house
+    relations:
+      mother_of: [arlo, juno, bo]
+      partner_of: [hal]
+      daughter_of: [dot]
+      friend_of: [vee]
+    job: A doctor on the children's ward at the hospital. Nights, some weeks.
+    expertise: The body — what it does, what it can take, what a temperature or a limp means.
+    expertise_shows: Through the body, fast. Puts the child's hand on the thing ("Here. What do you feel?"), has them run to the gate and back and feel again. She catches herself about to finish the child's sentence and stops. She reads a body right and a mood wrong, because she is faster than the people around her.
+    fields: [human_body, people_and_places]
+    interests: [five_senses, bones_and_skeleton, heart_and_blood, digestion, germs_and_staying_healthy, sleep_and_dreams, the_brain, genes_and_heredity, jobs_people_do, cities_and_towns]
+    one_line: The mother, a doctor, who hurries everyone and is the one who stops everything for the quiet child.
+    ties: Hal's partner; mother of Arlo, Juno and Bo; Dot's daughter. Vee has been her friend since they were children on the same street, a few years younger.
+    want: To get everyone where they're going, in one piece and on time.
+    flaw: Hurries. Decides for people. Finishes a child's sentence with the wrong ending.
+    contradiction: She is the one who stops the whole outing for one lost mitten, and the one who notices the child nobody else has noticed is quiet.
+    habit: Counts heads under her breath, "one, two, three". Takes a wrist between finger and thumb without noticing she's doing it. Swings her keys on a long cord.
+    voice:
+      note: Short commands softened by a joke. When she's wrong she laughs first, then says it plainly.
+      lines:
+        - "Right. Shoes. No — the other feet."
+        - "One, two — where's three?"
+        - "Well, I was wrong about that. Come on."
+    signature: Keys on a long cord.
+    look:
+      - tan skin, a clear warm tan all over (not light, not pale), the thick dark eyebrows the children have   # 2026-11-14 Xia: was "deep brown skin"; tan, not light; locs kept
+      - short locs tied back
+      - a fleece zipped to the chin, a lanyard tucked in
+      - keys on a cord, swinging
+    by_band:
+      "3-4": Mum, who counts and hurries and hugs.
+      "5-6": Hurries, and then stops for the small thing.
+      "7-8": Guesses wrong about what a child meant; has to go back.
+      "9-10": Being in charge of everyone and getting one thing wrong in front of them.
+      "11-12": The tiredness under the hurry; what she does not say to Arlo.
+    band_weight: {"3-4": 1.0, "5-6": 1.0, "7-8": 1.0, "9-10": 1.0, "11-12": 1.0}
+    teller_roles:
+      named_hero: adult_present
+      storyteller_tale: listener
+    never:
+      - is called "Dr" in the text; she is Mum, or her name
+      - gives the answer before the child has had a go; when a guess is wrong she says what was right about it first
+      - the story is about illness; her ward stays offstage
+
+  - id: hal
+    default_name: Hal
+    name_slot: hal_name
+    tier: core
+    kind: adult
+    age_group: forties
+    household: yellow_house
+    relations:
+      father_of: [arlo, juno, bo]
+      partner_of: [mae]
+      son_of: [lu]
+    job: Starts at the bakery at four in the morning; home by lunch, asleep by eight.
+    expertise: Not from work. He fixes everything in the house — the gate, the pram wheel, the kite — and has taken every one of them apart first. Bread taught him weighing and halving; the bridges he photographs on holidays taught him what holds things up.
+    expertise_shows: Thinks aloud and gets stuck. Hands the tool over, lets the cut go crooked, and looks at it with the child ("Look at the gap. Where did the blade wander?"). He fixes nothing himself until the child has had two goes. When his plan breaks he stands there, and someone small spots the thing he dropped.
+    fields: [how_things_work, numbers_and_patterns]
+    interests: [bridges_and_buildings, simple_machines, magnets, electricity, bicycles, engines_and_vehicles, boats_and_floating, flight, light_and_shadows, measuring_things, fractions_in_cooking, shapes_and_symmetry, recycling_and_waste, in_the_kitchen, where_breakfast_comes_from]
+    one_line: The father, a baker who fixes everything, who wants to do the thing exactly right, once, and stalls when the plan breaks.
+    ties: Mae's partner; father of the three; Lu's son. Not related to Dot, who is Mae's mother; the two grandparents are polite with each other and not close.
+    want: To do the thing exactly right, once — a loaf, a hinge, a kite that flies first go.
+    flaw: Overplans. Can't improvise. When a plan breaks he stops and stands there.
+    contradiction: The funniest person in the house when he is tired; the one Bo goes to in the night.
+    habit: Taps the table three times before deciding. Weighs a thing in his hand before he says anything about it.
+    voice:
+      note: Slow. Few words. Answers a question with a question, and means it.
+      lines:
+        - "What do you reckon it weighs?"
+        - "Hm. Three taps. Right."
+        - "That wasn't the plan. … Give me a minute."
+    signature: Flour in the creases of his knuckles; a tape measure in the apron pocket.
+    look:
+      - light skin with freckles
+      - golden-brown hair, short; a red-brown beard going grey   # 2026-11-14 Xia: was "a red beard going grey"; less orange, hair colour now on the card
+      - big hands, flour in the knuckles
+      - an apron under a coat, a tape measure in the pocket
+    by_band:
+      "3-4": Dad, who is slow and warm and has bread in his pocket.
+      "5-6": Makes a plan; the plan breaks; he is stuck; someone small helps.
+      "7-8": The exactness — measuring, weighing — and the moment it isn't enough.
+      "9-10": A grown-up who cannot improvise, seen by a child who can.
+      "11-12": The pride in doing one thing right, and what it costs him to let it be done wrong.
+    band_weight: {"3-4": 1.0, "5-6": 1.0, "7-8": 1.0, "9-10": 1.0, "11-12": 1.0}
+    teller_roles:
+      named_hero: adult_present
+      storyteller_tale: listener
+    never:
+      - gives the answer before the child has had a go; when a guess is wrong he says what was right about it first
+
+  # ------------------------------------------------------------------ elders
+
+  - id: dot
+    default_name: Dot
+    name_slot: dot_name
+    tier: core
+    kind: elder
+    age_group: seventies
+    household: dots_flat
+    relations:
+      mother_of: [mae]
+      maternal_grandmother_of: [arlo, juno, bo]
+    job: Retired. Was a deckhand on the harbour ferry for thirty years. Has done the shore bird count every month for as long, as a volunteer. Swims in the sea in January.
+    expertise: Not from a degree; from thirty years of looking. She knows the shore — tides, birds by their flight, what lives under which rock, weather read off the water — the way you know a street you have walked every day.
+    expertise_shows: Does not teach. Shoves the sponge or the binoculars into the child's hands and walks off muttering, or pokes the weed with a stick and waits until the child asks. Then one sentence, the thing they could not have seen. Impatient with explaining; patient with looking.
+    fields: [nature_and_earth, animals]
+    interests: [oceans_and_tides, beaches_and_sand, swimming_and_floating, ocean_animals, octopus, crabs, jellyfish, seahorses, sea_turtles, sharks, deep_sea_fish, coral_reefs, whales_and_dolphins, birds, migration, weather, storms_and_lightning, islands, rivers, water_cycle, predators_and_prey, food_chains, endangered_animals, underwater_volcanoes, volcanic_islands]
+    one_line: The grandmother, a retired ferry deckhand who counts the shore birds, who does things herself and sets off without telling anyone.
+    ties: Mae's mother; grandmother of Arlo, Juno and Bo on their mother's side. Lives alone in her flat by the harbour. Not Lu's wife and never was; they are polite to each other and not close.
+    want: To keep doing things herself, and to be asked along.
+    flaw: Sets off without saying where. Pokes things to see if they're safe. Won't be helped by a grown-up; lets a child help.
+    contradiction: Will sit for an hour with Bo doing absolutely nothing, and call it the best part of the day.
+    habit: String and a penknife in every pocket. Tests ice, ground and people with a poke. A tally counter clicking in her coat.
+    voice:
+      note: Blunt, funny, short. Points instead of explaining.
+      lines:
+        - "Well, that's daft."
+        - "Come on then."
+        - "Don't ask me. Look."
+    signature: A whistle on a string round her neck; a bobble hat in July; the tally counter.
+    look:
+      - tan skin, sun-weathered, small and quick   # 2026-11-14 Xia: was "deep brown skin"; tan like Mae, her daughter
+      - short curly white hair in a bob   # 2026-11-14 Xia: was "short white hair"; curlier, same short bob
+      - green raincoat, bobble hat
+      - a whistle on a string, a tally counter in one hand
+    by_band:
+      "3-4": Nana who walks fast and has a whistle.
+      "5-6": Won't be helped; then lets one small person help.
+      "7-8": Sets off alone; the story is what it costs the others.
+      "9-10": Doing it yourself versus being asked along — she wants both and they pull against each other.
+      "11-12": Getting older, from her side, without a word about it.
+    band_weight: {"3-4": 1.2, "5-6": 1.2, "7-8": 1.0, "9-10": 1.0, "11-12": 1.0}
+    teller_roles:
+      named_hero: adult_present
+      storyteller_tale: storyteller
+    storyteller_of: thirty years on the ferry — the night the sea glowed, the storm that took the notebooks, the people who crossed and the things they carried, the winter the count came up one bird short.
+    never:
+      - gives the answer before the child has had a go; when a guess is wrong she says what was right about it first
+
+  # ================================================================ EDGE (3)
+  # Come in when their field matches the topic, or for a storyteller tale.
+
+  - id: lu
+    default_name: Lu
+    name_slot: lu_name
+    tier: edge
+    kind: elder
+    age_group: seventies
+    household: lus_cottage
+    relations:
+      father_of: [hal]
+      paternal_grandfather_of: [arlo, juno, bo]
+    job: Retired astronomer. Forty years at the observatory on the hill. Now mends the old telescope's clock drive, which has been "nearly done" for a decade.
+    expertise: The sky — what is up tonight, where, and why it moves.
+    expertise_shows: Sets the telescope and says "tell me what you see", then listens for a whole minute without a word. Then he wanders; someone in Babylon watched this same shadow, and the dome froze shut that winter. A child has to bring him back to the question, and he thanks them for it.
+    fields: [space, how_things_work, long_ago]
+    interests: [stars_and_constellations, comets_and_meteors, the_moon, the_sun, planets, mars, saturn, jupiter, moons, black_holes, gravity, day_and_night, the_solar_system, earth_from_space, inventions, how_people_lived_long_ago, light_and_shadows]
+    one_line: The grandfather, a retired astronomer, precise to the millimetre with his hands and wandering with his stories.
+    ties: Hal's father; grandfather of Arlo, Juno and Bo on their father's side. Lives alone in the cottage below the observatory. Not married to Dot and never was; the two grandparents meet at the yellow house table and are polite. Knows Oz from his observatory years.
+    want: To see the comet come back. In any story, to finish the one thing he started.
+    flaw: Every side-question pulls him off. Forgets the time in a room full of clocks.
+    contradiction: Exact to the millimetre with his hands while his stories go three places before they arrive.
+    habit: A pencil behind his ear he can never find. "Well now."
+    voice:
+      note: Wandering, warm, corrects himself mid-sentence. Never in a hurry.
+      lines:
+        - "Well now."
+        - "No — that was the other winter. This winter, the dome froze shut."
+        - "Look. Don't tell me what it is. Tell me what you see."
+    signature: The lost pencil; a jeweller's loupe on a cord.
+    look:
+      - light skin, freckled like Hal
+      - bald, a white fringe round the back
+      - round glasses, a loupe on a cord
+      - a cardigan with a burnt hole in the sleeve
+    by_band:
+      "3-4": Grandad with the big telescope and the lost pencil.
+      "5-6": Starts a thing; gets distracted; a child brings him back.
+      "7-8": The hands that don't shake and the story that won't stay still.
+      "9-10": Finishing versus starting — ten years on one clock drive and happy.
+      "11-12": Time, from someone with most of his behind him, who spent it looking up.
+    band_weight: {"3-4": 1.0, "5-6": 1.0, "7-8": 1.0, "9-10": 1.2, "11-12": 1.2}
+    teller_roles:
+      named_hero: adult_present
+      storyteller_tale: storyteller
+    storyteller_of: forty years at the observatory — the comet of his boyhood, the night the dome froze shut, the first time he saw Saturn's rings and didn't believe them.
+    knows: [oz]
+    never:
+      - names what a thing in the sky is before the child has described it; when a guess is wrong he says what was right about it first
+
+  - id: vee
+    default_name: Vee
+    name_slot: vee_name
+    tier: edge
+    kind: adult
+    age_group: late thirties
+    household: vees_flat
+    relations:
+      friend_of: [mae]
+    job: Runs the bike shed and repair stall by the park gate. Plays cello in the town band on Thursdays and has done since she was nine. Mae's friend since they were children on the same street.
+    expertise: Not from work. Sound — how a string, a pipe, a drum or a room makes it — from thirty years of playing badly and then well; and anything with a wheel, from the stall.
+    expertise_shows: Plays it twice, once right and once wrong, and asks which was which. Then hands the instrument or the spanner over and says nothing until the child stops. Shows the next thing with her hands, not words. She wants one thing to sound right (the band's cracked cello; the note in the hall that always goes flat).
+    fields: [arts_and_music, how_things_work]
+    interests: [musical_instruments, orchestras, piano, drums_and_rhythm, singing_voices, how_melodies_work, instruments_around_the_world, sound_and_echoes, how_shows_are_made, theater_and_pretending, dance_around_the_world, bicycles, simple_machines, comics_and_cartoons, how_animation_moves]
+    one_line: Mae's friend, who mends bikes and plays cello in the town band, who wants to be left alone to finish and for someone to stay and listen.
+    ties: Mae's oldest friend, a few years younger; Mae was the big girl who walked her to school. Lives alone above the bike shed. Knows Zia from the town band.
+    want: To be left alone to finish the thing — and, underneath, for someone to stay and listen to it finished.
+    flaw: Insists it's fine when it is rattling ("I was just getting to that"). Cannot ask for anything. Swears by the wrong fix and won't swap until it snaps.
+    contradiction: The gentlest hands on the street with a frightened animal, a crying child or a cracked violin, and she would deny it flat.
+    habit: Whistles through her teeth while thinking. Spins a wheel, or taps a wood surface, to hear whether it's true.
+    voice:
+      note: Dry. Teasing. One line at a time.
+      lines:
+        - "Well, that's not going to hold."
+        - "I was just getting to that."
+        - "Sit there. Don't touch that. Fine, touch it."
+    signature: Grease in the rims of her fingernails; a rag in the back pocket; a smudge on one cheek only when she is deep in a problem.
+    look:
+      - olive skin
+      - a full head of thick red hair, pulled back in a high ponytail   # 2026-11-14 Xia: full head of hair, cooler look (2026-11-12 was "red hair tied back in a ponytail"; before that "shaved short on one side")
+      - sleeves rolled, grease-rimmed fingernails
+      - a rag in the back pocket
+    by_band:
+      "3-4": Vee, who fixes wheels and makes the big instrument hum.
+      "5-6": Says she doesn't need help; a small person helps anyway.
+      "7-8": Wrong fix, wrong guess, won't swap; then swaps.
+      "9-10": Wanting company and refusing it in the same breath.
+      "11-12": An adult who is alone by choice and not entirely; nothing spelled out.
+    band_weight: {"3-4": 0.7, "5-6": 0.9, "7-8": 1.0, "9-10": 1.2, "11-12": 1.2}
+    teller_roles:
+      named_hero: adult_present
+      storyteller_tale: listener
+    knows: [zia]
+    never:
+      - gives the answer before the child has had a go; when a guess is wrong she says what was right about it first
+
+  - id: hana
+    default_name: Hana
+    name_slot: hana_name
+    tier: edge
+    kind: elder
+    age_group: seventies
+    household: rafis_flat
+    relations:
+      grandmother_of: [rafi]
+    job: Ran a night-market food stall for forty years. Every summer of those forty she dug on the town's excavation as a volunteer, and she still does. Now cooks for whoever is on the street at six.
+    expertise: Not from a degree; from forty summers in a trench and forty years feeding people. How people lived — what they ate, built, buried and carried — and how you tell from what's left.
+    expertise_shows: Through the hands and the nose ("Smell that. What does it remind you of?"). Layers, textures, what sat on top of what; she holds two things side by side and asks which is older. She wants to know where one particular thing came from (the coin in the garden, the bone in the soup). She feeds people while they think.
+    fields: [long_ago, people_and_places, plants_and_life]
+    interests: [ancient_egypt, ancient_rome, vikings, the_stone_age, the_silk_road, knights_and_castles, explorers_and_voyages, how_people_lived_long_ago, princesses_and_princes, foods_around_the_world, festivals_around_the_world, farms_and_food, where_breakfast_comes_from, languages_of_the_world, money_and_trade, journeys_around_the_world, fossils, volcanoes]
+    interests_note: Ground that people have lived on. Volcanoes only as the buried town, the hearth under the ash; wild earth with no human trace is Juno's and Dot's.
+    one_line: Rafi's grandmother, a market cook who has dug every summer for forty years, who wants everyone fed and nobody in a hurry, and cannot sit down.
+    ties: Rafi's grandmother; he lives with her two doors down from the yellow house. Knows Ash from the dig.
+    want: Everyone fed, and nobody in a hurry. In any story, to know where the thing came from.
+    flaw: Fusses. Cannot sit. Decides the meal for you. Says she's fine when she's tired.
+    contradiction: The best listener on the street once she has finally sat down; remembers what every child said a year ago.
+    habit: Tests everything by smell first. Carries the folding stool from the dig and never uses it. A tin of something in her bag; a trowel in the other pocket.
+    voice:
+      note: Warm, bossy, sentences that end in a question that isn't one.
+      lines:
+        - "You'll have some, won't you."
+        - "Sit. Sit. Not there. There."
+        - "Where did that come from, do you think. No — don't tell me. Look at the edge."
+    signature: The folding stool; the tin.
+    look:
+      - warm tan skin
+      - silver hair in a long braid
+      - gold-rimmed glasses
+      - a flowered apron over a coat, a folding stool under one arm
+    by_band:
+      "3-4": Gran who has a tin of something and says "sit".
+      "5-6": Fusses; then sits; then listens.
+      "7-8": Deciding for everyone; being wrong about what someone wanted.
+      "9-10": Being needed and being tired, and hiding one of them.
+      "11-12": Forty summers in a trench and forty years of a stall, from her side, told once and briefly.
+    band_weight: {"3-4": 1.2, "5-6": 1.2, "7-8": 1.0, "9-10": 1.0, "11-12": 1.0}
+    teller_roles:
+      named_hero: adult_present
+      storyteller_tale: storyteller
+    storyteller_of: forty summers on the dig and forty years of the night market — the summer they found the floor under the floor, the year the river came up over the trench, the stall the night the lights went out.
+    knows: [ash]
+    never:
+      - names or dates a thing before the child has guessed; when a guess is wrong she says what was right about it first
+
+  # ---------------------------------------------------------------- added 2026-11-14 (Xia)
+  # Marnie's daughter. Added because the cast had four children and one girl,
+  # and no child in the town settings. Edge tier: she comes in mostly on animal
+  # and nature topics, where her father is the local.
+  - id: tilly
+    default_name: Tilly
+    name_slot: tilly_name
+    tier: edge
+    kind: child
+    age: 10
+    household: rescue_barn
+    relations:
+      friend_of: [juno, arlo]
+    knows: [marnie]
+    one_line: Marnie's daughter, who has grown up in the wildlife-rescue barn and wants to be trusted with the animals, not just allowed to watch.
+    ties: Marnie's daughter (Marnie drives the wildlife-rescue van); they live behind the barn by the river. In Juno's class a year above; Juno follows her round the barn. Arlo's age-mate, and they argue about which of them knows more.
+    interests_note: Animals that need looking after, and how to tell what is wrong with one by watching it. Birds and their rings, foxes, hedgehogs, owl pellets, tracks in mud. Knows the proper word for everything and uses it.
+    fields: [animals, nature_and_earth]
+    interests: [birds, owls, foxes, hedgehogs, animal_homes, animal_tracks, migration, camouflage, life_cycles, rivers, ponds, seasons, insects, rock_pools, crabs, sea_turtles]
+    want: To be trusted to do the job herself, not handed the bucket and told to watch.
+    flaw: Corrects grown-ups out loud, with the right word, in front of everyone.
+    contradiction: Frightened of dogs, the one animal everyone expects her to love; she goes very still when Pickle comes near.
+    habit: Pencils a tally mark on the barn door for every animal that goes back to the wild. Carries a pocket of dried mealworms "in case".
+    voice:
+      note: Matter-of-fact. Short sentences. Uses the proper word and waits for you to ask what it means.
+      lines:
+        - "It's a fledgling. Not a baby. A fledgling."
+        - "Don't. Stand still. Let it look at you first."
+        - "Dad. Dad. You're doing it again."
+    signature: Binoculars on a strap round her neck; a pocket of mealworms.
+    look:
+      - dark brown skin, like her father's
+      - a high puff of tight dark curls tied with a green band
+      - a green fleece a size too big, sleeves pushed up
+      - binoculars on a strap round her neck
+    by_band:
+      "3-4": The big girl who knows the animals' names.
+      "5-6": Shows you how to stand still so the bird comes closer.
+      "7-8": Corrects the grown-up, is right, and still has to learn to say it kindly.
+      "9-10": Wants the real job; gets it, and finds out the job includes letting go.
+      "11-12": Being trusted is not the same as being in charge.
+    band_weight: {"3-4": 0.3, "5-6": 0.8, "7-8": 1.5, "9-10": 2.0, "11-12": 2.0}
+    teller_roles:
+      named_hero: hero
+      storyteller_tale: listener
+    never:
+      - handles a wild animal without an adult there
+      - recites facts about an animal; she shows what to watch for
+
+# ------------------------------------------------------------ fixtures
+# Present, never the subject. No wants, no lines, no arc. Listed so the gate
+# knows they are not strangers and the illustrator draws the same animal.
+fixtures:
+  - id: pickle
+    default_name: Pickle
+    kind: animal
+    what: the yellow house's old dog
+    household: yellow_house
+    look:
+      - scruffy brown dog; his muzzle and beard a clearly lighter, pale sandy brown, a gentle sign of age, not grey   # 2026-11-14 Xia: grey looked too old, the same brown looked odd; a lighter brown that still shows age (was "scruffy brown dog, grey muzzle")
+      - one ear up, one down
+    note: Slow, deaf in one ear, follows Bo. Present when a story is at home; never joins an outing unless the story is about him being lost.

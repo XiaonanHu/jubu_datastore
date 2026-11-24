@@ -1,0 +1,102 @@
+# ==========================================================================
+# Cast selection — the dice. Read by story_generation/characters.py
+# select_cast(). Seeded per story ("cast|<topic>|<age>|<seed>") so the same
+# request always deals the same cast and two arms are comparable.
+#
+# Every number here is a probability or a weight multiplier. Skewed toward
+# the common case, never fixed, so a shelf of stories does not all have the
+# same shape. Rationale in jubu_backend/docs/story_pipeline/CHARACTERS.md §5.
+# ==========================================================================
+
+version: 2
+
+lead:
+  # The lead is the person whose want the story is about (protagonist_want).
+  # How often that is a child, by listener band (founder decision 2026-09-29):
+  # a 3-year-old nearly always follows a child; an 11-year-old can follow an
+  # adult or elder who wants something and is wrong on their own story.
+  # 2026-10-01: 3-6 made child-only after b2 and three dry seeds dealt an
+  # elder as the lead of a sandcastle / octopus story at age 5. Stories for
+  # the young bands are child-led; adults lead only from 7 up.
+  p_child:
+    "3-4": 1.0
+    "5-6": 1.0
+    "7-8": 0.80
+    "9-10": 0.65
+    "11-12": 0.50
+    default: 0.65
+  # A child lead is close to the listener's age: at most this many years
+  # older or younger (founder decision 2026-11-24, after Rafi, 9, was dealt
+  # as the lead for listeners aged 3 and 5). If no child main is that close,
+  # the closest in age are used.
+  max_age_gap: 3
+  # Child mains are weighted by listener band (mains.yaml: band_weight), so
+  # a 3-4 listener mostly meets Bo and Juno and an 11-12 listener mostly
+  # meets Arlo and Rafi. Adults and elders are flat before the field rules.
+
+tier:
+  # Core mains carry most stories; edge mains come in when their field
+  # matches the topic (see `field` below) or for a storyteller tale.
+  core: 1.0
+  edge: 0.3
+
+field:
+  # The topic's region (knowledge-graph `region`) is in the character's
+  # `fields`: multiply. The topic itself (its label, or its family root's
+  # label) is in the character's `interests`: multiply again. This is what
+  # makes it easy to pull the right person for a topic, and what lets an
+  # edge main overtake a core one on their own subject (0.3 × 2.5 × 2.0 = 1.5).
+  region_match: 2.5
+  topic_match: 2.0
+
+second_main:
+  # A second registered main is DEALT to the planner as available. The
+  # planner decides whether the story uses them (the cast block says "use
+  # them if the story needs them"); the plan's cast list records the answer.
+  # So this is the probability of being offered, not of appearing. Set high
+  # enough that the family is often together; the planner trims.
+  p: 0.60
+  # Prefer the lead's own household, then a relation, then anyone. Field
+  # rules apply here too, so a child lead on a space topic tends to bring Lu.
+  weight_same_household: 3.0
+  weight_related: 2.0
+  weight_other: 1.0
+
+local:
+  # The region's local, when the region has one. Dealt as available, like the
+  # second main; the planner decides whether they appear.
+  p: 0.70
+
+fixture:
+  # Pickle etc. Only when the lead's household has a fixture; the planner
+  # may still leave them out (they are "may appear", never "must").
+  p: 0.25
+
+avoid:
+  # Mains in the last N stories on this topic's shelf (same topic or its
+  # family root) are excluded outright — the child should not meet the same
+  # person twice in a row on one subject.
+  shelf_recent_stories: 2
+  # Mains in the last N stories anywhere in the library are down-weighted,
+  # so over a run the cast rotates.
+  library_recent_stories: 6
+  library_recent_multiplier: 0.4
+  # Floor so nobody is ever fully starved out by the rotation rule.
+  min_weight: 0.05
+
+ledger:
+  # How many of a main's most recent ledger entries the planner sees.
+  entries_shown: 3
+  # A main who has not had a step in the last N stories gets a nudge.
+  due_after_stories: 8
+  due_multiplier: 1.5
+
+naming:
+  # fixed_names true (decision 2026-09-29, revisit later): mains appear under
+  # their registry names, stories declare no naming slot for them, and the
+  # recorded narration carries the whole story. Set false to reopen renaming:
+  # mains then write as {arlo_name} etc. and the app asks the child at first
+  # meeting (ask_child), keyed by registry id in the family record. Locals
+  # keep fixed names either way.
+  fixed_names: true
+  ask_child: true

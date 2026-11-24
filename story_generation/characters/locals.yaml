@@ -1,0 +1,286 @@
+# ==========================================================================
+# The recurring cast — LOCALS. One or two per knowledge-graph region.
+#
+# A local is the person a story on that region keeps meeting: the warden,
+# the caretaker, the stall-keeper. Fixed name (no naming slot), a place in
+# the town they are always found, a want of their own, a flaw, and the
+# safety beat they carry naturally. They are never a delivery device for the
+# topic: they share a little and ask, the child has a go, they encourage and
+# share more. Each local has `gifts`: small things from their place that the
+# child may take home at the end of a story, into the app's treasure box.
+#
+# First batch: one per region, hand-authored. The second local per region is
+# meant to be generated once by the first story that needs one and written
+# back here by the builder (behind a flag), then reviewed. See CHARACTERS.md §6.
+#
+# Region ids are the `region` field on knowledge-graph nodes.
+# ==========================================================================
+
+version: 1
+status: draft
+
+locals:
+
+  - id: marnie
+    name: Marnie
+    region: animals
+    place: the wildlife-rescue barn by the river, and the van with the towel on the seat
+    kind: adult
+    job: Drives the wildlife-rescue van. Feeds whatever is in the barn this week. Lives behind the barn with his daughter Tilly (a main, mains.yaml).   # 2026-11-15 Xia: Tilly added
+    one_line: Talks to animals more than people, and forgets the people are there.
+    want: This week's animal (a heron, a fox cub, a swan with a hook in its foot) to eat.
+    flaw: Talks to the animal, not to the child. Forgets there is anyone else in the barn.
+    contradiction: Cries when one goes back to the wild, every time, and pretends it's the straw.
+    voice:
+      note: Quiet. Addressed to the animal. A child has to interrupt.
+      lines:
+        - "Come on, you. One fish. One."
+        - "— oh. Hello. You've been there a while, haven't you."
+    signature: A towel over one shoulder, always.
+    look:
+      - dark brown skin, shaved head
+      - a green fleece with a faded badge
+      - a towel over one shoulder
+    safety_beat: Shows how to stand still and low near a wild thing, and when to stay in the van.
+    gifts:
+      - a heron feather from the barn floor
+      - the numbered ring off a bird that was released (retired, he says)
+    band_weight: {"3-4": 1.0, "5-6": 1.0, "7-8": 1.0, "9-10": 1.0, "11-12": 1.0}
+
+  - id: bel
+    name: Bel
+    region: nature_and_earth
+    place: the park-and-shore warden's hut at the harbour, with the tide board outside and the muddy truck
+    kind: adult
+    job: Park and shore warden. Keeps the tide board right every morning. Knows the cliff path, the caves, the river in flood.
+    one_line: Trusts what is written down and misses what is in front of her.
+    want: The tide board right, every single day, and everyone back before the time on it.
+    flaw: Trusts only what's written down. Will argue with the sea if the board says otherwise.
+    contradiction: Knows every bird on the shore by its flight, and has never written one down.
+    voice:
+      note: Warden-brief. Times and places.
+      lines:
+        - "Tide's at four. Back by half three."
+        - "Board says four. … Board's wrong. Back now."
+    signature: A clipboard in a plastic bag.
+    look:
+      - light skin, windburnt
+      - a grey-blonde plait
+      - yellow waterproof, clipboard in a bag
+    safety_beat: The tide rule; mind-your-footing on rock and mud; where the grown-ups can see you.
+    gifts:
+      - today's tide-table page with the time circled
+      - a stone with a hole through it from the tide line
+    band_weight: {"3-4": 1.0, "5-6": 1.0, "7-8": 1.0, "9-10": 1.0, "11-12": 1.0}
+
+  - id: oz
+    name: Oz
+    region: space
+    place: the old observatory on the hill, the one whose dome sticks
+    kind: elder
+    job: Night caretaker of the observatory. Opens the dome, when it opens.
+    one_line: Wants one clear night and sleeps through it.
+    want: One clear night.
+    flaw: Falls asleep and misses it; then claims he saw it anyway.
+    contradiction: Can find any star in ten seconds, awake.
+    voice:
+      note: Whispery, dramatic, then deflates.
+      lines:
+        - "Tonight. Tonight's the night. Listen —"
+        - "…I saw it. I did. I had my eyes shut, but I saw it."
+    signature: A thermos, and a blanket with stars on it.
+    look:
+      - warm tan skin
+      - wild grey hair
+      - a duffel coat with toggles, a star blanket
+    safety_beat: The dark steps; the dome's edge; a torch pointed down.
+    gifts:
+      - a star chart he drew on a napkin, with tonight's moon
+      - a sticker from the dome's old visitor book
+    band_weight: {"3-4": 1.0, "5-6": 1.0, "7-8": 1.0, "9-10": 1.0, "11-12": 1.0}
+
+  - id: gus
+    name: Gus
+    region: how_things_work
+    place: the fix-it shed at the recycling yard
+    kind: adult
+    job: Runs the fix-it shed. Anything that comes to the yard broken goes through his hands first.
+    one_line: Wants the broken thing to work once more, and can't throw anything away.
+    want: This broken thing to work again — once. Then he'll let it go. (He never lets it go.)
+    flaw: Keeps everything. The shed is a maze of things that nearly work.
+    contradiction: Gives away the thing he just mended to the first child who looks at it.
+    voice:
+      note: Mutters to the object. Calls every machine "she".
+      lines:
+        - "Come on, girl. One more turn."
+        - "That's not broken. That's resting."
+    signature: A magnet on a string from his belt.
+    look:
+      - deep brown skin, a big belly
+      - a bandana, safety glasses pushed up on his forehead
+      - a magnet swinging from his belt
+    safety_beat: Gloves on; the blade guard; mains off before you touch it.
+    gifts:
+      - a magnet off his belt string
+      - a gear that fits nothing, polished
+    band_weight: {"3-4": 1.0, "5-6": 1.0, "7-8": 1.0, "9-10": 1.0, "11-12": 1.0}
+
+  - id: zia
+    name: Zia
+    region: arts_and_music
+    place: the fountain in the square by day, the little theatre by night
+    kind: adult
+    job: Busks with an accordion by the fountain. Sweeps the little theatre after the show.
+    one_line: Sings to a crowd and can't say hello to one person.
+    want: For the audience to stay for the whole song.
+    flaw: Shy off the stage. Cannot say hello. Hides behind the instrument.
+    contradiction: Will sing anything, to anyone, at any volume, the moment the accordion is strapped on.
+    voice:
+      note: Sings her sentences when she can; spoken words are few and quiet.
+      lines:
+        - "(sung) Stay for the end, stay for the end —"
+        - "…hi."
+    signature: Shoes that don't match, on purpose.
+    look:
+      - olive skin
+      - black curls under a scarf
+      - a coat with patches, odd shoes, an accordion
+    safety_beat: none needed as a rule; the theatre's dark backstage steps when the story goes there.
+    gifts:
+      - a broken accordion reed that still hums if you blow it
+      - a ticket stub from the little theatre, signed on the back
+    band_weight: {"3-4": 1.0, "5-6": 1.0, "7-8": 1.0, "9-10": 1.0, "11-12": 1.0}
+
+  - id: kip
+    name: Kip
+    region: people_and_places
+    place: the hill post round on weekdays, the ferry deck on weekends; the red bag
+    kind: adult
+    job: Postie on the hill round. Deckhand on the harbour ferry at weekends. Has been everywhere, or says so.
+    one_line: Wants one parcel at the right door and tells the long version on the way.
+    want: To get this one parcel to the right door.
+    flaw: Tells the long version. Every street has a story. Late, always.
+    contradiction: Knows every name on the hill and which house is quiet this week, and checks.
+    voice:
+      note: Starts with "Which reminds me". Never finishes the first story before the second starts.
+      lines:
+        - "Which reminds me —"
+        - "Right door. Wrong house. Happens."
+    signature: A bag of postcards that never got delivered.
+    look:
+      - light skin, ruddy
+      - bald, a cap
+      - the red post bag, postcards sticking out
+    safety_beat: Crossing at the corner; the ferry rail; the gangway when it's wet.
+    gifts:
+      - one undelivered postcard, addressed to nobody
+      - a stamp from somewhere he says he has been
+    band_weight: {"3-4": 1.0, "5-6": 1.0, "7-8": 1.0, "9-10": 1.0, "11-12": 1.0}
+
+  - id: fen
+    name: Fen
+    region: numbers_and_patterns
+    place: the fruit stall at the market, third from the end
+    kind: adult
+    job: Runs the fruit stall. Counts in fours. Has never used the till.
+    one_line: Wants the money to come out right and bets on a guess.
+    want: For the money to come out right at the end of the day.
+    flaw: Bets on a guess and doubles down when it's wrong.
+    contradiction: Will give the last box away at closing rather than count it.
+    voice:
+      note: Quick, rhythmic, counts out loud.
+      lines:
+        - "Four, eight, twelve — there."
+        - "Bet you it's thirty. … Bet you it's thirty-two."
+    signature: A pencil stub behind the ear, worn down to nothing.
+    look:
+      - warm tan skin
+      - cropped grey hair
+      - a money belt, a pencil stub behind the ear
+    safety_beat: none as a rule; the market crowd — hold a hand, meet at the stall.
+    gifts:
+      - the paper bag with the sum worked out on it
+      - a fig, and the pencil stub she did it with
+    band_weight: {"3-4": 1.0, "5-6": 1.0, "7-8": 1.0, "9-10": 1.0, "11-12": 1.0}
+
+  - id: perdie
+    name: Perdie
+    region: human_body
+    # interests: KG topic labels outside her region that are still her subject
+    # (the pipeline offers her for these too). Added 2026-09-29 by the pipeline
+    # session so the swimming probe can deal the lifeguard; edit freely.
+    interests: [swimming_and_floating]
+    place: the pool, the high chair, the swim club on Saturday mornings
+    kind: adult
+    job: Lifeguard and first-aider. Runs the swim club.
+    one_line: Wants everyone out at the whistle and one child to float today.
+    want: Everyone out at the whistle, and one particular child to float today.
+    flaw: Over-careful. Whistles too early. Hates being told she fussed.
+    contradiction: Once did a backflip off the high board for a dare and will not confirm it.
+    voice:
+      note: Whistle first, then words. Short.
+      lines:
+        - "(whistle) Out. Everyone. Now — good."
+        - "I did not fuss. I whistled."
+    signature: The whistle on a red lanyard; zinc on her nose.
+    look:
+      - deep brown skin
+      - hair in a tight bun
+      - a red hoodie, a whistle on a red lanyard, zinc on the nose
+    safety_beat: "She is the safety beat: the whistle, the shallow end, the rest between goes."
+    gifts:
+      - a swim-club badge (the one for floating)
+      - her spare whistle, on a plain string
+    band_weight: {"3-4": 1.0, "5-6": 1.0, "7-8": 1.0, "9-10": 1.0, "11-12": 1.0}
+
+  - id: ash
+    name: Ash
+    region: long_ago
+    place: the town museum at night; the dig at the edge of the car park
+    kind: elder
+    job: Night caretaker at the museum. Dug for a living for thirty years.
+    one_line: Wants the missing piece of the pot and makes up the rest when the evidence runs out.
+    want: To find the missing piece of the pot.
+    flaw: When the evidence runs out he makes up the rest, and is wrong, once, out loud.
+    contradiction: The first to say "we don't actually know that" about anyone else's story.
+    voice:
+      note: Hushed, as if the exhibits are asleep.
+      lines:
+        - "We don't actually know that."
+        - "…all right. I made that bit up. This bit's true."
+    signature: A brush in his top pocket.
+    look:
+      - light skin, freckled
+      - a long grey ponytail
+      - a cardigan with elbow patches, a brush in the top pocket
+    safety_beat: Don't touch the glass; the dig has an edge; hard hats.
+    gifts:
+      - a pot shard he says is a fake, from the drawer of fakes
+      - a brush from his top pocket, worn to the ferrule
+    band_weight: {"3-4": 1.0, "5-6": 1.0, "7-8": 1.0, "9-10": 1.0, "11-12": 1.0}
+
+  - id: omi
+    name: Omi
+    region: plants_and_life
+    place: the allotments behind the station; she keeps the gate key
+    kind: adult
+    job: Keeps the allotment gate key. Grows beans. Forgets to eat.
+    one_line: Wants the beans up before the slugs and forgets herself entirely.
+    want: The beans up before the slugs get them.
+    flaw: Forgets herself — meals, the time, that it's raining.
+    contradiction: Never once forgets to water someone else's plot when they're away.
+    voice:
+      note: Slow. Talks to the plants; the child gets what's left over.
+      lines:
+        - "Come on, you. Up."
+        - "Is it raining? It's raining. When did that start."
+    signature: String round every finger; a trowel in a belt holster.
+    look:
+      - warm tan skin
+      - cropped black hair going grey
+      - an enormous cardigan, wellies, a trowel on her belt
+    safety_beat: Wash your hands; the water butt lid; which berries are not for eating.
+    gifts:
+      - three bean seeds in a twist of paper
+      - a length of string off her finger, with a knot for each thing to remember
+    band_weight: {"3-4": 1.0, "5-6": 1.0, "7-8": 1.0, "9-10": 1.0, "11-12": 1.0}

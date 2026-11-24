@@ -167,24 +167,122 @@ def split_sentences(text: str) -> List[str]:
     return [part.strip() for part in parts if part.strip()]
 
 
+QUOTE_MARKS = ('"', "\u201c", "\u201d")  # straight and curly double quotes
+
+
+def has_spoken_line(text: str) -> bool:
+    return any(mark in text for mark in QUOTE_MARKS)
+
+
 def sentence_carries_speech_or_action(sentence: str) -> bool:
-    if '"' in sentence:
+    if has_spoken_line(sentence):
         return True
     lowered = sentence.lower()
     return any(re.search(rf"\b{verb}(s|ed|ing)?\b", lowered) for verb in ACTION_VERBS)
 
 
+# The semantic bow: a realisation sentence in the last paragraphs of an
+# ending ("she knew then that some things don't last"). The explained ending
+# is the pipeline's most persistent fault; the prose prompt forbids these
+# phrases in the final paragraph and the builder re-asks once. Here it is a
+# warning so library audits can count it. Added 2026-10-02 (pipeline
+# session; mechanics, not content).
+ENDING_SEGMENT_IDS = ("s4", "s4a", "s4b")
+REALIZATION_RE = re.compile(
+    r"\b(realis\w*|realiz\w*|knew (then|now)|understood|learned that|remembered that|after all|meant that|"
+    r"that was enough|didn'?t (really )?matter|didn'?t need to|it was never about|what mattered)\b",
+    re.IGNORECASE,
+)
+
+
+def realization_phrases(text: str, last_paragraphs: int = 2) -> List[str]:
+    paras = [p for p in text.strip().split("\n\n") if p.strip()]
+    tail = "\n\n".join(paras[-last_paragraphs:]) if paras else text
+    return sorted({m.group(0).lower() for m in REALIZATION_RE.finditer(tail)})
+
+
+# A word repeated three times for effect ("out, out, out"), or a stretched
+# spelling ("sooo"): the narration is synthetic speech and both are read
+# badly. Warning, 2026-10-04.
+TRIPLED_RE = re.compile(r"\b(\w+)\b[,!]?\s+\1\b[,!]?\s+\1\b", re.IGNORECASE)
+STRETCHED_RE = re.compile(r"\b\w*([aeiou])\1\1\w*\b", re.IGNORECASE)
+
+
+# The narrator is never "we" (founder decision, 2026-10-06: "Gus laughs. We
+# laugh too." — who are we?). Speech inside quotation marks is exempt, and so
+# is a story whose teller legitimately says "I"/"we" (WE_TELLERS). Warning:
+# the pipeline's read-through removes these; what is left is for human eyes.
+NARRATOR_WE_RE = re.compile(r"\b(we|us|our|ours|ourselves|let's|let’s)\b", re.IGNORECASE)
+WE_TELLERS = ("storyteller_tale", "we_adventure")
+_QUOTED_RE = re.compile(r"\"[^\"]*\"|“[^”]*”|“[^”]*$", re.MULTILINE)
+
+
+def narration_only(text: str) -> str:
+    """The text with everything inside double quotation marks removed."""
+    return "\n".join(_QUOTED_RE.sub(" ", paragraph) for paragraph in text.split("\n"))
+
+
+def narrator_we(text: str) -> List[str]:
+    """Sentences of narration (not speech) that say we, us, our or let's."""
+    hits: List[str] = []
+    for sentence in split_sentences(narration_only(text)):
+        if NARRATOR_WE_RE.search(sentence):
+            hits.append(sentence.strip())
+    return hits
+
+
 def check_segment(segment_id: str, text: str, word_ceiling: int) -> List[Finding]:
     """Every per-segment rule, run on one segment."""
     findings: List[Finding] = []
-    words = len(text.split())
-    if words > word_ceiling:
+    if segment_id == "s1":
+        # The first sentence is short and plain (guide §3): one fact, not a run-on.
+        first = re.split(r"(?<=[.!?])\s+", text.strip(), maxsplit=1)[0]
+        n_words = len(first.split())
+        n_and = len(re.findall(r"\band\b", first, re.IGNORECASE))
+        if n_words > 22 or n_and >= 3:
+            findings.append(
+                Finding(
+                    "warn",
+                    "opening sentence",
+                    segment_id,
+                    f"first sentence is {n_words} words with {n_and} 'and': it should be short and plain",
+                )
+            )
+    tripled = sorted({m.group(0) for m in TRIPLED_RE.finditer(text)})
+    stretched = sorted({m.group(0) for m in STRETCHED_RE.finditer(text)})
+    if tripled or stretched:
         findings.append(
             Finding(
-                "block",
+                "warn",
+                "read-aloud device",
+                segment_id,
+                "tripled or stretched word, read badly by the synthetic voice: " + ", ".join(tripled + stretched),
+            )
+        )
+    if segment_id in ENDING_SEGMENT_IDS:
+        bow = realization_phrases(text)
+        if bow:
+            findings.append(
+                Finding(
+                    "warn",
+                    "explained ending",
+                    segment_id,
+                    "realisation phrase in the last paragraphs: " + ", ".join(bow),
+                )
+            )
+    words = len(text.split())
+    if words > word_ceiling:
+        # The ceiling is a band, not a cliff (2026-10-05): up to 5% over is a
+        # warning the next prompt sees; beyond that the segment is blocked.
+        # Before this, one word over failed a whole story.
+        over = words - word_ceiling
+        severity = "warn" if over <= max(1, int(round(word_ceiling * 0.05))) else "block"
+        findings.append(
+            Finding(
+                severity,
                 "length ceiling",
                 segment_id,
-                f"{words} words over the {word_ceiling} ceiling",
+                f"{words} words, {over} over the {word_ceiling} ceiling" + (" (inside the 5% band)" if severity == "warn" else ""),
             )
         )
     if "*" in text:
@@ -257,7 +355,7 @@ def check_segment(segment_id: str, text: str, word_ceiling: int) -> List[Finding
                 "warn", "no punch sentence", segment_id, "no short landing sentence"
             )
         )
-    if '"' not in text:
+    if not has_spoken_line(text):
         findings.append(
             Finding("warn", "no voices", segment_id, "segment carries no spoken line")
         )
@@ -296,7 +394,7 @@ def check_choice_point(choice: Dict[str, Any]) -> List[Finding]:
         findings.append(
             Finding("block", "markdown asterisk", choice_id, "asterisk in question")
         )
-    if '"' not in question:
+    if not has_spoken_line(question):
         findings.append(
             Finding(
                 "warn",
@@ -314,6 +412,10 @@ def check_choice_point(choice: Dict[str, Any]) -> List[Finding]:
                 "question opens in narrator voice",
             )
         )
+    if TRIPLED_RE.search(question) or STRETCHED_RE.search(question):
+        findings.append(
+            Finding("warn", "read-aloud device", choice_id, "a tripled word or a stretched spelling in the question")
+        )
     options = choice.get("options", [])
     say_words = {str(option.get("say_word", "")).strip().lower() for option in options}
     if len(say_words) != len(options):
@@ -323,8 +425,20 @@ def check_choice_point(choice: Dict[str, Any]) -> List[Finding]:
     return findings
 
 
+def expected_endings(story: Dict[str, Any]) -> int:
+    """How many endings the story's shape calls for: 2 for the pilot braid,
+    1 for a linear story (top-level "shape": "linear"; a story with no
+    choice points at all is also read as linear)."""
+    shape = story.get("shape")
+    if shape == "linear":
+        return 1
+    if shape is None and not story.get("choice_points"):
+        return 1
+    return 2
+
+
 def check_story(story: Dict[str, Any], word_ceiling: int) -> List[Finding]:
-    """The whole braid, including structure and slot consistency."""
+    """The whole story — braid or linear — including structure and slots."""
     findings: List[Finding] = []
     for segment in story.get("segments", []):
         findings.extend(check_segment(segment["id"], segment["text"], word_ceiling))
@@ -333,12 +447,56 @@ def check_story(story: Dict[str, Any], word_ceiling: int) -> List[Finding]:
 
     segments = {segment["id"]: segment for segment in story.get("segments", [])}
     endings = [s for s in story.get("segments", []) if s.get("next") is None]
-    if len(endings) != 2:
+    wanted = expected_endings(story)
+    if len(endings) != wanted:
         findings.append(
             Finding(
-                "block", "braid", "story", f"expected 2 endings, found {len(endings)}"
+                "block",
+                "braid" if wanted == 2 else "linear",
+                "story",
+                f"expected {wanted} ending(s), found {len(endings)}",
             )
         )
+    for segment in story.get("segments", []):
+        nxt = segment.get("next")
+        if isinstance(nxt, dict) and nxt.get("kind") == "segment":
+            if nxt.get("id") not in segments:
+                findings.append(
+                    Finding(
+                        "block",
+                        "braid" if wanted == 2 else "linear",
+                        segment["id"],
+                        f"next points at unknown segment {nxt.get('id')}",
+                    )
+                )
+    if story.get("teller") not in WE_TELLERS:
+        for segment in story.get("segments", []):
+            hits = narrator_we(segment["text"])
+            if hits:
+                findings.append(
+                    Finding(
+                        "warn",
+                        "narrator says we",
+                        segment["id"],
+                        f"{len(hits)} sentence(s) of narration use we/us/our, e.g. {hits[0][:80]!r}",
+                    )
+                )
+    band = story.get("age_band")
+    if band:
+        from jubu_datastore.story_generation.vocabulary import uncommon_words
+
+        prose = "\n".join(segment["text"] for segment in story.get("segments", []))
+        rare = uncommon_words(prose, band, known=list(story.get("slots", {})))
+        if rare:
+            findings.append(
+                Finding(
+                    "warn",
+                    "uncommon words",
+                    "story",
+                    f"{len(rare)} word(s) uncommon for {band}; check each is shown or explained: "
+                    + ", ".join(rare[:20]),
+                )
+            )
     declared = set(story.get("slots", {}))
     used: set[str] = set()
     for segment in story.get("segments", []):

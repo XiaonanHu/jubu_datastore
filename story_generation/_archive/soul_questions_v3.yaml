@@ -1,0 +1,259 @@
+# ==========================================================================
+# The question under the story.
+#
+# A good story carries one of the big questions people have about living,
+# without stating it and without answering it (advisor, 2026-10-01). This
+# file holds those questions as a SHORT list of themes. Each theme is given
+# to the planner in two forms: the big question, for a human reader, and the
+# TENSION, two things that are both true at once (v3, 2026-10-02, from the
+# second review): a model handed a question tries to answer it at the
+# climax; a model handed two truths depicts someone standing between them,
+# which is where the story's soul lives. The planner writes the pair of
+# truths for ITS story, in its own words, grounded in the topic and the cast.
+#
+# Design and rationale: jubu_backend/docs/story_pipeline/SOUL.md.
+#
+# How it is used (jubu_backend, jubu_chat.story_generation.soul):
+#   - seeded dice deal `candidates` (3) themes allowed for the listener's
+#     band, weighted by band (band_weight), rotating off the themes this
+#     topic's shelf used recently;
+#   - the planner picks ONE theme (or none, with a reason) and writes
+#     both_true (the two truths of this story) and how_it_lives (an action
+#     and a cost, with the cost at this band's size);
+#   - the prose writer sees the two truths and the rules: nobody states or
+#     resolves them; the last beat is a sensory resting place, not a
+#     realisation.
+#
+# Fields:
+#   id, label     stable slug; a two-or-three-word name
+#   question      the big question, in plain words (for people; the planner
+#                 sees it too, under the tension)
+#   both_true     the tension as two truths joined by "and"
+#   examples      two or three ways a child might ask it; illustrations
+#   bands         listener bands this theme can live in
+#   band_weight   selection weight per band (1.0 default); the developmental
+#                 lens from the second review: what a child of this age is
+#                 working on (3-6 reaching into the world and letting go;
+#                 7-10 competence and being wrong; 11-12 who I am when not
+#                 performing). Vocabulary from that lens never reaches a prompt.
+#   by_band       how the theme tends to live, and what the cost looks like,
+#                 for young (3-6), middle (7-10) and older (11-12) listeners
+#   trap          the way a story gets it wrong (nearly always: someone
+#                 resolves it in words)
+#   weight        optional global weight, default 1.0
+#
+# Not here, on purpose: questions whose honest answer is frightening for a
+# listener alone at bedtime (a parent's death, violence, abandonment), and
+# anything that is a rule in disguise. "Goodness" was a theme in v2 and was
+# folded into `others` (second review): on its own it drifted to manners.
+# This file is content: reviewed like the craft guide, edited by hand.
+# ==========================================================================
+
+version: 3
+
+themes:
+  - id: self
+    label: Who I am
+    question: Who am I, and am I still me when I change?
+    both_true: I am not who I was last summer, and I am still the one they call in for tea.
+    examples:
+      - If I get bigger, or braver, or lose my tooth, am I still me?
+      - What is my thing, that I do and nobody else does the same way?
+    bands: ["5-6", "7-8", "9-10", "11-12"]
+    band_weight: {"5-6": 0.4, "7-8": 0.8, "9-10": 1.2, "11-12": 2.5}
+    by_band:
+      young: {lives_as: "The lead can do something today they could not yesterday, and is unsettled rather than proud.", cost: "Giving up being carried, or being the baby, for one afternoon."}
+      middle: {lives_as: "The lead is known for one thing and today does another, and nobody notices.", cost: "Letting the old label stand uncorrected."}
+      older: {lives_as: "The lead is the capable one and, for a stretch, is not performing it; someone sees them anyway.", cost: "Saying 'I don't know' out loud; holding the ladder instead of climbing it."}
+    trap: An adult tells the child who they are.
+
+  - id: others
+    label: Other people
+    question: What do I owe other people, and what makes someone mine?
+    both_true: I wanted it for myself, and I wanted them to have it too.
+    examples:
+      - Is it still friends if we fight?
+      - What is fair, the same for everyone or what each one needs?
+      - Should I say the true thing when it will get me in trouble?
+    bands: ["3-4", "5-6", "7-8", "9-10", "11-12"]
+    band_weight: {"3-4": 1.0, "5-6": 1.2, "7-8": 2.0, "9-10": 2.0, "11-12": 1.2}
+    by_band:
+      young: {lives_as: "Two children want the same thing in the same minute; what their hands do is the whole of it.", cost: "Letting someone else hold it for one turn."}
+      middle: {lives_as: "Fair and equal come apart; or a true thing is harder to say than a kind one.", cost: "Giving the credit away; saying the true thing and not being thanked."}
+      older: {lives_as: "The lead sees someone treated badly and is not the target; the group is on one side.", cost: "Standing with the one and losing the group for the afternoon."}
+    trap: A sentence that begins "friends" or "sharing is", or a rule about manners.
+
+  - id: courage
+    label: Being brave or not
+    question: When is it brave to do the thing, and when is it right not to?
+    both_true: It is scary to touch the crab, and the crab is far more frightened of you.
+    examples:
+      - Can I be scared and still do it?
+      - How many times do you try before stopping is allowed?
+      - When is it right to say no when everyone wants me to?
+    bands: ["3-4", "5-6", "7-8", "9-10", "11-12"]
+    band_weight: {"3-4": 1.0, "5-6": 1.2, "7-8": 2.0, "9-10": 2.0, "11-12": 1.2}
+    by_band:
+      young: {lives_as: "The edge of something: the cold water, the dark cupboard, the big dog. The story does not decide for them.", cost: "Going in to the knees, not the waist, and that being the day's whole distance."}
+      middle: {lives_as: "The third try fails too; what the lead does after that is the story.", cost: "Stopping, and letting it be seen that they stopped."}
+      older: {lives_as: "The lead is the one who does not want to, and says so, and the afternoon changes shape.", cost: "Being the quiet no in a loud yes."}
+    trap: Going ahead is always right, and is called brave afterwards.
+
+  - id: endings
+    label: Things end
+    question: Why do good things end, and what is left when they do?
+    both_true: The tide always comes in and takes the fort, and building the towers was worth every minute.
+    examples:
+      - Was it still good if it ended?
+      - What do you do with a thing that cannot be fixed?
+      - How do you say goodbye to something you will miss?
+    bands: ["3-4", "5-6", "7-8", "9-10", "11-12"]
+    band_weight: {"3-4": 2.0, "5-6": 2.0, "7-8": 1.2, "9-10": 1.0, "11-12": 1.2}
+    by_band:
+      young: {lives_as: "The thing ends by its own nature: the tide, the sun going down, the batter running out. The lead stops without losing the wanting to play.", cost: "Putting the spoon down; going inside."}
+      middle: {lives_as: "The project ends before it matches the picture in the lead's head.", cost: "Letting the imperfect one stand; releasing the rescued bird."}
+      older: {lives_as: "A season, a routine or a person's time here ends: the last day of summer, a neighbour moving.", cost: "Sitting in the silence after, without reaching for a distraction."}
+    trap: A new one appears, or "we can build another tomorrow" said at once, or a line about nothing lasting forever.
+
+  - id: time
+    label: Time
+    question: Why is waiting hard, how old is old, and what lasts?
+    both_true: The bread will not rise any faster for being watched, and watching it is not nothing.
+    examples:
+      - Does waiting get easier if you know how long?
+      - Was my grandmother ever small?
+      - If I forget it, did it still happen?
+    bands: ["3-4", "5-6", "7-8", "9-10", "11-12"]
+    band_weight: {"3-4": 1.0, "5-6": 1.0, "7-8": 1.0, "9-10": 1.2, "11-12": 2.0}
+    by_band:
+      young: {lives_as: "Something takes as long as it takes and the lead has to live inside the wait.", cost: "Waiting until after tea; not poking it."}
+      middle: {lives_as: "A very old thing beside a new one; or two people remembering the same day differently and neither corrected.", cost: "Being the one who is not sure what happened."}
+      older: {lives_as: "Something meant to last does not; something nobody cared about is still there.", cost: "Keeping the broken thing without knowing why."}
+    trap: The wait is skipped, or numbers and dates are recited.
+
+  - id: knowing
+    label: Knowing and not knowing
+    question: How do we know what is true, and is it all right not to know?
+    both_true: I looked and I am sure, and the next look showed me something else.
+    examples:
+      - What if I looked and saw something different?
+      - Is being wrong the same as being bad?
+      - Why is the world like this and not some other way?
+    bands: ["3-4", "5-6", "7-8", "9-10", "11-12"]
+    band_weight: {"3-4": 0.8, "5-6": 1.0, "7-8": 2.0, "9-10": 2.0, "11-12": 2.5}
+    by_band:
+      young: {lives_as: "The lead sorts the world (alive, not alive; mine, not mine) and the sorting breaks on one thing.", cost: "Picking the thing up again and looking longer."}
+      middle: {lives_as: "The lead is wrong out loud in front of someone who matters; or stops in front of a plain thing and the story stops too, with no fact attached.", cost: "Saying 'I haven't found it yet'; taking the announcement back."}
+      older: {lives_as: "A grown-up says 'I don't know' and means it; the two of them find out, or do not.", cost: "Living with the open question past the last page."}
+    trap: An adult settles it with a fact, or the wonder is followed by an explanation.
+
+  - id: alive
+    label: Being alive
+    question: What is alive, what does it feel, and what does it mean that something needs me?
+    both_true: A rock stays where you put it, and a beetle wants to go where it wants to go.
+    examples:
+      - Is a seed alive? Is the sea?
+      - Does the crab mind being picked up?
+      - What if I forget to feed it?
+    bands: ["3-4", "5-6", "7-8", "9-10", "11-12"]
+    band_weight: {"3-4": 2.0, "5-6": 2.0, "7-8": 1.2, "9-10": 1.0, "11-12": 0.8}
+    by_band:
+      young: {lives_as: "The lead wants something from a creature that the creature does not want to give, reads it, and changes course.", cost: "Letting the snail go back into the hedge."}
+      middle: {lives_as: "A plant, a tadpole, a chick depends on the lead; the lead forgets once.", cost: "The wilted leaf that does not un-wilt; owning it without being scolded."}
+      older: {lives_as: "The fish on the plate and the fish in the sea; the lead connects them and nobody rushes to make it simple.", cost: "Not being able to un-know it."}
+    trap: The animal is given human speech, or a definition of life is given.
+
+  - id: wanting
+    label: Wanting
+    question: Why do I want what I want, and what happens when I get it or do not?
+    both_true: I got the thing I wanted, and the wanting was the better part.
+    examples:
+      - Why does getting the thing feel smaller than wanting it?
+      - What do you do when you want two things and can only have one?
+      - Can I give it and still want it?
+    bands: ["3-4", "5-6", "7-8", "9-10", "11-12"]
+    band_weight: {"3-4": 2.0, "5-6": 2.0, "7-8": 1.2, "9-10": 1.0, "11-12": 0.5}
+    by_band:
+      young: {lives_as: "Mine, and then yours; the whole story can be that one turn.", cost: "Handing it over for one minute and watching it be held wrong."}
+      middle: {lives_as: "The lead is second by a little; what they do with the rest of the afternoon is the story.", cost: "Clapping for the one who was first, badly, and then properly."}
+      older: {lives_as: "The lead gets exactly what the story was about, and something else turned out to matter more; nobody says so.", cost: "Not telling anyone that it felt smaller."}
+    trap: Both things are obtained, or giving feels wonderful at once.
+
+  - id: making
+    label: Making and finishing
+    question: Does a thing have to be bad before it is good, and when is it finished?
+    both_true: The first one was crooked, and the second one could not have been made without it.
+    examples:
+      - Is the bad first one still worth something?
+      - If someone helped, is it still mine?
+      - When is it good enough to stop?
+    bands: ["3-4", "5-6", "7-8", "9-10", "11-12"]
+    band_weight: {"3-4": 2.0, "5-6": 2.0, "7-8": 2.0, "9-10": 2.0, "11-12": 1.0}
+    by_band:
+      young: {lives_as: "The first castle, cake or knot fails in a specific way; the second is made from what the first taught.", cost: "Knocking the first one down yourself."}
+      middle: {lives_as: "The made thing has two pairs of hands in it; or the crooked line is seen by an adult.", cost: "Letting the crooked line stand; saying who helped."}
+      older: {lives_as: "The kit does not work; the plan fails; someone else gets a turn at it.", cost: "Scrapping it; stepping back; coming back after storming off."}
+    trap: Practice makes perfect, stated; or it turns out perfect after all.
+
+  - id: home
+    label: Home and the world
+    question: What makes a place home, and how big is the world beyond it?
+    both_true: The world goes on past the end of the pier, and the light is on in the kitchen.
+    examples:
+      - Is it the house or the people or the smell?
+      - Does the world go on past where I can see?
+      - Who stood here before me?
+    bands: ["3-4", "5-6", "7-8", "9-10", "11-12"]
+    band_weight: {"3-4": 1.0, "5-6": 1.0, "7-8": 1.0, "9-10": 1.0, "11-12": 2.0}
+    by_band:
+      young: {lives_as: "The lead reaches the furthest point they have been and the world does not end there; then home.", cost: "Turning back before the end, and that being enough."}
+      middle: {lives_as: "A night or a meal in another household where one thing is done the other way round.", cost: "Eating it their way; not saying ours is right."}
+      older: {lives_as: "Coming back to a place and finding it, or themselves, changed a little.", cost: "Not being able to make it the way it was."}
+    trap: A map, a date or "home is where the heart is" closes it.
+
+  - id: scale
+    label: Big and small
+    question: How can something be so big when I am so small, and where do I fit?
+    both_true: The sea is bigger than anything I will ever make, and my footprint is in it right now.
+    examples:
+      - How far does the sky go?
+      - Is the whale lonely, being that big?
+      - Am I big in the world or small?
+    bands: ["3-4", "5-6", "7-8", "9-10", "11-12"]
+    band_weight: {"3-4": 1.5, "5-6": 1.5, "7-8": 1.2, "9-10": 1.2, "11-12": 1.2}
+    by_band:
+      young: {lives_as: "The lead stands under or beside something vast (the sky, the sea, a tree, a whale) and is not frightened; the story keeps the scale honest.", cost: "Being too small to reach, and being lifted."}
+      middle: {lives_as: "The lead's whole project is one grain against the thing it is about, and they finish it anyway.", cost: "Knowing the tide will have it and building it properly."}
+      older: {lives_as: "The lead is one creature among many under the sky and finds that steadying rather than small.", cost: "Giving up being the centre of the afternoon."}
+    trap: A number for how big, or a line about everyone mattering.
+
+  - id: solitude
+    label: My own mind
+    question: What is it like to be the only one who knows what I am thinking, and is that lonely or peaceful?
+    both_true: Nobody knows what I am thinking right now, and I am not alone.
+    examples:
+      - Is wanting to be by myself the same as lonely?
+      - Can I keep a thought that is only mine?
+      - What do the others do when I am not there?
+    bands: ["5-6", "7-8", "9-10", "11-12"]
+    band_weight: {"5-6": 0.8, "7-8": 1.0, "9-10": 1.5, "11-12": 2.0}
+    by_band:
+      young: {lives_as: "The lead goes off alone on purpose, watches the others from the step, and comes back.", cost: "Missing one turn of the game by choice."}
+      middle: {lives_as: "A secret thought, kept, that turns out not to need telling.", cost: "Not being able to show anyone the best thing that happened."}
+      older: {lives_as: "Alone at the window while the house goes on below; good, and then at some point not, and the line between is the story.", cost: "Coming down and not being able to say where they were."}
+    trap: Someone comes to find them and that fixes it; or loneliness is named.
+
+  - id: feelings
+    label: Feelings
+    question: Can I feel two things at once, and where do feelings go when they leave?
+    both_true: It was the best day, and I cried in the car.
+    examples:
+      - Which one is the real one, the happy or the sad?
+      - Where does the angry go?
+    bands: ["3-4", "5-6", "7-8", "9-10", "11-12"]
+    band_weight: {"3-4": 1.2, "5-6": 1.2, "7-8": 1.0, "9-10": 1.0, "11-12": 1.0}
+    by_band:
+      young: {lives_as: "Fury about something small, in the hands and the body, passing without being managed by an adult.", cost: "The thing thrown has to be fetched."}
+      middle: {lives_as: "The last day of something good and the lead is both at once; the story names neither.", cost: "Not being able to say which one it is when asked."}
+      older: {lives_as: "Already missing this while it is still happening.", cost: "Holding it without telling anyone to make the most of it."}
+    trap: A feelings vocabulary lesson, or breathing exercises.
