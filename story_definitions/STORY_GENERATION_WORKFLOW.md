@@ -1,3 +1,12 @@
+> **Status (2026-09-15).** This is the original four-step design (pattern plan →
+> materials → decisions → outline → segments → gate → package), finalized
+> 2026-07-27 and built in August. In September the planning stages were
+> replaced by a single planning call (plan-once), and the pipeline's living
+> description moved to `jubu_backend/docs/story_pipeline/README.md`, with every
+> current prompt in `PIPELINE_DESCRIPTION.md` there. The policy this document
+> implements (`STORY_CREATION_POLICY.md`) is still the rulebook. Read this file
+> for the design reasoning behind the stages, not for what runs today.
+
 # Story Generation Workflow (Engineering)
 
 **Version 1.0 — finalized 2026-07-27.** This version incorporates every
