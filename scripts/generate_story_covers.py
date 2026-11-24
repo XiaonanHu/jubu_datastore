@@ -113,6 +113,155 @@ COVER_FRAMING = {
 }
 
 
+# Cover looks under test (2026-11-03). The original look (pale pencil, small
+# subject, wide white margin) turned faint inside the map's 36-80 px discs:
+# the subject filled about 40% of the disc and the white paper went pale blue
+# under the wedge tint. Each look below is a full STYLE + COMPOSITION pair;
+# pick one with --cover-look, compare in a --review-dir, then make the winner
+# the default (or copy its style into art_style.yaml `cover_style:`).
+#
+# Every look shares two rules the map needs: the subject fills most of the
+# square, and it stays clear of the corners, because the map clips the
+# corners off.
+SUBJECT_FILLS_DISC = (
+    "COMPOSITION: ONE bold subject, large: it fills about 80% of the "
+    "picture's width and height, centred. Keep every part of the subject "
+    "away from the four corners of the square, because the corners are "
+    "cropped off. Strong simple silhouette, clear readable shape. Nothing "
+    "is drawn around the subject: no outline shape, no frame, no border, no "
+    "vignette. NO scene, NO landscape, NO room. It must stay readable when "
+    "shown 40 pixels wide.")
+# Never write the word "circle", "ring" or "badge" in this rule: on
+# 2026-11-04 "stays inside the circle that touches the square's edges" made
+# the model draw that circle around a dinosaur.
+
+COVER_LOOKS = {
+    # A: the current coloured-pencil look, made legible at small size.
+    "pencil_bold": {
+        # 2026-11-04 test: the first version came out pale and almost
+        # one-colour (orange/brown). Causes in that prompt: the per-story
+        # STROKES line said "soft, feathery strokes with light layering"
+        # for all six stories; "saturated warm colours" limited the palette
+        # to warm hues; "minimal detail" and "never blue" (meant for the
+        # paper) let the model leave the subject mostly uncoloured.
+        "style": (
+            "Children's coloured-pencil drawing, coloured in fully: every "
+            "part of the subject is filled with dense, heavily layered "
+            "pencil colour, pressed hard, with no white paper showing "
+            "through the subject. Use the full range of bright, true "
+            "colours, each part in its own colour (green leaves, blue "
+            "water, red shovel, grey stone), with darker layered shading on "
+            "one side. A confident dark pencil outline around the subject, "
+            "visible pencil grain, simple bold shapes. The paper around the "
+            "subject is plain white. No text, no letters, no numbers "
+            "anywhere."),
+        "composition": SUBJECT_FILLS_DISC,
+        "use_stroke_line": False,
+    },
+    # B: a painted subject on one flat colour ground, so the disc is never
+    # an empty pale circle on the map.
+    "painted_on_colour": {
+        "style": (
+            "Bright children's picture-book painting: flat, saturated colour "
+            "shapes with soft painted edges, a clear dark outline, friendly "
+            "rounded forms. The whole background is ONE flat, solid, medium-"
+            "light colour that contrasts with the subject (for example warm "
+            "yellow behind a blue creature, soft teal behind an orange one), "
+            "with no gradient, no pattern and no scenery. No text, no "
+            "letters, no numbers anywhere."),
+        "composition": SUBJECT_FILLS_DISC,
+        "use_stroke_line": False,
+    },
+    # C: the house gouache style of the scene illustrations
+    # (art_style.yaml `style`), so the cover matches the pictures inside.
+    "gouache_like_scenes": {
+        "style": (
+            "Warm hand-painted children's picture-book illustration in "
+            "gouache: visible brush texture, rounded friendly shapes, warm "
+            "terracotta, sage and sky-blue palette with one strong accent "
+            "colour on the subject, soft even light. The background is a "
+            "flat wash of one soft colour that contrasts with the subject, "
+            "with no scenery. No text, no letters, no numbers anywhere."),
+        "composition": SUBJECT_FILLS_DISC,
+        "use_stroke_line": False,
+    },
+    # D (2026-11-10, Xia's request): the gouache look with a coloured-pencil
+    # signature on top, so the cover keeps gouache's soft painted body and
+    # gains the pencil's visible strokes and outline.
+    "gouache_with_pencil": {
+        "style": (
+            "Mixed-media children's picture-book illustration: the subject is "
+            "first painted in opaque gouache with soft, flat colour areas and "
+            "visible brush texture, then drawn over with coloured pencil. The "
+            "coloured pencil is clearly visible: a confident darker pencil "
+            "outline around every shape, and short hatched pencil strokes "
+            "layered over the paint for shading and texture, in colours a "
+            "little darker or brighter than the paint beneath. True, bright "
+            "colours, each part in its own colour, rounded friendly shapes. "
+            "The background is one flat, soft gouache wash in a single colour "
+            "that contrasts with the subject, with faint pencil grain and no "
+            "scenery. No text, no letters, no numbers anywhere."),
+        "composition": SUBJECT_FILLS_DISC,
+        "use_stroke_line": False,
+    },
+    # E (2026-11-10, Xia's request): gouache_like_scenes with bolder colour.
+    # Xia preferred gouache over the pencil and mixed looks but found it a
+    # little soft; at 36 px its muted colours ran together. Two more fixes
+    # from the 20-story run: 3 of 20 gouache covers came back as a framed
+    # picture on white (an inset with a white border, or a painted disc), so
+    # this look says the background colour fills the whole square.
+    "gouache_bold": {
+        "style": (
+            "Hand-painted children's picture-book illustration in opaque "
+            "gouache with rich, saturated pigment: bold, clear colours with "
+            "strong contrast, each part of the subject in its own true colour "
+            "(not muted, not pastel, not washed out). Deeper painted shading "
+            "on one side of each shape, a thin darker painted edge around the "
+            "subject so it stands out, visible brush texture, rounded "
+            "friendly shapes. The background is one flat, solid gouache "
+            "colour that contrasts strongly with the subject and fills the "
+            "entire square from edge to edge, with no white paper showing "
+            "anywhere and no scenery. No text, no letters, no numbers "
+            "anywhere."),
+        "composition": SUBJECT_FILLS_DISC,
+        "use_stroke_line": False,
+    },
+    # F (2026-11-10, Xia's request): gouache_bold's figure on
+    # gouache_like_scenes' background. gouache_bold made the figure stand out
+    # but 10 of 12 backgrounds came back dark teal or blue; Xia wants the
+    # figure bold and the background as in the first gouache look (a soft
+    # wash, which came back varied: peach, sky blue, sage, coral).
+    "gouache_bold_figure": {
+        "style": (
+            "Hand-painted children's picture-book illustration in opaque "
+            "gouache. THE FIGURE: rich, saturated pigment, bold clear colours "
+            "with strong contrast, each part in its own true colour (not "
+            "muted, not pastel, not washed out); deeper painted shading on "
+            "one side of each shape; a thin darker painted edge around the "
+            "figure so it stands out; visible brush texture; rounded friendly "
+            "shapes. THE BACKGROUND: a flat wash of one soft, light colour "
+            "that contrasts with the figure (for example peach, sky blue, "
+            "sage or soft coral), lighter and calmer than the figure, never "
+            "dark. The background colour fills the entire square from edge "
+            "to edge, with no white paper showing anywhere and no scenery. "
+            "No text, no letters, no numbers anywhere."),
+        "composition": SUBJECT_FILLS_DISC,
+        "use_stroke_line": False,
+    },
+}
+
+# The composition the original look used; kept for runs without --cover-look.
+ORIGINAL_COMPOSITION = (
+    "COMPOSITION: ONE bold subject centered in the square frame with "
+    "clear margin on every side, strong simple silhouette, minimal "
+    "interior detail, sitting directly on the plain paper. NO circle, "
+    "NO ring, NO badge shape, NO frame, NO border, NO outline around "
+    "the drawing, NO vignette — the drawing simply ends where the "
+    "subject ends and the paper continues. NO background scene, NO "
+    "landscape, NO room. It must stay readable when displayed very "
+    "small.")
+
+
 def load_cover_style(root: Path) -> str:
     f = root / "course_definitions" / "art_style.yaml"
     if f.exists():
@@ -126,7 +275,7 @@ def load_cover_style(root: Path) -> str:
     return DEFAULT_COVER_STYLE
 
 
-def build_cover_prompt(story: dict, style: str) -> str:
+def build_cover_prompt(story: dict, style: str, look: dict | None = None) -> str:
     """Mood, scene, then the same verbatim anchors the scene images use."""
     art = gsi.art_for(story)
     cd = story.get("cover_direction") or {}
@@ -135,7 +284,7 @@ def build_cover_prompt(story: dict, style: str) -> str:
         parts.append(f"CHARACTER EXPRESSION AND BODY LANGUAGE: {cd['mood']}")
     if cd.get("scene"):
         parts.append(f"SCENE: {gsi.resolve_slots(cd['scene'], story)}")
-    if cd.get("stroke"):
+    if cd.get("stroke") and (look is None or look["use_stroke_line"]):
         parts.append(f"STROKES: {cd['stroke']}")
     # No SETTING block on purpose: covers are badges, not scenes. The cast
     # paragraph rides along only so a recurring character keeps its look.
@@ -143,16 +292,9 @@ def build_cover_prompt(story: dict, style: str) -> str:
         parts.append("SUBJECT LOOK (only if the subject is one of these "
                      f"characters — draw ONLY the subject, not the others): {art['cast']}")
     parts += [
-        f"STYLE: {style}",
+        f"STYLE: {look['style'] if look else style}",
         COVER_FRAMING.get(story.get("teller", ""), ""),
-        "COMPOSITION: ONE bold subject centered in the square frame with "
-        "clear margin on every side, strong simple silhouette, minimal "
-        "interior detail, sitting directly on the plain paper. NO circle, "
-        "NO ring, NO badge shape, NO frame, NO border, NO outline around "
-        "the drawing, NO vignette — the drawing simply ends where the "
-        "subject ends and the paper continues. NO background scene, NO "
-        "landscape, NO room. It must stay readable when displayed very "
-        "small.",
+        look["composition"] if look else ORIGINAL_COMPOSITION,
         f"CONSTRAINTS: draw ONLY what the SCENE line names, and NOTHING "
         f"else. If the scene names one object, the image contains exactly "
         f"that one object alone on the paper — no toys, no teddy bears, no "
@@ -180,6 +322,7 @@ def derive_cover_direction(story: dict, model: str, project: str,
                 config=types.GenerateContentConfig(
                     response_mime_type="application/json", temperature=0.4))
         except Exception as e:
+            print(f"    ! {m} failed: {str(e)[:200]}")
             last = e
             continue
         raw = (resp.text or "").strip()
@@ -222,6 +365,32 @@ def step_one_payload(story: dict, style: str) -> str:
             + "\nTHE STORY:\n" + json.dumps(body, ensure_ascii=False, indent=1))
 
 
+# A painted cover sometimes comes back as a picture inset on white paper
+# (7 of 32 gouache_bold_figure covers, 2026-11-10). On the map that white
+# margin shows as a thin white rim. Crop it off when it is thin enough to be
+# a margin and not part of the picture.
+WHITE_MARGIN_LEVEL = 235           # a pixel is "paper" when all channels exceed this
+WHITE_MARGIN_MAX_FRACTION = 0.15   # never crop more than this much from a side
+
+
+def trim_white_margin(image):
+    """Crop a near-white margin around a painted picture; leave the image
+    alone when there is no margin or the 'margin' is too wide to be one."""
+    from PIL import Image
+    gray = image.convert("L").point(lambda v: 0 if v > WHITE_MARGIN_LEVEL else 255)
+    box = gray.getbbox()
+    if not box:
+        return image
+    left, top, right, bottom = box
+    width, height = image.size
+    margins = (left / width, top / height, (width - right) / width, (height - bottom) / height)
+    if max(margins) == 0 or max(margins) > WHITE_MARGIN_MAX_FRACTION:
+        return image
+    # Keep it square: crop the same inset on every side (the largest margin).
+    inset = int(max(left, top, width - right, height - bottom)) + 2
+    return image.crop((inset, inset, width - inset, height - inset))
+
+
 def to_square_web(blob: bytes, dest: Path) -> Path:
     """Centre-crop to square, downscale, webp. The map crops to a circle, so
     anything outside the centre square would never be seen anyway."""
@@ -233,6 +402,8 @@ def to_square_web(blob: bytes, dest: Path) -> Path:
         left = (im.width - side) // 2
         top = (im.height - side) // 2
         im = im.crop((left, top, left + side, top + side))
+        im = trim_white_margin(im)
+        side = im.width
         if side > COVER_MAX_PX:
             im = im.resize((COVER_MAX_PX, COVER_MAX_PX), Image.LANCZOS)
         web = dest.with_suffix(".webp")
@@ -276,7 +447,8 @@ def do_story(story_path: Path, a, style: str, cover_dir: Path, manifest: Path) -
         print(step_one_payload(story, style))
         if story.get("cover_direction"):
             print("\n--- step 2: exact image prompt (from stored cover_direction) ---\n")
-            print(build_cover_prompt(story, style))
+            print(build_cover_prompt(
+                story, style, COVER_LOOKS[a.cover_look] if a.cover_look else None))
         else:
             print("\n(no cover_direction stored yet — the step-2 prompt appears "
                   "here after --direction-only or a full run)")
@@ -299,13 +471,20 @@ def do_story(story_path: Path, a, style: str, cover_dir: Path, manifest: Path) -
                           if k != "derived_by"}, ensure_ascii=False, indent=1))
         return 0
 
-    dest = cover_dir / f"{sid}.png"
+    look = COVER_LOOKS[a.cover_look] if a.cover_look else None
+    if a.review_dir:
+        # Review run: write beside the other looks, never touch the site.
+        out_dir = Path(a.review_dir) / (a.cover_look or "original")
+        dest = out_dir / f"{sid}.png"
+    else:
+        out_dir = cover_dir
+        dest = cover_dir / f"{sid}.png"
     web = dest.with_suffix(".webp")
     if web.exists() and not (a.force or a.redraw):
         print(f"  {web.name} already exists (--redraw redoes the image, "
               f"--force also re-derives the direction)")
         return 0
-    prompt = build_cover_prompt(story, style)
+    prompt = build_cover_prompt(story, style, look)
     print(f"  generating cover ({a.model}) ...")
     # The shared generate() reads the aspect ratio from the illustrator's
     # module global — set it for covers, restore after. Ugly, but it keeps
@@ -319,10 +498,13 @@ def do_story(story_path: Path, a, style: str, cover_dir: Path, manifest: Path) -
     if not blobs:
         print("  ! model returned no image")
         return 1
-    cover_dir.mkdir(parents=True, exist_ok=True)
+    out_dir.mkdir(parents=True, exist_ok=True)
     out = to_square_web(blobs[0], dest)
-    update_manifest(manifest, sid)
-    print(f"  wrote {out} and listed it in {manifest.name}")
+    if a.review_dir:
+        print(f"  wrote {out} (review only: not listed in {manifest.name})")
+    else:
+        update_manifest(manifest, sid)
+        print(f"  wrote {out} and listed it in {manifest.name}")
     return 0
 
 
@@ -342,6 +524,12 @@ def main() -> int:
     ap.add_argument("--redraw", action="store_true",
                     help="redo the image using the STORED cover_direction — "
                          "the safe choice after hand-editing a direction")
+    ap.add_argument("--cover-look", choices=sorted(COVER_LOOKS),
+                    help="draw with one of the named looks under test; "
+                         "default is the original pale-pencil look")
+    ap.add_argument("--review-dir",
+                    help="write images to <dir>/<look>/ for comparison; "
+                         "does not touch the website or covers.json")
     ap.add_argument("--site", help="path to the buju_website repo "
                                    "(default: sibling of this repo)")
     ap.add_argument("--model", default=gsi.DEFAULT_MODEL)
@@ -365,8 +553,18 @@ def main() -> int:
         return 1
     cover_dir, manifest = website_paths(root, a)
     rc = 0
+    failed = []
     for p in picked:
-        rc |= do_story(p, a, style, cover_dir, manifest)
+        try:
+            rc |= do_story(p, a, style, cover_dir, manifest)
+        except Exception as e:
+            # One story's error (expired login, model refusal) must not stop
+            # a 20-story run; it is listed at the end and can be rerun alone.
+            print(f"  ! failed: {str(e)[:300]}")
+            failed.append(p.stem)
+            rc = 1
+    if failed:
+        print(f"\n{len(failed)} failed, rerun with --stories {' '.join(f.split('__')[-1] for f in failed)}")
     if not a.prompt_only and not a.direction_only:
         print("\nLOOK AT THE IMAGES before committing — same rule as audio.")
     return rc

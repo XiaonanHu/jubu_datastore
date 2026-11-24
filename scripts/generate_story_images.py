@@ -155,7 +155,12 @@ def build_prompt(seg: dict, story: dict) -> str:
 
 
 # ------------------------------------------------------- art direction (text)
-TEXT_MODELS = ["gemini-3.1-flash", "gemini-3-flash", "gemini-2.5-flash"]
+# Text models for art direction, tried in order. There is no Vertex text
+# model called "gemini-3.1-flash" (Gemini 3.1 ships as flash-lite, pro and
+# flash-image), so that entry always failed and every direction came from
+# the 2.5 fallback. gemini-3.5-flash is the model the story box and
+# /pilot/hear already call on Vertex in buju-backend.
+TEXT_MODELS = ["gemini-3.5-flash", "gemini-2.5-flash"]
 
 DERIVE_INSTRUCTIONS = """You are the art director for a children's picture-book series.
 You will be given one branching story. Return JSON describing how to illustrate it.
