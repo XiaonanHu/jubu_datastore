@@ -657,8 +657,9 @@ def character_card(
         lines.append(f"  signature detail: {c.signature}")
     if c.voice_note:
         lines.append(f"  voice: {c.voice_note}")
-    for ln in c.voice_lines[:3]:
-        lines.append(f'    e.g. "{ln}"')
+    if purpose != "prose":
+        for ln in c.voice_lines[:3]:
+            lines.append(f'    e.g. "{ln}"')
     seen = c.by_band.get(age_band)
     if seen:
         lines.append(f"  at {age_band}, what the listener sees of them: {seen}")
@@ -669,6 +670,8 @@ def character_card(
     if c.storyteller_of and purpose == "plan":
         lines.append(f"  if they tell the tale, it is from: {c.storyteller_of}")
     for n in c.never:
+        if n.lower().startswith("is the lead at"):
+            continue
         lines.append(f"  never: {n}")
     if ledger_entries and purpose == "plan":
         recent = ledger_entries[-entries_shown:]
@@ -710,6 +713,26 @@ CAST_RULES = (
     "introduction. The narration never says we, us or our; only people in the story do, inside their speech."
 )
 
+CAST_RULES_PLAN = (
+    "Cast rules: the lead MUST appear and the story is about what they want. The others are AVAILABLE: stage them "
+    "only if the story needs them, never just because they were offered. Invent no new named humans (unnamed people "
+    "like a passer-by are fine; animals and objects may be named). Do not stage or mention anyone from a card's "
+    "'who they are to the others' line who does not have their own card in THE CAST above. Grown-ups know their own "
+    "field and share what they know when the child asks, looks confused, or has tried first — they never take over "
+    "the child's activity or lecture unprompted. A grown-up may be wrong once about a plan, timing, or mood, never "
+    "about a plain fact in their own field. Write each person's want_here as what they want TODAY in fresh words "
+    "(do not paste the card's standing want)."
+)
+
+CAST_RULES_PROSE = (
+    "Cast rules: use only the named humans listed above; do not invent new named humans (unnamed people such as a "
+    "passer-by are fine; animals and objects may be named). Do not mention anyone from a card's 'who they are to the "
+    "others' line who does not have their own card above. Keep each person's voice and signature detail; do not describe "
+    "their looks. Use a person's name at most once per paragraph, then pronouns or their relationship to the lead. "
+    "Follow each grown-up's 'how they share it' manner, and give the child their own paragraph to look, try, or answer "
+    "after a grown-up asks a question."
+)
+
 
 def cast_block(
     pick: CastPick,
@@ -736,30 +759,31 @@ def cast_block(
     def wanted(c: Optional[Character]) -> bool:
         return c is not None and (keep is None or c.id in keep or c is pick.lead)
 
+    lead_role = "the lead" if purpose == "prose" else "the lead: MUST appear; the story is about what THEY want"
+    second_role = "companion" if purpose == "prose" else "available: also in the story if it needs them, with a want of their own"
+    local_role = "local" if purpose == "prose" else "available: the local, always found at their place; not a guide and not a teacher"
+
     parts: List[str] = ["--- THE CAST (these people, and no other named humans) ---"]
     parts.append(character_card(
-        pick.lead, age_band, purpose, "the lead: MUST appear; the story is about what THEY want",
+        pick.lead, age_band, purpose, lead_role,
         _ledger_entries(registry, pick.lead.id), shown, fixed, wants_here.get(pick.lead.id),
     ))
     if wanted(pick.second):
         parts.append(character_card(
-            pick.second, age_band, purpose, "available: also in the story if it needs them, with a want of their own",
+            pick.second, age_band, purpose, second_role,
             _ledger_entries(registry, pick.second.id), shown, fixed, wants_here.get(pick.second.id),
         ))
     if wanted(pick.local):
         parts.append(character_card(
-            pick.local, age_band, purpose, "available: the local, always found at their place; not a guide and not a teacher",
+            pick.local, age_band, purpose, local_role,
             None, shown, fixed, wants_here.get(pick.local.id),
         ))
     if wanted(pick.fixture):
         parts.append(f"{pick.fixture.name}: {pick.fixture.note} Available; may appear; never the subject.")
-    parts.append(CAST_RULES)
     if purpose == "prose":
-        parts.append(
-            "People named on these cards (for example in 'who they are to the others') who do not have a card "
-            "in this block are not in this story: they do not appear and are not mentioned by name."
-        )
-    if purpose == "plan":
+        parts.append(CAST_RULES_PROSE)
+    else:
+        parts.append(CAST_RULES_PLAN)
         parts.append(
             "Record in \"cast\" exactly the people from this block you stage, by registry id, each with "
             "role_in_story, want_here (one concrete thing they want in THIS story), a function (what the story "
