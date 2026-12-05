@@ -637,7 +637,7 @@ def character_card(
     if c.ties:
         lines.append(f"  who they are to the others: {c.ties}")
     if c.place and purpose == "plan":
-        lines.append(f"  found at: {c.place}")
+        lines.append(f"  usually works at: {c.place} (may also appear elsewhere if the story travels)")
     if c.expertise:
         lines.append(f"  knows about: {c.expertise}")
     if c.expertise_shows:
@@ -716,12 +716,13 @@ CAST_RULES = (
 CAST_RULES_PLAN = (
     "Cast rules: the lead MUST appear and the story is about what they want. The others are AVAILABLE: stage them "
     "only if the story needs them, never just because they were offered. Invent no new named humans (unnamed people "
-    "like a passer-by are fine; animals and objects may be named). Do not stage or mention anyone from a card's "
-    "'who they are to the others' line who does not have their own card in THE CAST above. Grown-ups know their own "
-    "field and share what they know when the child asks, looks confused, or has tried first — they never take over "
-    "the child's activity or lecture unprompted. A grown-up may be wrong once about a plan, timing, or mood, never "
-    "about a plain fact in their own field. Write each person's want_here as what they want TODAY in fresh words "
-    "(do not paste the card's standing want)."
+    "from the topic's world—such as a street cook, pyramid builder, ferry captain, or passer-by—are welcome and stay "
+    "unnamed; animals and whimsical creatures may be named and given comic personality while keeping real biology). "
+    "Do not stage or mention anyone from a card's 'who they are to the others' line who does not have their own card "
+    "in THE CAST above. Grown-ups know their own field and share what they know when the child asks, looks confused, "
+    "or has tried first — they never take over the child's activity or lecture unprompted. A grown-up may be wrong "
+    "once about a plan, timing, or mood, never about a plain fact in their own field. Write each person's want_here "
+    "as what they want TODAY in fresh words (do not paste the card's standing want)."
 )
 
 CAST_RULES_PROSE = (
@@ -761,7 +762,7 @@ def cast_block(
 
     lead_role = "the lead" if purpose == "prose" else "the lead: MUST appear; the story is about what THEY want"
     second_role = "companion" if purpose == "prose" else "available: also in the story if it needs them, with a want of their own"
-    local_role = "local" if purpose == "prose" else "available: the local, always found at their place; not a guide and not a teacher"
+    local_role = "local" if purpose == "prose" else "available: familiar town grown-up; stage only if the story fits them, not a guide or teacher"
 
     parts: List[str] = ["--- THE CAST (these people, and no other named humans) ---"]
     parts.append(character_card(

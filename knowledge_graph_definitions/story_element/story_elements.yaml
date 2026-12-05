@@ -192,7 +192,13 @@ nodes:
     label: unicorns
     display_name: "Unicorns"
     region: creatures_and_companions
-    age_bands: ["5-6", "7-8", "9-10"]
+    age_bands: ["3-4", "5-6", "7-8", "9-10"]
+    age_treatments:
+      3: {framing: "a gentle, shy silver horse with a shining horn who likes quiet voices and soft meadows", vocabulary: [unicorn, horn, hoof], avoid: [hunters, captivity, scary magic]}
+      4: {framing: "a playful, shy unicorn who leaves sparkling hoofprints and loves kind, gentle company", vocabulary: [unicorn, mane, shimmer], avoid: [hunters, captivity, scary magic]}
+      5: {framing: "a proud, shy unicorn with a mind of its own who only steps out of the mist for someone patient", vocabulary: [mane, clearing, shimmer], avoid: [hunters, captivity, scary magic]}
+      7: {framing: "a mysterious unicorn in an old legend whose tracks lead into a hidden glade; earning trust rather than catching it", vocabulary: [glade, legend, trust], avoid: [hunters, captivity]}
+      9: {framing: "myths of unicorns across cultures and why people imagined a creature that cannot be owned", vocabulary: [myth, untamed, sanctuary], avoid: [hunters, captivity]}
     edges:
       adjacent: [story_element.fairies, story_element.enchanted_forests, story_element.mermaids]
       prerequisite: []

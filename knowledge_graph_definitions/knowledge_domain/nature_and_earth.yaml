@@ -69,10 +69,36 @@ nodes:
       9: {depth: system, framing: "weather vs. climate; why the same month feels different in different places", vocabulary: [climate, temperate, precipitation]}
       10: {depth: system, framing: "how meteorologists build forecasts from satellites, balloons, and patterns", vocabulary: [meteorologist, jet stream, weather model]}
     edges:
-      adjacent: [knowledge_domain.seasons, knowledge_domain.storms_and_lightning, knowledge_domain.water_cycle]
+      adjacent: [knowledge_domain.seasons, knowledge_domain.storms_and_lightning, knowledge_domain.water_cycle, knowledge_domain.rainbows]
       prerequisite: []
     crosswalk:
       ngss: ["K-ESS2-1", "3-ESS2-1"]
+      casel: []
+    milestones:
+      note: ""
+      reviewed_by: null
+    status: draft
+
+  - id: knowledge_domain.rainbows
+    axis: knowledge_domain
+    label: rainbows
+    display_name: "Rainbows"
+    region: nature_and_earth
+    age_bands: ["3-4", "5-6", "7-8", "9-10"]
+    age_treatments:
+      3: {depth: sensory, framing: "a bright ribbon of colors in the sky when sun and rain happen together", vocabulary: [rainbow, colors, sun], avoid: [chasing a rainbow as frustrating or impossible in a sad way]}
+      4: {depth: sensory, framing: "sunlight and little raindrops painting red, orange, yellow, green, blue, and purple across the sky", vocabulary: [rainbow, raindrops, sunlight], avoid: [chasing a rainbow as frustrating or impossible in a sad way]}
+      5: {depth: sensory, framing: "catching tiny rainbows in a garden hose spray or window glass when sunlight hits water", vocabulary: [sunbeam, droplets, arch]}
+      6: {depth: sensory, framing: "why rainbows always show their colors in the same order and move when you walk toward them", vocabulary: [color order, mist, arch]}
+      7: {depth: mechanism, framing: "white sunlight actually hides every color inside it; raindrops bend each color slightly differently", vocabulary: [prism, bend, spectrum]}
+      8: {depth: mechanism, framing: "why you need the sun behind your back and rain in front of you to spot a rainbow, and why double rainbows flip their colors", vocabulary: [refraction, double rainbow, reflect]}
+      9: {depth: system, framing: "how light waves of different lengths split through water droplets and why a rainbow is really a full circle from a plane", vocabulary: [wavelength, spectrum, full circle]}
+      10: {depth: system, framing: "rainbows, sun dogs, and mist bows — how water droplets and ice crystals sort sunlight in the atmosphere", vocabulary: [dispersion, prism, atmosphere]}
+    edges:
+      adjacent: [knowledge_domain.weather, knowledge_domain.colors_and_mixing, knowledge_domain.light_and_shadows]
+      prerequisite: []
+    crosswalk:
+      ngss: ["1-PS4-3"]
       casel: []
     milestones:
       note: ""

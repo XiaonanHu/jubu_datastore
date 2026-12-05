@@ -63,9 +63,11 @@ second_main:
   weight_other: 1.0
 
 local:
-  # The region's local, when the region has one. Dealt as available, like the
-  # second main; the planner decides whether they appear.
-  p: 0.70
+  # The region's local, when the region has one. Dealt as available on
+  # grounded stories (skipped on wonder_leap stories so town stall-keepers do
+  # not trap distant/imaginative stories in town). Kept moderate so most
+  # stories roam freely beyond a fixed stall or shed.
+  p: 0.25
 
 fixture:
   # Pickle etc. Only when the lead's household has a fixture; the planner
