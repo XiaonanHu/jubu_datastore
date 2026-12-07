@@ -67,6 +67,20 @@ NodeStatus = Literal["draft", "reviewed", "published"]
 #                its parent's bands, treatments, and avoid list as fallback.
 Tier = Literal["curriculum", "deep_dive"]
 
+# Canonical story patterns (kept in sync with jubu_backend/jubu_chat/configs/story_patterns.yaml).
+# Optional per-topic overrides for the ~10% of topics whose natural story shapes
+# differ from their broad region defaults (e.g., governments_and_voting -> dilemma).
+STORY_PATTERNS: tuple[str, ...] = (
+    "problem_and_fix",
+    "journey",
+    "mystery",
+    "dilemma",
+    "inner_weather",
+    "quiet_hour",
+    "romp",
+    "make_and_build",
+)
+
 # Node label: canonical topic noun in snake_case ("volcanoes"), never a
 # sentence about the child (CLAUDE.md rule 5).
 LABEL_PATTERN = re.compile(r"^[a-z][a-z0-9]*(_[a-z0-9]+)*$")
@@ -141,6 +155,7 @@ class KnowledgeGraphNode(BaseModel):
     # one sits under, on the same axis.
     subtopic_of: Optional[str] = None
     facets: list[str] = Field(default_factory=list)
+    preferred_patterns: list[str] = Field(default_factory=list)
     age_bands: list[str] = Field(..., min_length=1)
     age_treatments: dict[int, AgeTreatment] = Field(default_factory=dict)
     edges: NodeEdges = Field(default_factory=NodeEdges)
@@ -157,6 +172,18 @@ class KnowledgeGraphNode(BaseModel):
                 "'knowledge_domain.volcanoes' (axis name + snake_case noun)"
             )
         return node_id
+
+    @field_validator("preferred_patterns")
+    @classmethod
+    def _check_preferred_patterns(cls, patterns: list[str]) -> list[str]:
+        unknown = [pattern for pattern in patterns if pattern not in STORY_PATTERNS]
+        if unknown:
+            raise ValueError(
+                f"unknown preferred_patterns {unknown}; valid: {list(STORY_PATTERNS)}"
+            )
+        if len(set(patterns)) != len(patterns):
+            raise ValueError("duplicate preferred_patterns")
+        return patterns
 
     @field_validator("age_bands")
     @classmethod

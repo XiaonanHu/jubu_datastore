@@ -124,6 +124,7 @@ nodes:
     label: sleep_and_dreams
     display_name: "Sleep and Dreams"
     region: human_body
+    preferred_patterns: [journey, mystery, quiet_hour]
     age_bands: ["5-6", "7-8", "9-10"]
     age_treatments:
       5: {depth: sensory, framing: "getting sleepy, yawning, and drifting off; the cozy job of bedtime", vocabulary: [yawn, cozy, dream], avoid: ["frightening nightmares or night terrors", "monsters that come while children sleep"]}

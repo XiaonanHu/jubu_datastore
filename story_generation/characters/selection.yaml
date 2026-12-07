@@ -12,24 +12,23 @@ version: 2
 
 lead:
   # The lead is the person whose want the story is about (protagonist_want).
-  # How often that is a child, by listener band (founder decision 2026-09-29):
-  # a 3-year-old nearly always follows a child; an 11-year-old can follow an
-  # adult or elder who wants something and is wrong on their own story.
-  # 2026-10-01: 3-6 made child-only after b2 and three dry seeds dealt an
-  # elder as the lead of a sandcastle / octopus story at age 5. Stories for
-  # the young bands are child-led; adults lead only from 7 up.
+  # Founder decision 2026-12-05: children always lead (p_child: 1.0 across all
+  # bands). Adults and elders belong in the story as companions, mentors, and
+  # storytellers, never as the protagonist carrying the story's want.
   p_child:
     "3-4": 1.0
     "5-6": 1.0
-    "7-8": 0.80
-    "9-10": 0.65
-    "11-12": 0.50
-    default: 0.65
-  # A child lead is close to the listener's age: at most this many years
-  # older or younger (founder decision 2026-11-24, after Rafi, 9, was dealt
-  # as the lead for listeners aged 3 and 5). If no child main is that close,
-  # the closest in age are used.
-  max_age_gap: 3
+    "7-8": 1.0
+    "9-10": 1.0
+    "11-12": 1.0
+    default: 1.0
+  # Asymmetric age window for child leads (founder decision 2026-12-05): kids
+  # happily "read up" (+1 to +3 years), almost never "read down" to a much
+  # younger protagonist (e.g. 5yo Bo leading an 8yo's story). Lead age must sit
+  # in [listener_age + min_age_offset, listener_age + max_age_offset]. If no
+  # child main sits in that window, the closest in age are used.
+  min_age_offset: -1
+  max_age_offset: 3
   # Child mains are weighted by listener band (mains.yaml: band_weight), so
   # a 3-4 listener mostly meets Bo and Juno and an 11-12 listener mostly
   # meets Arlo and Rafi. Adults and elders are flat before the field rules.

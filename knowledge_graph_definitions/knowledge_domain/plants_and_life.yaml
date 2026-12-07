@@ -78,14 +78,42 @@ nodes:
     label: mushrooms_and_fungi
     display_name: "Mushrooms and Fungi"
     region: plants_and_life
-    age_bands: ["7-8", "9-10"]
+    preferred_patterns: [journey, mystery, quiet_hour]
+    age_bands: ["5-6", "7-8", "9-10"]
     age_treatments:
-      7: {depth: mechanism, framing: "not plants at all — mushrooms are the fruit of a hidden underground web", vocabulary: [mushroom, spore, mold], avoid: [characters eating wild mushrooms, poisoning scenes]}
-      8: {depth: mechanism, framing: "nature's recyclers — fungi turning fallen logs and leaves back into soil", vocabulary: [fungus, decompose, mycelium], avoid: [characters eating wild mushrooms]}
-      9: {depth: system, framing: "the underground internet — fungal threads connecting tree roots across a whole forest", vocabulary: [fungal network, symbiosis, lichen], avoid: [encouraging foraging without an expert]}
-      10: {depth: system, framing: "fungi at work for people — yeast raising bread, molds making medicine, fungi cleaning up pollution", vocabulary: [yeast, penicillin, fermentation], avoid: [encouraging foraging without an expert]}
+      5: {depth: sensory, framing: "forest umbrellas that are not plants at all — popping up after rain on mossy logs and dropping clouds of tiny dust-spores", vocabulary: [mushroom, cap, spore], avoid: [characters eating wild mushrooms, poisoning scenes]}
+      6: {depth: sensory, framing: "the secret web under the leaves — every mushroom cap is the fruit of lacy underground threads spreading beneath the forest floor", vocabulary: [fungus, gill, forest floor], avoid: [characters eating wild mushrooms, poisoning scenes]}
+      7: {depth: mechanism, framing: "not plants at all — mushrooms are the fruit of a hidden underground web, and some forest species even glow softly green in the dark", vocabulary: [mushroom, spore, mycelium], avoid: [characters eating wild mushrooms, poisoning scenes]}
+      8: {depth: mechanism, framing: "nature's recyclers — wild fungi turning fallen logs and dead leaves back into rich soil so new trees can grow", vocabulary: [fungus, decompose, mycelium], avoid: [characters eating wild mushrooms]}
+      9: {depth: system, framing: "the underground internet — fungal threads connecting tree roots across a whole forest to trade sugar, water, and signals", vocabulary: [fungal network, symbiosis, lichen], avoid: [encouraging foraging without an expert]}
+      10: {depth: system, framing: "the forest's hidden kingdom — giant underground fungal webs, glowing forest caps, and partnerships that keep whole woodlands alive", vocabulary: [mycelium, symbiosis, wood wide web], avoid: [encouraging foraging without an expert]}
     edges:
-      adjacent: [knowledge_domain.ecosystems, knowledge_domain.trees, knowledge_domain.food_chains]
+      adjacent: [knowledge_domain.ecosystems, knowledge_domain.trees, knowledge_domain.food_chains, knowledge_domain.yeast_and_fermentation]
+      prerequisite: []
+    crosswalk:
+      ngss: ["5-LS2-1"]
+      casel: []
+    milestones:
+      note: ""
+      reviewed_by: null
+    status: draft
+
+  - id: knowledge_domain.yeast_and_fermentation
+    axis: knowledge_domain
+    label: yeast_and_fermentation
+    display_name: "Yeast and Fermentation"
+    region: plants_and_life
+    preferred_patterns: [journey, mystery, make_and_build]
+    age_bands: ["7-8", "9-10", "11-12"]
+    age_treatments:
+      7: {depth: mechanism, framing: "tiny living yeast waking up in warm sweet water — blowing invisible bubbles that lift flat dough into fluffy bread", vocabulary: [yeast, bubble, dough]}
+      8: {depth: mechanism, framing: "helpful invisible cooks — how tiny living microbes turn milk into yogurt, cucumbers into crisp pickles, and flour into risen loaves", vocabulary: [fermentation, microbe, starter]}
+      9: {depth: system, framing: "microscopic fungi and bacteria at work for people — yeast raising bread, gentle molds giving us penicillin, and sour starters kept alive for decades", vocabulary: [yeast, penicillin, fermentation]}
+      10: {depth: system, framing: "invisible chemistry in a jar — how temperature, sugar, and time decide whether living yeast thrives, sleeps, or stops", vocabulary: [fermentation, carbon dioxide, culture]}
+      11: {depth: system, framing: "from ancient bread and miso to modern medicine — how humans partnered with microscopic fungi and bacteria across history", vocabulary: [microorganism, antibiotic, fermentation]}
+      12: {depth: system, framing: "living bioreactors — how yeast and fungi brew medicines, clean up oil spills, and grow biodegradable materials", vocabulary: [bioremediation, mycelium material, fermentation]}
+    edges:
+      adjacent: [knowledge_domain.mushrooms_and_fungi, knowledge_domain.ecosystems, knowledge_domain.germs_and_staying_healthy, knowledge_domain.farms_and_food]
       prerequisite: []
     crosswalk:
       ngss: ["5-LS2-1"]

@@ -345,8 +345,8 @@ def validate(registry: Registry) -> List[str]:
             problems.append(f"region {r} has more than 2 locals")
 
     cores = [c for c in registry.mains.values() if c.tier == "core"]
-    if len(cores) != 7:
-        problems.append(f"expected 7 core mains, found {len(cores)}")
+    if len(cores) != 10:
+        problems.append(f"expected 10 core mains, found {len(cores)}")
 
     for h, spec in registry.households.items():
         for m in spec.get("members", []) or []:
@@ -487,9 +487,19 @@ def select_cast(
     pool = [c for c in registry.mains.values() if (c.kind == "child") == want_child]
     if want_child:
         pool = [c for c in pool if not (c.id == "bo" and band in ("9-10", "11-12"))]
+        min_offset = lead_cfg.get("min_age_offset")
+        max_offset = lead_cfg.get("max_age_offset")
         gap = lead_cfg.get("max_age_gap")
         aged = [c for c in pool if isinstance(c.age, int)]
-        if gap is not None and aged:
+        if aged and (min_offset is not None or max_offset is not None):
+            low = age + int(min_offset if min_offset is not None else -3)
+            high = age + int(max_offset if max_offset is not None else 3)
+            close = [c for c in aged if low <= c.age <= high]
+            if not close:
+                nearest = min(abs(c.age - age) for c in aged)
+                close = [c for c in aged if abs(c.age - age) == nearest]
+            pool = close
+        elif gap is not None and aged:
             close = [c for c in aged if abs(c.age - age) <= int(gap)]
             if not close:
                 nearest = min(abs(c.age - age) for c in aged)
@@ -497,13 +507,20 @@ def select_cast(
             pool = close
     weights = [weight(c) for c in pool]
     lead = _weighted_choice(rng, pool, weights)
-    if lead is None:  # everyone excluded; fall back to the full pool ignoring the shelf rule
-        pool = list(registry.mains.values())
-        lead = _weighted_choice(rng, pool, [max(c.weight_for_band(band), 0.05) for c in pool])
+    if lead is None:
+        # Shelf exclusion emptied the age-eligible pool: relax shelf exclusion
+        # while staying strictly inside the age-eligible pool (never fall back
+        # to adults or wrong-age children).
+        fallback_pool = pool or list(registry.mains.values())
+        weights = [max(c.weight_for_band(band), 0.05) for c in fallback_pool]
+        pool = fallback_pool
+        lead = _weighted_choice(rng, pool, weights)
     rules["lead"] = {
         "roll_child": round(roll_child, 3),
         "p_child": p_child,
         "want_child": want_child,
+        "min_age_offset": lead_cfg.get("min_age_offset") if want_child else None,
+        "max_age_offset": lead_cfg.get("max_age_offset") if want_child else None,
         "max_age_gap": lead_cfg.get("max_age_gap") if want_child else None,
         "candidates": {c.id: round(w, 3) for c, w in zip(pool, weights)},
         "chosen": lead.id,

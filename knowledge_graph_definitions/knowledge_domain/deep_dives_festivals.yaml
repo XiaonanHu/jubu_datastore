@@ -1,0 +1,65 @@
+axis: knowledge_domain
+pack: deep_dives_festivals
+nodes:
+  - id: knowledge_domain.water_festivals
+    axis: knowledge_domain
+    label: water_festivals
+    display_name: "Water Festivals Around the World"
+    region: people_and_places
+    tier: deep_dive
+    subtopic_of: knowledge_domain.festivals_around_the_world
+    preferred_patterns: [journey, romp]
+    facets: [songkran_thailand, holi_colored_water_india, andean_carnival_water_play, blessing_and_renewal]
+    age_bands: ["5-6", "7-8", "9-10"]
+    age_treatments:
+      5: {depth: sensory, framing: "splashing cool water in the sunshine — laughing streets in Thailand for Songkran, bright colored water in India for Holi, and water games in the Andes", vocabulary: [splash, blessing, festival]}
+      7: {depth: mechanism, framing: "different places, one joyful element — why people pour gentle scented water on elders' hands during Songkran, toss colored water for Holi, and splash through Carnival streets", vocabulary: [Songkran, Holi, renewal]}
+      9: {depth: system, framing: "how water marks a fresh start across distant cultures — comparing Songkran's new-year blessings, Holi's welcome to spring, and Carnival's playful rain-season traditions", vocabulary: [tradition, new year, cultural comparison]}
+    edges:
+      adjacent: [knowledge_domain.light_and_fire_festivals, knowledge_domain.harvest_and_moon_festivals]
+      prerequisite: []
+    crosswalk: {ngss: [], casel: []}
+    milestones: {note: "", reviewed_by: null}
+    status: draft
+
+  - id: knowledge_domain.light_and_fire_festivals
+    axis: knowledge_domain
+    label: light_and_fire_festivals
+    display_name: "Light and Fire Festivals Around the World"
+    region: people_and_places
+    tier: deep_dive
+    subtopic_of: knowledge_domain.festivals_around_the_world
+    preferred_patterns: [journey, quiet_hour, mystery]
+    facets: [diwali_clay_lamps, lantern_festival_china, hanukkah_menorah, st_lucia_sweden]
+    age_bands: ["5-6", "7-8", "9-10"]
+    age_treatments:
+      5: {depth: sensory, framing: "tiny flames pushing back the dark — glowing clay lamps for Diwali, floating paper lanterns, and candles shining in winter windows", vocabulary: [lantern, lamp, glow], avoid: [children handling open fire without grown-ups]}
+      7: {depth: mechanism, framing: "why so many countries light up the darkest nights of the year — rows of Diwali diyas, paper riddle lanterns, Hanukkah candles, and St. Lucia's winter songs", vocabulary: [Diwali, lantern, winter], avoid: [children handling open fire without grown-ups]}
+      9: {depth: system, framing: "comparing light festivals across continents — how astronomy, long winter nights, and stories of hope inspired Diwali, the Lantern Festival, Hanukkah, and St. Lucia", vocabulary: [solstice, symbolism, heritage], avoid: [children handling open fire without grown-ups]}
+    edges:
+      adjacent: [knowledge_domain.water_festivals, knowledge_domain.harvest_and_moon_festivals]
+      prerequisite: []
+    crosswalk: {ngss: [], casel: []}
+    milestones: {note: "", reviewed_by: null}
+    status: draft
+
+  - id: knowledge_domain.harvest_and_moon_festivals
+    axis: knowledge_domain
+    label: harvest_and_moon_festivals
+    display_name: "Harvest and Moon Festivals Around the World"
+    region: people_and_places
+    tier: deep_dive
+    subtopic_of: knowledge_domain.festivals_around_the_world
+    preferred_patterns: [journey, romp, quiet_hour]
+    facets: [mid_autumn_mooncakes, chuseok_korea, pongal_south_india, full_moon_sharing]
+    age_bands: ["5-6", "7-8", "9-10"]
+    age_treatments:
+      5: {depth: sensory, framing: "a big round autumn moon and delicious harvest treats — round mooncakes, half-moon rice cakes in Korea, and bubbling sweet rice pots for Pongal", vocabulary: [harvest, mooncake, full moon]}
+      7: {depth: mechanism, framing: "celebrating the food the earth grew — why families gather under the harvest moon for Mid-Autumn lanterns, Chuseok rice cakes, and Pongal's overflowing rice pot", vocabulary: [Mid-Autumn, Chuseok, Pongal]}
+      9: {depth: system, framing: "lunar calendars and shared gratitude — how farming seasons and the bright harvest moon shaped sibling celebrations across East Asia, South India, and beyond", vocabulary: [lunar calendar, harvest moon, gratitude]}
+    edges:
+      adjacent: [knowledge_domain.water_festivals, knowledge_domain.light_and_fire_festivals, knowledge_domain.foods_around_the_world]
+      prerequisite: []
+    crosswalk: {ngss: [], casel: []}
+    milestones: {note: "", reviewed_by: null}
+    status: draft

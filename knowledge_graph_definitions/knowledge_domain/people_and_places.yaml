@@ -104,14 +104,15 @@ nodes:
     label: festivals_around_the_world
     display_name: "Festivals Around the World"
     region: people_and_places
+    preferred_patterns: [journey, romp, mystery]
     age_bands: ["5-6", "7-8", "9-10"]
     age_treatments:
-      5: {depth: sensory, framing: "lanterns, fireworks, and dancing dragons; parties the whole world throws", vocabulary: [festival, lantern, parade]}
-      6: {depth: sensory, framing: "special foods for special days; mooncakes, latkes, and birthday noodles", vocabulary: [celebration, feast, tradition]}
-      7: {depth: mechanism, framing: "why festivals land when they do; harvests, full moons, and new years", vocabulary: [harvest festival, lunar new year, calendar]}
-      8: {depth: mechanism, framing: "how a festival gets made; weeks of building floats, sewing costumes, and cooking", vocabulary: [costume, procession, preparation]}
-      9: {depth: system, framing: "what festivals are for; remembering, giving thanks, and welcoming light in the dark", vocabulary: [ritual, gratitude, heritage]}
-      10: {depth: system, framing: "how festivals travel and change; the same holiday celebrated differently across many countries", vocabulary: [custom, heritage, cultural exchange]}
+      5: {depth: sensory, framing: "splashing water, glowing lanterns, and dancing dragons — joyful street parties across the world", vocabulary: [festival, lantern, parade]}
+      6: {depth: sensory, framing: "special foods and bright sights across distant cities — mooncakes, latkes, sweet rice, and music in the streets", vocabulary: [celebration, feast, tradition]}
+      7: {depth: mechanism, framing: "why festivals land when they do — harvests, full moons, returning light, and new years around the planet", vocabulary: [harvest festival, lunar new year, calendar]}
+      8: {depth: mechanism, framing: "how faraway cultures celebrate with the same playful elements — splashing water, glowing fire and lamps, music, and dancing streets", vocabulary: [celebration, parade, tradition]}
+      9: {depth: system, framing: "what festivals are for across cultures — welcoming light in winter, blessing with water, and giving thanks for the harvest", vocabulary: [ritual, gratitude, heritage]}
+      10: {depth: system, framing: "how festivals travel and evolve — how water, light, and harvest traditions connect distant countries in surprising ways", vocabulary: [custom, heritage, cultural exchange]}
     edges:
       adjacent: [knowledge_domain.dance_around_the_world, knowledge_domain.musical_instruments, knowledge_domain.languages_of_the_world]
       prerequisite: []
@@ -174,6 +175,7 @@ nodes:
     label: governments_and_voting
     display_name: "Governments and Voting"
     region: people_and_places
+    preferred_patterns: [dilemma, problem_and_fix, mystery]
     age_bands: ["9-10", "11-12"]
     age_treatments:
       9: {depth: system, framing: "how a class or a town decides together; voting, fair rules, and taking turns leading", vocabulary: [vote, election, law], avoid: [partisan content, current political disputes]}
