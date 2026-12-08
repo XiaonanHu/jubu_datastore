@@ -250,7 +250,10 @@ COVER_LOOKS = {
     },
 }
 
-# The composition the original look used; kept for runs without --cover-look.
+DEFAULT_COVER_LOOK = "gouache_bold_figure"  # Xia's chosen cover look (2026-11-10)
+ORIGINAL_LOOK_NAME = "original"             # legacy pale-pencil look
+
+# The composition the original look used; kept for --cover-look original.
 ORIGINAL_COMPOSITION = (
     "COMPOSITION: ONE bold subject centered in the square frame with "
     "clear margin on every side, strong simple silhouette, minimal "
@@ -425,30 +428,44 @@ def website_paths(root: Path, a) -> tuple[Path, Path]:
     return site / "pilot" / "img" / "covers", site / "pilot" / "data" / "covers.json"
 
 
-def update_manifest(manifest: Path, story_id: str) -> None:
-    """covers.json is {story_id: true, ...} — json in, json out, no splicing."""
+COVER_HASH_LENGTH = 8  # short SHA-256 prefix stored in covers.json for ?v=<hash> cache-busting
+
+
+def update_manifest(manifest: Path, story_id: str, cover_path: Path | None = None) -> None:
+    """covers.json is {story_id: "<8-char sha256>" | true, ...} — json in, json out."""
+    import hashlib
     entries: dict = {}
     if manifest.is_file():
         entries = json.loads(manifest.read_text(encoding="utf-8"))
-    entries[story_id] = True
+    if cover_path and cover_path.is_file():
+        entries[story_id] = hashlib.sha256(cover_path.read_bytes()).hexdigest()[:COVER_HASH_LENGTH]
+    else:
+        entries[story_id] = True
     manifest.parent.mkdir(parents=True, exist_ok=True)
     manifest.write_text(
         json.dumps(dict(sorted(entries.items())), indent=1) + "\n",
         encoding="utf-8")
 
 
+def resolve_cover_look(look_name: str | None) -> dict | None:
+    """Return the COVER_LOOKS entry, or None for the legacy 'original' look."""
+    if not look_name or look_name == ORIGINAL_LOOK_NAME:
+        return None
+    return COVER_LOOKS[look_name]
+
+
 def do_story(story_path: Path, a, style: str, cover_dir: Path, manifest: Path) -> int:
     story = json.loads(story_path.read_text())
     sid = story["id"]
     print(f"\n{sid}")
+    look = resolve_cover_look(a.cover_look)
 
     if a.prompt_only:
         print("\n--- step 1: exact payload for the cover-direction call ---\n")
         print(step_one_payload(story, style))
         if story.get("cover_direction"):
             print("\n--- step 2: exact image prompt (from stored cover_direction) ---\n")
-            print(build_cover_prompt(
-                story, style, COVER_LOOKS[a.cover_look] if a.cover_look else None))
+            print(build_cover_prompt(story, style, look))
         else:
             print("\n(no cover_direction stored yet — the step-2 prompt appears "
                   "here after --direction-only or a full run)")
@@ -471,10 +488,9 @@ def do_story(story_path: Path, a, style: str, cover_dir: Path, manifest: Path) -
                           if k != "derived_by"}, ensure_ascii=False, indent=1))
         return 0
 
-    look = COVER_LOOKS[a.cover_look] if a.cover_look else None
     if a.review_dir:
         # Review run: write beside the other looks, never touch the site.
-        out_dir = Path(a.review_dir) / (a.cover_look or "original")
+        out_dir = Path(a.review_dir) / (a.cover_look or ORIGINAL_LOOK_NAME)
         dest = out_dir / f"{sid}.png"
     else:
         out_dir = cover_dir
@@ -503,7 +519,7 @@ def do_story(story_path: Path, a, style: str, cover_dir: Path, manifest: Path) -
     if a.review_dir:
         print(f"  wrote {out} (review only: not listed in {manifest.name})")
     else:
-        update_manifest(manifest, sid)
+        update_manifest(manifest, sid, out)
         print(f"  wrote {out} and listed it in {manifest.name}")
     return 0
 
@@ -524,9 +540,11 @@ def main() -> int:
     ap.add_argument("--redraw", action="store_true",
                     help="redo the image using the STORED cover_direction — "
                          "the safe choice after hand-editing a direction")
-    ap.add_argument("--cover-look", choices=sorted(COVER_LOOKS),
-                    help="draw with one of the named looks under test; "
-                         "default is the original pale-pencil look")
+    ap.add_argument("--cover-look",
+                    choices=sorted([*COVER_LOOKS, ORIGINAL_LOOK_NAME]),
+                    default=DEFAULT_COVER_LOOK,
+                    help=f"cover look to draw (default: {DEFAULT_COVER_LOOK}; "
+                         f"pass {ORIGINAL_LOOK_NAME} for the legacy pale-pencil look)")
     ap.add_argument("--review-dir",
                     help="write images to <dir>/<look>/ for comparison; "
                          "does not touch the website or covers.json")

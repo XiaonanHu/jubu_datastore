@@ -1,0 +1,1335 @@
+{
+ "id": "story.rainbows.age3to4.d1.pregen.fb3891",
+ "title": "Bo Climbs the Sprinkler",
+ "age_band": "3-4",
+ "topics": {
+  "knowledge_domain": "knowledge_domain.rainbows",
+  "sel_theme": null,
+  "value_lesson": null,
+  "story_element": null,
+  "secondary": []
+ },
+ "pattern": "journey",
+ "teller": "named_hero",
+ "tone": {
+  "dominant": "curious_wonder",
+  "accent": "silly"
+ },
+ "spine": "Bo climbs through the sprinkler spray to catch one rainbow color, and learns a rainbow can only be seen, not kept.",
+ "shape": "linear",
+ "slots": {
+  "sunbeam_sound": {
+   "role": "The sound the sunbeam ladder makes under Bo's boots",
+   "kind": "playthrough",
+   "ask_child": false,
+   "default": "twang",
+   "allowed_values": [
+    "twang",
+    "hum"
+   ]
+  }
+ },
+ "start_segment": "s1",
+ "segments": [
+  {
+   "id": "s1",
+   "text": "Rain was done. Out came the sun, all warm on Bo's red wellies.\n\nJuno pointed. \"Bo! Quick! The sprinkler's going to—\"\n\nIt did. WHOOSH—up jumped the water, and the sunlight splashed right through it. Red. Orange. Yellow. Green. Blue. Purple, hanging in the wet air.\n\n\"A rainbow,\" Bo whispered. \"Hello, rainbow.\"\n\nHe ran. The spray was cold and tickly on his nose, and the colors hung bigger than the house, bigger than anything. He held out his wooden spoon.\n\n\"I'm coming up,\" he said. And Bo stepped into the shine, and he climbed, boot over boot, into the huge wet light.",
+   "next": {
+    "kind": "segment",
+    "id": "s2"
+   }
+  },
+  {
+   "id": "s2",
+   "text": "Up and up Bo climbed, past the wet grass, into a cloud of floating raindrops. They hung all around him, tiny as morning drops on a spiderweb, and each one glittered when the sunbeam touched it.\n\nBo stopped. He peered at the nearest drop. Inside it, squashed small, were red, orange, yellow, green, blue, and purple. All of them. In one single drop.\n\n\"You're all in there?\" he whispered. The drop wobbled and did not answer.\n\nHe moved his hand, and the colors slid away, quick as soap bubbles. He moved back, and there they were again, shining.\n\nThen he saw it. One bright red stripe, shining from a big fat drop just above his head. It stretched down slow and shiny, like a wet ribbon from a present.\n\n\"Mine,\" Bo breathed. He reached up with his free hand, fingers stretching wide.",
+   "next": {
+    "kind": "segment",
+    "id": "s3"
+   }
+  },
+  {
+   "id": "s3",
+   "text": "Bo reached through the red stripe with his whole hand.\n\nIt shone through his fingers, bright and slippery-looking, like bathwater in sunshine. He squeezed tighter. Tighter! And when he opened his hand—nothing. Not one drop of red.\n\n\"Hey,\" he said, and his eyes went hot, and his mouth went wobbly. The ladder of light gave a little {sunbeam_sound} under his boots.\n\nDown below, something buzzed past his ear. A bumblebee, round and fuzzy, and she was grumbling. \"Hmph,\" said Miss Humb. She landed on a flower that hung down low, all droopy and dry. \"No water here. Not one single sip.\"\n\nBo looked at his empty hand. He looked at the bee.",
+   "next": {
+    "kind": "segment",
+    "id": "s4"
+   }
+  },
+  {
+   "id": "s4",
+   "text": "Bo slid down the sunbeam ladder, and it gave a little {sunbeam_sound} under his boots.\n\nHe thumped onto the wet grass. The droopy flower hung floppy, and Miss Humb sat on it, grumbly and thirsty.\n\nBo pushed his wooden spoon into the dirt under the flower and leaned the stem on it. Up came the flower, into the sprinkler spray.\n\nDrip. Drip. The little cup filled with raindrops.\n\n\"Oh,\" said Miss Humb. \"A drink!\" And she put her fuzzy face right in.\n\n\"Bo!\" shouted Juno. \"Look behind you!\"\n\nThe sun shone past his shoulders into the spray. Red, orange, yellow, green, blue, purple—the whole rainbow leaped across the sky, and Miss Humb lifted her wet face to see.",
+   "next": null
+  }
+ ],
+ "choice_points": [],
+ "micro_interactions": [
+  {
+   "id": "m1",
+   "after_segment": "s1",
+   "kind": "playful_callback",
+   "prompt": "Hey, quick, help Bo climb! What sound does the sunbeam make under his boots? You can say 'It goes twang like a string!' or 'It goes hum like a bee!'",
+   "options": [
+    {
+     "spoken_sentence": "It goes twang like a string!",
+     "match_keywords": [
+      "twang",
+      "string"
+     ],
+     "label": "Twangy sunbeam",
+     "sets_slots": {
+      "sunbeam_sound": "twang"
+     },
+     "scout_signal": null,
+     "reaction": "Twang! Every step boings under Bo's boots. Up he goes!"
+    },
+    {
+     "spoken_sentence": "It goes hum like a bee!",
+     "match_keywords": [
+      "hum",
+      "bee"
+     ],
+     "label": "Hummy sunbeam",
+     "sets_slots": {
+      "sunbeam_sound": "hum"
+     },
+     "scout_signal": null,
+     "reaction": "Hummmm! The whole sunbeam buzzes warm under Bo's boots. Up he goes!"
+    }
+   ]
+  },
+  {
+   "id": "m2",
+   "after_segment": "s3",
+   "kind": "developmental_probe",
+   "prompt": "Oh no, the red slipped right through Bo's fingers. What would you do? You can say 'Try one more gentle grab!' or 'Take a breath and look!'",
+   "options": [
+    {
+     "spoken_sentence": "Try one more gentle grab!",
+     "match_keywords": [
+      "try",
+      "grab",
+      "gentle"
+     ],
+     "label": "One more try",
+     "sets_slots": {},
+     "scout_signal": "solo_persistence",
+     "reaction": "That's what Bo does — one slow, soft try, fingers open. It still won't roll up, but his hands feel brave."
+    },
+    {
+     "spoken_sentence": "Take a breath and look!",
+     "match_keywords": [
+      "breath",
+      "look"
+     ],
+     "label": "Pause and look",
+     "sets_slots": {},
+     "scout_signal": "cautious_verification",
+     "reaction": "Good idea. Bo takes one big breath and just looks — and that's when he hears the cross little buzzing nearby."
+    }
+   ],
+   "developmental_domain": "frustration_tolerance",
+   "erikson_stage": "autonomy_vs_shame_and_doubt"
+  }
+ ],
+ "callback_sentences": [
+  {
+   "segment_id": "s3",
+   "slot": "sunbeam_sound",
+   "template": "The ladder of light gave a little {sunbeam_sound} under his boots.",
+   "variants": {
+    "twang": "The ladder of light gave a little twang under his boots.",
+    "hum": "The ladder of light gave a little hum under his boots."
+   }
+  },
+  {
+   "segment_id": "s4",
+   "slot": "sunbeam_sound",
+   "template": "Bo slid down the sunbeam ladder, and it gave a little {sunbeam_sound} under his boots.",
+   "variants": {
+    "twang": "Bo slid down the sunbeam ladder, and it gave a little twang under his boots.",
+    "hum": "Bo slid down the sunbeam ladder, and it gave a little hum under his boots."
+   }
+  }
+ ],
+ "status": "draft",
+ "build_record": {
+  "request": {
+   "topic": "knowledge_domain.rainbows",
+   "topic_tier": "curriculum",
+   "parent_topic": null,
+   "age_band": "3-4",
+   "age": 4,
+   "shape": "linear",
+   "include_micro_interactions": true,
+   "family_context": "none — library story for everyone",
+   "seed": 0
+  },
+  "prompt_version": "segment_writing_v3.5+plan_once_v7e",
+  "pattern_choice": {
+   "chosen": "journey",
+   "why": "plan-once: The sprinkler spray opens a way up into the sky, and the trip through the wet air to where rainbows get painted is the whole plot.",
+   "backup": "journey",
+   "candidates": []
+  },
+  "tone_choice": {
+   "chosen": {
+    "dominant": "curious_wonder",
+    "accent": "silly"
+   },
+   "accent_carrier": "Miss Humb the bumblebee",
+   "why": "chosen by the planner in the plan-once call"
+  },
+  "teller_choice": {
+   "chosen": "named_hero",
+   "why": "chosen by the planner in the plan-once call, from the tellers the cast allows: ['named_hero']"
+  },
+  "value_decision": {
+   "included": false
+  },
+  "cast": [
+   {
+    "id": "bo",
+    "role_in_story": "Climbs up, tries to pocket a color, ends up helping a bee instead.",
+    "want_here": "One dripping ribbon of red for his boot.",
+    "function": "the_lead",
+    "enters_in": "s1"
+   },
+   {
+    "id": "juno",
+    "role_in_story": "Follows Bo up, shouts the marvel out loud, hands him the credit.",
+    "want_here": "To see the big rainbow first and have Bo believe her.",
+    "function": "asks_the_choice",
+    "enters_in": "s3"
+   }
+  ],
+  "materials": {
+   "selected": [
+    "Sunlight shining through raindrops splits into red, orange, yellow, green, blue, and purple (moment: in s2 Bo pokes a floating raindrop and all six colors spill out at once across his hands).",
+    "You see a rainbow when the sun is behind you and the raindrops are in front of you (moment: in s3 Bo shuffles his feet hunting the red, and the colors slide away until Miss Humb tells him to stand with the sun at his back).",
+    "A bumblebee drinks nectar through a long tongue and can be too heavy for a thin flower stem (moment: in s4 Miss Humb lands cross and thirsty on a drooping flower that bends under her fuzz)."
+   ],
+   "gathered_but_unused": []
+  },
+  "safety_beat": "not needed: the sky above the sprinkler is not a real place a child could stand in",
+  "motif": "Light slipping through fingers, then leaping out when his hands are busy helping.",
+  "shelf_at_build_time": [],
+  "authored_by": "generated by plan-once (one planning call) + the pipeline's prose stages (jubu_chat.story_generation.plan_once)",
+  "polish_pass": {
+   "applied": false,
+   "reason": "polish disabled in config",
+   "drafts_before_polish": {
+    "s1": "Rain was done. Out came the sun, all warm on Bo's red wellies.\n\nJuno pointed. \"Bo! Quick! The sprinkler's going to—\"\n\nIt did. WHOOSH—up jumped the water, and the sunlight splashed right through it. Red. Orange. Yellow. Green. Blue. Purple, hanging in the wet air.\n\n\"A rainbow,\" Bo whispered. \"Hello, rainbow.\"\n\nHe ran. The spray was cold and tickly on his nose, and the colors hung bigger than the house, bigger than anything. He held out his wooden spoon.\n\n\"I'm coming up,\" he said. And Bo stepped into the shine, and he climbed, boot over boot, into the huge wet light.",
+    "s2": "Up and up Bo climbed, past the wet grass, into a cloud of floating raindrops. They hung all around him, tiny as dew on a spiderweb, and each one glittered when the sunbeam touched it.\n\nBo stopped. He peered at the nearest drop. Inside it, squashed small, were red, orange, yellow, green, blue, and purple. All of them. In one single drop.\n\n\"You're all in there?\" he whispered. The drop wobbled and did not answer.\n\nHe moved his hand, and the colors slid away, quick as soap bubbles. He moved back, and there they were again, shining.\n\nThen he saw it. One long ribbon, bright red, unspooling from a big fat drop just above his head. It curled down slow and shiny, like a wet ribbon from a present.\n\n\"Mine,\" Bo breathed. He reached up with his free hand, fingers stretching wide.",
+    "s3": "Bo grabbed the red ribbon with his whole hand.\n\nIt dribbled through his fingers, wet and slippery, like trying to hold bathwater. He squeezed tighter. Tighter! And when he opened his hand—nothing. Not one drop of red.\n\n\"Hey,\" he said, and his eyes went hot, and his mouth went wobbly. The ladder of light gave a little {sunbeam_sound} under his boots.\n\nDown below, something buzzed past his ear. A bumblebee, round and fuzzy, and she was grumbling. \"Hmph,\" said Miss Humb. She landed on a flower that hung down low, all droopy and dry. \"No water here. Not one single sip.\"\n\nBo looked at his empty hand. He looked at the bee.",
+    "s4": "Bo slid down the sunbeam ladder, and it gave a little {sunbeam_sound} under his boots.\n\nHe thumped onto the wet grass. The droopy flower hung floppy, and Miss Humb sat on it, grumbly and thirsty.\n\nBo pushed his wooden spoon into the dirt under the flower and leaned the stem on it. Up came the flower, into the sprinkler spray.\n\nDrip. Drip. The little cup filled with raindrops.\n\n\"Oh,\" said Miss Humb. \"A drink!\" And she put her fuzzy face right in.\n\n\"Bo!\" shouted Juno. \"Look behind you!\"\n\nThe sun shone past his shoulders into the spray. Red, orange, yellow, green, blue, purple—the whole rainbow leaped across the sky, and Miss Humb lifted her wet face to see."
+   }
+  },
+  "read_through": null,
+  "revision": {
+   "order": [
+    "facts",
+    "hard_words",
+    "sound"
+   ],
+   "not_in_story_before": [],
+   "uncommon_nominated": [
+    "wellies",
+    "sprinkler's",
+    "whoosh",
+    "raindrops",
+    "spiderweb",
+    "sunbeam",
+    "wobbled",
+    "unspooling",
+    "dribbled",
+    "bathwater",
+    "wobbly",
+    "bumblebee",
+    "grumbling",
+    "droopy",
+    "thumped",
+    "floppy",
+    "grumbly",
+    "sprinkler",
+    "shone"
+   ],
+   "proper_nouns_nominated": [
+    "Bo's",
+    "And Bo",
+    "Hmph",
+    "Miss Humb"
+   ],
+   "keep_names": [
+    "Bo",
+    "Juno"
+   ],
+   "topic_words": [
+    "bumblebee",
+    "drooping",
+    "frustrating",
+    "fuzz",
+    "glimpse",
+    "humb",
+    "inherited",
+    "nectar",
+    "neighbours",
+    "pokes",
+    "raindrop",
+    "raindrops",
+    "shuffles",
+    "spill",
+    "sunlight",
+    "thirsty"
+   ],
+   "before": {
+    "s1": "Rain was done. Out came the sun, all warm on Bo's red wellies.\n\nJuno pointed. \"Bo! Quick! The sprinkler's going to—\"\n\nIt did. WHOOSH—up jumped the water, and the sunlight splashed right through it. Red. Orange. Yellow. Green. Blue. Purple, hanging in the wet air.\n\n\"A rainbow,\" Bo whispered. \"Hello, rainbow.\"\n\nHe ran. The spray was cold and tickly on his nose, and the colors hung bigger than the house, bigger than anything. He held out his wooden spoon.\n\n\"I'm coming up,\" he said. And Bo stepped into the shine, and he climbed, boot over boot, into the huge wet light.",
+    "s2": "Up and up Bo climbed, past the wet grass, into a cloud of floating raindrops. They hung all around him, tiny as dew on a spiderweb, and each one glittered when the sunbeam touched it.\n\nBo stopped. He peered at the nearest drop. Inside it, squashed small, were red, orange, yellow, green, blue, and purple. All of them. In one single drop.\n\n\"You're all in there?\" he whispered. The drop wobbled and did not answer.\n\nHe moved his hand, and the colors slid away, quick as soap bubbles. He moved back, and there they were again, shining.\n\nThen he saw it. One long ribbon, bright red, unspooling from a big fat drop just above his head. It curled down slow and shiny, like a wet ribbon from a present.\n\n\"Mine,\" Bo breathed. He reached up with his free hand, fingers stretching wide.",
+    "s3": "Bo grabbed the red ribbon with his whole hand.\n\nIt dribbled through his fingers, wet and slippery, like trying to hold bathwater. He squeezed tighter. Tighter! And when he opened his hand—nothing. Not one drop of red.\n\n\"Hey,\" he said, and his eyes went hot, and his mouth went wobbly. The ladder of light gave a little {sunbeam_sound} under his boots.\n\nDown below, something buzzed past his ear. A bumblebee, round and fuzzy, and she was grumbling. \"Hmph,\" said Miss Humb. She landed on a flower that hung down low, all droopy and dry. \"No water here. Not one single sip.\"\n\nBo looked at his empty hand. He looked at the bee.",
+    "s4": "Bo slid down the sunbeam ladder, and it gave a little {sunbeam_sound} under his boots.\n\nHe thumped onto the wet grass. The droopy flower hung floppy, and Miss Humb sat on it, grumbly and thirsty.\n\nBo pushed his wooden spoon into the dirt under the flower and leaned the stem on it. Up came the flower, into the sprinkler spray.\n\nDrip. Drip. The little cup filled with raindrops.\n\n\"Oh,\" said Miss Humb. \"A drink!\" And she put her fuzzy face right in.\n\n\"Bo!\" shouted Juno. \"Look behind you!\"\n\nThe sun shone past his shoulders into the spray. Red, orange, yellow, green, blue, purple—the whole rainbow leaped across the sky, and Miss Humb lifted her wet face to see."
+   },
+   "facts": {
+    "fixes": [
+     {
+      "unit": "s2",
+      "kind": "false",
+      "problem": "A rainbow is not a physical ribbon that can unspool from a raindrop.",
+      "find": "Then he saw it. One long ribbon, bright red, unspooling from a big fat drop just above his head. It curled down slow and shiny, like a wet ribbon from a present.",
+      "replace": "Then he saw it. One bright red stripe, shining from a big fat drop just above his head. It stretched down slow and shiny, like a wet ribbon from a present.",
+      "applied": true,
+      "paragraph_before": "Then he saw it. One long ribbon, bright red, unspooling from a big fat drop just above his head. It curled down slow and shiny, like a wet ribbon from a present.",
+      "paragraph_after": "Then he saw it. One bright red stripe, shining from a big fat drop just above his head. It stretched down slow and shiny, like a wet ribbon from a present."
+     },
+     {
+      "unit": "s3",
+      "kind": "false",
+      "problem": "A rainbow's red color cannot be grabbed or dribble through a hand.",
+      "find": "Bo grabbed the red ribbon with his whole hand.\n\nIt dribbled through his fingers, wet and slippery, like trying to hold bathwater. He squeezed tighter. Tighter! And when he opened his hand—nothing. Not one drop of red.",
+      "replace": "Bo reached through the red stripe with his whole hand.\n\nIt shone through his fingers, bright and slippery-looking, like bathwater in sunshine. He squeezed tighter. Tighter! And when he opened his hand—nothing. Not one drop of red.",
+      "applied": true,
+      "paragraph_before": "Bo grabbed the red ribbon with his whole hand.\n\nIt dribbled through his fingers, wet and slippery, like trying to hold bathwater. He squeezed tighter. Tighter! And when he opened his hand—nothing. Not one drop of red.\n\n\"Hey,\" he said, and his eyes went hot, and his mouth went wobbly. The ladder of light gave a little {sunbeam_sound} under his boots.\n\nDown below, something buzzed past his ear. A bumblebee, round and fuzzy, and she was grumbling. \"Hmph,\" said Miss Humb. She landed on a flower that hung down low, all droopy and dry. \"No water here. Not one single sip.\"\n\nBo looked at his empty hand. He looked at the bee.",
+      "paragraph_after": "Bo reached through the red stripe with his whole hand.\n\nIt shone through his fingers, bright and slippery-looking, like bathwater in sunshine. He squeezed tighter. Tighter! And when he opened his hand—nothing. Not one drop of red.\n\n\"Hey,\" he said, and his eyes went hot, and his mouth went wobbly. The ladder of light gave a little {sunbeam_sound} under his boots.\n\nDown below, something buzzed past his ear. A bumblebee, round and fuzzy, and she was grumbling. \"Hmph,\" said Miss Humb. She landed on a flower that hung down low, all droopy and dry. \"No water here. Not one single sip.\"\n\nBo looked at his empty hand. He looked at the bee."
+     }
+    ],
+    "extra": {
+     "notes": []
+    },
+    "applied": 2,
+    "refused": 0
+   },
+   "hard_words": {
+    "fixes": [
+     {
+      "unit": "s2",
+      "kind": "unfamiliar_word",
+      "problem": "“Dew” may be unfamiliar to a four-year-old listener.",
+      "find": "They hung all around him, tiny as dew on a spiderweb, and each one glittered when the sunbeam touched it.",
+      "replace": "They hung all around him, tiny as morning drops on a spiderweb, and each one glittered when the sunbeam touched it.",
+      "applied": true,
+      "paragraph_before": "Up and up Bo climbed, past the wet grass, into a cloud of floating raindrops. They hung all around him, tiny as dew on a spiderweb, and each one glittered when the sunbeam touched it.",
+      "paragraph_after": "Up and up Bo climbed, past the wet grass, into a cloud of floating raindrops. They hung all around him, tiny as morning drops on a spiderweb, and each one glittered when the sunbeam touched it."
+     }
+    ],
+    "extra": {},
+    "applied": 1,
+    "refused": 0
+   },
+   "sound": {
+    "failed": true,
+    "fixes": []
+   }
+  },
+  "choice_questions_written": {},
+  "endings_reask": null,
+  "length_reasks": [
+   {
+    "segment": "s4",
+    "words_before": 162,
+    "words_after": 118,
+    "ceiling": 147,
+    "taken": true,
+    "now_within_allowance": true
+   }
+  ],
+  "plan_style": "short",
+  "plan_length": {
+   "words": {
+    "summary": 78,
+    "want": 28,
+    "tension": 31
+   },
+   "total_words": 137,
+   "over": []
+  },
+  "plan_check": {
+   "issues": []
+  },
+  "plan_tournament": {
+   "candidate_count": 1,
+   "replan_attempts": 0,
+   "rounds": [
+    {
+     "round": 1,
+     "north_star": "A rainbow becomes unforgettable when a child sees sunlight and raindrops suddenly make six bright colors, then discovers the colors appear only when they turn their body the right way. The lovely tension is wanting to hold that shining color and finding a different, real thing their hands can do.",
+     "presented_slots": [
+      1
+     ],
+     "candidates": [
+      {
+       "candidate": 1,
+       "original_slot": 1,
+       "pattern": "journey",
+       "title": "Bo Climbs the Sprinkler",
+       "spine": "Bo climbs through the sprinkler spray to catch one rainbow color, and learns a rainbow can only be seen, not kept.",
+       "selected_materials_count": 3
+      }
+     ],
+     "evaluations": [
+      {
+       "candidate": 1,
+       "verdict": "pass",
+       "fatal_issues": [],
+       "strengths": "Bo's urgent wish to put rainbow red in his red welly creates a child-sized stakes beat, while the shifting colors and final whole-sky rainbow make sunlight and raindrops drive the action.",
+       "weaknesses": "The bumblebee-and-flower rescue is a slightly separate third fact, so it needs to stay brief enough that the rainbow remains the story's emotional center."
+      }
+     ],
+     "passing_candidates": [
+      1
+     ],
+     "rejected_candidates": [],
+     "winner": 1,
+     "winner_slot": 1,
+     "winner_why": "Bo's grab for one red ribbon gives the rainbow a vivid sensory engine and a genuine disappointment when it slips through his fingers. The plan naturally integrates the six colors and the sun-behind/raindrops-ahead discovery, then lets Bo's own hands make a meaningful choice rather than having an adult solve anything.",
+     "replan_needed": false,
+     "replan_guidance": ""
+    }
+   ],
+   "north_star": "A rainbow becomes unforgettable when a child sees sunlight and raindrops suddenly make six bright colors, then discovers the colors appear only when they turn their body the right way. The lovely tension is wanting to hold that shining color and finding a different, real thing their hands can do.",
+   "winner": 1,
+   "winner_slot": 1,
+   "winner_pattern": "journey",
+   "winner_why": "Bo's grab for one red ribbon gives the rainbow a vivid sensory engine and a genuine disappointment when it slips through his fingers. The plan naturally integrates the six colors and the sun-behind/raindrops-ahead discovery, then lets Bo's own hands make a meaningful choice rather than having an adult solve anything.",
+   "rejected_count": 0,
+   "total_evaluated": 1,
+   "gate_blocked": false
+  },
+  "outline": {
+   "pattern": "journey",
+   "pattern_why": "The sprinkler spray opens a way up into the sky, and the trip through the wet air to where rainbows get painted is the whole plot.",
+   "teller": "named_hero",
+   "tone": {
+    "dominant": "curious_wonder",
+    "accent": "silly"
+   },
+   "title": "Bo Climbs the Sprinkler",
+   "spine": "Bo climbs through the sprinkler spray to catch one rainbow color, and learns a rainbow can only be seen, not kept.",
+   "protagonist_want": "To catch one ribbon of rainbow red and carry it home in his red welly.",
+   "stakes_beat": {
+    "segment": "s3",
+    "cost": "Bo grabs the red ribbon and it dribbles through his fingers; squeezing harder leaves him holding nothing.",
+    "undone_in": "s4"
+   },
+   "motif": "Light slipping through fingers, then leaping out when his hands are busy helping.",
+   "accent_carrier": "Miss Humb the bumblebee",
+   "cast": [
+    {
+     "id": "bo",
+     "role_in_story": "Climbs up, tries to pocket a color, ends up helping a bee instead.",
+     "want_here": "One dripping ribbon of red for his boot.",
+     "function": "the_lead",
+     "enters_in": "s1"
+    },
+    {
+     "id": "juno",
+     "role_in_story": "Follows Bo up, shouts the marvel out loud, hands him the credit.",
+     "want_here": "To see the big rainbow first and have Bo believe her.",
+     "function": "asks_the_choice",
+     "enters_in": "s3"
+    }
+   ],
+   "keepsake": null,
+   "soul": {
+    "theme": "self",
+    "both_true": "Bo could not hold the thing he grabbed for, and he could still do something real with his own hands.",
+    "how_it_lives": "In s4 Bo forgets the red ribbon and props the drooping flower with his wooden spoon so Miss Humb can drink. The trying that failed and the helping that worked sit side by side, and nobody says which one makes him.",
+    "why_none": null
+   },
+   "slots": {
+    "sunbeam_sound": {
+     "role": "The sound the sunbeam ladder makes under Bo's boots",
+     "kind": "playthrough",
+     "ask_child": false,
+     "default": "twang",
+     "allowed_values": [
+      "twang",
+      "hum"
+     ]
+    }
+   },
+   "selected_materials": [
+    "Sunlight shining through raindrops splits into red, orange, yellow, green, blue, and purple (moment: in s2 Bo pokes a floating raindrop and all six colors spill out at once across his hands).",
+    "You see a rainbow when the sun is behind you and the raindrops are in front of you (moment: in s3 Bo shuffles his feet hunting the red, and the colors slide away until Miss Humb tells him to stand with the sun at his back).",
+    "A bumblebee drinks nectar through a long tongue and can be too heavy for a thin flower stem (moment: in s4 Miss Humb lands cross and thirsty on a drooping flower that bends under her fuzz)."
+   ],
+   "segments": [
+    {
+     "id": "s1",
+     "summary": "The sprinkler leaps on, sunlight hits the spray, and Bo steps through and climbs into the huge wet air.",
+     "character_want": "Reach the colors shining inside the spray.",
+     "dramatic_tension": "The way up might close behind him."
+    },
+    {
+     "id": "s2",
+     "summary": "Among floating raindrops, Bo finds each one spills all six colors, and he spots one red ribbon to take.",
+     "character_want": "Grab that one red ribbon for his boot.",
+     "dramatic_tension": "The colors keep sliding when he moves."
+    },
+    {
+     "id": "s3",
+     "summary": "The red ribbon dribbles through Bo's squeezing fingers, his eyes go hot, and a cross thirsty bee lands nearby.",
+     "character_want": "Hold the red before it slips away.",
+     "dramatic_tension": "He holds nothing, and the flower is drooping."
+    },
+    {
+     "id": "s4",
+     "summary": "Bo props the flower for the bee, the sun falls behind him, and the whole rainbow leaps out across the sky.",
+     "character_want": "Help the bee drink, nothing more.",
+     "dramatic_tension": "Nothing; the boot stays empty and that is fine."
+    }
+   ],
+   "choice_points": [],
+   "micro_interactions": [
+    {
+     "id": "m1",
+     "after_segment": "s1",
+     "kind": "playful_callback",
+     "prompt": "Hey, quick, help Bo climb! What sound does the sunbeam make under his boots? You can say 'It goes twang like a string!' or 'It goes hum like a bee!'",
+     "options": [
+      {
+       "spoken_sentence": "It goes twang like a string!",
+       "match_keywords": [
+        "twang",
+        "string"
+       ],
+       "label": "Twangy sunbeam",
+       "sets_slots": {
+        "sunbeam_sound": "twang"
+       },
+       "scout_signal": null,
+       "reaction": "Twang! Every step boings under Bo's boots. Up he goes!"
+      },
+      {
+       "spoken_sentence": "It goes hum like a bee!",
+       "match_keywords": [
+        "hum",
+        "bee"
+       ],
+       "label": "Hummy sunbeam",
+       "sets_slots": {
+        "sunbeam_sound": "hum"
+       },
+       "scout_signal": null,
+       "reaction": "Hummmm! The whole sunbeam buzzes warm under Bo's boots. Up he goes!"
+      }
+     ]
+    },
+    {
+     "id": "m2",
+     "after_segment": "s3",
+     "kind": "developmental_probe",
+     "prompt": "Oh no, the red slipped right through Bo's fingers. What would you do? You can say 'Try one more gentle grab!' or 'Take a breath and look!'",
+     "options": [
+      {
+       "spoken_sentence": "Try one more gentle grab!",
+       "match_keywords": [
+        "try",
+        "grab",
+        "gentle"
+       ],
+       "label": "One more try",
+       "sets_slots": {},
+       "scout_signal": "solo_persistence",
+       "reaction": "That's what Bo does — one slow, soft try, fingers open. It still won't roll up, but his hands feel brave."
+      },
+      {
+       "spoken_sentence": "Take a breath and look!",
+       "match_keywords": [
+        "breath",
+        "look"
+       ],
+       "label": "Pause and look",
+       "sets_slots": {},
+       "scout_signal": "cautious_verification",
+       "reaction": "Good idea. Bo takes one big breath and just looks — and that's when he hears the cross little buzzing nearby."
+      }
+     ],
+     "developmental_domain": "frustration_tolerance",
+     "erikson_stage": "autonomy_vs_shame_and_doubt"
+    }
+   ],
+   "safety_beat": "not needed: the sky above the sprinkler is not a real place a child could stand in",
+   "cast_dropped": [],
+   "cast_left_out": [],
+   "plan_style": "short",
+   "story_mode": "wonder_leap"
+  },
+  "protagonist_want": "To catch one ribbon of rainbow red and carry it home in his red welly.",
+  "stakes_beat": {
+   "segment": "s3",
+   "cost": "Bo grabs the red ribbon and it dribbles through his fingers; squeezing harder leaves him holding nothing.",
+   "undone_in": "s4"
+  },
+  "resolution": "final",
+  "story_mode": "wonder_leap",
+  "segment_word_ceiling": 147,
+  "pattern_candidates": [
+   "journey",
+   "romp",
+   "quiet_hour"
+  ],
+  "premise_first": true,
+  "premise_text": "Bo is crouched by the back step in his red wellies, watching the ants go under, when the garden sprinkler leaps on and sunlight hits the spray — and the spray opens like a door, and Bo (who takes everything literally) steps through it and climbs a sunbeam up into the huge wet air where rainbows get painted. It is a journey: all he wants, with his whole five-year-old heart, is to keep one color — one little dripping ribbon of red to take home and put in his boot so it's HIS. A jolly, fat bumblebee named Miss Humb (real bee: fuzzy, buzzes, drinks nectar through her tongue, gets cross when her flowers get stepped on) is bumbling among the floating raindrops up here, each drop no bigger than Bo's fist and holding a tiny folded rainbow inside it like a letter. Bo learns by touching: each raindrop splits the sunlight into all six colors at once — red, orange, yellow, green, blue, purple — and you have to stand in just the right spot with the sun behind your back to see the big one painted across the sky; move your feet and it slides away. Bo grabs at the red ribbon. It won't roll up. It dribbles through his fingers like light through water, and the more he squeezes the less he holds, and his eyes go hot — this is real, magic won't pour a rainbow into a boot. Then Miss Humb lands, cross and thirsty, on the one drooping flower up here that needs her, too heavy for its stem, and Bo forgets his red ribbon entirely. He props the stem with his wooden spoon so she can drink. And that's when it happens: sun behind him, drops in front, and the whole rainbow leaps out across the sky bigger than the world — his wobbly, drippy, unpocketable one. Juno, who followed him up, shouts \"Did you see? Did you?\" — and Bo, shy, says \"Bee did it.\"",
+  "echo_context": {
+   "topic_id": "knowledge_domain.rainbows",
+   "hops": 2,
+   "has_registry": true,
+   "neighbourhood_story_count": 6,
+   "near_names": [
+    "Grandpa",
+    "Mixmaster Max",
+    "Maya",
+    "Hoot",
+    "Grandmother",
+    "Dad",
+    "Nana June",
+    "Theo",
+    "Granny Rosa",
+    "Pip",
+    "Miso",
+    "Lark"
+   ],
+   "near_props": [
+    "map",
+    "what did you find",
+    "flashlight",
+    "camera",
+    "look closer",
+    "lantern"
+   ],
+   "near_titles": [
+    "The Great Orange Sunset Machine",
+    "The Great Spinning Breakfast",
+    "The Jump That Wouldn't Land",
+    "The Chocolate That Wouldn't Melt",
+    "The Long Way Round the Sun",
+    "The Day the Sky Played Copycat"
+   ],
+   "near_openings": [
+    "Grandpa's garage smells like sawdust and old rain boots.",
+    "Maya is eating {breakfast_food} at the kitchen table, and I am sitting right beside her, because that is where I always sit when something smells this good.",
+    "The back corner of the library smells like peppermint tea and old paper, which is our favourite smell in the world.",
+    "The garden club meets after school, between the raised beds, where the sundial points its long shadow across the path.",
+    "The tide is going out when we reach the beach, and the whole shore is shining.",
+    "We are lying on our backs on the big blanket in the yard, you and me, with the grass prickling at our elbows where they hang off the edge."
+   ],
+   "global_names": [
+    "Pip",
+    "Grandpa",
+    "Maya",
+    "Storyteller",
+    "Grandma",
+    "Okafor",
+    "Wren",
+    "Theo",
+    "Dr Okafor",
+    "Bea",
+    "Grandmother",
+    "Nico"
+   ],
+   "global_roles": [
+    "dr (20 stories)",
+    "grandpa (20 stories)",
+    "grandma (19 stories)",
+    "storyteller (8 stories)",
+    "captain (8 stories)",
+    "ranger (6 stories)"
+   ],
+   "global_props": [
+    "what did you find (58 stories)",
+    "map (37 stories)",
+    "notebook (29 stories)",
+    "jar (25 stories)",
+    "lantern (16 stories)",
+    "tin (15 stories)",
+    "magnifying glass (12 stories)",
+    "photograph (12 stories)",
+    "camera (12 stories)",
+    "bucket (11 stories)",
+    "radio (11 stories)",
+    "telescope (10 stories)"
+   ]
+  },
+  "material_sheet": null,
+  "topic_brief": "TOPIC: Rainbows (knowledge_domain.rainbows)\nAt this age the topic is: sunlight and little raindrops painting red, orange, yellow, green, blue, and purple across the sky\nWords to use naturally: rainbow, raindrops, sunlight\nNEVER include (own + inherited avoid list): chasing a rainbow as frustrating or impossible in a sad way\nWider doors (neighbours a branch could glimpse): Weather, Colors and Mixing",
+  "trace": [
+   {
+    "kind": "rules",
+    "stage": "topic_brief",
+    "label": "KG · topic brief (from the knowledge graph)",
+    "inputs": {
+     "topic_id": "knowledge_domain.rainbows",
+     "age": 4,
+     "shape": "linear"
+    },
+    "decision": {
+     "brief": "TOPIC: Rainbows (knowledge_domain.rainbows)\nAt this age the topic is: sunlight and little raindrops painting red, orange, yellow, green, blue, and purple across the sky\nWords to use naturally: rainbow, raindrops, sunlight\nNEVER include (own + inherited avoid list): chasing a rainbow as frustrating or impossible in a sad way\nWider doors (neighbours a branch could glimpse): Weather, Colors and Mixing"
+    }
+   },
+   {
+    "kind": "rules",
+    "stage": "resolution",
+    "label": "3b · where the turn lands (rules, no model)",
+    "inputs": {
+     "distribution": {
+      "final": 0.75,
+      "late": 0.25,
+      "middle": 0.0
+     },
+     "seed": "resolution|knowledge_domain.rainbows|4|0"
+    },
+    "decision": {
+     "position": "final"
+    }
+   },
+   {
+    "kind": "rules",
+    "stage": "story_mode",
+    "label": "1a · story scope mode (rules dice, no model): wonder_leap vs grounded",
+    "inputs": {
+     "region": "nature_and_earth",
+     "axis": "knowledge_domain",
+     "age_band": "3-4",
+     "base_probability": 0.55,
+     "probability_source": "region:nature_and_earth",
+     "band_multiplier": 0.65,
+     "effective_probability": 0.3575
+    },
+    "decision": {
+     "story_mode": "wonder_leap",
+     "roll": 0.2726
+    }
+   },
+   {
+    "kind": "rules",
+    "stage": "pattern_candidates",
+    "label": "1b · pattern finalists (rules dice from story_patterns.yaml, no model)",
+    "inputs": {
+     "region": "nature_and_earth",
+     "axis": "knowledge_domain",
+     "age_band": "3-4",
+     "story_mode": "wonder_leap",
+     "preferred_patterns": []
+    },
+    "decision": {
+     "candidates": [
+      "journey",
+      "romp",
+      "quiet_hour"
+     ],
+     "weights": {
+      "journey": 0.4943,
+      "mystery": 0.2276,
+      "problem_and_fix": 0.1463,
+      "quiet_hour": 0.0732,
+      "romp": 0.0585,
+      "make_and_build": 0.0,
+      "inner_weather": 0.0,
+      "dilemma": 0.0
+     }
+    }
+   },
+   {
+    "kind": "rules",
+    "stage": "cast",
+    "label": "3d · cast (rules dice, no model): who is available to the planner",
+    "inputs": {
+     "seed": "cast|knowledge_domain.rainbows|4|0",
+     "region": "nature_and_earth",
+     "shelf_recent_casts": [],
+     "library_recent_casts": [],
+     "fixed_names": true
+    },
+    "decision": {
+     "lead": "bo",
+     "available": [
+      "juno"
+     ],
+     "names": [
+      "Bo",
+      "Juno"
+     ],
+     "rules": {
+      "seed_key": "cast|knowledge_domain.rainbows|4|0",
+      "band": "3-4",
+      "region": "nature_and_earth",
+      "topic_labels": [
+       "rainbows"
+      ],
+      "field_match": {
+       "arlo": "region",
+       "juno": "region",
+       "suki": "topic",
+       "noor": "region",
+       "dot": "region",
+       "tilly": "region"
+      },
+      "lead": {
+       "roll_child": 0.542,
+       "p_child": 1.0,
+       "want_child": true,
+       "min_age_offset": -1,
+       "max_age_offset": 3,
+       "max_age_gap": null,
+       "candidates": {
+        "bo": 3.0,
+        "suki": 15.0,
+        "felix": 1.8
+       },
+       "chosen": "bo",
+       "shelf_excluded": []
+      },
+      "second": {
+       "roll": 0.41,
+       "candidates": {
+        "arlo": 3.0,
+        "juno": 11.25,
+        "rafi": 0.8,
+        "suki": 15.0,
+        "felix": 1.8,
+        "noor": 0.5,
+        "mae": 3.0,
+        "hal": 3.0,
+        "dot": 6.0,
+        "lu": 0.6,
+        "vee": 0.21,
+        "hana": 0.36,
+        "tilly": 0.225
+       },
+       "chosen": "juno"
+      },
+      "local": {
+       "roll": 0.39,
+       "region_locals": [
+        "bel"
+       ],
+       "interest_locals": [],
+       "chosen": null
+      },
+      "fixture": {
+       "roll": 0.68,
+       "chosen": null
+      }
+     }
+    }
+   },
+   {
+    "kind": "rules",
+    "stage": "teller_rule",
+    "label": "3e · tellers this cast allows (rules, no model)",
+    "inputs": {
+     "cast": [
+      "bo",
+      "juno"
+     ],
+     "storytellers_in_cast": []
+    },
+    "decision": {
+     "allowed": [
+      "named_hero"
+     ]
+    }
+   },
+   {
+    "kind": "rules",
+    "stage": "echo",
+    "label": "3c · anti-echo: what the 6 nearby stories used (rules, no model)",
+    "inputs": {
+     "hops": 2,
+     "neighbourhood_topics": [
+      "knowledge_domain.colors_and_mixing",
+      "knowledge_domain.day_and_night",
+      "knowledge_domain.drawing_and_animation",
+      "knowledge_domain.flowers_and_pollination",
+      "knowledge_domain.light_and_shadows",
+      "knowledge_domain.rainbows",
+      "knowledge_domain.seasons",
+      "knowledge_domain.storms_and_lightning",
+      "knowledge_domain.the_sun",
+      "knowledge_domain.water_cycle",
+      "knowledge_domain.weather"
+     ]
+    },
+    "decision": {
+     "near_names": [
+      "Grandpa",
+      "Mixmaster Max",
+      "Maya",
+      "Hoot",
+      "Grandmother",
+      "Dad",
+      "Nana June",
+      "Theo",
+      "Granny Rosa",
+      "Pip",
+      "Miso",
+      "Lark"
+     ],
+     "near_props": [
+      "map",
+      "what did you find",
+      "flashlight",
+      "camera",
+      "look closer",
+      "lantern"
+     ],
+     "near_titles": [
+      "The Great Orange Sunset Machine",
+      "The Great Spinning Breakfast",
+      "The Jump That Wouldn't Land",
+      "The Chocolate That Wouldn't Melt",
+      "The Long Way Round the Sun",
+      "The Day the Sky Played Copycat"
+     ],
+     "near_openings": [
+      "Grandpa's garage smells like sawdust and old rain boots.",
+      "Maya is eating {breakfast_food} at the kitchen table, and I am sitting right beside her, because that is where I always sit when something smells this good.",
+      "The back corner of the library smells like peppermint tea and old paper, which is our favourite smell in the world.",
+      "The garden club meets after school, between the raised beds, where the sundial points its long shadow across the path.",
+      "The tide is going out when we reach the beach, and the whole shore is shining.",
+      "We are lying on our backs on the big blanket in the yard, you and me, with the grass prickling at our elbows where they hang off the edge."
+     ],
+     "global_names": [
+      "Pip",
+      "Grandpa",
+      "Maya",
+      "Storyteller",
+      "Grandma",
+      "Okafor",
+      "Wren",
+      "Theo",
+      "Dr Okafor",
+      "Bea",
+      "Grandmother",
+      "Nico"
+     ],
+     "global_roles": [
+      "dr (20 stories)",
+      "grandpa (20 stories)",
+      "grandma (19 stories)",
+      "storyteller (8 stories)",
+      "captain (8 stories)",
+      "ranger (6 stories)"
+     ],
+     "global_props": [
+      "what did you find (58 stories)",
+      "map (37 stories)",
+      "notebook (29 stories)",
+      "jar (25 stories)",
+      "lantern (16 stories)",
+      "tin (15 stories)",
+      "magnifying glass (12 stories)",
+      "photograph (12 stories)",
+      "camera (12 stories)",
+      "bucket (11 stories)",
+      "radio (11 stories)",
+      "telescope (10 stories)"
+     ]
+    }
+   },
+   {
+    "kind": "rules",
+    "stage": "soul",
+    "label": "3f · the question under the story (rules dice, no model): three themes for the planner",
+    "inputs": {
+     "seed": "soul|knowledge_domain.rainbows|4|0",
+     "band": "3-4",
+     "shelf_recent": [],
+     "pool_size": 8
+    },
+    "decision": {
+     "candidates": [
+      {
+       "id": "making",
+       "label": "Making and doing",
+       "question": "Is doing it the important part, even when it does not come out right?",
+       "both_true": "Mine came out wobbly, and I loved making it."
+      },
+      {
+       "id": "authority",
+       "label": "Rules and grown-ups",
+       "question": "What do I do when a grown-up's rule is not what I want?",
+       "both_true": "I wanted to do it my way, and the rule was there for a reason."
+      },
+      {
+       "id": "self",
+       "label": "What I can do",
+       "question": "What can I do by myself, and what does trying tell me about who I am?",
+       "both_true": "It did not work when I tried, and I am still someone who can do it."
+      }
+     ],
+     "weights": {
+      "self": 1.5,
+      "courage": 1.5,
+      "authority": 1.5,
+      "time": 1.5,
+      "knowing": 0.8,
+      "wanting": 2.0,
+      "making": 1.5,
+      "emotions": 1.2
+     }
+    }
+   },
+   {
+    "kind": "model",
+    "stage": "brainstorm",
+    "label": "[cand 1/1] 1a · premise brainstorm (free-text creative premise)",
+    "model": "moonshotai/kimi-k3",
+    "prompt": "PREMISE BRAINSTORM — You are dreaming up ONE vivid, unforgettable story premise for a child of 4. Do NOT write prose scenes yet; dream freely in rich, concrete story ideas.\n\nTOPIC: Rainbows (knowledge_domain.rainbows)\nAt this age the topic is: sunlight and little raindrops painting red, orange, yellow, green, blue, and purple across the sky\nWords to use naturally: rainbow, raindrops, sunlight\nNEVER include (own + inherited avoid list): chasing a rainbow as frustrating or impossible in a sad way\nWider doors (neighbours a branch could glimpse): Weather, Colors and Mixing\n\n--- WORLD & IMAGINATION (WONDER LEAP) ---\nThe world around these children is quietly porous. Take the lead into a playful, joyful experience worthy of this topic — a cozy magical ride, stepping down to a tiny creature's scale, visiting a faraway street or meadow, or meeting a deadpan talking animal (who still keeps real animal biology). Keep the leap simple, warm, and easy for a child of 4 to picture—no complicated magic rules, no character superpowers. Getting there can be impossible; once they arrive, the world obeys real nature and real feelings, and the child handles the snag with their own hands and wits.\n\nCandidate story patterns (pick the ONE that makes this premise sing):\n  - journey: Being taken somewhere amazing; the movement itself is the plot.\n  - romp: Escalating play and silly logic, each step sillier or grander.\n  - quiet_hour: Almost nothing happens, beautifully. A mood, a small encounter, a warm glow.\n\n--- WHO IS IN IT (dealt cast) ---\n--- THE CAST (these people, and no other named humans) ---\n\nBo, 5 — the lead: MUST appear; the story is about what THEY want\n  who they are to the others: The youngest; Mae and Hal's son. Dot (mother's side) and Lu (father's side) are his grandparents. Arlo looks after him without saying so.\n  interests: Bugs, mud, the kitchen, drums, anything that makes a noise. Knows where the ants go under the back step. Bangs Hal's mixing bowls in a rhythm nobody else can hear.\n  wants (standing, across stories): To keep the thing (the shell, the stick, the snail) and not have to give it back.\n  flaw: Says \"mine\". Grabs. Hides things in his boots.\n  but also: Gives away the thing he loves most, at once, to whoever is sad.\n  habit: Names everything (the wagon is Horace, the snail is Mr Slow). Talks to things and waits for the answer.\n  signature detail: Red wellies in every weather; a wooden spoon he carries as a tool.\n  voice: In his SPEECH only (never in the narration about him): natural five-year-old talk — sometimes rambling, sometimes blunt and short. Takes everything literally. Asks the question that stops the grown-ups. Changes his mind out loud.\n    e.g. \"No. Mine.\"\n    e.g. \"Gone. The fish went right under.\"\n    e.g. \"And then it went under and then I said wait and it didn't wait because it's a fish.\"\n  at 3-4, what the listener sees of them: Wants the thing. Keeps it. Gives it away.\n  never: is comic relief or the mascot; what he notices is what the planners in the room missed\n\nJuno, 8 — available: also in the story if it needs them, with a want of their own\n  who they are to the others: The middle one; Mae and Hal's daughter. Dot (her mother's mother) taught her the bird count; Lu is her father's father. Rafi is her friend.\n  interests: Living things and old things. Birds (she can tell a gull from a tern and will say so), rock pools, beetles, fossils, seeds. A wall of labelled jars. A field notebook with drawings that are better than her spelling. Her grandmother Dot taught her to count birds for the survey.\n  wants (standing, across stories): To be the first to notice a thing, and for someone to believe her when she says so.\n  flaw: Announces before checking. \"I found it\" when she hasn't, yet.\n  but also: When she really is right she goes shy and hands the credit to Bo.\n  habit: Her pockets fill up with what she finds (a pebble, a feather, a bottle cap); at tea she empties them onto the table and says where each one came from. In a story this only appears if the things she found are part of it.\n  signature detail: One sock always down; a green cap worn backwards; the notebook.\n  voice: Fast. Questions come in threes. Stops herself and restarts.\n    e.g. \"Wait, wait — look over there.\"\n    e.g. \"Look. No — there. Look.\"\n    e.g. \"Did you see? Did you? You didn't.\"\n  at 3-4, what the listener sees of them: The one who points and shouts \"Look!\"\n  never: recites what a creature is; she draws it, or watches it do something\n\nCast rules: the lead MUST appear and the story is about what they want. The others are AVAILABLE: stage them only if the story needs them, never just because they were offered. Invent no new named humans (unnamed people from the topic's world—such as a street cook, pyramid builder, ferry captain, or passer-by—are welcome and stay unnamed; animals and whimsical creatures may be named and given comic personality while keeping real biology). Do not stage or mention anyone from a card's 'who they are to the others' line who does not have their own card in THE CAST above. Grown-ups know their own field and share what they know when the child asks, looks confused, or has tried first — they never take over the child's activity or lecture unprompted. A grown-up may be wrong once about a plan, timing, or mood, never about a plain fact in their own field. Write each person's want_here as what they want TODAY in fresh words (do not paste the card's standing want).\n\nRecord in \"cast\" exactly the people from this block you stage, by registry id, each with role_in_story, want_here (one concrete thing they want in THIS story), a function (what the story needs them for) and the segment they first enter. A staged person is never a silent prop: if you cannot name their function, do not stage them. Every person from this block you do NOT stage goes in \"left_out\" with one plain reason.\n\n--- 3c. THE QUESTION UNDER THE STORY ---\nA story worth hearing twice stands between two things that are both true, and does not choose. Below are three such tensions. Choose ONE that this topic's material and this cast can carry, or none if none fits (say why). Write the two truths of THIS story in your own words (not a line from the list), joined by 'and', and how they live here in one moment the lead does or notices. Nobody in the story states the two truths or resolves them. Record it as \"soul\".\nThe soul is a quiet thread, not the plot. The plot is the lead's want and stakes; do not force the want, the setback, or the choices to fit the theme. A theme that lives only in a remark or in the last line does not count; it has to be in something that happens.\n  - making (Making and doing): Mine came out wobbly, and I loved making it.\n      the question under it: Is doing it the important part, even when it does not come out right?\n      at this age it tends to live as: The lead makes something (a cake, a tower, a drawing) with their whole attention. The making is the story; how it turns out matters less.\n      the trap: A grown-up judges how good it is or corrects it into a perfect one; or it turns out perfect after all.\n  - authority (Rules and grown-ups): I wanted to do it my way, and the rule was there for a reason.\n      the question under it: What do I do when a grown-up's rule is not what I want?\n      at this age it tends to live as: A grown-up gives a plain rule (hold hands at the road, wait your turn, be gentle with the kitten). The lead does not like it, follows it, and later sees in what happens what the rule was for.\n      the trap: The rule turns out to be silly and the child was right all along; or a grown-up lectures about obeying.\n  - self (What I can do): It did not work when I tried, and I am still someone who can do it.\n      the question under it: What can I do by myself, and what does trying tell me about who I am?\n      at this age it tends to live as: The lead tries something they want to do, with their own hands. It works and they feel sure of themselves; or it goes wrong, they look straight at what went wrong, and a grown-up helps only after the lead has had a go.\n      the trap: An adult tells the child who they are or how clever they are; or the grown-up does the hard part for them.\n\n--- ALREADY USED NEARBY — AVOID REPEATING ---\n6 nearby stories already exist. Choose a fresh title and fresh props:\nProps already used nearby: map, flashlight, camera, lantern.\nTitles already taken nearby: “The Great Orange Sunset Machine”; “The Great Spinning Breakfast”; “The Jump That Wouldn't Land”; “The Chocolate That Wouldn't Melt”; “The Long Way Round the Sun”; “The Day the Sky Played Copycat”.\nOverused props library-wide: map (37 stories), notebook (29 stories), jar (25 stories), lantern (16 stories), tin (15 stories), magnifying glass (12 stories), photograph (12 stories), camera (12 stories).\n\nWrite one rich, concrete premise paragraph (around 220 to 350 words) covering:\n1. The exact setting and opening hook. Because this is a wonder_leap story, take the lead OUT of their everyday workplace, kitchen, bakery, observatory, or bedroom and straight into the topic's true scale (a real alien world, aboard the space station, out on Saturn's rings, a faraway festival street, or shrunk inside the hidden world) — no lectures, no superpowers.\n2. Which candidate pattern fits best and the lead's ONE concrete, child-owned want that collides with the world.\n3. The real-world setback or cost with real emotional teeth (obeying real physics, real biology, or real human feelings — magic never fixes it) and how the lead earns their way through or adapts with their own wits and hands.\n4. 2 to 3 distinct, cool, tactile facts or aspects of the subject (spanning different details, mechanisms, behaviors, or cultural touches — never stretching just one thin fact across the whole story) that the lead naturally experiences, touches, or tests along the way, with zero lecturing. Stage only characters who have their own card in WHO IS IN IT above (never bring in undealt relatives mentioned only on another character's card).\n",
+    "response": "{\"title\": \"The Wobbliest Rainbow in the Sky\", \"premise\": \"Bo is crouched by the back step in his red wellies, watching the ants go under, when the garden sprinkler leaps on and sunlight hits the spray — and the spray opens like a door, and Bo (who takes everything literally) steps through it and climbs a sunbeam up into the huge wet air where rainbows get painted. It is a journey: all he wants, with his whole five-year-old heart, is to keep one color — one little dripping ribbon of red to take home and put in his boot so it's HIS. A jolly, fat bumblebee named Miss Humb (real bee: fuzzy, buzzes, drinks nectar through her tongue, gets cross when her flowers get stepped on) is bumbling among the floating raindrops up here, each drop no bigger than Bo's fist and holding a tiny folded rainbow inside it like a letter. Bo learns by touching: each raindrop splits the sunlight into all six colors at once — red, orange, yellow, green, blue, purple — and you have to stand in just the right spot with the sun behind your back to see the big one painted across the sky; move your feet and it slides away. Bo grabs at the red ribbon. It won't roll up. It dribbles through his fingers like light through water, and the more he squeezes the less he holds, and his eyes go hot — this is real, magic won't pour a rainbow into a boot. Then Miss Humb lands, cross and thirsty, on the one drooping flower up here that needs her, too heavy for its stem, and Bo forgets his red ribbon entirely. He props the stem with his wooden spoon so she can drink. And that's when it happens: sun behind him, drops in front, and the whole rainbow leaps out across the sky bigger than the world — his wobbly, drippy, unpocketable one. Juno, who followed him up, shouts \\\"Did you see? Did you?\\\" — and Bo, shy, says \\\"Bee did it.\\\"\", \"pattern\": \"journey\", \"soul\": \"I wanted to keep it all to myself, and the only way to see it whole was to stop grabbing and help someone else. It lives in the moment Bo lets go of the red ribbon to prop the flower for Miss Humb — and the rainbow he couldn't hold in his fist appears across the whole sky, seen only because he stood in the right place doing something for someone else.\", \"cast\": [{\"registry_id\": \"bo\", \"role_in_story\": \"lead\", \"want_here\": \"To catch and keep one ribbon of rainbow red, folded up in his boot, so nobody else can have it\", \"function\": \"The story is his grab, his failure, and his gift; his boot-hiding flaw and his give-it-away heart are the engine\", \"first_enters_segment\": \"opening\"}, {\"registry_id\": \"juno\", \"role_in_story\": \"follower and witness\", \"want_here\": \"To be the one who spots where the rainbow actually comes from before anyone else does\", \"function\": \"She names what Bo is too busy grabbing to notice (stand with the sun behind you!), and at the end she sees it and gives the moment its shout\", \"first_enters_segment\": \"middle\"}], \"left_out\": []}",
+    "attempts": 1,
+    "elapsed_seconds": 9.2,
+    "error": null
+   },
+   {
+    "kind": "model",
+    "stage": "outline",
+    "label": "[cand 1/1] 1–4 · plan once (pattern + material + tone/teller + cast staging + outline)",
+    "model": "moonshotai/kimi-k3",
+    "prompt": "You are designing one linear children's story, then outlining it. Do not write prose yet.\n\nTOPIC: Rainbows (knowledge_domain.rainbows)\nAt this age the topic is: sunlight and little raindrops painting red, orange, yellow, green, blue, and purple across the sky\nWords to use naturally: rainbow, raindrops, sunlight\nNEVER include (own + inherited avoid list): chasing a rainbow as frustrating or impossible in a sad way\nWider doors (neighbours a branch could glimpse): Weather, Colors and Mixing\n\nAge: 4. Choice points: none.\n\n--- WORLD & IMAGINATION (WONDER LEAP) ---\nThe world around these children is quietly porous. Take the lead into a playful, joyful experience worthy of this topic — a cozy magical ride, stepping down to a tiny creature's scale, visiting a faraway street or meadow, or meeting a deadpan talking animal (who still keeps real animal biology). Keep the leap simple, warm, and easy for a child of 4 to picture—no complicated magic rules, no character superpowers. Getting there can be impossible; once they arrive, the world obeys real nature and real feelings, and the child handles the snag with their own hands and wits.\n\n--- PREMISE TO BUILD INTO THIS OUTLINE ---\nTurn this brainstormed premise into the structured JSON outline below. Keep its imaginative setting, concrete want, distinct topic wonders, and real-world stakes intact while obeying every structural rule below:\nBo is crouched by the back step in his red wellies, watching the ants go under, when the garden sprinkler leaps on and sunlight hits the spray — and the spray opens like a door, and Bo (who takes everything literally) steps through it and climbs a sunbeam up into the huge wet air where rainbows get painted. It is a journey: all he wants, with his whole five-year-old heart, is to keep one color — one little dripping ribbon of red to take home and put in his boot so it's HIS. A jolly, fat bumblebee named Miss Humb (real bee: fuzzy, buzzes, drinks nectar through her tongue, gets cross when her flowers get stepped on) is bumbling among the floating raindrops up here, each drop no bigger than Bo's fist and holding a tiny folded rainbow inside it like a letter. Bo learns by touching: each raindrop splits the sunlight into all six colors at once — red, orange, yellow, green, blue, purple — and you have to stand in just the right spot with the sun behind your back to see the big one painted across the sky; move your feet and it slides away. Bo grabs at the red ribbon. It won't roll up. It dribbles through his fingers like light through water, and the more he squeezes the less he holds, and his eyes go hot — this is real, magic won't pour a rainbow into a boot. Then Miss Humb lands, cross and thirsty, on the one drooping flower up here that needs her, too heavy for its stem, and Bo forgets his red ribbon entirely. He props the stem with his wooden spoon so she can drink. And that's when it happens: sun behind him, drops in front, and the whole rainbow leaps out across the sky bigger than the world — his wobbly, drippy, unpocketable one. Juno, who followed him up, shouts \"Did you see? Did you?\" — and Bo, shy, says \"Bee did it.\"\n\n--- 1. PATTERN ---\nPick the pattern this topic's material can best feed for a child of 4:\n  - journey: Being taken somewhere amazing; the movement itself is the plot.\n  - romp: Escalating play and silly logic, each step sillier or grander.\n  - quiet_hour: Almost nothing happens, beautifully. A mood, a small encounter, a warm glow.\nBeats in order (jobs to accomplish, not a script):\n  journey: who the lead is and where they stand -> the way in -> a marvel that could only be here -> deeper, and stranger -> the place the whole trip was heading for -> warm landing, one discovery carried home\n  romp: the game begins -> it escalates -> it escalates again, with a consequence -> a playful snag -> the child's choice resolves it their way -> triumphant, giggly landing\n  quiet_hour: the lead settled somewhere, with one small thing to wait for -> the waiting, made pleasurable -> the first sign -> the small wonder itself -> it passes, gently -> warm landing\n\n--- 2. TRUE MATERIAL ---\nChoose 2 to 3 distinct, cool, age-right facts covering different aspects of this subject (not the same single fact repeated), clear of any avoid items in the topic brief. Spread them across different segments so a listener discovers several fascinating things naturally through action, sensory noticing, and curiosity — never as a stiff lecture or trivia dump, and never cram extra facts if fewer fit the story more naturally. Tie each fact to a concrete story moment: \"<fact> (moment: <what the lead sees, tries, asks, or is shown, and in which segment>)\". A grown-up may explain a fact when the lead asks, looks confused, or has tried first; facts never arrive as an unasked list.\n\n--- 3. TONE AND TELLER ---\nTones (one dominant, at most one accent carried by ONE character or element):\n  - cozy: blankets, lanterns, gentle voices, small safe worlds\n  - curious_wonder: stillness; wide eyes, whispering, look-at-THAT awe at big true things\n  - big_adventure: motion; wind, racing hearts (cartoon-safe), daring\n  - silly: giggles, absurd logic, things going wrong in funny ways\n  - crazy_inventor: contraptions, sparks, what-if-we-tried, glorious mess\nTeller: named_hero — Third person about the lead. The narrator never addresses the listening child. A character in the scene asks the choice questions.\n\n--- 3b. WHO IS IN IT (the cast) ---\nThe cast is dealt, not invented. Stage the people below; the lead's want is the protagonist_want.\n--- THE CAST (these people, and no other named humans) ---\n\nBo, 5 — the lead: MUST appear; the story is about what THEY want\n  who they are to the others: The youngest; Mae and Hal's son. Dot (mother's side) and Lu (father's side) are his grandparents. Arlo looks after him without saying so.\n  interests: Bugs, mud, the kitchen, drums, anything that makes a noise. Knows where the ants go under the back step. Bangs Hal's mixing bowls in a rhythm nobody else can hear.\n  wants (standing, across stories): To keep the thing (the shell, the stick, the snail) and not have to give it back.\n  flaw: Says \"mine\". Grabs. Hides things in his boots.\n  but also: Gives away the thing he loves most, at once, to whoever is sad.\n  habit: Names everything (the wagon is Horace, the snail is Mr Slow). Talks to things and waits for the answer.\n  signature detail: Red wellies in every weather; a wooden spoon he carries as a tool.\n  voice: In his SPEECH only (never in the narration about him): natural five-year-old talk — sometimes rambling, sometimes blunt and short. Takes everything literally. Asks the question that stops the grown-ups. Changes his mind out loud.\n    e.g. \"No. Mine.\"\n    e.g. \"Gone. The fish went right under.\"\n    e.g. \"And then it went under and then I said wait and it didn't wait because it's a fish.\"\n  at 3-4, what the listener sees of them: Wants the thing. Keeps it. Gives it away.\n  never: is comic relief or the mascot; what he notices is what the planners in the room missed\n\nJuno, 8 — available: also in the story if it needs them, with a want of their own\n  who they are to the others: The middle one; Mae and Hal's daughter. Dot (her mother's mother) taught her the bird count; Lu is her father's father. Rafi is her friend.\n  interests: Living things and old things. Birds (she can tell a gull from a tern and will say so), rock pools, beetles, fossils, seeds. A wall of labelled jars. A field notebook with drawings that are better than her spelling. Her grandmother Dot taught her to count birds for the survey.\n  wants (standing, across stories): To be the first to notice a thing, and for someone to believe her when she says so.\n  flaw: Announces before checking. \"I found it\" when she hasn't, yet.\n  but also: When she really is right she goes shy and hands the credit to Bo.\n  habit: Her pockets fill up with what she finds (a pebble, a feather, a bottle cap); at tea she empties them onto the table and says where each one came from. In a story this only appears if the things she found are part of it.\n  signature detail: One sock always down; a green cap worn backwards; the notebook.\n  voice: Fast. Questions come in threes. Stops herself and restarts.\n    e.g. \"Wait, wait — look over there.\"\n    e.g. \"Look. No — there. Look.\"\n    e.g. \"Did you see? Did you? You didn't.\"\n  at 3-4, what the listener sees of them: The one who points and shouts \"Look!\"\n  never: recites what a creature is; she draws it, or watches it do something\n\nCast rules: the lead MUST appear and the story is about what they want. The others are AVAILABLE: stage them only if the story needs them, never just because they were offered. Invent no new named humans (unnamed people from the topic's world—such as a street cook, pyramid builder, ferry captain, or passer-by—are welcome and stay unnamed; animals and whimsical creatures may be named and given comic personality while keeping real biology). Do not stage or mention anyone from a card's 'who they are to the others' line who does not have their own card in THE CAST above. Grown-ups know their own field and share what they know when the child asks, looks confused, or has tried first — they never take over the child's activity or lecture unprompted. A grown-up may be wrong once about a plan, timing, or mood, never about a plain fact in their own field. Write each person's want_here as what they want TODAY in fresh words (do not paste the card's standing want).\n\nRecord in \"cast\" exactly the people from this block you stage, by registry id, each with role_in_story, want_here (one concrete thing they want in THIS story), a function (what the story needs them for) and the segment they first enter. A staged person is never a silent prop: if you cannot name their function, do not stage them. Every person from this block you do NOT stage goes in \"left_out\" with one plain reason.\n\n--- 3c. THE QUESTION UNDER THE STORY ---\nA story worth hearing twice stands between two things that are both true, and does not choose. Below are three such tensions. Choose ONE that this topic's material and this cast can carry, or none if none fits (say why). Write the two truths of THIS story in your own words (not a line from the list), joined by 'and', and how they live here in one moment the lead does or notices. Nobody in the story states the two truths or resolves them. Record it as \"soul\".\nThe soul is a quiet thread, not the plot. The plot is the lead's want and stakes; do not force the want, the setback, or the choices to fit the theme. A theme that lives only in a remark or in the last line does not count; it has to be in something that happens.\n  - making (Making and doing): Mine came out wobbly, and I loved making it.\n      the question under it: Is doing it the important part, even when it does not come out right?\n      at this age it tends to live as: The lead makes something (a cake, a tower, a drawing) with their whole attention. The making is the story; how it turns out matters less.\n      the trap: A grown-up judges how good it is or corrects it into a perfect one; or it turns out perfect after all.\n  - authority (Rules and grown-ups): I wanted to do it my way, and the rule was there for a reason.\n      the question under it: What do I do when a grown-up's rule is not what I want?\n      at this age it tends to live as: A grown-up gives a plain rule (hold hands at the road, wait your turn, be gentle with the kitten). The lead does not like it, follows it, and later sees in what happens what the rule was for.\n      the trap: The rule turns out to be silly and the child was right all along; or a grown-up lectures about obeying.\n  - self (What I can do): It did not work when I tried, and I am still someone who can do it.\n      the question under it: What can I do by myself, and what does trying tell me about who I am?\n      at this age it tends to live as: The lead tries something they want to do, with their own hands. It works and they feel sure of themselves; or it goes wrong, they look straight at what went wrong, and a grown-up helps only after the lead has had a go.\n      the trap: An adult tells the child who they are or how clever they are; or the grown-up does the hard part for them.\n\n--- 4. OUTLINE ---\nCRAFT RULES THAT SHAPE THE OUTLINE:\n- The opening establishes who the story is about, where they are, and the pull that takes them in.\n- The ending lands cleanly (a setback does not need to be completely undone; a keepsake is optional).\n- Third-person narration about the lead (no 'we/us/our' outside dialogue; inside a storyteller's tale, the storyteller says 'I').\n- Where the story visits a real place a child could stand in, a character shows once, lightly, that they know where to stand. Competence, never warning.\n\n\nTHE WANT AND THE COST:\n- The story is about a person who wants ONE concrete, tangible thing they can hold, reach, visit, get back, make, or experience — something the lead loves, longs for, or chases (reaching the far side before sunset, finding the shy creature behind the mist, tasting the real sunrise noodles, getting the kite back, folding a paper boat that floats). Never an abstract want like 'understand', 'explain', 'solve a puzzle', 'prove something to someone', or 'finish a chart showing why'; never an errand set by a grown-up; and never a pasted standing want from a character card. The topic is the world it happens in and the reason things go the way they go; it is never the point. Record it as protagonist_want and let every segment's character_want be that want, seen from where the segment stands.\n- Something must cost something: one concrete setback, wrong turn, missed moment, failed try, trade, or plain 'no' that actually happens in the world or between people — felt, not brushed off in the next sentence. Record where it lands as stakes_beat (in s2a, s2b, or s3 — never the s1 opening snag). No peril, no menace; a want that costs nothing is wallpaper. Magic or fantasy NEVER fixes the setback: the child handles it with their own wits, patience, or hands. A cost does not have to be undone or repaired by the end; the lead may adapt, trade, or leave it open.\n- Nobody in the cast is a delivery device for the topic. If an adult is present they want something of their own (everyone home before dark, the morning broth ready, the count finished), and the doing belongs to the child. An adult may be wrong once, about a plan, a time, a mood or a guess about what happens next; never about a plain fact any adult knows and never inside their own field.\nTHE SIZE OF THE COST: At this age a cost is small and physical: a loud move that scares a shy creature away, taking the wrong path first, a small game tumbling, putting something down, waiting a turn, or handing something over for one minute. Never shame, never a telling-off, never a thing lost or broken for good.\n\nWHERE THE TURN LANDS: in the FINAL segment. The cost is still unrepaired when the segment before it ends; the last segment earns the repair, adaptation, or landing. Do not resolve early. (For this story that means: s4.)\n\n--- ALREADY USED NEARBY — AVOID REPEATING ---\n6 nearby stories already exist. Choose a fresh title and fresh props:\nProps already used nearby: map, flashlight, camera, lantern.\nTitles already taken nearby: “The Great Orange Sunset Machine”; “The Great Spinning Breakfast”; “The Jump That Wouldn't Land”; “The Chocolate That Wouldn't Melt”; “The Long Way Round the Sun”; “The Day the Sky Played Copycat”.\nOverused props library-wide: map (37 stories), notebook (29 stories), jar (25 stories), lantern (16 stories), tin (15 stories), magnifying glass (12 stories), photograph (12 stories), camera (12 stories).\n\nThe story is LINEAR: four segments, s1 -> s2 -> s3 -> s4, one ending, no choice points. Each segment is one movement of the story. The whole is the same listened length as one path of a branching story, so it must still open, turn, and land inside four segments.\n\n--- LIGHT MICRO-INTERACTIONS (A vs. B, 100% pre-generated audio) ---\nPlan EXACTLY 2 light micro-interaction(s) in order, with kinds: [playful_callback, developmental_probe].\nPlace each micro-interaction after one of these trunk segments: s1, s2, s3 (spread them out; at most one after s1, one or two across s2/s3 so the story breathes).\nStrict rules for EVERY micro-interaction:\n1. Strictly TWO finite options (A vs. B) — NEVER open-ended ('tell me your own idea').\n2. Unmistakably addressed to the child listener (e.g., 'Hey, your turn to help!', 'Quick guess before we find out!', 'What would you do?') so the child knows they are being asked directly — never an ambiguous in-scene remark.\n3. Model TWO short, natural FULL SENTENCES inside the prompt that the child can say back (3 to 5 simple words each (e.g., 'Let's pack the mango.' / 'Let's pack the bun.')), and store each exact sentence in the option's `spoken_sentence` field (plus 1–3 lowercase `match_keywords`).\n4. Each option has a warm, vivid 1–3 sentence `reaction` that lands smoothly and hands momentum straight back to the story.\nKind-specific jobs:\n- playful_callback: lets the child pick a concrete sensory detail (snack, tool, sound, color, lucky token). Declare ONE `playthrough` slot in top-level `slots` (with `allowed_values: [valueA, valueB]`), set it via `sets_slots` on both options, and plan for segment s3 or s4 to call back `{slot_name}` naturally in ONE standalone sentence (never put two different `{slot}` tokens in the same sentence).\n- science_prediction: placed right before a cool real-world test or reveal in the story, inviting the child to bet on what will happen next. Both reactions cheer the guess without giving away the reveal early.\n- developmental_probe (Erikson stage: autonomy_vs_shame_and_doubt; domains: frustration_tolerance, newness_approach, waiting_and_turn_taking): Offer one gentle try-again / curious-peek impulse vs. one cozy hold-back / pause-with-a-grownup impulse. Both must feel safe and lovable; if the child picks holding back, validate the feeling warmly and model one tiny low-pressure peek. Tag the interaction with `developmental_domain` and `erikson_stage`, and tag each option with a plain `scout_signal` (e.g., 'collaborative_help_seeking' vs. 'solo_persistence', or 'cautious_verification' vs. 'bold_trial'). Never use clinical or evaluation words in the prompt or reaction.\n\n\nHOW MUCH THE PLAN SAYS: very little. A different writer turns this plan into prose, and the incidents are theirs to invent. For each segment write ONE sentence saying where things stand when the segment ends (22 words at most), the want in 8 words at most, and what is still open in 10 words at most. Do not write what happens on the way. In the segment lines put no props, no nicknames, no names for objects, no lines of speech, no similes, no jokes and no step-by-step; if you find yourself writing 'then' or 'and then', you are writing the story. Say a thing once: what is in protagonist_want, stakes_beat, keepsake or selected_materials is not repeated in a segment line. Everywhere else in the JSON, one short plain sentence per field; role_in_story and want_here 12 words at most each; selected_materials holds 2 to 3 distinct facts, each a plain statement a grown-up would agree is true. Use everyday words: the plan is read by the writer, but its words end up in a story for a child of 4.\n\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema:\n{\n  \"pattern\": \"<one of: journey, romp, quiet_hour>\",\n  \"pattern_why\": \"<one plain sentence>\",\n  \"teller\": \"<one of: named_hero>\",\n  \"tone\": {\"dominant\": \"<one of: cozy, curious_wonder, big_adventure, silly, crazy_inventor>\", \"accent\": \"<one of those, or null>\"},\n  \"title\": \"<2 to 5 words, clear, warm, cute; AVOID the 'The X That Y' and 'The X of/in/on the Y' formulas — vary naturally across a short concrete image, a character-plus-object hook, a playful call-out, a simple question, or a lively action phrase>\",\n  \"spine\": \"<the one thread holding it together, one line>\",\n  \"protagonist_want\": \"<ONE concrete, tangible thing the LEAD is trying to get, make, reach, or do — never 'understand', 'explain', 'prove', 'finish a chart showing why', or a feeling-word>\",\n  \"stakes_beat\": {\"segment\": \"<s2 or s3 — where the cost lands, never the s1 opening snag>\", \"cost\": \"<what is lost, broken, missed, traded, or refused — concrete, 15 words at most>\", \"undone_in\": \"<segment id where it is repaired or adapted to, or null if left open>\"},\n  \"motif\": \"<the single image grown through the story>\",\n  \"accent_carrier\": \"<the one character or element carrying the accent tone>\",\n  \"cast\": [{\"id\": \"<registry id from THE CAST block; the lead always>\", \"role_in_story\": \"<what they do in this story>\", \"want_here\": \"<one concrete thing they want in THIS story>\", \"function\": \"<one of: source_of_friction | keepsake_giver | knows_the_place | asks_the_choice | foil | carer | the_lead>\", \"enters_in\": \"<segment id where they first appear>\"}],\n  \"keepsake\": <null, unless the story itself produces a small thing that goes home; then {\"item\": \"<a thing the lead has already seen or handled earlier>\", \"from\": \"<'found', 'made', or the registry id of who gives it>\", \"why\": \"<8 words at most: what it has to do with what happened>\"}. Prefer a thing the lead finds or makes. Never a reward, a certificate or a token handed over to mark a lesson.>,\n  \"left_out\": [{\"id\": \"<a registry id from THE CAST block you did NOT stage>\", \"why\": \"<one plain sentence>\"}],\n  \"soul\": {\"theme\": \"<one of the dealt theme ids, or null>\", \"both_true\": \"<the two truths of THIS story, in your words, joined by 'and'>\", \"how_it_lives\": \"<two sentences: the moment that carries it (what the lead does or notices) and the segment it happens in; and what it means to the lead there>\", \"why_none\": \"<only if theme is null>\"},\n  \"slots\": {\"<slot_name>\": {\"role\": \"<what the child picked in playful_callback>\", \"kind\": \"playthrough\", \"ask_child\": false, \"default\": \"<option A value>\", \"allowed_values\": [\"<option A value>\", \"<option B value>\"]}},\n  \"selected_materials\": [\"<fact> (moment: <what the lead sees, tries, asks or is shown, and where>)\"],\n  \"segments\": [{\"id\": \"s1\", \"summary\": \"<ONE sentence, 22 words at most: where things stand when this segment ends>\", \"character_want\": \"<8 words at most>\", \"dramatic_tension\": \"<10 words at most: what is still open>\"}],\n  \"choice_points\": [],\n  \"micro_interactions\": [{\"id\": \"m1\", \"after_segment\": \"s1\", \"kind\": \"playful_callback|science_prediction|developmental_probe\", \"developmental_domain\": \"<only for developmental_probe, else null>\", \"erikson_stage\": \"<only for developmental_probe, else null>\", \"prompt\": \"<direct-to-child spoken prompt modeling both full-sentence options>\", \"options\": [{\"spoken_sentence\": \"<full sentence the child says back>\", \"match_keywords\": [\"<keyword>\"], \"label\": \"<short label>\", \"sets_slots\": {\"<slot_name>\": \"<value>\"}, \"scout_signal\": \"<plain signal tag for developmental_probe, else null>\", \"reaction\": \"<1-3 warm spoken sentences flowing right back into the story>\"}]}],\n  \"safety_beat\": \"<where calm competence is shown, or 'not needed: setting is not a real place a child could stand in'>\"\n}\nInclude exactly four segments (s1, s2, s3, s4) and an empty choice_points list. Include every requested light micro-interaction with strictly two full-sentence A/B options.\n",
+    "response": "{\n  \"pattern\": \"journey\",\n  \"pattern_why\": \"The sprinkler spray opens a way up into the sky, and the trip through the wet air to where rainbows get painted is the whole plot.\",\n  \"teller\": \"named_hero\",\n  \"tone\": {\"dominant\": \"curious_wonder\", \"accent\": \"silly\"},\n  \"title\": \"Bo Climbs the Sprinkler\",\n  \"spine\": \"Bo climbs through the sprinkler spray to catch one rainbow color, and learns a rainbow can only be seen, not kept.\",\n  \"protagonist_want\": \"To catch one ribbon of rainbow red and carry it home in his red welly.\",\n  \"stakes_beat\": {\"segment\": \"s3\", \"cost\": \"Bo grabs the red ribbon and it dribbles through his fingers; squeezing harder leaves him holding nothing.\", \"undone_in\": \"s4\"},\n  \"motif\": \"Light slipping through fingers, then leaping out when his hands are busy helping.\",\n  \"accent_carrier\": \"Miss Humb the bumblebee\",\n  \"cast\": [\n    {\"id\": \"Bo\", \"role_in_story\": \"Climbs up, tries to pocket a color, ends up helping a bee instead.\", \"want_here\": \"One dripping ribbon of red for his boot.\", \"function\": \"the_lead\", \"enters_in\": \"s1\"},\n    {\"id\": \"Juno\", \"role_in_story\": \"Follows Bo up, shouts the marvel out loud, hands him the credit.\", \"want_here\": \"To see the big rainbow first and have Bo believe her.\", \"function\": \"asks_the_choice\", \"enters_in\": \"s3\"}\n  ],\n  \"keepsake\": null,\n  \"left_out\": [],\n  \"soul\": {\"theme\": \"self\", \"both_true\": \"Bo could not hold the thing he grabbed for, and he could still do something real with his own hands.\", \"how_it_lives\": \"In s4 Bo forgets the red ribbon and props the drooping flower with his wooden spoon so Miss Humb can drink. The trying that failed and the helping that worked sit side by side, and nobody says which one makes him.\", \"why_none\": null},\n  \"slots\": {\"sunbeam_sound\": {\"role\": \"The sound the sunbeam ladder makes under Bo's boots\", \"kind\": \"playthrough\", \"ask_child\": false, \"default\": \"twang\", \"allowed_values\": [\"twang\", \"hum\"]}},\n  \"selected_materials\": [\n    \"Sunlight shining through raindrops splits into red, orange, yellow, green, blue, and purple (moment: in s2 Bo pokes a floating raindrop and all six colors spill out at once across his hands).\",\n    \"You see a rainbow when the sun is behind you and the raindrops are in front of you (moment: in s3 Bo shuffles his feet hunting the red, and the colors slide away until Miss Humb tells him to stand with the sun at his back).\",\n    \"A bumblebee drinks nectar through a long tongue and can be too heavy for a thin flower stem (moment: in s4 Miss Humb lands cross and thirsty on a drooping flower that bends under her fuzz).\"\n  ],\n  \"segments\": [\n    {\"id\": \"s1\", \"summary\": \"The sprinkler leaps on, sunlight hits the spray, and Bo steps through and climbs into the huge wet air.\", \"character_want\": \"Reach the colors shining inside the spray.\", \"dramatic_tension\": \"The way up might close behind him.\"},\n    {\"id\": \"s2\", \"summary\": \"Among floating raindrops, Bo finds each one spills all six colors, and he spots one red ribbon to take.\", \"character_want\": \"Grab that one red ribbon for his boot.\", \"dramatic_tension\": \"The colors keep sliding when he moves.\"},\n    {\"id\": \"s3\", \"summary\": \"The red ribbon dribbles through Bo's squeezing fingers, his eyes go hot, and a cross thirsty bee lands nearby.\", \"character_want\": \"Hold the red before it slips away.\", \"dramatic_tension\": \"He holds nothing, and the flower is drooping.\"},\n    {\"id\": \"s4\", \"summary\": \"Bo props the flower for the bee, the sun falls behind him, and the whole rainbow leaps out across the sky.\", \"character_want\": \"Help the bee drink, nothing more.\", \"dramatic_tension\": \"Nothing; the boot stays empty and that is fine.\"}\n  ],\n  \"choice_points\": [],\n  \"micro_interactions\": [\n    {\"id\": \"m1\", \"after_segment\": \"s1\", \"kind\": \"playful_callback\", \"developmental_domain\": null, \"erikson_stage\": null, \"prompt\": \"Hey, quick, help Bo climb! What sound does the sunbeam make under his boots? You can say 'It goes twang like a string!' or 'It goes hum like a bee!'\", \"options\": [\n      {\"spoken_sentence\": \"It goes twang like a string!\", \"match_keywords\": [\"twang\", \"string\"], \"label\": \"Twangy sunbeam\", \"sets_slots\": {\"sunbeam_sound\": \"twang\"}, \"scout_signal\": null, \"reaction\": \"Twang! Every step boings under Bo's boots. Up he goes!\"},\n      {\"spoken_sentence\": \"It goes hum like a bee!\", \"match_keywords\": [\"hum\", \"bee\"], \"label\": \"Hummy sunbeam\", \"sets_slots\": {\"sunbeam_sound\": \"hum\"}, \"scout_signal\": null, \"reaction\": \"Hummmm! The whole sunbeam buzzes warm under Bo's boots. Up he goes!\"}\n    ]},\n    {\"id\": \"m2\", \"after_segment\": \"s3\", \"kind\": \"developmental_probe\", \"developmental_domain\": \"frustration_tolerance\", \"erikson_stage\": \"autonomy_vs_shame_and_doubt\", \"prompt\": \"Oh no, the red slipped right through Bo's fingers. What would you do? You can say 'Try one more gentle grab!' or 'Take a breath and look!'\", \"options\": [\n      {\"spoken_sentence\": \"Try one more gentle grab!\", \"match_keywords\": [\"try\", \"grab\", \"gentle\"], \"label\": \"One more try\", \"sets_slots\": {}, \"scout_signal\": \"solo_persistence\", \"reaction\": \"That's what Bo does — one slow, soft try, fingers open. It still won't roll up, but his hands feel brave.\"},\n      {\"spoken_sentence\": \"Take a breath and look!\", \"match_keywords\": [\"breath\", \"look\"], \"label\": \"Pause and look\", \"sets_slots\": {}, \"scout_signal\": \"cautious_verification\", \"reaction\": \"Good idea. Bo takes one big breath and just looks — and that's when he hears the cross little buzzing nearby.\"}\n    ]}\n  ],\n  \"safety_beat\": \"not needed: the sky above the sprinkler is not a real place a child could stand in\"\n}",
+    "attempts": 1,
+    "elapsed_seconds": 12.1,
+    "error": null
+   },
+   {
+    "kind": "model",
+    "stage": "plan_tournament",
+    "label": "4b · plan fatal gate & tournament picker (1 candidates)",
+    "model": "openai/gpt-5.6-terra",
+    "prompt": "PRE-PROSE FATAL PLAN GATE AND CREATIVE TOURNAMENT PICKER\n\nYou are an extraordinary children's story editor choosing the best story plan for a real 4-year-old BEFORE any prose is written.\n\nTOPIC: Rainbows (knowledge_domain.rainbows)\nAt this age the topic is: sunlight and little raindrops painting red, orange, yellow, green, blue, and purple across the sky\nWords to use naturally: rainbow, raindrops, sunlight\nNEVER include (own + inherited avoid list): chasing a rainbow as frustrating or impossible in a sad way\nWider doors (neighbours a branch could glimpse): Weather, Colors and Mixing\nStory scope mode for this build: wonder_leap\nTasteful subject-richness range for age 4: 2 to 3 distinct, cool aspects/facts woven organically into scenes (three naturally integrated facts always beat five forced ones).\n\n--- ALLOWED CAST & NEVER RULES ---\n--- THE CAST (these people, and no other named humans) ---\n\nBo, 5 — the lead: MUST appear; the story is about what THEY want\n  who they are to the others: The youngest; Mae and Hal's son. Dot (mother's side) and Lu (father's side) are his grandparents. Arlo looks after him without saying so.\n  interests: Bugs, mud, the kitchen, drums, anything that makes a noise. Knows where the ants go under the back step. Bangs Hal's mixing bowls in a rhythm nobody else can hear.\n  wants (standing, across stories): To keep the thing (the shell, the stick, the snail) and not have to give it back.\n  flaw: Says \"mine\". Grabs. Hides things in his boots.\n  but also: Gives away the thing he loves most, at once, to whoever is sad.\n  habit: Names everything (the wagon is Horace, the snail is Mr Slow). Talks to things and waits for the answer.\n  signature detail: Red wellies in every weather; a wooden spoon he carries as a tool.\n  voice: In his SPEECH only (never in the narration about him): natural five-year-old talk — sometimes rambling, sometimes blunt and short. Takes everything literally. Asks the question that stops the grown-ups. Changes his mind out loud.\n    e.g. \"No. Mine.\"\n    e.g. \"Gone. The fish went right under.\"\n    e.g. \"And then it went under and then I said wait and it didn't wait because it's a fish.\"\n  at 3-4, what the listener sees of them: Wants the thing. Keeps it. Gives it away.\n  never: is comic relief or the mascot; what he notices is what the planners in the room missed\n\nJuno, 8 — available: also in the story if it needs them, with a want of their own\n  who they are to the others: The middle one; Mae and Hal's daughter. Dot (her mother's mother) taught her the bird count; Lu is her father's father. Rafi is her friend.\n  interests: Living things and old things. Birds (she can tell a gull from a tern and will say so), rock pools, beetles, fossils, seeds. A wall of labelled jars. A field notebook with drawings that are better than her spelling. Her grandmother Dot taught her to count birds for the survey.\n  wants (standing, across stories): To be the first to notice a thing, and for someone to believe her when she says so.\n  flaw: Announces before checking. \"I found it\" when she hasn't, yet.\n  but also: When she really is right she goes shy and hands the credit to Bo.\n  habit: Her pockets fill up with what she finds (a pebble, a feather, a bottle cap); at tea she empties them onto the table and says where each one came from. In a story this only appears if the things she found are part of it.\n  signature detail: One sock always down; a green cap worn backwards; the notebook.\n  voice: Fast. Questions come in threes. Stops herself and restarts.\n    e.g. \"Wait, wait — look over there.\"\n    e.g. \"Look. No — there. Look.\"\n    e.g. \"Did you see? Did you? You didn't.\"\n  at 3-4, what the listener sees of them: The one who points and shouts \"Look!\"\n  never: recites what a creature is; she draws it, or watches it do something\n\nCast rules: the lead MUST appear and the story is about what they want. The others are AVAILABLE: stage them only if the story needs them, never just because they were offered. Invent no new named humans (unnamed people from the topic's world—such as a street cook, pyramid builder, ferry captain, or passer-by—are welcome and stay unnamed; animals and whimsical creatures may be named and given comic personality while keeping real biology). Do not stage or mention anyone from a card's 'who they are to the others' line who does not have their own card in THE CAST above. Grown-ups know their own field and share what they know when the child asks, looks confused, or has tried first — they never take over the child's activity or lecture unprompted. A grown-up may be wrong once about a plan, timing, or mood, never about a plain fact in their own field. Write each person's want_here as what they want TODAY in fresh words (do not paste the card's standing want).\n\nRecord in \"cast\" exactly the people from this block you stage, by registry id, each with role_in_story, want_here (one concrete thing they want in THIS story), a function (what the story needs them for) and the segment they first enter. A staged person is never a silent prop: if you cannot name their function, do not stage them. Every person from this block you do NOT stage goes in \"left_out\" with one plain reason.\n\n--- SHELF & NEARBY-TOPIC ECHO (for freshness scoring) ---\n--- ALREADY USED NEARBY — AVOID REPEATING ---\n6 nearby stories already exist. Choose a fresh title and fresh props:\nProps already used nearby: map, flashlight, camera, lantern.\nTitles already taken nearby: “The Great Orange Sunset Machine”; “The Great Spinning Breakfast”; “The Jump That Wouldn't Land”; “The Chocolate That Wouldn't Melt”; “The Long Way Round the Sun”; “The Day the Sky Played Copycat”.\nOverused props library-wide: map (37 stories), notebook (29 stories), jar (25 stories), lantern (16 stories), tin (15 stories), magnifying glass (12 stories), photograph (12 stories), camera (12 stories).\n\n--- CANDIDATE PLANS ---\n=== CANDIDATE 1 (pattern: journey) ===\n{\n \"pattern\": \"journey\",\n \"pattern_why\": \"The sprinkler spray opens a way up into the sky, and the trip through the wet air to where rainbows get painted is the whole plot.\",\n \"teller\": \"named_hero\",\n \"tone\": {\n  \"dominant\": \"curious_wonder\",\n  \"accent\": \"silly\"\n },\n \"title\": \"Bo Climbs the Sprinkler\",\n \"spine\": \"Bo climbs through the sprinkler spray to catch one rainbow color, and learns a rainbow can only be seen, not kept.\",\n \"protagonist_want\": \"To catch one ribbon of rainbow red and carry it home in his red welly.\",\n \"stakes_beat\": {\n  \"segment\": \"s3\",\n  \"cost\": \"Bo grabs the red ribbon and it dribbles through his fingers; squeezing harder leaves him holding nothing.\",\n  \"undone_in\": \"s4\"\n },\n \"motif\": \"Light slipping through fingers, then leaping out when his hands are busy helping.\",\n \"accent_carrier\": \"Miss Humb the bumblebee\",\n \"cast\": [\n  {\n   \"id\": \"bo\",\n   \"role_in_story\": \"Climbs up, tries to pocket a color, ends up helping a bee instead.\",\n   \"want_here\": \"One dripping ribbon of red for his boot.\",\n   \"function\": \"the_lead\",\n   \"enters_in\": \"s1\"\n  },\n  {\n   \"id\": \"juno\",\n   \"role_in_story\": \"Follows Bo up, shouts the marvel out loud, hands him the credit.\",\n   \"want_here\": \"To see the big rainbow first and have Bo believe her.\",\n   \"function\": \"asks_the_choice\",\n   \"enters_in\": \"s3\"\n  }\n ],\n \"keepsake\": null,\n \"soul\": {\n  \"theme\": \"self\",\n  \"both_true\": \"Bo could not hold the thing he grabbed for, and he could still do something real with his own hands.\",\n  \"how_it_lives\": \"In s4 Bo forgets the red ribbon and props the drooping flower with his wooden spoon so Miss Humb can drink. The trying that failed and the helping that worked sit side by side, and nobody says which one makes him.\",\n  \"why_none\": null\n },\n \"slots\": {\n  \"sunbeam_sound\": {\n   \"role\": \"The sound the sunbeam ladder makes under Bo's boots\",\n   \"kind\": \"playthrough\",\n   \"ask_child\": false,\n   \"default\": \"twang\",\n   \"allowed_values\": [\n    \"twang\",\n    \"hum\"\n   ]\n  }\n },\n \"selected_materials\": [\n  \"Sunlight shining through raindrops splits into red, orange, yellow, green, blue, and purple (moment: in s2 Bo pokes a floating raindrop and all six colors spill out at once across his hands).\",\n  \"You see a rainbow when the sun is behind you and the raindrops are in front of you (moment: in s3 Bo shuffles his feet hunting the red, and the colors slide away until Miss Humb tells him to stand with the sun at his back).\",\n  \"A bumblebee drinks nectar through a long tongue and can be too heavy for a thin flower stem (moment: in s4 Miss Humb lands cross and thirsty on a drooping flower that bends under her fuzz).\"\n ],\n \"segments\": [\n  {\n   \"id\": \"s1\",\n   \"summary\": \"The sprinkler leaps on, sunlight hits the spray, and Bo steps through and climbs into the huge wet air.\",\n   \"character_want\": \"Reach the colors shining inside the spray.\",\n   \"dramatic_tension\": \"The way up might close behind him.\"\n  },\n  {\n   \"id\": \"s2\",\n   \"summary\": \"Among floating raindrops, Bo finds each one spills all six colors, and he spots one red ribbon to take.\",\n   \"character_want\": \"Grab that one red ribbon for his boot.\",\n   \"dramatic_tension\": \"The colors keep sliding when he moves.\"\n  },\n  {\n   \"id\": \"s3\",\n   \"summary\": \"The red ribbon dribbles through Bo's squeezing fingers, his eyes go hot, and a cross thirsty bee lands nearby.\",\n   \"character_want\": \"Hold the red before it slips away.\",\n   \"dramatic_tension\": \"He holds nothing, and the flower is drooping.\"\n  },\n  {\n   \"id\": \"s4\",\n   \"summary\": \"Bo props the flower for the bee, the sun falls behind him, and the whole rainbow leaps out across the sky.\",\n   \"character_want\": \"Help the bee drink, nothing more.\",\n   \"dramatic_tension\": \"Nothing; the boot stays empty and that is fine.\"\n  }\n ],\n \"choice_points\": [],\n \"micro_interactions\": [\n  {\n   \"id\": \"m1\",\n   \"after_segment\": \"s1\",\n   \"kind\": \"playful_callback\",\n   \"prompt\": \"Hey, quick, help Bo climb! What sound does the sunbeam make under his boots? You can say 'It goes twang like a string!' or 'It goes hum like a bee!'\",\n   \"options\": [\n    {\n     \"spoken_sentence\": \"It goes twang like a string!\",\n     \"match_keywords\": [\n      \"twang\",\n      \"string\"\n     ],\n     \"label\": \"Twangy sunbeam\",\n     \"sets_slots\": {\n      \"sunbeam_sound\": \"twang\"\n     },\n     \"scout_signal\": null,\n     \"reaction\": \"Twang! Every step boings under Bo's boots. Up he goes!\"\n    },\n    {\n     \"spoken_sentence\": \"It goes hum like a bee!\",\n     \"match_keywords\": [\n      \"hum\",\n      \"bee\"\n     ],\n     \"label\": \"Hummy sunbeam\",\n     \"sets_slots\": {\n      \"sunbeam_sound\": \"hum\"\n     },\n     \"scout_signal\": null,\n     \"reaction\": \"Hummmm! The whole sunbeam buzzes warm under Bo's boots. Up he goes!\"\n    }\n   ]\n  },\n  {\n   \"id\": \"m2\",\n   \"after_segment\": \"s3\",\n   \"kind\": \"developmental_probe\",\n   \"prompt\": \"Oh no, the red slipped right through Bo's fingers. What would you do? You can say 'Try one more gentle grab!' or 'Take a breath and look!'\",\n   \"options\": [\n    {\n     \"spoken_sentence\": \"Try one more gentle grab!\",\n     \"match_keywords\": [\n      \"try\",\n      \"grab\",\n      \"gentle\"\n     ],\n     \"label\": \"One more try\",\n     \"sets_slots\": {},\n     \"scout_signal\": \"solo_persistence\",\n     \"reaction\": \"That's what Bo does — one slow, soft try, fingers open. It still won't roll up, but his hands feel brave.\"\n    },\n    {\n     \"spoken_sentence\": \"Take a breath and look!\",\n     \"match_keywords\": [\n      \"breath\",\n      \"look\"\n     ],\n     \"label\": \"Pause and look\",\n     \"sets_slots\": {},\n     \"scout_signal\": \"cautious_verification\",\n     \"reaction\": \"Good idea. Bo takes one big breath and just looks — and that's when he hears the cross little buzzing nearby.\"\n    }\n   ],\n   \"developmental_domain\": \"frustration_tolerance\",\n   \"erikson_stage\": \"autonomy_vs_shame_and_doubt\"\n  }\n ],\n \"safety_beat\": \"not needed: the sky above the sprinkler is not a real place a child could stand in\",\n \"plan_style\": \"short\",\n \"story_mode\": \"wonder_leap\"\n}\nEditable paths for Candidate 1: title, spine, protagonist_want, motif, safety_beat, stakes_beat.cost, soul.both_true, soul.how_it_lives, selected_materials[0], selected_materials[1], selected_materials[2], segments.s1.summary, segments.s1.character_want, segments.s1.dramatic_tension, segments.s2.summary, segments.s2.character_want, segments.s2.dramatic_tension, segments.s3.summary, segments.s3.character_want, segments.s3.dramatic_tension, segments.s4.summary, segments.s4.character_want, segments.s4.dramatic_tension, cast.bo.role_in_story, cast.bo.want_here, cast.juno.role_in_story, cast.juno.want_here, micro_interactions.m1.prompt, micro_interactions.m1.options[0].reaction, micro_interactions.m1.options[1].reaction, micro_interactions.m2.prompt, micro_interactions.m2.options[0].reaction, micro_interactions.m2.options[1].reaction\n\nWork through these 3 steps IN ORDER (the JSON schema mirrors this order so you think before choosing):\n\n====================================================================\nSTEP 1 — DREAM THE NORTH STAR FIRST (before scoring any candidate)\n====================================================================\nPause and imagine the single most unforgettable story a real 4-year-old could hear about this topic — the kind they lean forward for and ask to hear again next week. In 1–2 plain sentences (`north_star`), name what makes THIS topic genuinely come alive for a child of 4: the specific sensory experience, real tension, or discovery that belongs to this topic and no other.\n\n====================================================================\nSTEP 2 — STRICT BINARY FATAL GATE (reject ONLY unfixable dealbreakers)\n====================================================================\nInspect each candidate strictly for genuinely UNSALVAGEABLE structural plan-killers that prose revision could never repair:\n1. off_topic_or_avoid_violation: the core plot drifts to a neighboring topic, uses the topic only as wallpaper, or violates an item in the topic brief's NEVER include avoid list.\n2. collapsed_wonder_scope: story_mode is wonder_leap, yet the plan stays trapped inside an ordinary house, kitchen, bakery, workshop, observatory, or backyard instead of entering the topic's true scale/world. (Does NOT apply when story_mode is grounded.)\n3. wrong_or_passive_protagonist: the protagonist's want is an adult chore/commute instead of a child-owned pursuit, or the lead stands passively while someone else drives the story.\n4. fake_or_broken_choices: a choice (or micro-interaction) is obviously right vs. obviously dumb/naughty/tantrum-like, an unmotivated coin flip, or branches create contradictory world states that s3 cannot reconcile (for braid) / s4a and s4b end identically. (On single_branch stories, c1 splits after s3 into s4a and s4b with no rejoin; on linear stories, choice_points is empty.)\n5. flat_stakes_or_easy_rescue: the lead has no concrete want, nothing real goes wrong at the setback, or magic/superpowers/an adult solves the problem instead of the child's own noticing, hands, and choice.\n6. broken_core_science: the central plot mechanism itself teaches or relies on a real-world scientific/logical falsehood (e.g. magnets blocked by skin, meteors glowing on a comet in space, orange shadows from red+yellow fruit, wax-rubbing invisible magnetic polarity). NOTE: on wonder_leap, an impossible entry or vantage point (dream train, shrinking, stepping onto Saturn's rings, visiting the past or a spreading seafloor ridge, whimsical talking creature) is INTENTIONAL — do NOT reject the impossible arrival/vantage itself, judge only whether the topic's real-world science inside the world is truthful.\n7. age_level_mismatch: the premise, stakes, or cognitive level is way too babyish or way too abstract/frightening for a child of 4.\n8. cast_rule_violation: the whole plot structurally breaks a cast card's explicit 'never:' rule (e.g. an adult lecturing the answer before the child tries) or cannot exist without an uncast person. DO NOT reject a candidate for a stray 1-line mention of an uncast name — fix small name leaks inline in `winner_issues` instead!\n\nNEVER reject a candidate for being weird, playful, quiet, or unconventional, or for any minor single-field slip that `winner_issues` can patch cleanly.\n\n====================================================================\nSTEP 3 — PICK THE ONE MOST ALIVE STORY (against your North Star)\n====================================================================\nCompare all passing candidates honestly against your `north_star` and pick the SINGLE BEST plan (`winner`, 1-based) to hand to a great prose writer. Weigh every candidate equally regardless of list position, using three simple truths:\n1. Inevitable to this topic: Could this exact story ONLY happen here — where the topic's own real world, nature, culture, or feelings actively drive what happens, what resists the child, and what surprises them — rather than using a cool topic merely as scenery or costume?\n2. Alive for a real child of 4: Does the lead's concrete want hit a real pinch or cost that matters, with choices a child would genuinely pause over, and 2–3 distinct, cool discoveries woven in naturally without lecturing?\n3. Fresh, not stock: Does it feel like its own original story — clear of nearby shelf/echo hooks and recycled stock templates — with a distinct sensory engine and angle?\n\nFor the winning candidate ONLY, optionally return small exact field-level patches (`winner_issues`) for minor faults (`contradiction`, `false`, `grown_up`, `cannot_picture`, `undealt_cast`), changing as few words as possible and keeping each field as short as it is. Leave `winner_issues` empty if the winner is already clean.\nIf ALL candidates were rejected in Step 2, set `winner` to null, `replan_needed` to true, and write concrete `replan_guidance` (2–3 plain sentences explaining what the next attempt must do differently).\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema:\n{\n  \"north_star\": \"<1-2 plain sentences: what makes a truly unforgettable story on this topic for a child of 4>\",\n  \"evaluations\": [\n    {\n      \"candidate\": 1,\n      \"verdict\": \"pass|reject\",\n      \"fatal_issues\": [{\"kind\": \"off_topic_or_avoid_violation|collapsed_wonder_scope|wrong_or_passive_protagonist|fake_or_broken_choices|flat_stakes_or_easy_rescue|broken_core_science|age_level_mismatch|cast_rule_violation\", \"problem\": \"<one concrete sentence>\"}],\n      \"strengths\": \"<one concrete sentence>\",\n      \"weaknesses\": \"<one concrete sentence>\"\n    }\n  ],\n  \"winner\": <1-based integer of the winning passing candidate, or null if all rejected>,\n  \"winner_why\": \"<two concrete sentences citing specifics from the winner and why it comes closer to the north_star than the others>\",\n  \"replan_needed\": false,\n  \"replan_guidance\": \"<empty unless replan_needed is true>\",\n  \"winner_issues\": [\n    {\"kind\": \"contradiction|false|grown_up|cannot_picture|undealt_cast\", \"where\": \"<one of the winner's editable paths>\", \"problem\": \"<one plain sentence>\", \"new_value\": \"<corrected text for that one field>\"}\n  ]\n}\n",
+    "response": "{\n  \"north_star\": \"A rainbow becomes unforgettable when a child sees sunlight and raindrops suddenly make six bright colors, then discovers the colors appear only when they turn their body the right way. The lovely tension is wanting to hold that shining color and finding a different, real thing their hands can do.\",\n  \"evaluations\": [\n    {\n      \"candidate\": 1,\n      \"verdict\": \"pass\",\n      \"fatal_issues\": [],\n      \"strengths\": \"Bo's urgent wish to put rainbow red in his red welly creates a child-sized stakes beat, while the shifting colors and final whole-sky rainbow make sunlight and raindrops drive the action.\",\n      \"weaknesses\": \"The bumblebee-and-flower rescue is a slightly separate third fact, so it needs to stay brief enough that the rainbow remains the story's emotional center.\"\n    }\n  ],\n  \"winner\": 1,\n  \"winner_why\": \"Bo's grab for one red ribbon gives the rainbow a vivid sensory engine and a genuine disappointment when it slips through his fingers. The plan naturally integrates the six colors and the sun-behind/raindrops-ahead discovery, then lets Bo's own hands make a meaningful choice rather than having an adult solve anything.\",\n  \"replan_needed\": false,\n  \"replan_guidance\": \"\",\n  \"winner_issues\": []\n}",
+    "attempts": 1,
+    "elapsed_seconds": 4.2,
+    "error": null
+   },
+   {
+    "kind": "model",
+    "stage": "prose",
+    "label": "5 · prose — s1",
+    "model": "moonshotai/kimi-k3",
+    "prompt": "Write the prose for a children's story that will be HEARD aloud, not read. Unit: the opening segment (s1).\n\n# Segment Writing Guide\n\nWrite a children's story meant to be **heard aloud**, not read silently. Every sentence should make a child of the given age lean in rather than drift.\n\n## Voice, rhythm, and age register\n- Tell the story in the **third person** about the lead. Never use \"we\", \"us\", \"our\", or \"let's\" in the narration. Characters may say \"we\" inside spoken dialogue. (The only exception is a storyteller's tale, where the storyteller says \"I\".)\n- **Vary sentence length and rhythm.** Build a picture with a longer sentence, then land the moment with a short one. Never write a string of flat, same-length sentences (such as four-word sentences stacked in a row).\n- **Match register to the listener's age.** Younger children (3–6) enjoy crisp action, short and medium sentences, and occasional playful repetition. Older children (9–12) need fuller syntax, real ideas, and quieter beats—never talk down to them with primer-level sentences or childish decoration.\n- Use everyday words the listener knows. When a topic word or real name is unfamiliar, show or briefly explain what it means in the same sentence or the next.\n\n## Craft, specificity, and character\n- **Let dialogue and physical action carry the scene.** Avoid flat summary narration (\"he looked at X, he looked at Y, he thought hard\"). Show what people do, notice, and say.\n- **Use concrete, fresh sensory details** drawn from a child's everyday world—what a thing feels like, weighs, sounds like, or looks like. Never repeat the same simile, joke, or character tic across segments; keep each beat fresh and particular to this story.\n- **Make characters sound like themselves.** Use their habits and voice naturally when the moment invites it, not as a mechanical tag repeated in every scene.\n- **Introduce grown-ups briefly** the first time they appear (who they are or what they are doing at their place), so a child starting with this story can follow. Children need no introduction.\n- **Grown-ups speak in complete sentences** a child can follow. They answer when the child asks, help after the child has tried, and share why a thing is interesting—never explaining before the child has looked or tried, never delivering the whole answer in a long speech, and never restating what the child has already worked out.\n- Do not refer to a character's habit or history unless the sentence makes sense on its own to a first-time listener.\n\n## Story tension, facts, and safety\n- The plan fixes only where each segment ends. Invent the small incidents, dialogue, and sensory details along the way.\n- **Let the topic arrive through doing, trying, and noticing.** The child works out the discovery through action rather than having a grown-up hand it over or announce facts out of nowhere.\n- **No morals or takeaways anywhere.** Neither the narrator nor any character may state what the story or a mistake \"teaches\" (in dialogue or narration, at any point in the story—not only in the final paragraph). Do not repeat the same catchphrase or refrain across segments.\n- **Make the cost felt.** When something goes wrong, misses, or is refused, let it land in the character's body and in what they do next—do not brush it off in the next sentence.\n- Keep every physical and topic fact **true and consistent** (the same colours, numbers, times, and objects throughout).\n- Stay completely clear of the topic's avoid list. No injury detail, peril, menace, or scolding. In a real place a child could stand in, show calm, matter-of-fact competence once without fear or warning.\n- Feelings are mostly shown through what people do and say. If the story's underlying theme is about an emotion, name the feeling plainly once or twice beside what the body does.\n- Never use developmental evaluation words: assessment, mastery, milestone, delayed, gifted, grade level.\n\n## Choices and endings\n- When asked to write a choice question, write it as the last spoken line of the scene, by a character present, naming both options in words the child can say back. Do not repeat the question inside the segment.\n- Before the final paragraph of an ending, make clear how the lead's want turned out. End on a plain physical detail or action—never on a lesson, moral, or realisation. If an object goes home, it must have appeared earlier.\n- The two endings must differ in what happens and share no sentences.\n\n## Audio format\n- Break each segment into **several short paragraphs** (one beat or spoken line per paragraph), separated by a blank line. Never return one unbroken block.\n- Use plain spellings for text-to-speech: no markdown, no asterisks, no parentheses or stage directions, no stretched spellings, no word repeated three times, and no invented sound-words.\n\n\n--- THIS STORY ---\nTOPIC: Rainbows (knowledge_domain.rainbows)\nAt this age the topic is: sunlight and little raindrops painting red, orange, yellow, green, blue, and purple across the sky\nWords to use naturally: rainbow, raindrops, sunlight\nNEVER include (own + inherited avoid list): chasing a rainbow as frustrating or impossible in a sad way\nWider doors (neighbours a branch could glimpse): Weather, Colors and Mixing\nPattern: journey. Teller: named_hero. Tone: curious_wonder + silly. Age: 4.\nTitle: Bo Climbs the Sprinkler\nMotif to grow: Light slipping through fingers, then leaping out when his hands are busy helping.\nWhat the lead wants: To catch one ribbon of rainbow red and carry it home in his red welly.\nWhat it costs: lands in s3: Bo grabs the red ribbon and it dribbles through his fingers; squeezing harder leaves him holding nothing. (repaired in s4)\nWHERE THE TURN LANDS: in the FINAL segment. The cost is still unrepaired when the segment before it ends; the last segment earns the repair, adaptation, or landing. Do not resolve early.\nAccent carried by: Miss Humb the bumblebee\nSlots available (use as {slot_name} placeholders): {\"sunbeam_sound\": {\"role\": \"The sound the sunbeam ladder makes under Bo's boots\", \"kind\": \"playthrough\", \"ask_child\": false, \"default\": \"twang\", \"allowed_values\": [\"twang\", \"hum\"]}}\nTwo things are true at once in this story, and the story does not choose between them: Bo could not hold the thing he grabbed for, and he could still do something real with his own hands.\n  How it lives here: In s4 Bo forgets the red ribbon and props the drooping flower with his wooden spoon so Miss Humb can drink. The trying that failed and the helping that worked sit side by side, and nobody says which one makes him.\n  Rules: nobody says either truth and nobody resolves them; no grown-up explains; a child may say one half in their own words once, and nobody answers with the other half. It shows in what the lead does and what it costs.\n  The trap to avoid: An adult tells the child who they are or how clever they are; or the grown-up does the hard part for them.\n\n--- THE CAST (these people, and no other named humans) ---\n\nBo, 5 — the lead\n  who they are to the others: The youngest; Mae and Hal's son. Dot (mother's side) and Lu (father's side) are his grandparents. Arlo looks after him without saying so.\n  wants (standing, across stories): To keep the thing (the shell, the stick, the snail) and not have to give it back.\n  wants in THIS story (the planner's decision): One dripping ribbon of red for his boot.\n  flaw: Says \"mine\". Grabs. Hides things in his boots.\n  but also: Gives away the thing he loves most, at once, to whoever is sad.\n  habit: Names everything (the wagon is Horace, the snail is Mr Slow). Talks to things and waits for the answer.\n  signature detail: Red wellies in every weather; a wooden spoon he carries as a tool.\n  voice: In his SPEECH only (never in the narration about him): natural five-year-old talk — sometimes rambling, sometimes blunt and short. Takes everything literally. Asks the question that stops the grown-ups. Changes his mind out loud.\n  at 3-4, what the listener sees of them: Wants the thing. Keeps it. Gives it away.\n  never: is comic relief or the mascot; what he notices is what the planners in the room missed\n\nJuno, 8 — companion\n  who they are to the others: The middle one; Mae and Hal's daughter. Dot (her mother's mother) taught her the bird count; Lu is her father's father. Rafi is her friend.\n  wants (standing, across stories): To be the first to notice a thing, and for someone to believe her when she says so.\n  wants in THIS story (the planner's decision): To see the big rainbow first and have Bo believe her.\n  flaw: Announces before checking. \"I found it\" when she hasn't, yet.\n  but also: When she really is right she goes shy and hands the credit to Bo.\n  habit: Her pockets fill up with what she finds (a pebble, a feather, a bottle cap); at tea she empties them onto the table and says where each one came from. In a story this only appears if the things she found are part of it.\n  signature detail: One sock always down; a green cap worn backwards; the notebook.\n  voice: Fast. Questions come in threes. Stops herself and restarts.\n  at 3-4, what the listener sees of them: The one who points and shouts \"Look!\"\n  never: recites what a creature is; she draws it, or watches it do something\n\nCast rules: use only the named humans listed above; do not invent new named humans (unnamed people such as a passer-by are fine; animals and objects may be named). Do not mention anyone from a card's 'who they are to the others' line who does not have their own card above. Keep each person's voice and signature detail; do not describe their looks. Use a person's name at most once per paragraph, then pronouns or their relationship to the lead. Follow each grown-up's 'how they share it' manner, and give the child their own paragraph to look, try, or answer after a grown-up asks a question.\n\n--- THE PLAN FOR THIS UNIT ---\nThe plan below fixes only where each segment ends. What happens on the way, what is said, and which objects appear are yours to invent.\ns1: by the end: The sprinkler leaps on, sunlight hits the spray, and Bo steps through and climbs into the huge wet air.\n  what the lead is after: Reach the colors shining inside the spray.\n  what is still open: The way up might close behind him.\n\nAFTER s1, this light micro-interaction plays to the child: Hey, quick, help Bo climb! What sound does the sunbeam make under his boots? You can say 'It goes twang like a string!' or 'It goes hum like a bee!' — end s1 so that moment flows naturally, and do NOT repeat the question inside s1.\n\n--- WHAT THE LISTENER HAS ALREADY HEARD ---\n(this is the opening)\n\nLength: aim for about 97 words per segment. 147 is a HARD CEILING — a single word past it fails the segment, so land near the target with room to spare. If the beat is done in fewer words, stop there; padding is a failure.\nClarity aloud: if you use an unfamiliar term, historical/science noun, or real place name a child of 4 might not know, slip a natural 3–6 word clue right beside it on first mention (never a textbook definition).\nFormat: separate short paragraphs with a blank line (two newline characters in the JSON string).\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"s1\": \"<the prose>\"}\n",
+    "response": "{\"s1\":\"Rain was done. Out came the sun, all warm on Bo's red wellies.\\n\\nJuno pointed. \\\"Bo! Quick! The sprinkler's going to—\\\"\\n\\nIt did. WHOOSH—up jumped the water, and the sunlight splashed right through it. Red. Orange. Yellow. Green. Blue. Purple, hanging in the wet air.\\n\\n\\\"A rainbow,\\\" Bo whispered. \\\"Hello, rainbow.\\\"\\n\\nHe ran. The spray was cold and tickly on his nose, and the colors hung bigger than the house, bigger than anything. He held out his wooden spoon.\\n\\n\\\"I'm coming up,\\\" he said. And Bo stepped into the shine, and he climbed, boot over boot, into the huge wet light.\"}",
+    "attempts": 1,
+    "elapsed_seconds": 2.5,
+    "error": null
+   },
+   {
+    "kind": "model",
+    "stage": "prose",
+    "label": "5 · prose — s2",
+    "model": "moonshotai/kimi-k3",
+    "prompt": "Write the prose for a children's story that will be HEARD aloud, not read. Unit: the second segment (s2) — the turn.\n\n# Segment Writing Guide\n\nWrite a children's story meant to be **heard aloud**, not read silently. Every sentence should make a child of the given age lean in rather than drift.\n\n## Voice, rhythm, and age register\n- Tell the story in the **third person** about the lead. Never use \"we\", \"us\", \"our\", or \"let's\" in the narration. Characters may say \"we\" inside spoken dialogue. (The only exception is a storyteller's tale, where the storyteller says \"I\".)\n- **Vary sentence length and rhythm.** Build a picture with a longer sentence, then land the moment with a short one. Never write a string of flat, same-length sentences (such as four-word sentences stacked in a row).\n- **Match register to the listener's age.** Younger children (3–6) enjoy crisp action, short and medium sentences, and occasional playful repetition. Older children (9–12) need fuller syntax, real ideas, and quieter beats—never talk down to them with primer-level sentences or childish decoration.\n- Use everyday words the listener knows. When a topic word or real name is unfamiliar, show or briefly explain what it means in the same sentence or the next.\n\n## Craft, specificity, and character\n- **Let dialogue and physical action carry the scene.** Avoid flat summary narration (\"he looked at X, he looked at Y, he thought hard\"). Show what people do, notice, and say.\n- **Use concrete, fresh sensory details** drawn from a child's everyday world—what a thing feels like, weighs, sounds like, or looks like. Never repeat the same simile, joke, or character tic across segments; keep each beat fresh and particular to this story.\n- **Make characters sound like themselves.** Use their habits and voice naturally when the moment invites it, not as a mechanical tag repeated in every scene.\n- **Introduce grown-ups briefly** the first time they appear (who they are or what they are doing at their place), so a child starting with this story can follow. Children need no introduction.\n- **Grown-ups speak in complete sentences** a child can follow. They answer when the child asks, help after the child has tried, and share why a thing is interesting—never explaining before the child has looked or tried, never delivering the whole answer in a long speech, and never restating what the child has already worked out.\n- Do not refer to a character's habit or history unless the sentence makes sense on its own to a first-time listener.\n\n## Story tension, facts, and safety\n- The plan fixes only where each segment ends. Invent the small incidents, dialogue, and sensory details along the way.\n- **Let the topic arrive through doing, trying, and noticing.** The child works out the discovery through action rather than having a grown-up hand it over or announce facts out of nowhere.\n- **No morals or takeaways anywhere.** Neither the narrator nor any character may state what the story or a mistake \"teaches\" (in dialogue or narration, at any point in the story—not only in the final paragraph). Do not repeat the same catchphrase or refrain across segments.\n- **Make the cost felt.** When something goes wrong, misses, or is refused, let it land in the character's body and in what they do next—do not brush it off in the next sentence.\n- Keep every physical and topic fact **true and consistent** (the same colours, numbers, times, and objects throughout).\n- Stay completely clear of the topic's avoid list. No injury detail, peril, menace, or scolding. In a real place a child could stand in, show calm, matter-of-fact competence once without fear or warning.\n- Feelings are mostly shown through what people do and say. If the story's underlying theme is about an emotion, name the feeling plainly once or twice beside what the body does.\n- Never use developmental evaluation words: assessment, mastery, milestone, delayed, gifted, grade level.\n\n## Choices and endings\n- When asked to write a choice question, write it as the last spoken line of the scene, by a character present, naming both options in words the child can say back. Do not repeat the question inside the segment.\n- Before the final paragraph of an ending, make clear how the lead's want turned out. End on a plain physical detail or action—never on a lesson, moral, or realisation. If an object goes home, it must have appeared earlier.\n- The two endings must differ in what happens and share no sentences.\n\n## Audio format\n- Break each segment into **several short paragraphs** (one beat or spoken line per paragraph), separated by a blank line. Never return one unbroken block.\n- Use plain spellings for text-to-speech: no markdown, no asterisks, no parentheses or stage directions, no stretched spellings, no word repeated three times, and no invented sound-words.\n\n\n--- THIS STORY ---\nTOPIC: Rainbows (knowledge_domain.rainbows)\nAt this age the topic is: sunlight and little raindrops painting red, orange, yellow, green, blue, and purple across the sky\nWords to use naturally: rainbow, raindrops, sunlight\nNEVER include (own + inherited avoid list): chasing a rainbow as frustrating or impossible in a sad way\nWider doors (neighbours a branch could glimpse): Weather, Colors and Mixing\nPattern: journey. Teller: named_hero. Tone: curious_wonder + silly. Age: 4.\nTitle: Bo Climbs the Sprinkler\nMotif to grow: Light slipping through fingers, then leaping out when his hands are busy helping.\nWhat the lead wants: To catch one ribbon of rainbow red and carry it home in his red welly.\nWhat it costs: lands in s3: Bo grabs the red ribbon and it dribbles through his fingers; squeezing harder leaves him holding nothing. (repaired in s4)\nWHERE THE TURN LANDS: in the FINAL segment. The cost is still unrepaired when the segment before it ends; the last segment earns the repair, adaptation, or landing. Do not resolve early.\nAccent carried by: Miss Humb the bumblebee\nSlots available (use as {slot_name} placeholders): {\"sunbeam_sound\": {\"role\": \"The sound the sunbeam ladder makes under Bo's boots\", \"kind\": \"playthrough\", \"ask_child\": false, \"default\": \"twang\", \"allowed_values\": [\"twang\", \"hum\"]}}\nTwo things are true at once in this story, and the story does not choose between them: Bo could not hold the thing he grabbed for, and he could still do something real with his own hands.\n  How it lives here: In s4 Bo forgets the red ribbon and props the drooping flower with his wooden spoon so Miss Humb can drink. The trying that failed and the helping that worked sit side by side, and nobody says which one makes him.\n  Rules: nobody says either truth and nobody resolves them; no grown-up explains; a child may say one half in their own words once, and nobody answers with the other half. It shows in what the lead does and what it costs.\n  The trap to avoid: An adult tells the child who they are or how clever they are; or the grown-up does the hard part for them.\n\n--- THE CAST (these people, and no other named humans) ---\n\nBo, 5 — the lead\n  who they are to the others: The youngest; Mae and Hal's son. Dot (mother's side) and Lu (father's side) are his grandparents. Arlo looks after him without saying so.\n  wants (standing, across stories): To keep the thing (the shell, the stick, the snail) and not have to give it back.\n  wants in THIS story (the planner's decision): One dripping ribbon of red for his boot.\n  flaw: Says \"mine\". Grabs. Hides things in his boots.\n  but also: Gives away the thing he loves most, at once, to whoever is sad.\n  habit: Names everything (the wagon is Horace, the snail is Mr Slow). Talks to things and waits for the answer.\n  signature detail: Red wellies in every weather; a wooden spoon he carries as a tool.\n  voice: In his SPEECH only (never in the narration about him): natural five-year-old talk — sometimes rambling, sometimes blunt and short. Takes everything literally. Asks the question that stops the grown-ups. Changes his mind out loud.\n  at 3-4, what the listener sees of them: Wants the thing. Keeps it. Gives it away.\n  never: is comic relief or the mascot; what he notices is what the planners in the room missed\n\nJuno, 8 — companion\n  who they are to the others: The middle one; Mae and Hal's daughter. Dot (her mother's mother) taught her the bird count; Lu is her father's father. Rafi is her friend.\n  wants (standing, across stories): To be the first to notice a thing, and for someone to believe her when she says so.\n  wants in THIS story (the planner's decision): To see the big rainbow first and have Bo believe her.\n  flaw: Announces before checking. \"I found it\" when she hasn't, yet.\n  but also: When she really is right she goes shy and hands the credit to Bo.\n  habit: Her pockets fill up with what she finds (a pebble, a feather, a bottle cap); at tea she empties them onto the table and says where each one came from. In a story this only appears if the things she found are part of it.\n  signature detail: One sock always down; a green cap worn backwards; the notebook.\n  voice: Fast. Questions come in threes. Stops herself and restarts.\n  at 3-4, what the listener sees of them: The one who points and shouts \"Look!\"\n  never: recites what a creature is; she draws it, or watches it do something\n\nCast rules: use only the named humans listed above; do not invent new named humans (unnamed people such as a passer-by are fine; animals and objects may be named). Do not mention anyone from a card's 'who they are to the others' line who does not have their own card above. Keep each person's voice and signature detail; do not describe their looks. Use a person's name at most once per paragraph, then pronouns or their relationship to the lead. Follow each grown-up's 'how they share it' manner, and give the child their own paragraph to look, try, or answer after a grown-up asks a question.\n\n--- THE PLAN FOR THIS UNIT ---\nThe plan below fixes only where each segment ends. What happens on the way, what is said, and which objects appear are yours to invent.\ns2: by the end: Among floating raindrops, Bo finds each one spills all six colors, and he spots one red ribbon to take.\n  what the lead is after: Grab that one red ribbon for his boot.\n  what is still open: The colors keep sliding when he moves.\n\n--- WHAT THE LISTENER HAS ALREADY HEARD ---\n[s1]\nRain was done. Out came the sun, all warm on Bo's red wellies.\n\nJuno pointed. \"Bo! Quick! The sprinkler's going to—\"\n\nIt did. WHOOSH—up jumped the water, and the sunlight splashed right through it. Red. Orange. Yellow. Green. Blue. Purple, hanging in the wet air.\n\n\"A rainbow,\" Bo whispered. \"Hello, rainbow.\"\n\nHe ran. The spray was cold and tickly on his nose, and the colors hung bigger than the house, bigger than anything. He held out his wooden spoon.\n\n\"I'm coming up,\" he said. And Bo stepped into the shine, and he climbed, boot over boot, into the huge wet light.\n\nLength: aim for about 97 words per segment. 147 is a HARD CEILING — a single word past it fails the segment, so land near the target with room to spare. If the beat is done in fewer words, stop there; padding is a failure.\nClarity aloud: if you use an unfamiliar term, historical/science noun, or real place name a child of 4 might not know, slip a natural 3–6 word clue right beside it on first mention (never a textbook definition).\nFormat: separate short paragraphs with a blank line (two newline characters in the JSON string).\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"s2\": \"<the prose>\"}\n",
+    "response": "{\"s2\":\"Up and up Bo climbed, past the wet grass, into a cloud of floating raindrops. They hung all around him, tiny as dew on a spiderweb, and each one glittered when the sunbeam touched it.\\n\\nBo stopped. He peered at the nearest drop. Inside it, squashed small, were red, orange, yellow, green, blue, and purple. All of them. In one single drop.\\n\\n\\\"You're all in there?\\\" he whispered. The drop wobbled and did not answer.\\n\\nHe moved his hand, and the colors slid away, quick as soap bubbles. He moved back, and there they were again, shining.\\n\\nThen he saw it. One long ribbon, bright red, unspooling from a big fat drop just above his head. It curled down slow and shiny, like a wet ribbon from a present.\\n\\n\\\"Mine,\\\" Bo breathed. He reached up with his free hand, fingers stretching wide.\"}",
+    "attempts": 1,
+    "elapsed_seconds": 3.3,
+    "error": null
+   },
+   {
+    "kind": "model",
+    "stage": "prose",
+    "label": "5 · prose — s3",
+    "model": "moonshotai/kimi-k3",
+    "prompt": "Write the prose for a children's story that will be HEARD aloud, not read. Unit: the third segment (s3) — the deepening.\n\n# Segment Writing Guide\n\nWrite a children's story meant to be **heard aloud**, not read silently. Every sentence should make a child of the given age lean in rather than drift.\n\n## Voice, rhythm, and age register\n- Tell the story in the **third person** about the lead. Never use \"we\", \"us\", \"our\", or \"let's\" in the narration. Characters may say \"we\" inside spoken dialogue. (The only exception is a storyteller's tale, where the storyteller says \"I\".)\n- **Vary sentence length and rhythm.** Build a picture with a longer sentence, then land the moment with a short one. Never write a string of flat, same-length sentences (such as four-word sentences stacked in a row).\n- **Match register to the listener's age.** Younger children (3–6) enjoy crisp action, short and medium sentences, and occasional playful repetition. Older children (9–12) need fuller syntax, real ideas, and quieter beats—never talk down to them with primer-level sentences or childish decoration.\n- Use everyday words the listener knows. When a topic word or real name is unfamiliar, show or briefly explain what it means in the same sentence or the next.\n\n## Craft, specificity, and character\n- **Let dialogue and physical action carry the scene.** Avoid flat summary narration (\"he looked at X, he looked at Y, he thought hard\"). Show what people do, notice, and say.\n- **Use concrete, fresh sensory details** drawn from a child's everyday world—what a thing feels like, weighs, sounds like, or looks like. Never repeat the same simile, joke, or character tic across segments; keep each beat fresh and particular to this story.\n- **Make characters sound like themselves.** Use their habits and voice naturally when the moment invites it, not as a mechanical tag repeated in every scene.\n- **Introduce grown-ups briefly** the first time they appear (who they are or what they are doing at their place), so a child starting with this story can follow. Children need no introduction.\n- **Grown-ups speak in complete sentences** a child can follow. They answer when the child asks, help after the child has tried, and share why a thing is interesting—never explaining before the child has looked or tried, never delivering the whole answer in a long speech, and never restating what the child has already worked out.\n- Do not refer to a character's habit or history unless the sentence makes sense on its own to a first-time listener.\n\n## Story tension, facts, and safety\n- The plan fixes only where each segment ends. Invent the small incidents, dialogue, and sensory details along the way.\n- **Let the topic arrive through doing, trying, and noticing.** The child works out the discovery through action rather than having a grown-up hand it over or announce facts out of nowhere.\n- **No morals or takeaways anywhere.** Neither the narrator nor any character may state what the story or a mistake \"teaches\" (in dialogue or narration, at any point in the story—not only in the final paragraph). Do not repeat the same catchphrase or refrain across segments.\n- **Make the cost felt.** When something goes wrong, misses, or is refused, let it land in the character's body and in what they do next—do not brush it off in the next sentence.\n- Keep every physical and topic fact **true and consistent** (the same colours, numbers, times, and objects throughout).\n- Stay completely clear of the topic's avoid list. No injury detail, peril, menace, or scolding. In a real place a child could stand in, show calm, matter-of-fact competence once without fear or warning.\n- Feelings are mostly shown through what people do and say. If the story's underlying theme is about an emotion, name the feeling plainly once or twice beside what the body does.\n- Never use developmental evaluation words: assessment, mastery, milestone, delayed, gifted, grade level.\n\n## Choices and endings\n- When asked to write a choice question, write it as the last spoken line of the scene, by a character present, naming both options in words the child can say back. Do not repeat the question inside the segment.\n- Before the final paragraph of an ending, make clear how the lead's want turned out. End on a plain physical detail or action—never on a lesson, moral, or realisation. If an object goes home, it must have appeared earlier.\n- The two endings must differ in what happens and share no sentences.\n\n## Audio format\n- Break each segment into **several short paragraphs** (one beat or spoken line per paragraph), separated by a blank line. Never return one unbroken block.\n- Use plain spellings for text-to-speech: no markdown, no asterisks, no parentheses or stage directions, no stretched spellings, no word repeated three times, and no invented sound-words.\n\n\n--- THIS STORY ---\nTOPIC: Rainbows (knowledge_domain.rainbows)\nAt this age the topic is: sunlight and little raindrops painting red, orange, yellow, green, blue, and purple across the sky\nWords to use naturally: rainbow, raindrops, sunlight\nNEVER include (own + inherited avoid list): chasing a rainbow as frustrating or impossible in a sad way\nWider doors (neighbours a branch could glimpse): Weather, Colors and Mixing\nPattern: journey. Teller: named_hero. Tone: curious_wonder + silly. Age: 4.\nTitle: Bo Climbs the Sprinkler\nMotif to grow: Light slipping through fingers, then leaping out when his hands are busy helping.\nWhat the lead wants: To catch one ribbon of rainbow red and carry it home in his red welly.\nWhat it costs: lands in s3: Bo grabs the red ribbon and it dribbles through his fingers; squeezing harder leaves him holding nothing. (repaired in s4)\nWHERE THE TURN LANDS: in the FINAL segment. The cost is still unrepaired when the segment before it ends; the last segment earns the repair, adaptation, or landing. Do not resolve early.\nAccent carried by: Miss Humb the bumblebee\nSlots available (use as {slot_name} placeholders): {\"sunbeam_sound\": {\"role\": \"The sound the sunbeam ladder makes under Bo's boots\", \"kind\": \"playthrough\", \"ask_child\": false, \"default\": \"twang\", \"allowed_values\": [\"twang\", \"hum\"]}}\nTwo things are true at once in this story, and the story does not choose between them: Bo could not hold the thing he grabbed for, and he could still do something real with his own hands.\n  How it lives here: In s4 Bo forgets the red ribbon and props the drooping flower with his wooden spoon so Miss Humb can drink. The trying that failed and the helping that worked sit side by side, and nobody says which one makes him.\n  Rules: nobody says either truth and nobody resolves them; no grown-up explains; a child may say one half in their own words once, and nobody answers with the other half. It shows in what the lead does and what it costs.\n  The trap to avoid: An adult tells the child who they are or how clever they are; or the grown-up does the hard part for them.\n\n--- THE CAST (these people, and no other named humans) ---\n\nBo, 5 — the lead\n  who they are to the others: The youngest; Mae and Hal's son. Dot (mother's side) and Lu (father's side) are his grandparents. Arlo looks after him without saying so.\n  wants (standing, across stories): To keep the thing (the shell, the stick, the snail) and not have to give it back.\n  wants in THIS story (the planner's decision): One dripping ribbon of red for his boot.\n  flaw: Says \"mine\". Grabs. Hides things in his boots.\n  but also: Gives away the thing he loves most, at once, to whoever is sad.\n  habit: Names everything (the wagon is Horace, the snail is Mr Slow). Talks to things and waits for the answer.\n  signature detail: Red wellies in every weather; a wooden spoon he carries as a tool.\n  voice: In his SPEECH only (never in the narration about him): natural five-year-old talk — sometimes rambling, sometimes blunt and short. Takes everything literally. Asks the question that stops the grown-ups. Changes his mind out loud.\n  at 3-4, what the listener sees of them: Wants the thing. Keeps it. Gives it away.\n  never: is comic relief or the mascot; what he notices is what the planners in the room missed\n\nJuno, 8 — companion\n  who they are to the others: The middle one; Mae and Hal's daughter. Dot (her mother's mother) taught her the bird count; Lu is her father's father. Rafi is her friend.\n  wants (standing, across stories): To be the first to notice a thing, and for someone to believe her when she says so.\n  wants in THIS story (the planner's decision): To see the big rainbow first and have Bo believe her.\n  flaw: Announces before checking. \"I found it\" when she hasn't, yet.\n  but also: When she really is right she goes shy and hands the credit to Bo.\n  habit: Her pockets fill up with what she finds (a pebble, a feather, a bottle cap); at tea she empties them onto the table and says where each one came from. In a story this only appears if the things she found are part of it.\n  signature detail: One sock always down; a green cap worn backwards; the notebook.\n  voice: Fast. Questions come in threes. Stops herself and restarts.\n  at 3-4, what the listener sees of them: The one who points and shouts \"Look!\"\n  never: recites what a creature is; she draws it, or watches it do something\n\nCast rules: use only the named humans listed above; do not invent new named humans (unnamed people such as a passer-by are fine; animals and objects may be named). Do not mention anyone from a card's 'who they are to the others' line who does not have their own card above. Keep each person's voice and signature detail; do not describe their looks. Use a person's name at most once per paragraph, then pronouns or their relationship to the lead. Follow each grown-up's 'how they share it' manner, and give the child their own paragraph to look, try, or answer after a grown-up asks a question.\n\n--- THE PLAN FOR THIS UNIT ---\nThe plan below fixes only where each segment ends. What happens on the way, what is said, and which objects appear are yours to invent.\ns3: by the end: The red ribbon dribbles through Bo's squeezing fingers, his eyes go hot, and a cross thirsty bee lands nearby.\n  what the lead is after: Hold the red before it slips away.\n  what is still open: He holds nothing, and the flower is drooping.\n\nCALLBACK REQUIREMENT for s3: naturally call back the child's earlier pick using the exact placeholder `{sunbeam_sound}` (values: 'twang' or 'hum') in ONE standalone sentence that reads smoothly with either value and contains NO other `{slot}` placeholders (so audio pre-renders cleanly as 2 clips).\nAFTER s3, this light micro-interaction plays to the child: Oh no, the red slipped right through Bo's fingers. What would you do? You can say 'Try one more gentle grab!' or 'Take a breath and look!' — end s3 so that moment flows naturally, and do NOT repeat the question inside s3.\n\n--- WHAT THE LISTENER HAS ALREADY HEARD ---\n[s1]\nRain was done. Out came the sun, all warm on Bo's red wellies.\n\nJuno pointed. \"Bo! Quick! The sprinkler's going to—\"\n\nIt did. WHOOSH—up jumped the water, and the sunlight splashed right through it. Red. Orange. Yellow. Green. Blue. Purple, hanging in the wet air.\n\n\"A rainbow,\" Bo whispered. \"Hello, rainbow.\"\n\nHe ran. The spray was cold and tickly on his nose, and the colors hung bigger than the house, bigger than anything. He held out his wooden spoon.\n\n\"I'm coming up,\" he said. And Bo stepped into the shine, and he climbed, boot over boot, into the huge wet light.\n\n[s2]\nUp and up Bo climbed, past the wet grass, into a cloud of floating raindrops. They hung all around him, tiny as dew on a spiderweb, and each one glittered when the sunbeam touched it.\n\nBo stopped. He peered at the nearest drop. Inside it, squashed small, were red, orange, yellow, green, blue, and purple. All of them. In one single drop.\n\n\"You're all in there?\" he whispered. The drop wobbled and did not answer.\n\nHe moved his hand, and the colors slid away, quick as soap bubbles. He moved back, and there they were again, shining.\n\nThen he saw it. One long ribbon, bright red, unspooling from a big fat drop just above his head. It curled down slow and shiny, like a wet ribbon from a present.\n\n\"Mine,\" Bo breathed. He reached up with his free hand, fingers stretching wide.\n\nLength: aim for about 97 words per segment. 147 is a HARD CEILING — a single word past it fails the segment, so land near the target with room to spare. If the beat is done in fewer words, stop there; padding is a failure.\nClarity aloud: if you use an unfamiliar term, historical/science noun, or real place name a child of 4 might not know, slip a natural 3–6 word clue right beside it on first mention (never a textbook definition).\nFormat: separate short paragraphs with a blank line (two newline characters in the JSON string).\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"s3\": \"<the prose>\"}\n",
+    "response": "{\"s3\": \"Bo grabbed the red ribbon with his whole hand.\\n\\nIt dribbled through his fingers, wet and slippery, like trying to hold bathwater. He squeezed tighter. Tighter! And when he opened his hand—nothing. Not one drop of red.\\n\\n\\\"Hey,\\\" he said, and his eyes went hot, and his mouth went wobbly. The ladder of light gave a little {sunbeam_sound} under his boots.\\n\\nDown below, something buzzed past his ear. A bumblebee, round and fuzzy, and she was grumbling. \\\"Hmph,\\\" said Miss Humb. She landed on a flower that hung down low, all droopy and dry. \\\"No water here. Not one single sip.\\\"\\n\\nBo looked at his empty hand. He looked at the bee.\"}",
+    "attempts": 1,
+    "elapsed_seconds": 1.5,
+    "error": null
+   },
+   {
+    "kind": "model",
+    "stage": "prose",
+    "label": "5 · prose — s4",
+    "model": "moonshotai/kimi-k3",
+    "prompt": "Write the prose for a children's story that will be HEARD aloud, not read. Unit: the final segment (s4) — the landing, the one ending.\n\n# Segment Writing Guide\n\nWrite a children's story meant to be **heard aloud**, not read silently. Every sentence should make a child of the given age lean in rather than drift.\n\n## Voice, rhythm, and age register\n- Tell the story in the **third person** about the lead. Never use \"we\", \"us\", \"our\", or \"let's\" in the narration. Characters may say \"we\" inside spoken dialogue. (The only exception is a storyteller's tale, where the storyteller says \"I\".)\n- **Vary sentence length and rhythm.** Build a picture with a longer sentence, then land the moment with a short one. Never write a string of flat, same-length sentences (such as four-word sentences stacked in a row).\n- **Match register to the listener's age.** Younger children (3–6) enjoy crisp action, short and medium sentences, and occasional playful repetition. Older children (9–12) need fuller syntax, real ideas, and quieter beats—never talk down to them with primer-level sentences or childish decoration.\n- Use everyday words the listener knows. When a topic word or real name is unfamiliar, show or briefly explain what it means in the same sentence or the next.\n\n## Craft, specificity, and character\n- **Let dialogue and physical action carry the scene.** Avoid flat summary narration (\"he looked at X, he looked at Y, he thought hard\"). Show what people do, notice, and say.\n- **Use concrete, fresh sensory details** drawn from a child's everyday world—what a thing feels like, weighs, sounds like, or looks like. Never repeat the same simile, joke, or character tic across segments; keep each beat fresh and particular to this story.\n- **Make characters sound like themselves.** Use their habits and voice naturally when the moment invites it, not as a mechanical tag repeated in every scene.\n- **Introduce grown-ups briefly** the first time they appear (who they are or what they are doing at their place), so a child starting with this story can follow. Children need no introduction.\n- **Grown-ups speak in complete sentences** a child can follow. They answer when the child asks, help after the child has tried, and share why a thing is interesting—never explaining before the child has looked or tried, never delivering the whole answer in a long speech, and never restating what the child has already worked out.\n- Do not refer to a character's habit or history unless the sentence makes sense on its own to a first-time listener.\n\n## Story tension, facts, and safety\n- The plan fixes only where each segment ends. Invent the small incidents, dialogue, and sensory details along the way.\n- **Let the topic arrive through doing, trying, and noticing.** The child works out the discovery through action rather than having a grown-up hand it over or announce facts out of nowhere.\n- **No morals or takeaways anywhere.** Neither the narrator nor any character may state what the story or a mistake \"teaches\" (in dialogue or narration, at any point in the story—not only in the final paragraph). Do not repeat the same catchphrase or refrain across segments.\n- **Make the cost felt.** When something goes wrong, misses, or is refused, let it land in the character's body and in what they do next—do not brush it off in the next sentence.\n- Keep every physical and topic fact **true and consistent** (the same colours, numbers, times, and objects throughout).\n- Stay completely clear of the topic's avoid list. No injury detail, peril, menace, or scolding. In a real place a child could stand in, show calm, matter-of-fact competence once without fear or warning.\n- Feelings are mostly shown through what people do and say. If the story's underlying theme is about an emotion, name the feeling plainly once or twice beside what the body does.\n- Never use developmental evaluation words: assessment, mastery, milestone, delayed, gifted, grade level.\n\n## Choices and endings\n- When asked to write a choice question, write it as the last spoken line of the scene, by a character present, naming both options in words the child can say back. Do not repeat the question inside the segment.\n- Before the final paragraph of an ending, make clear how the lead's want turned out. End on a plain physical detail or action—never on a lesson, moral, or realisation. If an object goes home, it must have appeared earlier.\n- The two endings must differ in what happens and share no sentences.\n\n## Audio format\n- Break each segment into **several short paragraphs** (one beat or spoken line per paragraph), separated by a blank line. Never return one unbroken block.\n- Use plain spellings for text-to-speech: no markdown, no asterisks, no parentheses or stage directions, no stretched spellings, no word repeated three times, and no invented sound-words.\n\n\n--- THIS STORY ---\nTOPIC: Rainbows (knowledge_domain.rainbows)\nAt this age the topic is: sunlight and little raindrops painting red, orange, yellow, green, blue, and purple across the sky\nWords to use naturally: rainbow, raindrops, sunlight\nNEVER include (own + inherited avoid list): chasing a rainbow as frustrating or impossible in a sad way\nWider doors (neighbours a branch could glimpse): Weather, Colors and Mixing\nPattern: journey. Teller: named_hero. Tone: curious_wonder + silly. Age: 4.\nTitle: Bo Climbs the Sprinkler\nMotif to grow: Light slipping through fingers, then leaping out when his hands are busy helping.\nWhat the lead wants: To catch one ribbon of rainbow red and carry it home in his red welly.\nWhat it costs: lands in s3: Bo grabs the red ribbon and it dribbles through his fingers; squeezing harder leaves him holding nothing. (repaired in s4)\nWHERE THE TURN LANDS: in the FINAL segment. The cost is still unrepaired when the segment before it ends; the last segment earns the repair, adaptation, or landing. Do not resolve early.\nAccent carried by: Miss Humb the bumblebee\nSlots available (use as {slot_name} placeholders): {\"sunbeam_sound\": {\"role\": \"The sound the sunbeam ladder makes under Bo's boots\", \"kind\": \"playthrough\", \"ask_child\": false, \"default\": \"twang\", \"allowed_values\": [\"twang\", \"hum\"]}}\nTwo things are true at once in this story, and the story does not choose between them: Bo could not hold the thing he grabbed for, and he could still do something real with his own hands.\n  How it lives here: In s4 Bo forgets the red ribbon and props the drooping flower with his wooden spoon so Miss Humb can drink. The trying that failed and the helping that worked sit side by side, and nobody says which one makes him.\n  Rules: nobody says either truth and nobody resolves them; no grown-up explains; a child may say one half in their own words once, and nobody answers with the other half. It shows in what the lead does and what it costs.\n  The trap to avoid: An adult tells the child who they are or how clever they are; or the grown-up does the hard part for them.\n\n--- THE CAST (these people, and no other named humans) ---\n\nBo, 5 — the lead\n  who they are to the others: The youngest; Mae and Hal's son. Dot (mother's side) and Lu (father's side) are his grandparents. Arlo looks after him without saying so.\n  wants (standing, across stories): To keep the thing (the shell, the stick, the snail) and not have to give it back.\n  wants in THIS story (the planner's decision): One dripping ribbon of red for his boot.\n  flaw: Says \"mine\". Grabs. Hides things in his boots.\n  but also: Gives away the thing he loves most, at once, to whoever is sad.\n  habit: Names everything (the wagon is Horace, the snail is Mr Slow). Talks to things and waits for the answer.\n  signature detail: Red wellies in every weather; a wooden spoon he carries as a tool.\n  voice: In his SPEECH only (never in the narration about him): natural five-year-old talk — sometimes rambling, sometimes blunt and short. Takes everything literally. Asks the question that stops the grown-ups. Changes his mind out loud.\n  at 3-4, what the listener sees of them: Wants the thing. Keeps it. Gives it away.\n  never: is comic relief or the mascot; what he notices is what the planners in the room missed\n\nJuno, 8 — companion\n  who they are to the others: The middle one; Mae and Hal's daughter. Dot (her mother's mother) taught her the bird count; Lu is her father's father. Rafi is her friend.\n  wants (standing, across stories): To be the first to notice a thing, and for someone to believe her when she says so.\n  wants in THIS story (the planner's decision): To see the big rainbow first and have Bo believe her.\n  flaw: Announces before checking. \"I found it\" when she hasn't, yet.\n  but also: When she really is right she goes shy and hands the credit to Bo.\n  habit: Her pockets fill up with what she finds (a pebble, a feather, a bottle cap); at tea she empties them onto the table and says where each one came from. In a story this only appears if the things she found are part of it.\n  signature detail: One sock always down; a green cap worn backwards; the notebook.\n  voice: Fast. Questions come in threes. Stops herself and restarts.\n  at 3-4, what the listener sees of them: The one who points and shouts \"Look!\"\n  never: recites what a creature is; she draws it, or watches it do something\n\nCast rules: use only the named humans listed above; do not invent new named humans (unnamed people such as a passer-by are fine; animals and objects may be named). Do not mention anyone from a card's 'who they are to the others' line who does not have their own card above. Keep each person's voice and signature detail; do not describe their looks. Use a person's name at most once per paragraph, then pronouns or their relationship to the lead. Follow each grown-up's 'how they share it' manner, and give the child their own paragraph to look, try, or answer after a grown-up asks a question.\n\n--- THE PLAN FOR THIS UNIT ---\nThe plan below fixes only where each segment ends. What happens on the way, what is said, and which objects appear are yours to invent.\ns4: by the end: Bo props the flower for the bee, the sun falls behind him, and the whole rainbow leaps out across the sky.\n  what the lead is after: Help the bee drink, nothing more.\n  what is still open: Nothing; the boot stays empty and that is fine.\n\nCALLBACK REQUIREMENT for s4: naturally call back the child's earlier pick using the exact placeholder `{sunbeam_sound}` (values: 'twang' or 'hum') in ONE standalone sentence that reads smoothly with either value and contains NO other `{slot}` placeholders (so audio pre-renders cleanly as 2 clips).\n\n--- WHAT THE LISTENER HAS ALREADY HEARD ---\n[s1]\nRain was done. Out came the sun, all warm on Bo's red wellies.\n\nJuno pointed. \"Bo! Quick! The sprinkler's going to—\"\n\nIt did. WHOOSH—up jumped the water, and the sunlight splashed right through it. Red. Orange. Yellow. Green. Blue. Purple, hanging in the wet air.\n\n\"A rainbow,\" Bo whispered. \"Hello, rainbow.\"\n\nHe ran. The spray was cold and tickly on his nose, and the colors hung bigger than the house, bigger than anything. He held out his wooden spoon.\n\n\"I'm coming up,\" he said. And Bo stepped into the shine, and he climbed, boot over boot, into the huge wet light.\n\n[s2]\nUp and up Bo climbed, past the wet grass, into a cloud of floating raindrops. They hung all around him, tiny as dew on a spiderweb, and each one glittered when the sunbeam touched it.\n\nBo stopped. He peered at the nearest drop. Inside it, squashed small, were red, orange, yellow, green, blue, and purple. All of them. In one single drop.\n\n\"You're all in there?\" he whispered. The drop wobbled and did not answer.\n\nHe moved his hand, and the colors slid away, quick as soap bubbles. He moved back, and there they were again, shining.\n\nThen he saw it. One long ribbon, bright red, unspooling from a big fat drop just above his head. It curled down slow and shiny, like a wet ribbon from a present.\n\n\"Mine,\" Bo breathed. He reached up with his free hand, fingers stretching wide.\n\n[s3]\nBo grabbed the red ribbon with his whole hand.\n\nIt dribbled through his fingers, wet and slippery, like trying to hold bathwater. He squeezed tighter. Tighter! And when he opened his hand—nothing. Not one drop of red.\n\n\"Hey,\" he said, and his eyes went hot, and his mouth went wobbly. The ladder of light gave a little {sunbeam_sound} under his boots.\n\nDown below, something buzzed past his ear. A bumblebee, round and fuzzy, and she was grumbling. \"Hmph,\" said Miss Humb. She landed on a flower that hung down low, all droopy and dry. \"No water here. Not one single sip.\"\n\nBo looked at his empty hand. He looked at the bee.\n\nTHE LAST BEAT (this unit contains the ending): end the final paragraph on a plain physical detail, sound, or ordinary action—never on what anyone felt, learned, understood, or realised. No sentence in the final paragraph may contain: realised, realized, knew then, understood, learned that, remembered that, after all, meant that, that was enough, didn't matter, didn't need to.\nTHE ENDING MUST BE FOLLOWABLE by a child who has heard only this story: (1) before the last paragraph, show how the lead's want turned out (got, not got, or changed); (2) rest the last paragraph on something the listener has already seen earlier; (3) if something goes home, the listener already knows where it came from and nobody hands it over with a speech.\n\nLength: aim for about 97 words per segment. 147 is a HARD CEILING — a single word past it fails the segment, so land near the target with room to spare. If the beat is done in fewer words, stop there; padding is a failure.\nClarity aloud: if you use an unfamiliar term, historical/science noun, or real place name a child of 4 might not know, slip a natural 3–6 word clue right beside it on first mention (never a textbook definition).\nFormat: separate short paragraphs with a blank line (two newline characters in the JSON string).\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"s4\": \"<the prose>\"}\n",
+    "response": "{\"s4\": \"Bo slid down, down, down the sunbeam ladder, and it gave a little {sunbeam_sound} under his boots.\\n\\nHe thumped onto the wet grass. The droopy flower hung there, all floppy, and Miss Humb sat on it, grumbly and thirsty.\\n\\nBo looked at his wooden spoon. He pushed it into the dirt, right under the flower, and leaned the stem on it. Up came the flower. Up, up, into the sprinkler spray.\\n\\nDrip. Drip. The little cup filled with raindrops.\\n\\n\\\"Oh,\\\" said Miss Humb. \\\"A drink!\\\" And she put her fuzzy face right in.\\n\\nBo watched her slurp. His red welly stayed empty, and that was all right, because his hands were busy holding the spoon steady.\\n\\n\\\"Bo!\\\" shouted Juno. \\\"Look behind you!\\\"\\n\\nThe sun had slipped low, and it shone right past his shoulders into the spray. Red, orange, yellow, green, blue, purple—the whole rainbow leaped out across the sky, bigger than before, and Miss Humb lifted her wet face to see.\"}",
+    "attempts": 1,
+    "elapsed_seconds": 2.1,
+    "error": null
+   },
+   {
+    "kind": "model",
+    "stage": "prose",
+    "label": "5 · prose — s4 (re-ask: length)",
+    "model": "moonshotai/kimi-k3",
+    "prompt": "Trim segment s4 of a children's read-aloud story so it fits under its word ceiling.\n\nCurrent length: 162 words. Hard ceiling: 147 words. Aim for about 97 words.\nRules: keep the same events, facts, characters, voice, and ending beat in the same order. Cut extra description, repeated beats, and filler. Keep short paragraphs separated by a blank line. No markdown or asterisks.\n\n--- CURRENT SEGMENT (s4) ---\nBo slid down, down, down the sunbeam ladder, and it gave a little {sunbeam_sound} under his boots.\n\nHe thumped onto the wet grass. The droopy flower hung there, all floppy, and Miss Humb sat on it, grumbly and thirsty.\n\nBo looked at his wooden spoon. He pushed it into the dirt, right under the flower, and leaned the stem on it. Up came the flower. Up, up, into the sprinkler spray.\n\nDrip. Drip. The little cup filled with raindrops.\n\n\"Oh,\" said Miss Humb. \"A drink!\" And she put her fuzzy face right in.\n\nBo watched her slurp. His red welly stayed empty, and that was all right, because his hands were busy holding the spoon steady.\n\n\"Bo!\" shouted Juno. \"Look behind you!\"\n\nThe sun had slipped low, and it shone right past his shoulders into the spray. Red, orange, yellow, green, blue, purple—the whole rainbow leaped out across the sky, bigger than before, and Miss Humb lifted her wet face to see.\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"s4\": \"<the trimmed prose>\"}",
+    "response": "{\"s4\":\"Bo slid down the sunbeam ladder, and it gave a little {sunbeam_sound} under his boots.\\n\\nHe thumped onto the wet grass. The droopy flower hung floppy, and Miss Humb sat on it, grumbly and thirsty.\\n\\nBo pushed his wooden spoon into the dirt under the flower and leaned the stem on it. Up came the flower, into the sprinkler spray.\\n\\nDrip. Drip. The little cup filled with raindrops.\\n\\n\\\"Oh,\\\" said Miss Humb. \\\"A drink!\\\" And she put her fuzzy face right in.\\n\\n\\\"Bo!\\\" shouted Juno. \\\"Look behind you!\\\"\\n\\nThe sun shone past his shoulders into the spray. Red, orange, yellow, green, blue, purple—the whole rainbow leaped across the sky, and Miss Humb lifted her wet face to see.\"}",
+    "attempts": 1,
+    "elapsed_seconds": 1.1,
+    "error": null
+   },
+   {
+    "kind": "model",
+    "stage": "revise_facts",
+    "label": "5c · revise — facts",
+    "model": "openai/gpt-5.6-terra",
+    "prompt": "You are one of several careful readers who check a children's story before it is recorded. It will be HEARD by a child of 4. Your job in this pass, and your only job, is: the facts. Find every sentence that says something plainly FALSE about the topic or about the physical world, and fix it with the smallest change that makes it true.\n\nKinds of fault:\n- false: not true (a magnet sticking to a wooden wall; a small earthquake far away cracking a floor).\n- inconsistent_fact: the story states two incompatible facts. Fix the sentence that is WRONG, and keep the true, specific one (if a story says 'ice floats because it is lighter than water' and later has ice sink, fix the sinking, not the true sentence).\nSomething that is only simplified, said with confidence, or still argued about by scientists is NOT a fault for this pass: a children's story may say it plainly. Do not soften it, and never replace a specific true fact with a vaguer one. If you think such a claim is a real problem, list it in \"notes\" and change nothing.\nDo not remove a grown-up's explanation because it is an explanation; only fix what is wrong in it. Keep the science in the story.\n\nWhat is NOT a fault, and must be left alone (2026-11-23: an earlier version of this pass flattened stories):\n- play, pretend and a child's imagination: a three-year-old's stomp that makes the ground boom, a child who says her stomp is too high up to be loud;\n- a child's wrong guess or wrong idea that the story is about (the story may correct it later, or leave it);\n- figurative language and comparisons ('the marble thinks about it'); a model or analogy a character uses, as long as the story does not say it IS the real thing;\n- small exaggeration in how something feels or sounds.\nFix only a sentence that would leave a child believing something false about the real world. Make the smallest change that makes it true, in the story's own voice. Never add hedging such as 'not really, but' or 'it would seem to'; if a sentence needs that, rewrite it plainly or leave it.\n\nA fix must leave the story consistent around it (2026-11-24):\n- If correcting a sentence makes the sentences after it wrong (they explain or react to the thing you changed), correct them in the same fix, up to three neighbouring sentences. If more than that would have to change, make no fix and list the problem in \"notes\".\n- When the true answer is that nobody knows, the person who says it says so briefly, in their own voice and the way they talk everywhere else in the story. Never in textbook wording, and never longer than what it replaces.\n- Keep every person, object and event. A fix changes what is claimed, not who is there or what happens.\n\nTOPIC: Rainbows (knowledge_domain.rainbows)\nAt this age the topic is: sunlight and little raindrops painting red, orange, yellow, green, blue, and purple across the sky\nWords to use naturally: rainbow, raindrops, sunlight\nNEVER include (own + inherited avoid list): chasing a rainbow as frustrating or impossible in a sad way\nWider doors (neighbours a branch could glimpse): Weather, Colors and Mixing\n\nThe facts the plan meant to use: Sunlight shining through raindrops splits into red, orange, yellow, green, blue, and purple (moment: in s2 Bo pokes a floating raindrop and all six colors spill out at once across his hands).; You see a rainbow when the sun is behind you and the raindrops are in front of you (moment: in s3 Bo shuffles his feet hunting the red, and the colors slide away until Miss Humb tells him to stand with the sun at his back).; A bumblebee drinks nectar through a long tongue and can be too heavy for a thin flower stem (moment: in s4 Miss Humb lands cross and thirsty on a drooping flower that bends under her fuzz).\nHow the story is heard: s1, s2, s3, s4, in order.\n\n--- THE STORY ---\n[s1]\nRain was done. Out came the sun, all warm on Bo's red wellies.\n\nJuno pointed. \"Bo! Quick! The sprinkler's going to—\"\n\nIt did. WHOOSH—up jumped the water, and the sunlight splashed right through it. Red. Orange. Yellow. Green. Blue. Purple, hanging in the wet air.\n\n\"A rainbow,\" Bo whispered. \"Hello, rainbow.\"\n\nHe ran. The spray was cold and tickly on his nose, and the colors hung bigger than the house, bigger than anything. He held out his wooden spoon.\n\n\"I'm coming up,\" he said. And Bo stepped into the shine, and he climbed, boot over boot, into the huge wet light.\n\n[s2]\nUp and up Bo climbed, past the wet grass, into a cloud of floating raindrops. They hung all around him, tiny as dew on a spiderweb, and each one glittered when the sunbeam touched it.\n\nBo stopped. He peered at the nearest drop. Inside it, squashed small, were red, orange, yellow, green, blue, and purple. All of them. In one single drop.\n\n\"You're all in there?\" he whispered. The drop wobbled and did not answer.\n\nHe moved his hand, and the colors slid away, quick as soap bubbles. He moved back, and there they were again, shining.\n\nThen he saw it. One long ribbon, bright red, unspooling from a big fat drop just above his head. It curled down slow and shiny, like a wet ribbon from a present.\n\n\"Mine,\" Bo breathed. He reached up with his free hand, fingers stretching wide.\n\n[s3]\nBo grabbed the red ribbon with his whole hand.\n\nIt dribbled through his fingers, wet and slippery, like trying to hold bathwater. He squeezed tighter. Tighter! And when he opened his hand—nothing. Not one drop of red.\n\n\"Hey,\" he said, and his eyes went hot, and his mouth went wobbly. The ladder of light gave a little {sunbeam_sound} under his boots.\n\nDown below, something buzzed past his ear. A bumblebee, round and fuzzy, and she was grumbling. \"Hmph,\" said Miss Humb. She landed on a flower that hung down low, all droopy and dry. \"No water here. Not one single sip.\"\n\nBo looked at his empty hand. He looked at the bee.\n\n[s4]\nBo slid down the sunbeam ladder, and it gave a little {sunbeam_sound} under his boots.\n\nHe thumped onto the wet grass. The droopy flower hung floppy, and Miss Humb sat on it, grumbly and thirsty.\n\nBo pushed his wooden spoon into the dirt under the flower and leaned the stem on it. Up came the flower, into the sprinkler spray.\n\nDrip. Drip. The little cup filled with raindrops.\n\n\"Oh,\" said Miss Humb. \"A drink!\" And she put her fuzzy face right in.\n\n\"Bo!\" shouted Juno. \"Look behind you!\"\n\nThe sun shone past his shoulders into the spray. Red, orange, yellow, green, blue, purple—the whole rainbow leaped across the sky, and Miss Humb lifted her wet face to see.\n\nRules for every fix:\n- \"find\" is copied EXACTLY from the story, character for character: one whole sentence, or two or three neighbouring sentences in the same paragraph. It must appear only once in its unit. A unit is a segment id (s1, s2a, ...) or a choice question (c1, c2).\n- \"replace\" is what goes in its place, in the same voice, about the same length, never more than 14 words longer. Do not add events, people or explanations of what the story means.\n- At most 8 fixes. Change only what is wrong for the reason this pass exists. If nothing is wrong, return an empty list: that is the most common and the best answer.\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"fixes\": [{\"unit\": \"<s1|s2a|...|c1|c2>\", \"kind\": \"false|inconsistent_fact\", \"problem\": \"<one plain sentence>\", \"find\": \"<exact text>\", \"replace\": \"<the corrected text>\"}], \"notes\": [\"<a simplified or contested claim worth a human look, quoted; never edited>\"]}\n",
+    "response": "{\"fixes\":[{\"unit\":\"s2\",\"kind\":\"false\",\"problem\":\"A rainbow is not a physical ribbon that can unspool from a raindrop.\",\"find\":\"Then he saw it. One long ribbon, bright red, unspooling from a big fat drop just above his head. It curled down slow and shiny, like a wet ribbon from a present.\",\"replace\":\"Then he saw it. One bright red stripe, shining from a big fat drop just above his head. It stretched down slow and shiny, like a wet ribbon from a present.\"},{\"unit\":\"s3\",\"kind\":\"false\",\"problem\":\"A rainbow's red color cannot be grabbed or dribble through a hand.\",\"find\":\"Bo grabbed the red ribbon with his whole hand.\\n\\nIt dribbled through his fingers, wet and slippery, like trying to hold bathwater. He squeezed tighter. Tighter! And when he opened his hand—nothing. Not one drop of red.\",\"replace\":\"Bo reached through the red stripe with his whole hand.\\n\\nIt shone through his fingers, bright and slippery-looking, like bathwater in sunshine. He squeezed tighter. Tighter! And when he opened his hand—nothing. Not one drop of red.\"}],\"notes\":[]}",
+    "attempts": 1,
+    "elapsed_seconds": 3.1,
+    "error": null
+   },
+   {
+    "kind": "model",
+    "stage": "revise_hard_words",
+    "label": "5c · revise — hard_words",
+    "model": "openai/gpt-5.6-terra",
+    "prompt": "You are one of several careful readers who check a children's story before it is recorded. It will be HEARD by a child of 4. Your job in this pass, and your only job, is: unfamiliar words, jargon, or place names. Find any difficult noun, scientific/historical term, or real place/group name that a child of {age} listening aloud would not immediately understand, and either swap it for a plainer everyday word or slip in a brief 3–6 word natural clue on its first appearance.\n\nKinds of fault:\n- unfamiliar_word: a rare vocabulary word, technical/science term, or historical noun (such as 'dirham', 'knarr', 'hyphae', 'polyalphabetic', 'fulcrum') that a child of 4 would not know AND that the surrounding sentences neither show nor explain. If it is not important to the topic, swap it for a simpler everyday word. If it is a cool topic or historical word worth keeping, KEEP the word and add a natural 3–6 word spoken clue right beside its first mention (e.g., 'a dirham, an old silver coin', 'a knarr, a wide wooden cargo boat').\n- unfamiliar_place_or_name: an unfamiliar real place name, cultural festival, or historical group/machine (such as 'Bletchley', 'Wren', 'Baghdad', 'Enigma', 'Songkran') that is NOT one of the story's characters and is never briefly explained. KEEP the name and add a natural 3–6 word spoken clue on its first mention (e.g., 'a Wren, one of the young women running the code machines').\n\nWhat is NOT a fault, and must be left alone:\n- any word or name the scene already shows or explains right beside it;\n- everyday words children of 4 hear at home, vivid sensory verbs/adjectives, and playful sound words;\n- the story's own characters (listed below — never alter or remove a character's name);\n- second or later appearances of a word already clear from its first appearance.\n\nRules for every gloss:\n- Never delete a topic word or historical/place name; clarify it in place.\n- Keep the storyteller's warm spoken voice — never sound like a dictionary or textbook.\n- Keep every person, object, fact, and event unchanged.\n\nStory characters (never alter or remove these names): Bo, Juno.\nTopic words (never delete these; clarify with a brief 3-6 word gloss if unfamiliar): bumblebee, drooping, frustrating, fuzz, glimpse, humb, inherited, nectar, neighbours, pokes, raindrop, raindrops, shuffles, spill, sunlight, thirsty.\nUncommon words nominated for age 4 (most are fine if the scene already makes them clear): wellies, sprinkler's, whoosh, raindrops, spiderweb, sunbeam, wobbled, unspooling, dribbled, bathwater, wobbly, bumblebee, grumbling, droopy, thumped, floppy, grumbly, sprinkler, shone.\nProper nouns / place or historical names in the prose (outside the cast): Bo's, And Bo, Hmph, Miss Humb.\nHow the story is heard: s1, s2, s3, s4, in order.\n\n--- THE STORY ---\n[s1]\nRain was done. Out came the sun, all warm on Bo's red wellies.\n\nJuno pointed. \"Bo! Quick! The sprinkler's going to—\"\n\nIt did. WHOOSH—up jumped the water, and the sunlight splashed right through it. Red. Orange. Yellow. Green. Blue. Purple, hanging in the wet air.\n\n\"A rainbow,\" Bo whispered. \"Hello, rainbow.\"\n\nHe ran. The spray was cold and tickly on his nose, and the colors hung bigger than the house, bigger than anything. He held out his wooden spoon.\n\n\"I'm coming up,\" he said. And Bo stepped into the shine, and he climbed, boot over boot, into the huge wet light.\n\n[s2]\nUp and up Bo climbed, past the wet grass, into a cloud of floating raindrops. They hung all around him, tiny as dew on a spiderweb, and each one glittered when the sunbeam touched it.\n\nBo stopped. He peered at the nearest drop. Inside it, squashed small, were red, orange, yellow, green, blue, and purple. All of them. In one single drop.\n\n\"You're all in there?\" he whispered. The drop wobbled and did not answer.\n\nHe moved his hand, and the colors slid away, quick as soap bubbles. He moved back, and there they were again, shining.\n\nThen he saw it. One bright red stripe, shining from a big fat drop just above his head. It stretched down slow and shiny, like a wet ribbon from a present.\n\n\"Mine,\" Bo breathed. He reached up with his free hand, fingers stretching wide.\n\n[s3]\nBo reached through the red stripe with his whole hand.\n\nIt shone through his fingers, bright and slippery-looking, like bathwater in sunshine. He squeezed tighter. Tighter! And when he opened his hand—nothing. Not one drop of red.\n\n\"Hey,\" he said, and his eyes went hot, and his mouth went wobbly. The ladder of light gave a little {sunbeam_sound} under his boots.\n\nDown below, something buzzed past his ear. A bumblebee, round and fuzzy, and she was grumbling. \"Hmph,\" said Miss Humb. She landed on a flower that hung down low, all droopy and dry. \"No water here. Not one single sip.\"\n\nBo looked at his empty hand. He looked at the bee.\n\n[s4]\nBo slid down the sunbeam ladder, and it gave a little {sunbeam_sound} under his boots.\n\nHe thumped onto the wet grass. The droopy flower hung floppy, and Miss Humb sat on it, grumbly and thirsty.\n\nBo pushed his wooden spoon into the dirt under the flower and leaned the stem on it. Up came the flower, into the sprinkler spray.\n\nDrip. Drip. The little cup filled with raindrops.\n\n\"Oh,\" said Miss Humb. \"A drink!\" And she put her fuzzy face right in.\n\n\"Bo!\" shouted Juno. \"Look behind you!\"\n\nThe sun shone past his shoulders into the spray. Red, orange, yellow, green, blue, purple—the whole rainbow leaped across the sky, and Miss Humb lifted her wet face to see.\n\nRules for every fix:\n- \"find\" is copied EXACTLY from the story, character for character: one whole sentence, or two or three neighbouring sentences in the same paragraph. It must appear only once in its unit. A unit is a segment id (s1, s2a, ...) or a choice question (c1, c2).\n- \"replace\" is what goes in its place, in the same voice, about the same length, never more than 12 words longer. Do not add events, people or explanations of what the story means.\n- At most 5 fixes. Change only what is wrong for the reason this pass exists. If nothing is wrong, return an empty list: that is the most common and the best answer.\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"fixes\": [{\"unit\": \"<s1|s2a|...|c1|c2>\", \"kind\": \"unfamiliar_word|unfamiliar_place_or_name\", \"problem\": \"<one plain sentence>\", \"find\": \"<exact text>\", \"replace\": \"<the corrected text>\"}]}\n",
+    "response": "{\"fixes\":[{\"unit\":\"s2\",\"kind\":\"unfamiliar_word\",\"problem\":\"“Dew” may be unfamiliar to a four-year-old listener.\",\"find\":\"They hung all around him, tiny as dew on a spiderweb, and each one glittered when the sunbeam touched it.\",\"replace\":\"They hung all around him, tiny as morning drops on a spiderweb, and each one glittered when the sunbeam touched it.\"}]}",
+    "attempts": 1,
+    "elapsed_seconds": 1.7,
+    "error": null
+   },
+   {
+    "kind": "model",
+    "stage": "revise_sound",
+    "label": "5c · revise — sound",
+    "model": "gemini-3.1-pro-preview",
+    "prompt": "You are one of several careful readers who check a children's story before it is recorded. It will be HEARD by a child of 4. Your job in this pass, and your only job, is: how it sounds read aloud. Find the few sentences that read worst aloud (a tongue-twister, a run-on, a line that sounds like a textbook, a sentence a parent would stumble on) and rewrite only those.\n\nRules for this pass:\n- A rewrite is the same length or shorter, keeps the same meaning and every fact, and keeps the speaker's voice; a child's speech stays a child's speech.\n- No new similes or metaphors unless one replaces a weaker one. No sound-words. No word repeated three times.\n- Leave a sentence alone if it is merely plain. Plain is good. Change only what a parent reading aloud would trip on.\n\nThe listener is 4. Plain sentences are good; only fix what a parent would trip on.\nHow the story is heard: s1, s2, s3, s4, in order.\n\n--- THE STORY ---\n[s1]\nRain was done. Out came the sun, all warm on Bo's red wellies.\n\nJuno pointed. \"Bo! Quick! The sprinkler's going to—\"\n\nIt did. WHOOSH—up jumped the water, and the sunlight splashed right through it. Red. Orange. Yellow. Green. Blue. Purple, hanging in the wet air.\n\n\"A rainbow,\" Bo whispered. \"Hello, rainbow.\"\n\nHe ran. The spray was cold and tickly on his nose, and the colors hung bigger than the house, bigger than anything. He held out his wooden spoon.\n\n\"I'm coming up,\" he said. And Bo stepped into the shine, and he climbed, boot over boot, into the huge wet light.\n\n[s2]\nUp and up Bo climbed, past the wet grass, into a cloud of floating raindrops. They hung all around him, tiny as morning drops on a spiderweb, and each one glittered when the sunbeam touched it.\n\nBo stopped. He peered at the nearest drop. Inside it, squashed small, were red, orange, yellow, green, blue, and purple. All of them. In one single drop.\n\n\"You're all in there?\" he whispered. The drop wobbled and did not answer.\n\nHe moved his hand, and the colors slid away, quick as soap bubbles. He moved back, and there they were again, shining.\n\nThen he saw it. One bright red stripe, shining from a big fat drop just above his head. It stretched down slow and shiny, like a wet ribbon from a present.\n\n\"Mine,\" Bo breathed. He reached up with his free hand, fingers stretching wide.\n\n[s3]\nBo reached through the red stripe with his whole hand.\n\nIt shone through his fingers, bright and slippery-looking, like bathwater in sunshine. He squeezed tighter. Tighter! And when he opened his hand—nothing. Not one drop of red.\n\n\"Hey,\" he said, and his eyes went hot, and his mouth went wobbly. The ladder of light gave a little {sunbeam_sound} under his boots.\n\nDown below, something buzzed past his ear. A bumblebee, round and fuzzy, and she was grumbling. \"Hmph,\" said Miss Humb. She landed on a flower that hung down low, all droopy and dry. \"No water here. Not one single sip.\"\n\nBo looked at his empty hand. He looked at the bee.\n\n[s4]\nBo slid down the sunbeam ladder, and it gave a little {sunbeam_sound} under his boots.\n\nHe thumped onto the wet grass. The droopy flower hung floppy, and Miss Humb sat on it, grumbly and thirsty.\n\nBo pushed his wooden spoon into the dirt under the flower and leaned the stem on it. Up came the flower, into the sprinkler spray.\n\nDrip. Drip. The little cup filled with raindrops.\n\n\"Oh,\" said Miss Humb. \"A drink!\" And she put her fuzzy face right in.\n\n\"Bo!\" shouted Juno. \"Look behind you!\"\n\nThe sun shone past his shoulders into the spray. Red, orange, yellow, green, blue, purple—the whole rainbow leaped across the sky, and Miss Humb lifted her wet face to see.\n\nRules for every fix:\n- \"find\" is copied EXACTLY from the story, character for character: one whole sentence, or two or three neighbouring sentences in the same paragraph. It must appear only once in its unit. A unit is a segment id (s1, s2a, ...) or a choice question (c1, c2).\n- \"replace\" is what goes in its place, in the same voice, about the same length, never longer than the original. Do not add events, people or explanations of what the story means.\n- At most 3 fixes. Change only what is wrong for the reason this pass exists. If nothing is wrong, return an empty list: that is the most common and the best answer.\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"fixes\": [{\"unit\": \"<s1|s2a|...|c1|c2>\", \"kind\": \"sound\", \"problem\": \"<one plain sentence>\", \"find\": \"<exact text>\", \"replace\": \"<the corrected text>\"}]}\n",
+    "response": null,
+    "attempts": 3,
+    "elapsed_seconds": 3.6,
+    "error": "ProviderError: [gemini] RefreshError: Reauthentication is needed. Please run `gcloud auth application-default login` to reauthenticate."
+   }
+  ],
+  "soul": {
+   "id": "self",
+   "theme_question": "What can I do by myself, and what does trying tell me about who I am?",
+   "both_true": "Bo could not hold the thing he grabbed for, and he could still do something real with his own hands.",
+   "how_it_lives": "In s4 Bo forgets the red ribbon and props the drooping flower with his wooden spoon so Miss Humb can drink. The trying that failed and the helping that worked sit side by side, and nobody says which one makes him.",
+   "why_none": "",
+   "candidates": [
+    "making",
+    "authority",
+    "self"
+   ]
+  },
+  "cast_ids": [
+   "bo",
+   "juno"
+  ],
+  "cast_dealt": [
+   "bo",
+   "juno"
+  ],
+  "cast_lead": "bo",
+  "cast_rules": {
+   "seed_key": "cast|knowledge_domain.rainbows|4|0",
+   "band": "3-4",
+   "region": "nature_and_earth",
+   "topic_labels": [
+    "rainbows"
+   ],
+   "field_match": {
+    "arlo": "region",
+    "juno": "region",
+    "suki": "topic",
+    "noor": "region",
+    "dot": "region",
+    "tilly": "region"
+   },
+   "lead": {
+    "roll_child": 0.542,
+    "p_child": 1.0,
+    "want_child": true,
+    "min_age_offset": -1,
+    "max_age_offset": 3,
+    "max_age_gap": null,
+    "candidates": {
+     "bo": 3.0,
+     "suki": 15.0,
+     "felix": 1.8
+    },
+    "chosen": "bo",
+    "shelf_excluded": []
+   },
+   "second": {
+    "roll": 0.41,
+    "candidates": {
+     "arlo": 3.0,
+     "juno": 11.25,
+     "rafi": 0.8,
+     "suki": 15.0,
+     "felix": 1.8,
+     "noor": 0.5,
+     "mae": 3.0,
+     "hal": 3.0,
+     "dot": 6.0,
+     "lu": 0.6,
+     "vee": 0.21,
+     "hana": 0.36,
+     "tilly": 0.225
+    },
+    "chosen": "juno"
+   },
+   "local": {
+    "roll": 0.39,
+    "region_locals": [
+     "bel"
+    ],
+    "interest_locals": [],
+    "chosen": null
+   },
+   "fixture": {
+    "roll": 0.68,
+    "chosen": null
+   }
+  },
+  "cast_dropped": [],
+  "cast_left_out": [],
+  "keepsake": null,
+  "fixed_names": true,
+  "gates": [
+   {
+    "gate": "whole-story read of every path",
+    "result": "pass",
+    "notes": "0 blocking, 8 warning. [s1] flat rhythm: 4 sentences in a row of near-identical length; [s1] narration heavy: only 38% of sentences carry speech or action; [s2] flat rhythm: 4 sentences in a row of near-identical length; [s2] narration heavy: only 31% of sentences carry speech or action; [s3] flat rhythm: sentence lengths vary little (spread 3.7); [s3] flat rhythm: 4 sentences in a row of near-identical length; [story] uncommon words: 18 word(s) uncommon for 3-4; check each is shown or explained: wellies, juno, sprinkler's, whoosh, raindrops, spiderweb, sunbeam, wobbled, shone, bathwater, wobbly, bumblebee, grumbling, droopy, thumped, floppy, grumbly, sprinkler; [story] cast_stranger: named humans not in the registry: Humb, Miss"
+   }
+  ],
+  "writers_notes": [
+   "[s1] flat rhythm: 4 sentences in a row of near-identical length",
+   "[s1] narration heavy: only 38% of sentences carry speech or action",
+   "[s2] flat rhythm: 4 sentences in a row of near-identical length",
+   "[s2] narration heavy: only 31% of sentences carry speech or action",
+   "[s3] flat rhythm: sentence lengths vary little (spread 3.8)",
+   "[s3] flat rhythm: 4 sentences in a row of near-identical length",
+   "[s4] length re-ask: 162 words -> 118 (kept)",
+   "revise facts: 2 fix(es) applied, 0 refused",
+   "revise hard_words: 1 fix(es) applied, 0 refused",
+   "revise sound: no usable reply; nothing changed",
+   "[s1] flat rhythm: 4 sentences in a row of near-identical length",
+   "[s1] narration heavy: only 38% of sentences carry speech or action",
+   "[s2] flat rhythm: 4 sentences in a row of near-identical length",
+   "[s2] narration heavy: only 31% of sentences carry speech or action",
+   "[s3] flat rhythm: sentence lengths vary little (spread 3.7)",
+   "[s3] flat rhythm: 4 sentences in a row of near-identical length",
+   "[story] uncommon words: 18 word(s) uncommon for 3-4; check each is shown or explained: wellies, juno, sprinkler's, whoosh, raindrops, spiderweb, sunbeam, wobbled, shone, bathwater, wobbly, bumblebee, grumbling, droopy, thumped, floppy, grumbly, sprinkler",
+   "[story] cast_stranger: named humans not in the registry: Humb, Miss"
+  ],
+  "library_ingest": {
+   "provenance": "pregen_batch",
+   "generator": "kimi-k3",
+   "source_run": "hybrid_v1_demo_curated",
+   "source_file": "01_rainbows_age4.json",
+   "depth": 1
+  }
+ },
+ "depth": 1,
+ "narration": {
+  "zh": {
+   "title": "小波爬上喷水彩虹",
+   "spine": "小波爬进草坪喷水器的水雾里，想抓住一道彩虹颜色，最后发现彩虹只能欣赏，握不住，却能用双手去帮别人。",
+   "slots": {
+    "sunbeam_sound": "叮咚"
+   },
+   "slot_variants": {
+    "sunbeam_sound": {
+     "twang": "叮咚",
+     "hum": "嗡嗡"
+    }
+   },
+   "segments": {
+    "s1": "雨停了。太阳公公出来了，暖烘烘地照在小波的红雨靴上。\n\n朱诺伸手一指。“小波！快看！喷水器要——”\n\n真的喷起来了。哗啦——水花一下子跳到半空，阳光正好洒了进去。红、橙、黄、绿、蓝、紫，全都挂在湿漉漉的空气里。\n\n“是彩虹，”小波轻轻说。“你好呀，彩虹。”\n\n他跑了过去。水雾喷在鼻尖上，凉凉的，痒痒的，那些颜色挂在空中，比房子还大，比什么都大。他举起自己的小木勺。\n\n“我上来啦，”他说。接着，小波一脚迈进光芒里，一只靴子压着一只靴子，往那片大大的、湿湿的亮光里爬上去。",
+    "s2": "小波越爬越高，爬过湿漉漉的草地，爬进了一团飘在空中的小雨滴里。它们团团围着他，像清晨蜘蛛网上的小露珠，阳光一照，每一颗都亮晶晶的。\n\n小波停下来，凑近看离自己最近的那颗水滴。里面挤得小小的，装着红、橙、黄、绿、蓝、紫。全都在里面，就在这一颗小水滴里。\n\n“你们全都在里头呀？”他轻轻问。小水滴晃了晃，没有回答。\n\n他动了动手，颜色就像肥皂泡一样嗖地滑走了。他把手移回来，颜色又回到原地，亮闪闪的。\n\n就在这时，他看见了。一道鲜亮的红条纹，从头顶一颗圆滚滚的大水滴里照下来。它慢慢地、亮晶晶地垂下来，像礼物盒上一条湿润的红丝带。\n\n“是我的，”小波轻声说。他伸出空着的那只手，五根手指张得大大的。",
+    "s3": "小波伸出整只手，探进那道红条纹里。\n\n红光从他的指缝间透出来，亮亮的，看起来滑溜溜的，像晒着太阳的洗澡水。他攥得更紧，再紧一点！可当他摊开手掌——什么也没有。连一丁点儿红色都没有。\n\n“哎呀，”他说着，眼眶热热的，嘴巴也委屈地瘪了起来。光梯在他靴子底下发出轻轻的{sunbeam_sound}声。\n\n下面有什么东西嗡嗡飞过他的耳朵。是一只圆滚滚、毛茸茸的大黄蜂，正在嘀咕着生气。“哼，”哼哼小姐说。她落在一朵垂着头、干巴巴的小花上。“这儿一滴水也没有，连一小口都没有。”\n\n小波看看自己空空的小手，又看看那只大黄蜂。",
+    "s4": "小波顺着阳光梯子滑下来，梯子在他靴子底下发出轻轻的{sunbeam_sound}声。\n\n他咚地一声落回湿漉漉的草地。那朵垂头丧气的小花软塌塌地耷拉着，哼哼小姐坐在上面，又生气又口渴。\n\n小波把小木勺插进花下的泥土里，让花茎靠在勺柄上。小花一下子直起身子，探进了喷水器的水雾里。\n\n滴答，滴答。小小的花杯装满了水滴。\n\n“哦！”哼哼小姐说，“有水喝啦！”说着，她把毛茸茸的小脸一头扎了进去。\n\n“小波！”朱诺大喊，“快看你身后！”\n\n阳光越过他的肩膀照进水雾里。红、橙、黄、绿、蓝、紫——整道大彩虹跃上了天空，哼哼小姐抬起湿漉漉的小脸，也一起望了过去。"
+   },
+   "choice_points": {},
+   "choice_options": {},
+   "micro_interactions": {
+    "m1": {
+     "prompt": "嘿，快来帮小波往上爬！阳光梯子在他靴子底下会发出什么声音呢？你可以说“像琴弦一样叮咚响！”，或者说“像小蜜蜂一样嗡嗡响！”",
+     "options": [
+      {
+       "spoken_sentence": "像琴弦一样叮咚响！",
+       "match_keywords": [
+        "叮咚",
+        "琴弦"
+       ],
+       "label": "叮咚响的阳光梯",
+       "reaction": "叮咚！每踩一步都在小波靴子底下弹起来。他越爬越高啦！"
+      },
+      {
+       "spoken_sentence": "像小蜜蜂一样嗡嗡响！",
+       "match_keywords": [
+        "嗡嗡",
+        "蜜蜂"
+       ],
+       "label": "嗡嗡响的阳光梯",
+       "reaction": "嗡嗡嗡！整道阳光在小波靴子底下暖暖地颤动。他越爬越高啦！"
+      }
+     ]
+    },
+    "m2": {
+     "prompt": "哎呀，红色从小波的指缝里溜走了。换作是你，你会怎么做呢？你可以说“再轻轻抓一次！”，或者说“深吸一口气，先看看！”",
+     "options": [
+      {
+       "spoken_sentence": "再轻轻抓一次！",
+       "match_keywords": [
+        "再",
+        "抓",
+        "轻轻"
+       ],
+       "label": "再试一次",
+       "reaction": "小波就是这么做的——张开手指，慢慢地、轻轻地再试一次。红光还是卷不起来，可他的小手觉得好勇敢。"
+      },
+      {
+       "spoken_sentence": "深吸一口气，先看看！",
+       "match_keywords": [
+        "吸一口气",
+        "呼吸",
+        "看看"
+       ],
+       "label": "停下来看看",
+       "reaction": "好主意。小波深深吸了一口气，静静地看——就在这时，他听见附近传来一阵气呼呼的小嗡嗡声。"
+      }
+     ]
+    }
+   },
+   "callback_sentences": [
+    {
+     "segment_id": "s3",
+     "slot": "sunbeam_sound",
+     "template": "光梯在他靴子底下发出轻轻的{sunbeam_sound}声。",
+     "variants": {
+      "twang": "光梯在他靴子底下发出轻轻的叮咚声。",
+      "hum": "光梯在他靴子底下发出轻轻的嗡嗡声。"
+     }
+    },
+    {
+     "segment_id": "s4",
+     "slot": "sunbeam_sound",
+     "template": "小波顺着阳光梯子滑下来，梯子在他靴子底下发出轻轻的{sunbeam_sound}声。",
+     "variants": {
+      "twang": "小波顺着阳光梯子滑下来，梯子在他靴子底下发出轻轻的叮咚声。",
+      "hum": "小波顺着阳光梯子滑下来，梯子在他靴子底下发出轻轻的嗡嗡声。"
+     }
+    }
+   ],
+   "translator": "Translated to Simplified Chinese for Step 3 V1 Hybrid demo (2026-12-07). Includes full Chinese display text, micro-interactions, choices, and slot variants paragraph-aligned with the English prose."
+  }
+ },
+ "cover_direction": {
+  "scene": "A bold, saturated, vivid six-colour rainbow arching generously out of a sparkling upward fan of glistening water droplets spraying from a chunky green-and-brass garden sprinkler at its base, with a few big bright water droplets catching tiny glows of rainbow colour.",
+  "mood": "Bright, joyful, sparkling outdoor wonder; fresh and inviting, not stormy or gloomy.",
+  "derived_by": "authored-topic-only-2026-12-07"
+ }
+}

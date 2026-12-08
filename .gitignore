@@ -61,3 +61,6 @@ probe_*.webp
 
 # cover look comparisons (generate_story_covers.py --review-dir)
 _cover_review/
+
+# local staged story media awaiting upload to gs://buju-story-media (publish_story_media.py)
+story_definitions/preview/story_media/
