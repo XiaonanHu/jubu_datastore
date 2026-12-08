@@ -59,10 +59,16 @@ households:
   rescue_barn:
     label: the flat behind the wildlife-rescue barn by the river, where Marnie and Tilly live; a hutch on the landing, a tally of released animals pencilled on the barn door
     members: [tilly]
+  bookshop_flat:
+    label: the flat above the secondhand bookshop on the market square — a creaking stair up from the shelves, Felix's cardboard theatre by the window, Suki's chalk height marks on the doorframe
+    members: [suki, felix]
+  pool_flat:
+    label: the narrow flat up the lane from the pool, where Perdie and Noor live — a first-aid kit by the door, folded maps and stone rubbings pinned over Noor's desk
+    members: [noor]
 
 mains:
 
-  # ================================================================ CORE (7)
+  # ================================================================ CORE (10)
 
   # ---------------------------------------------------------------- children
 
@@ -254,6 +260,152 @@ mains:
     never:
       - the story explains why he lives with his grandmother
       - his plan works first time
+
+  # ---------------------------------------------------------------- added 2026-12-05 (Xia)
+  # Three new core child mains (ages 4, 6, 12) so child-led stories with the
+  # asymmetric read-up age window have strong variety across every band and
+  # cover human_body, arts_and_music, people_and_places, and human-history
+  # long_ago — plus more playful kid silliness and humor.
+
+  - id: suki
+    default_name: Suki
+    name_slot: suki_name
+    tier: core
+    kind: child
+    age: 4
+    household: bookshop_flat
+    relations:
+      sister_of: [felix]
+      friend_of: [bo, juno]
+    knows: [fen, zia]
+    one_line: Felix's little sister from above the bookshop, who wants to be big enough to do it herself right now and delivers deadpan four-year-old nonsense with total seriousness.
+    ties: Younger sister of Felix; they live above the secondhand bookshop on the market square. Plays with Bo when the yellow-house kids come down the hill, and tries to keep up with Juno. Knows Fen from the fruit stall and Zia from the fountain outside her window.
+    interests_note: Testing what things do with her own hands and ears — shadows, echoes, magnets, puddles, rainbows, seeds, heartbeats, how tall things are compared to her. Presses her ear against tree trunks and walls to listen for what is inside, and invents silly experiments (like wearing a colander to catch an echo).
+    fields: [human_body, nature_and_earth, how_things_work, plants_and_life]
+    interests: [five_senses, sleep_and_dreams, bones_and_skeleton, rainbows, beaches_and_sand, weather, seasons, water_cycle, light_and_shadows, sound_and_echoes, magnets, boats_and_floating, seeds_and_plants, flowers_and_pollination, trees, the_moon, day_and_night, animal_babies, colors_and_mixing]
+    want: To be big enough — to reach the high latch, pour the full jug, and take the big-kid turn without being lifted.
+    flaw: Refuses help ("I do it!") until the thing spills, topples, or is plainly too high — and then insists she meant to do that.
+    contradiction: The second something is tiny, wobbly, or frightened (a worm on the pavement, a baby bird, a tower someone else built), her fast hands go impossibly slow and gentle.
+    habit: Measures things against her own height or thumb ("bigger than me!"). Presses one ear flat against things — trees, kettles, shells, chests — to hear what is inside. Drops into deadpan four-year-old absurdity mid-moment (flopping flat on the floor to announce she is a pancake and therefore cannot be moved).
+    voice:
+      note: 'In her SPEECH only (never in the narration about her): bright, blunt four-year-old sentences — never baby talk. Proud when insisting, deadpan-silly when inventing excuses, suddenly hushed when something surprises her.'
+      lines:
+        - "I do it. Don't hold my hand."
+        - "I meant to fall down. I'm a pancake now. You can't pick up a pancake."
+        - "Put your ear here. No, closer. Can you hear it?"
+    signature: Mustard-yellow dungarees with one strap clipped crooked; a stub of blue chalk in the front pocket.
+    look:
+      - light skin with rosy cheeks and wide bright eyes
+      - messy sandy-brown hair in two small pigtails with mismatched clips, and a stubborn cowlick at the front like Felix's
+      - mustard-yellow dungarees over a striped shirt, one strap clipped crooked
+      - blue chalk dust on her knuckles
+    by_band:
+      "3-4": Wants to reach it herself; spills it; announces she's a pancake; tries a cleverer way.
+      "5-6": Says "I meant to do that" with ridiculous four-year-old logic, then admits she needed a stool.
+      "7-8": The fearless, deadpan-funny little sister who tests what the older kids only talked about.
+      "9-10": Seen from Felix or Juno's side; the small one who keeps climbing onto things and saying something absurdly blunt.
+      "11-12": Rarely present; a brief, funny interruption in the square.
+    band_weight: {"3-4": 3.0, "5-6": 2.0, "7-8": 0.8, "9-10": 0.3, "11-12": 0.1}
+    teller_roles:
+      named_hero: hero
+      storyteller_tale: listener
+    never:
+      - is the lead at 9-12
+      - speaks in baby talk (no "wittle" or mispronounced letters); she is four, not a caricature
+      - is played as helpless or purely cute; her physical tests genuinely turn up clues
+
+  - id: felix
+    default_name: Felix
+    name_slot: felix_name
+    tier: core
+    kind: child
+    age: 6
+    household: bookshop_flat
+    relations:
+      brother_of: [suki]
+      friend_of: [bo, juno, vee]
+    knows: [zia, fen, kip]
+    one_line: Suki's older brother from above the bookshop, a goofy showman who turns every walk into a play and wants everyone inside his game.
+    ties: Older brother of Suki; they live above the secondhand bookshop on the market square. Friends with Bo and Juno, and hangs around Vee's bike shed listening to her cello. Knows Zia at the fountain and little theatre, Fen at the fruit stall, and Kip from the postcards Kip drops off.
+    interests_note: Making up games, stories, costumes, puppets, tunes, silly voices, and places far away. Folds cardboard boxes into castles and ships, asks how shows and festivals work, hums melodies he half-invented, and wants to know why bodies get hiccups or dreams happen.
+    fields: [arts_and_music, people_and_places, human_body, long_ago]
+    interests: [fairy_tales, theater_and_pretending, how_shows_are_made, drawing_and_animation, comics_and_cartoons, how_animation_moves, musical_instruments, singing_voices, how_melodies_work, drums_and_rhythm, dance_around_the_world, clothes_and_fashion, painting_pictures, sculpture_and_clay, festivals_around_the_world, light_and_fire_festivals, water_festivals, harvest_and_moon_festivals, foods_around_the_world, languages_of_the_world, jobs_people_do, journeys_around_the_world, knights_and_castles, princesses_and_princes, explorers_and_voyages, five_senses, sleep_and_dreams, heart_and_blood, germs_and_staying_healthy]
+    want: For everyone to step inside the game, story, or show he just invented and take it seriously — and laugh in the right places.
+    flaw: Changes the rules mid-game the second he is about to lose or thinks of a grander twist ("Wait — actually the floor is soup now!"), until the other kids walk off.
+    contradiction: The moment another child is shy, stuck, or left out, he quietly hands them the best part (the dragon, the captain's hat, the loud drum) and takes the dull role himself.
+    habit: Gives pompous silly names and squeaky voices to objects and imaginary characters ("Sir Wobble-Knee", "Captain Soggy-Biscuit"), and does a dramatic slow-motion fake faint onto the grass when his plan gets overruled. Folds scrap paper into crowns, boats, or show tickets while thinking.
+    voice:
+      note: Enthusiastic, goofy, theatrical, jumps two steps ahead; puts on absurdly solemn voices to make serious people crack a smile, and bargains fast when caught changing the rules.
+      lines:
+        - "Wait — wait — what if the bridge is actually a sleeping giant named Sir Wobble-Knee and we have to tiptoe?"
+        - "I didn't change the rules! That was always the secret soup rule!"
+        - "Here. You be the dragon. I'll be the very polite turnip."
+    signature: A faded blue scarf tied round his neck like a cape; a folded paper boat or crown sticking out of his pocket.
+    look:
+      - light skin with rosy cheeks and wide bright eyes
+      - shaggy sandy-brown hair with the same stubborn front cowlick as Suki's
+      - a red-and-cream striped jumper with sleeves pushed to the elbows
+      - a faded blue scarf knotted like a cape, folded paper sticking out of a pocket
+    by_band:
+      "3-4": The goofy boy with the cape scarf who makes up silly voices and the best pretend games.
+      "5-6": Changes the rules when he is losing, dramatically fake-faints, and learns how to share the game.
+      "7-8": Inventing a whole hilarious world versus listening to the real people playing in it.
+      "9-10": A funny younger kid whose wild ideas sometimes crack open a problem the older ones overthought.
+      "11-12": Seen briefly from afar, staging a ridiculous show on the square steps.
+    band_weight: {"3-4": 1.8, "5-6": 2.5, "7-8": 2.0, "9-10": 0.8, "11-12": 0.3}
+    teller_roles:
+      named_hero: hero
+      storyteller_tale: listener
+    never:
+      - solves a real-world problem with pretend magic; his games open the door, then real wits and hands carry the day
+      - lectures about art or culture; he tries the rhythm, draws the picture, or acts the scene out
+
+  - id: noor
+    default_name: Noor
+    name_slot: noor_name
+    tier: core
+    kind: child
+    age: 12
+    household: pool_flat
+    relations:
+      friend_of: [arlo, tilly]
+      schoolmate_of: [rafi]
+      dig_partner_of: [hana]
+    knows: [perdie, ash, hana]
+    one_line: Perdie's daughter from up the lane by the pool, who wants the real story behind everything, suspects a catch even when the answer is plain, and hides a wickedly dry sense of humour.
+    ties: Perdie's daughter (Perdie is the lifeguard and first-aider at the pool); they live in the narrow flat up the lane from the pool. A year above Arlo at school and friends with Tilly; they trade dares and quiet arguments. Helps Hana and Ash on the town dig at weekends, which is how she knows Rafi.
+    interests_note: How people lived long ago, how towns and rules work, and what bodies and brains actually do under the hood. Collects rubbings of old carved stones, folded street maps, and odd historical facts; knows every first-aid wrap from watching her mum, even while rolling her eyes at the whistle.
+    fields: [long_ago, people_and_places, human_body, nature_and_earth]
+    interests: [ancient_egypt, ancient_rome, vikings, the_stone_age, the_silk_road, knights_and_castles, explorers_and_voyages, how_people_lived_long_ago, princesses_and_princes, cities_and_towns, governments_and_voting, money_and_trade, maps_and_globes, languages_of_the_world, journeys_around_the_world, foods_around_the_world, festivals_around_the_world, the_brain, genes_and_heredity, heart_and_blood, bones_and_skeleton, digestion, germs_and_staying_healthy, sleep_and_dreams, five_senses, caves, earthquakes, plate_tectonics, fossils, rivers, islands, rocks_and_minerals, swimming_and_floating, codes_and_ciphers, ecosystems]
+    want: To get to the bottom of the thing — the real reason, the hidden history, the piece nobody bothered to write down.
+    flaw: Suspects there is always a secret or a catch even when the answer is plain; talks herself into a cleverer theory than the truth.
+    contradiction: For all her cool scepticism, she is fiercely loyal to younger kids and loves making them laugh — takes their wildest questions seriously, and pulls sneaky goofy faces behind Perdie's back to unfreeze a nervous swimmer.
+    habit: Taps the end of a pencil against her chin while thinking. Pushes her glasses up with one knuckle whenever someone says something she doesn't quite buy. Keeps a completely straight face while pitching an absurdly dramatic mock-theory about something tiny, then breaks into giggles the second someone calls her bluff.
+    voice:
+      note: Calm, dryly funny, asks the follow-up question nobody expected; deadpans ridiculous theories to tease friends, then winces and laughs when she actually overcomplicated a simple thing.
+      lines:
+        - "Hold on. If that's true, why is the date on the back different?"
+        - "Either it's a secret tunnel from the Romans, or the baker dropped a tray. Honestly, fifty-fifty."
+        - "Okay, yes, fine — it really was just a loose hinge. Don't look so pleased about it."
+    signature: Round wire-rimmed glasses; a worn canvas satchel with a stubby pencil clipped to the strap.
+    look:
+      - deep brown skin, like her mother Perdie's
+      - long dark hair in two thick braids
+      - round wire-rimmed glasses
+      - a deep plum jacket with a worn canvas satchel slung across her chest
+    by_band:
+      "3-4": The big girl with the glasses who makes funny faces and listens when small kids talk.
+      "5-6": Asks good questions, jokes with a straight face, and checks under the rock twice.
+      "7-8": Spots the clue everyone missed, and sometimes invents a hilarious mystery that isn't there.
+      "9-10": Thinking two steps too far ahead, teasing Arlo, and finding out the ordinary answer is harder to accept than a secret.
+      "11-12": Wanting the unvarnished truth, pushing against a protective parent with dry humour, and learning when to trust what is right in front of her.
+    band_weight: {"3-4": 0.2, "5-6": 0.5, "7-8": 1.0, "9-10": 2.0, "11-12": 2.5}
+    teller_roles:
+      named_hero: hero
+      storyteller_tale: listener
+    never:
+      - lectures like a textbook or talks down to younger kids; she tests a hypothesis and gets it wrong when she overthinks
+      - is a flawless detective; her cleverest theory misses a plain human detail at least once
 
   # ------------------------------------------------------------------ adults
 
