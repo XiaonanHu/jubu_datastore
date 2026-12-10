@@ -55,10 +55,24 @@ import audit_story_craft as asc  # noqa: E402
 # Canonical key order of a library story. depth is last, after build_record.
 TOP_LEVEL_ORDER = [
     "id", "title", "age_band", "topics", "pattern", "teller", "tone", "spine",
-    "slots", "start_segment", "segments", "choice_points", "status",
-    "build_record", "depth",
+    "shape", "slots", "start_segment", "segments", "choice_points",
+    "micro_interactions", "callback_sentences", "status", "build_record",
+    "depth",
 ]
 SLOT_TOKEN = re.compile(r"\{([a-z0-9_]+)\}", re.IGNORECASE)
+
+
+def primary_topic_id(story: dict[str, Any]) -> str:
+    """Resolve the story's primary topic across knowledge_domain, story_element, sel_theme, value_lesson."""
+    topics = story.get("topics") or {}
+    for axis in ("knowledge_domain", "story_element", "sel_theme", "value_lesson"):
+        val = topics.get(axis)
+        if isinstance(val, str) and val.strip():
+            return val.strip()
+    req_topic = ((story.get("build_record") or {}).get("request") or {}).get("topic")
+    if isinstance(req_topic, str) and req_topic.strip():
+        return req_topic.strip()
+    raise ValueError(f"story {story.get('id')!r} has no primary topic id")
 
 
 def band_token(age_band: str) -> str:
@@ -95,15 +109,22 @@ def prune_slots(story: dict[str, Any]) -> tuple[list[str], list[str]]:
     story["slots"] = {k: v for k, v in declared.items() if k in keep}
 
     scrubbed: list[str] = []
-    for choice in story.get("choice_points", []):
-        for option in choice.get("options", []):
+    option_containers = list(story.get("choice_points") or []) + list(story.get("micro_interactions") or [])
+    for container in option_containers:
+        for option in container.get("options", []):
             sets = option.get("sets_slots")
             if not sets:
                 continue
-            kept = [s for s in sets if s in keep]
-            if kept != list(sets):
-                scrubbed.extend(s for s in sets if s not in keep)
-                option["sets_slots"] = kept
+            if isinstance(sets, dict):
+                kept_dict = {k: v for k, v in sets.items() if k in keep}
+                if len(kept_dict) != len(sets):
+                    scrubbed.extend(k for k in sets if k not in keep)
+                    option["sets_slots"] = kept_dict
+            else:
+                kept = [s for s in sets if s in keep]
+                if kept != list(sets):
+                    scrubbed.extend(s for s in sets if s not in keep)
+                    option["sets_slots"] = kept
     return dropped, sorted(set(scrubbed))
 
 
@@ -224,7 +245,11 @@ def ingest_one(
         )
         return None
 
-    topic_id = story["topics"]["knowledge_domain"]
+    topic_id = primary_topic_id(story)
+    # Backfill axis key in story["topics"] when older builds stored story_element only in build_record.request.topic.
+    axis_name = topic_id.split(".", 1)[0]
+    if isinstance(story.get("topics"), dict) and axis_name in story["topics"] and not story["topics"].get(axis_name):
+        story["topics"][axis_name] = topic_id
     topic = topic_id.split(".")[-1]
     band = band_token(story["age_band"])
     depth = args.depth

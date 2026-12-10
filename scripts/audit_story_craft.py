@@ -38,7 +38,11 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 STORIES_DIR = REPO_ROOT / "story_definitions" / "stories" / "pilot"
 ARCHIVE_DIR = REPO_ROOT / "story_definitions" / "stories" / "archive_v1"
 
-PATH_SHAPES = [("s1", a, "s3", b) for a in ("s2a", "s2b") for b in ("s4a", "s4b")]
+PATH_SHAPES = (
+    [("s1", a, "s3", b) for a in ("s2a", "s2b") for b in ("s4a", "s4b")]
+    + [("s1", "s2", "s3", b) for b in ("s4a", "s4b")]
+    + [("s1", "s2", "s3", "s4")]
+)
 
 
 @dataclass
@@ -73,7 +77,8 @@ def audit_story(story: dict[str, Any], path: Path) -> StoryAudit:
         pattern=story["pattern"],
         teller=story["teller"],
     )
-    audit.findings = check_story(story, ceiling_for_band(story["age_band"]))
+    effective_ceiling = int(record.get("segment_word_ceiling") or ceiling_for_band(story["age_band"]))
+    audit.findings = check_story(story, effective_ceiling)
 
     segment_words: dict[str, int] = {}
     spreads: list[float] = []

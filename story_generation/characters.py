@@ -92,6 +92,7 @@ class Character:
     flaw: str = ""
     contradiction: str = ""
     habit: str = ""
+    facets: List[str] = field(default_factory=list)
     voice_note: str = ""
     voice_lines: List[str] = field(default_factory=list)
     signature: str = ""
@@ -198,6 +199,7 @@ def _char_from(raw: Dict[str, Any], role: str) -> Character:
         flaw=raw.get("flaw", ""),
         contradiction=raw.get("contradiction", ""),
         habit=raw.get("habit", ""),
+        facets=list(raw.get("facets", []) or []),
         voice_note=voice.get("note", "") if isinstance(voice, dict) else str(voice),
         voice_lines=list(voice.get("lines", [])) if isinstance(voice, dict) else [],
         signature=raw.get("signature", ""),
@@ -610,6 +612,25 @@ def _name_token(c: Character, fixed_names: bool = True) -> str:
     return c.name if fixed_names or not c.name_slot else f"{{{c.name_slot}}}"
 
 
+# Number of personality facets sampled per story from a character's `facets` list
+# so the planner chooses the expression that fits THIS topic best without collapsing
+# into the same stereotype on every story.
+SAMPLED_FACETS_PER_STORY = 2
+
+
+def sample_character_facets(c: Character, seed: int, count: int = SAMPLED_FACETS_PER_STORY) -> List[str]:
+    """Deterministically sample `count` distinct facets for this character and story seed."""
+    if not c.facets:
+        return []
+    if len(c.facets) <= count:
+        return list(c.facets)
+    # Mix character id deterministically into seed so sibling characters in the
+    # same story draw independently and rotate smoothly across seeds.
+    char_offset = sum((idx + 1) * ord(ch) for idx, ch in enumerate(c.id))
+    rng = random.Random(int(seed) * 1009 + char_offset)
+    return rng.sample(list(c.facets), count)
+
+
 def character_card(
     c: Character,
     age_band: str,
@@ -619,6 +640,7 @@ def character_card(
     entries_shown: int = 3,
     fixed_names: bool = True,
     want_here: Optional[str] = None,
+    seed: int = 0,
 ) -> str:
     """
     One character as prompt text.
@@ -669,14 +691,16 @@ def character_card(
     if c.contradiction:
         lines.append(f"  but also: {c.contradiction}")
     if c.habit:
-        lines.append(f"  habit: {c.habit}")
+        lines.append(f"  optional habit (light seasoning — use ONLY if it fits this scene naturally; skip if forced): {c.habit}")
     if c.signature:
-        lines.append(f"  signature detail: {c.signature}")
+        lines.append(f"  optional signature detail (light touch only, skip if out of place): {c.signature}")
+    if c.facets and purpose == "plan":
+        sampled = sample_character_facets(c, seed=seed)
+        lines.append("  personality expressions dealt for THIS story (pick whichever ONE fits this topic's world best; ignore the other):")
+        for facet in sampled:
+            lines.append(f"    - {facet}")
     if c.voice_note:
-        lines.append(f"  voice: {c.voice_note}")
-    if purpose != "prose":
-        for ln in c.voice_lines[:3]:
-            lines.append(f'    e.g. "{ln}"')
+        lines.append(f"  voice (underlying rhythm — vary phrasing fresh every story, NEVER repeat a stock catchphrase): {c.voice_note}")
     seen = c.by_band.get(age_band)
     if seen:
         lines.append(f"  at {age_band}, what the listener sees of them: {seen}")
@@ -739,16 +763,23 @@ CAST_RULES_PLAN = (
     "in THE CAST above. Grown-ups know their own field and share what they know when the child asks, looks confused, "
     "or has tried first — they never take over the child's activity or lecture unprompted. A grown-up may be wrong "
     "once about a plan, timing, or mood, never about a plain fact in their own field. Write each person's want_here "
-    "as what they want TODAY in fresh words (do not paste the card's standing want)."
+    "as what they want TODAY in fresh words (do not paste the card's standing want or recycle stock catchphrases). "
+    "WORLD-BELONGING & PREMISE: every invented prop, toy, animal, or funny name MUST grow organically out of THIS "
+    "story's real setting and biology — never staple an unrelated animal/toy or anatomically mismatched name (such as "
+    "a knee-named walrus in a bakery) onto the scene. If a character gets excited and launches a pretend game or "
+    "mini-show, ground it in one quick, humorous beat so a first-time listener immediately understands what they are "
+    "doing and who (if anyone) is watching."
 )
 
 CAST_RULES_PROSE = (
     "Cast rules: use only the named humans listed above; do not invent new named humans (unnamed people such as a "
-    "passer-by are fine; animals and objects may be named). Do not mention anyone from a card's 'who they are to the "
-    "others' line who does not have their own card above. Keep each person's voice and signature detail; do not describe "
-    "their looks. Use a person's name at most once per paragraph, then pronouns or their relationship to the lead. "
-    "Follow each grown-up's 'how they share it' manner, and give the child their own paragraph to look, try, or answer "
-    "after a grown-up asks a question."
+    "passer-by are fine; animals and objects may be named ONLY when they belong naturally to this scene and keep real "
+    "biology). Do not mention anyone from a card's 'who they are to the others' line who does not have their own card "
+    "above. Capture each person's underlying temperament and speech rhythm in fresh, natural dialogue every story — "
+    "NEVER recycle verbatim stock catchphrases, and use an optional habit/signature detail lightly only when it fits "
+    "this scene; do not describe their looks. Use a person's name at most once per paragraph, then pronouns or their "
+    "relationship to the lead. Follow each grown-up's 'how they share it' manner, and give the child their own "
+    "paragraph to look, try, or answer after a grown-up asks a question."
 )
 
 
@@ -759,6 +790,7 @@ def cast_block(
     purpose: str = "plan",
     wants_here: Optional[Dict[str, str]] = None,
     used_ids: Optional[Sequence[str]] = None,
+    seed: int = 0,
 ) -> str:
     """
     The cast as one prompt block, with the rule that closes the door on strangers.
@@ -784,17 +816,17 @@ def cast_block(
     parts: List[str] = ["--- THE CAST (these people, and no other named humans) ---"]
     parts.append(character_card(
         pick.lead, age_band, purpose, lead_role,
-        _ledger_entries(registry, pick.lead.id), shown, fixed, wants_here.get(pick.lead.id),
+        _ledger_entries(registry, pick.lead.id), shown, fixed, wants_here.get(pick.lead.id), seed=seed,
     ))
     if wanted(pick.second):
         parts.append(character_card(
             pick.second, age_band, purpose, second_role,
-            _ledger_entries(registry, pick.second.id), shown, fixed, wants_here.get(pick.second.id),
+            _ledger_entries(registry, pick.second.id), shown, fixed, wants_here.get(pick.second.id), seed=seed,
         ))
     if wanted(pick.local):
         parts.append(character_card(
             pick.local, age_band, purpose, local_role,
-            None, shown, fixed, wants_here.get(pick.local.id),
+            None, shown, fixed, wants_here.get(pick.local.id), seed=seed,
         ))
     if wanted(pick.fixture):
         parts.append(f"{pick.fixture.name}: {pick.fixture.note} Available; may appear; never the subject.")

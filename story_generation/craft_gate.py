@@ -28,10 +28,10 @@ from typing import Any, Dict, List
 # on the slider in stories.html.
 SEGMENT_WORD_CEILING: Dict[str, int] = {
     "3-4": 130,
-    "5-6": 200,
-    "7-8": 280,
-    "9-10": 360,
-    "11-12": 440,
+    "5-6": 210,
+    "7-8": 325,
+    "9-10": 425,
+    "11-12": 525,
 }
 
 # A segment this long that arrives as ONE paragraph is almost always a

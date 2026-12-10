@@ -51,6 +51,19 @@ def _check(condition: bool, issues: list[str], message: str) -> None:
         issues.append(message)
 
 
+def primary_topic_id(story: dict[str, Any]) -> str | None:
+    """Resolve the story's primary topic across all 4 knowledge-graph axes."""
+    topics = story.get("topics") or {}
+    for axis in ("knowledge_domain", "story_element", "sel_theme", "value_lesson"):
+        val = topics.get(axis)
+        if isinstance(val, str) and val.strip():
+            return val.strip()
+    req_topic = ((story.get("build_record") or {}).get("request") or {}).get("topic")
+    if isinstance(req_topic, str) and req_topic.strip():
+        return req_topic.strip()
+    return None
+
+
 def validate_story(story: dict[str, Any], topic_ids: set[str]) -> list[str]:
     """All structural rules for one pilot story; empty list means valid."""
     issues: list[str] = []
@@ -88,7 +101,7 @@ def validate_story(story: dict[str, Any], topic_ids: set[str]) -> list[str]:
         issues,
         f"{story_id}: unknown teller {story['teller']!r}",
     )
-    main_topic = story["topics"].get("knowledge_domain")
+    main_topic = primary_topic_id(story)
     _check(
         main_topic in topic_ids,
         issues,
@@ -108,8 +121,14 @@ def validate_story(story: dict[str, Any], topic_ids: set[str]) -> list[str]:
         f"{story_id}: start segment missing",
     )
 
+    shape = story.get("shape") or ("linear" if not story["choice_points"] else "braid")
+    expected_ending_count = 1 if shape == "linear" else 2
     endings = [s for s in story["segments"] if s["next"] is None]
-    _check(len(endings) == 2, issues, f"{story_id}: expected 2 endings")
+    _check(
+        len(endings) == expected_ending_count,
+        issues,
+        f"{story_id}: expected {expected_ending_count} ending(s) for shape {shape!r}, found {len(endings)}",
+    )
 
     for segment in story["segments"]:
         nxt = segment["next"]
@@ -165,11 +184,18 @@ def validate_story(story: dict[str, Any], topic_ids: set[str]) -> list[str]:
             )
         else:
             final_choice_ids.add(choice["id"])
-    _check(
-        len(final_choice_ids) == 1,
-        issues,
-        f"{story_id}: expected exactly one splitting (final) choice",
-    )
+    if shape == "linear":
+        _check(
+            len(story["choice_points"]) == 0,
+            issues,
+            f"{story_id}: linear story must have 0 choice points",
+        )
+    else:
+        _check(
+            len(final_choice_ids) == 1,
+            issues,
+            f"{story_id}: expected exactly one splitting (final) choice",
+        )
 
     declared_slots = set(story["slots"])
     _check(
@@ -204,8 +230,22 @@ def validate_story(story: dict[str, Any], topic_ids: set[str]) -> list[str]:
         slot
         for choice in story["choice_points"]
         for option in choice["options"]
-        for slot in option["sets_slots"]
+        for slot in (option.get("sets_slots") or {})
     }
+    for micro in story.get("micro_interactions") or []:
+        _check(
+            micro.get("after_segment") in segments,
+            issues,
+            f"{story_id}: micro_interaction {micro.get('id')!r} has unknown after_segment {micro.get('after_segment')!r}",
+        )
+        _check(
+            len(micro.get("options") or []) == 2,
+            issues,
+            f"{story_id}: micro_interaction {micro.get('id')!r} needs exactly 2 options",
+        )
+        for option in micro.get("options") or []:
+            for slot in (option.get("sets_slots") or {}):
+                set_slots.add(slot)
     _check(
         set_slots <= declared_slots,
         issues,
@@ -218,6 +258,10 @@ def validate_story(story: dict[str, Any], topic_ids: set[str]) -> list[str]:
     for choice in story["choice_points"]:
         display_texts.append(choice["question"])
         display_texts += [option["label"] for option in choice["options"]]
+    for micro in story.get("micro_interactions") or []:
+        display_texts.append(str(micro.get("prompt") or ""))
+        for option in micro.get("options") or []:
+            display_texts.append(str(option.get("reaction") or ""))
     for text in display_texts:
         for pattern, reason in BANNED_LANGUAGE_PATTERNS:
             match = pattern.search(text)
@@ -301,6 +345,10 @@ PILOT_CATEGORIES = [
     "knowledge_domain.princesses_and_princes",
     "knowledge_domain.knights_and_castles",
     "knowledge_domain.animal_babies",
+    # 2026-12 Step 3 V1 Hybrid batch: standalone topics not yet in the parent map.
+    "knowledge_domain.rainbows",
+    "story_element.unicorns",
+    "story_element.magic_doors",
 ]
 # The map is drawn in 3D and orbited by the viewer, so positions are points
 # on nested spheres: categories on a big one, their deep dives on small ones.
@@ -331,9 +379,9 @@ def build_explorer_data(stories: list[dict[str, Any]]) -> dict[str, Any]:
     registry = load_default_registry()
     stories_by_topic: dict[str, list[dict[str, Any]]] = {}
     for story in stories:
-        stories_by_topic.setdefault(story["topics"]["knowledge_domain"], []).append(
-            story
-        )
+        topic_key = primary_topic_id(story)
+        if topic_key:
+            stories_by_topic.setdefault(topic_key, []).append(story)
 
     topics: list[dict[str, Any]] = []
     shown: dict[str, dict[str, Any]] = {}
