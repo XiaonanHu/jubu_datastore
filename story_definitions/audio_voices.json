@@ -8,7 +8,15 @@
   "age_bands": {
     "3-4": {
       "sentence_pause_ms": 400,
-      "speed": 0.92
+      "speed": 0.92,
+      "languages": {
+        "zh": {
+          "provider": "openrouter",
+          "model_id": "bytedance-seed/seed-tts-3-0",
+          "voice_id": "multi_female_wenrouzhishijieshuonv_v3_uranus_bigtts",
+          "sentence_pause_ms": 0
+        }
+      }
     },
     "5-6": {
       "speed": 0.95,
@@ -17,7 +25,15 @@
       "short_sentence_pause_ms": 200
     },
     "7-8": {
-      "sentence_pause_ms": 300
+      "sentence_pause_ms": 300,
+      "languages": {
+        "zh": {
+          "provider": "openrouter",
+          "model_id": "bytedance-seed/seed-tts-3-0",
+          "voice_id": "multi_female_wenrouzhishijieshuonv_v3_uranus_bigtts",
+          "sentence_pause_ms": 0
+        }
+      }
     },
     "9-10": {
       "sentence_pause_ms": 250
