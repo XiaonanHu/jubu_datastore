@@ -182,3 +182,54 @@ def substitute_slot_values(
         rest = rest[close_brace + 1 :]
     pieces.append(rest)
     return "".join(pieces)
+
+
+def narration_units(story: dict[str, Any]) -> list[tuple[str, str]]:
+    """(unit_id, prose) pairs to voice: every segment, every tap-choice
+    question, and every micro-interaction prompt + option reaction — each
+    becomes one or more paragraph chunks."""
+    units = [(segment["id"], segment["text"]) for segment in story["segments"]]
+    units.extend(
+        (choice_point["id"], choice_point["question"])
+        for choice_point in story["choice_points"]
+    )
+    for micro in story.get("micro_interactions") or []:
+        mid = micro["id"]
+        if micro.get("prompt"):
+            units.append((f"{mid}_prompt", micro["prompt"]))
+        for opt_idx, opt in enumerate(micro.get("options") or []):
+            if opt.get("reaction"):
+                units.append((f"{mid}_r{opt_idx}", opt["reaction"]))
+    return units
+
+
+def finite_chunk_slot(
+    chunk_text: str, slots: dict[str, Any]
+) -> tuple[str, list[str]] | None:
+    """Return (slot_name, allowed_values) if chunk_text contains a declared
+    slot with finite allowed_values (e.g. playful_callback playthrough slots
+    pre-generated as finite MP3 variants so playback needs zero runtime TTS)."""
+    finite = [
+        (token, list(slots[token]["allowed_values"]))
+        for token in declared_slot_tokens(chunk_text, slots)
+        if slots[token].get("allowed_values")
+    ]
+    if not finite:
+        return None
+    if len(finite) > 1:
+        names = [name for name, _ in finite]
+        raise ValueError(
+            f"chunk contains multiple finite slots ({names}); at most one is supported"
+        )
+    return finite[0]
+
+
+def variant_file_name(
+    unit_id: str, chunk_index: int, variant_index: int, is_default: bool
+) -> str:
+    """Clip filename for one finite-slot variant. Strictly [a-z0-9_]+.mp3 to
+    match buju_website/api/pilot-audio.js CLIP_PATH_PATTERN. Reuses the base
+    clip filename for the default value so we never duplicate an identical MP3."""
+    if is_default:
+        return f"{unit_id}_{chunk_index:02d}.mp3"
+    return f"{unit_id}_{chunk_index:02d}_v{variant_index}.mp3"

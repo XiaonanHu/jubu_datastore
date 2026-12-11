@@ -27,11 +27,13 @@ from typing import Any
 
 import build_story_explorer as bse  # same directory; reuse loader + validator
 import story_audio_chunks
+import story_lifecycle
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 OUT_DIR = REPO_ROOT / "story_definitions" / "preview" / "pilot_site"
 EXPLORER_HTML = REPO_ROOT / "story_definitions" / "preview" / "story_explorer.html"
 AUDIO_MANIFEST = REPO_ROOT / "story_definitions" / "audio_manifest.json"
+MEDIA_MANIFEST = REPO_ROOT / "story_definitions" / "media_manifest.json"
 PARENT_DESCRIPTIONS = REPO_ROOT / "story_definitions" / "parent_descriptions.json"
 
 # Split markers for the single inline <script> in the built explorer.
@@ -86,11 +88,7 @@ def story_audio_field(
      with the chosen name (this mp3 is the default-name fallback)}.
     """
     slots = story.get("slots") or {}
-    unit_prose = {segment["id"]: segment["text"] for segment in story["segments"]}
-    unit_prose.update(
-        (choice_point["id"], choice_point["question"])
-        for choice_point in story["choice_points"]
-    )
+    unit_prose = dict(story_audio_chunks.narration_units(story))
     manifest_segments = manifest_entry.get("segments", {})
     if not manifest_segments:
         # Distinct from staleness: nothing changed, the English pass never ran.
@@ -116,16 +114,34 @@ def story_audio_field(
                 f"generate_story_audio.py for this story"
             )
             return None
-        stamped_segments[unit_id] = [
-            {
+        stamped_chunks: list[dict[str, Any]] = []
+        for chunk_entry in manifest_chunks:
+            chunk_text = chunks[chunk_entry["i"]]
+            stamped: dict[str, Any] = {
                 "i": chunk_entry["i"],
                 "file": chunk_entry["file"],
                 "has_slot": bool(
-                    story_audio_chunks.declared_slot_tokens(chunks[chunk_entry["i"]], slots)
+                    story_audio_chunks.declared_slot_tokens(chunk_text, slots)
                 ),
             }
-            for chunk_entry in manifest_chunks
-        ]
+            finite = story_audio_chunks.finite_chunk_slot(chunk_text, slots)
+            if finite is not None:
+                slot_name, allowed_values = finite
+                manifest_variants = chunk_entry.get("variants") or {}
+                if not all(val in manifest_variants for val in allowed_values):
+                    print(
+                        f"WARNING: audio manifest is missing slot variants for "
+                        f"{story['id']} (unit {unit_id}#{chunk_entry['i']}, "
+                        f"slot {slot_name}) — skipping its audio; re-run "
+                        f"generate_story_audio.py for this story"
+                    )
+                    return None
+                stamped["slot"] = slot_name
+                stamped["variants"] = {
+                    val: manifest_variants[val] for val in allowed_values
+                }
+            stamped_chunks.append(stamped)
+        stamped_segments[unit_id] = stamped_chunks
     audio_field = {
         # Delivery settings ride along so the read-time name-narration
         # endpoint re-voices chunks to match the pre-generated clips
@@ -163,8 +179,8 @@ def build_parent_data(stories: list[dict[str, Any]]) -> dict[str, Any]:
     topics: dict[str, str] = {}
     out_stories: list[dict[str, Any]] = []
     for story in sorted(stories, key=lambda s: (s["title"])):
-        topic_id = story["topics"]["knowledge_domain"]
-        if topic_id not in topics:
+        topic_id = bse.primary_topic_id(story) or ""
+        if topic_id and topic_id not in topics:
             node = registry.get_node(topic_id)
             topics[topic_id] = node.display_name if node else topic_id.split(".")[-1]
         segments = {
@@ -178,6 +194,8 @@ def build_parent_data(stories: list[dict[str, Any]]) -> dict[str, Any]:
                 "options": [
                     {
                         "say_word": opt["say_word"],
+                        **({"spoken_sentence": opt["spoken_sentence"]} if opt.get("spoken_sentence") else {}),
+                        **({"match_keywords": opt["match_keywords"]} if opt.get("match_keywords") else {}),
                         "label": opt["label"],
                         "next_segment": opt["next_segment"],
                         "sets_slots": opt.get("sets_slots", {}),
@@ -193,9 +211,11 @@ def build_parent_data(stories: list[dict[str, Any]]) -> dict[str, Any]:
                 "kind": slot["kind"],
                 "ask_child": slot["ask_child"],
                 "default": slot["default"],
+                **({"allowed_values": slot["allowed_values"]} if slot.get("allowed_values") else {}),
             }
             for name, slot in story["slots"].items()
         }
+        ingested_at = story_lifecycle.story_ingested_at(story)
         parent_story = {
             "id": story["id"],
             "title": story["title"],
@@ -203,31 +223,65 @@ def build_parent_data(stories: list[dict[str, Any]]) -> dict[str, Any]:
             "age_band": story["age_band"],
             "topic": topic_id,
             "depth": story["depth"],
+            **({"ingested_at": ingested_at} if ingested_at else {}),
+            **({"shape": story["shape"]} if story.get("shape") else {}),
             "minutes": _reading_minutes(story),
             "start": story["start_segment"],
             "segments": segments,
             "choices": choices,
             "slots": slots,
+            **({"micro_interactions": story["micro_interactions"]} if story.get("micro_interactions") else {}),
+            **({"callback_sentences": story["callback_sentences"]} if story.get("callback_sentences") else {}),
         }
+        if story.get("narration"):
+            parent_narration: dict[str, Any] = {}
+            for lang_code, lang_data in story["narration"].items():
+                if not isinstance(lang_data, dict):
+                    continue
+                clean = {
+                    k: v
+                    for k, v in lang_data.items()
+                    if k in (
+                        "title", "spine", "segments", "choice_points",
+                        "choice_options", "micro_interactions", "slots",
+                        "slot_variants", "callback_sentences",
+                    )
+                }
+                if clean:
+                    parent_narration[lang_code] = clean
+            if parent_narration:
+                parent_story["narration"] = parent_narration
         if story["id"] in audio_manifest:
             entry = audio_manifest[story["id"]]
             audio_field = story_audio_field(story, entry)
             if audio_field is not None:
                 parent_story["audio"] = audio_field
-                # Languages this story can be HEARD in. The page text stays
-                # English; these are alternate narration tracks, and their
+                # Languages this story can be HEARD in. Alternate narration
                 # clips share the English filenames one directory down
                 # (<story_id>/<lang>/<file>), so the player only swaps the
-                # path. Listed only when a language covers every unit the
-                # English covers — a partial track would switch language
-                # mid-story.
-                # Compare UNIT IDS against the English ones — audio_field's own
-                # keys are voice_id/model_id/speed/..., which no language track
-                # will ever be a superset of.
-                english_units = set(audio_field["segments"])
+                # path. Listed only when a language covers every unit, chunk
+                # count, and finite-slot variant the English covers — a partial
+                # track would switch language mid-story.
+                english_segments = audio_field["segments"]
                 langs = []
                 for code, track in (entry.get("languages") or {}).items():
-                    if set(track.get("segments") or {}) >= english_units:
+                    track_segments = track.get("segments") or {}
+                    complete = True
+                    for unit_id, en_chunks in english_segments.items():
+                        tr_chunks = track_segments.get(unit_id)
+                        if not tr_chunks or len(tr_chunks) != len(en_chunks):
+                            complete = False
+                            break
+                        for en_c, tr_c in zip(en_chunks, tr_chunks):
+                            en_vars = en_c.get("variants") or {}
+                            if en_vars:
+                                tr_vars = tr_c.get("variants") or {}
+                                if not all(val in tr_vars for val in en_vars):
+                                    complete = False
+                                    break
+                        if not complete:
+                            break
+                    if complete:
                         langs.append(code)
                 if langs:
                     parent_story["audio_langs"] = sorted(langs)
@@ -235,23 +289,54 @@ def build_parent_data(stories: list[dict[str, Any]]) -> dict[str, Any]:
     return {
         "topics": topics,
         "stories": out_stories,
-        "graph": build_parent_graph(stories),
+        "graph": build_parent_graph(stories, registry=registry),
     }
 
 
 # Similarity super-groups for the parent map: wedges laid out in this order
 # around the disc, so neighbouring wedges hold related themes (space→earth→
 # water→life→food→mind→arts→machines→space). Categories inside a group
-# cluster tightly; their deep dives ring each category. Every category in
-# build_story_explorer.PILOT_CATEGORIES must appear exactly once here —
-# the build fails loudly if the two lists drift apart.
+# cluster tightly; their deep dives ring each category.
+#
+# PARENT_MAP_GROUPS holds the curated base placements for PILOT_CATEGORIES.
+# Any newly ingested story topic not listed here is placed automatically via
+# _infer_map_group() (adjacent knowledge-graph neighbours first, then the
+# node's knowledge-graph region, then axis fallback), so new topics never
+# vanish from the map.
 _KD = "knowledge_domain."
+
+REGION_TO_MAP_GROUP: dict[str, str] = {
+    "space": "space",
+    "nature_and_earth": "earth",
+    "people_and_places": "earth",
+    "adventure_and_exploration": "earth",
+    "animals": "life",
+    "plants_and_life": "life",
+    "human_body": "mind",
+    "mystery_and_shivers": "mind",
+    "arts_and_music": "arts",
+    "fantasy_and_magic": "arts",
+    "creatures_and_companions": "arts",
+    "long_ago": "arts",
+    "everyday_heroes": "arts",
+    "how_things_work": "machines",
+    "machines_and_vehicles": "machines",
+    "numbers_and_patterns": "machines",
+}
+
+
+def _full_topic_id(entry: str) -> str:
+    """Accept bare knowledge_domain slugs or explicit `<axis>.<slug>` ids."""
+    return entry if "." in entry else _KD + entry
+
+
 PARENT_MAP_GROUPS: list[tuple[str, list[str]]] = [
     ("space", ["planets", "the_solar_system", "the_moon", "the_sun",
                "stars_and_constellations", "black_holes", "comets_and_meteors",
                "gravity", "astronauts_and_space_travel", "day_and_night"]),
     ("earth", ["volcanoes", "earthquakes", "plate_tectonics",
-               "rocks_and_minerals", "islands", "weather", "maps_and_globes"]),
+               "rocks_and_minerals", "islands", "weather", "rainbows",
+               "maps_and_globes"]),
     ("water", ["oceans_and_tides", "ocean_animals", "whales_and_dolphins",
                "frogs_and_amphibians"]),
     ("life", ["insects", "birds", "rainforests", "dinosaurs",
@@ -261,7 +346,8 @@ PARENT_MAP_GROUPS: list[tuple[str, list[str]]] = [
     ("arts", ["musical_instruments", "sound_and_echoes", "drawing_and_animation",
               "theater_and_pretending", "shapes_and_symmetry",
               "clothes_and_fashion", "colors_and_mixing",
-              "fairy_tales", "princesses_and_princes", "knights_and_castles"]),
+              "fairy_tales", "princesses_and_princes", "knights_and_castles",
+              "story_element.unicorns", "story_element.magic_doors"]),
     ("machines", ["computers_and_code", "robots", "engines_and_vehicles",
                   "magnets", "inventions"]),
 ]
@@ -285,22 +371,91 @@ def _child_ring(count: int) -> float:
     return min(62.0, max(38.0, 4.8 * count))
 
 
-def _disc_positions(child_counts: dict[str, int]) -> dict[str, tuple[float, float, float]]:
-    grouped = [(g, cats) for g, cats in PARENT_MAP_GROUPS]
+def _infer_map_group(
+    topic_id: str,
+    registry: Any,
+    known_group_of: dict[str, str],
+    incoming_adj: dict[str, set[str]],
+    group_order: list[str],
+) -> str:
+    """Assign an uncurated topic to one of the 8 parent-map wedges.
+
+    Prefers the majority wedge of already-placed adjacent topics in the
+    knowledge graph (so closely linked topics land in the same territory),
+    falling back to ``REGION_TO_MAP_GROUP[node.region]`` and finally the
+    node's axis.
+    """
+    node = registry.get_node(topic_id) if registry.has_node(topic_id) else None
+    region_guess = (
+        REGION_TO_MAP_GROUP.get(node.region or "") if node is not None else None
+    )
+    if node is not None:
+        neighbors = set(node.edges.adjacent) | incoming_adj.get(topic_id, set())
+        votes: dict[str, int] = {}
+        for nbr_id in neighbors:
+            grp = known_group_of.get(nbr_id)
+            if not grp and registry.has_node(nbr_id):
+                parent_id = registry.get_node(nbr_id).subtopic_of
+                if parent_id:
+                    grp = known_group_of.get(parent_id)
+            if grp:
+                votes[grp] = votes.get(grp, 0) + 1
+        if votes:
+            best_count = max(votes.values())
+            tied = [g for g in group_order if votes.get(g) == best_count]
+            if region_guess in tied:
+                return region_guess
+            return tied[0]
+        if region_guess:
+            return region_guess
+        if node.axis == "story_element":
+            return "arts"
+        if node.axis in ("sel_theme", "value_lesson"):
+            return "mind"
+    return "earth"
+
+
+def _disc_positions(
+    child_counts: dict[str, int],
+    active_categories: list[str],
+    registry: Any,
+) -> tuple[dict[str, tuple[float, float, float]], dict[str, tuple[float, float]], dict[str, str]]:
+    grouped: list[tuple[str, list[str]]] = [
+        (g, [_full_topic_id(c) for c in cats]) for g, cats in PARENT_MAP_GROUPS
+    ]
     listed = [c for _, cats in grouped for c in cats]
-    expected = sorted(bse.PILOT_CATEGORIES)
-    if sorted(_KD + c for c in listed) != expected:
-        missing = set(expected) - {_KD + c for c in listed}
-        extra = {_KD + c for c in listed} - set(expected)
+    expected_base = sorted(bse.PILOT_CATEGORIES)
+    if sorted(listed) != expected_base:
+        missing = set(expected_base) - set(listed)
+        extra = set(listed) - set(expected_base)
         raise SystemExit(
             f"PARENT_MAP_GROUPS out of sync with PILOT_CATEGORIES: "
             f"missing={sorted(missing)} extra={sorted(extra)}"
         )
+
+    group_order = [g for g, _ in grouped]
+    group_of_cat: dict[str, str] = {
+        cat: group for group, cats in grouped for cat in cats
+    }
+    cats_by_group: dict[str, list[str]] = {g: cats for g, cats in grouped}
+
+    extras = [cid for cid in active_categories if cid not in group_of_cat]
+    if extras:
+        incoming_adj: dict[str, set[str]] = {}
+        for axis in ("knowledge_domain", "story_element", "sel_theme", "value_lesson"):
+            for n in registry.nodes_for_axis(axis):
+                for adj in n.edges.adjacent:
+                    incoming_adj.setdefault(adj, set()).add(n.id)
+        for cid in extras:
+            grp = _infer_map_group(cid, registry, group_of_cat, incoming_adj, group_order)
+            cats_by_group[grp].append(cid)
+            group_of_cat[cid] = grp
+
     # Wedge angle follows how much stuff a group actually holds (its
     # categories plus their deep dives), so dense groups get room and
     # sparse ones don't leave a gap.
     weights = [
-        sum(1 + child_counts.get(_KD + c, 0) for c in cats) for _, cats in grouped
+        sum(1 + child_counts.get(c, 0) for c in cats) for _, cats in grouped
     ]
     total_w = float(sum(weights))
     pos: dict[str, tuple[float, float, float]] = {}
@@ -323,9 +478,9 @@ def _disc_positions(child_counts: dict[str, int]) -> dict[str, tuple[float, floa
                 a = theta + wedge * (0.12 + 0.76 * ((i * GOLDEN) % 1.0))
             x = r * math.cos(a)
             y = r * math.sin(a) * Y_SQUASH
-            pos[_KD + cat] = (round(x, 2), round(y, 2), a)
+            pos[cat] = (round(x, 2), round(y, 2), a)
         theta += wedge
-    return pos, sectors
+    return pos, sectors, group_of_cat
 
 
 def _bulge(x: float, y: float) -> float:
@@ -333,7 +488,9 @@ def _bulge(x: float, y: float) -> float:
     return round(0.5 * math.sqrt(max(0.0, BULGE_RADIUS ** 2 - d2)) - 60.0, 2)
 
 
-def build_parent_graph(stories: list[dict[str, Any]]) -> dict[str, Any]:
+def build_parent_graph(
+    stories: list[dict[str, Any]], registry: Any | None = None
+) -> dict[str, Any]:
     """The topic map for the parent page: positions + edges + story counts.
 
     Unlike the admin explorer's full sphere, the parent map is a clustered
@@ -342,19 +499,17 @@ def build_parent_graph(stories: list[dict[str, Any]]) -> dict[str, Any]:
     and a mild z bulge gives parallax under the page's clamped rotation.
     Ships ONLY parent-safe fields — no framing / vocabulary / avoid lists.
     """
+    if registry is None:
+        registry = bse.load_default_registry()
     expl = bse.build_explorer_data(stories)  # reuse counts, names, edges
+    active_categories = [c["id"] for c in expl["categories"]]
     child_counts: dict[str, int] = {}
     for t in expl["topics"]:
         if t["parent"]:
             child_counts[t["parent"]] = child_counts.get(t["parent"], 0) + 1
-    cat_pos, sectors = _disc_positions(child_counts)
-
-    # Which wedge (similarity group) each category belongs to. Deep dives
-    # inherit their parent's wedge. The map uses this for wedge colours,
-    # region boundary lines and the watermark decor layer.
-    group_of_cat = {
-        _KD + cat: group for group, cats in PARENT_MAP_GROUPS for cat in cats
-    }
+    cat_pos, sectors, group_of_cat = _disc_positions(
+        child_counts, active_categories, registry
+    )
 
     nodes: list[dict[str, Any]] = []
     for t in expl["topics"]:
@@ -400,6 +555,14 @@ def build_parent_graph(stories: list[dict[str, Any]]) -> dict[str, Any]:
     _relax(nodes, anchors, node_sector)
 
     kept = {n["id"] for n in nodes}
+    missing_story_topics = sorted({
+        bse.primary_topic_id(s) for s in stories
+        if bse.primary_topic_id(s) and bse.primary_topic_id(s) not in kept
+    })
+    if missing_story_topics:
+        raise SystemExit(
+            f"story topics missing from parent map graph: {missing_story_topics}"
+        )
     edges = [
         {"source": e["source"], "target": e["target"]}
         for e in expl["edges"]
@@ -529,6 +692,17 @@ def main() -> int:
     n = len(data["stories"])
     t = len(data["topics"])
     voiced = sum(1 for story in data["stories"] if "audio" in story)
+    if MEDIA_MANIFEST.is_file():
+        covered = set((json.loads(MEDIA_MANIFEST.read_text(encoding="utf-8")).get("covers") or {}).keys())
+        uncovered_voiced = [
+            story["id"] for story in data["stories"]
+            if "audio" in story and story["id"] not in covered
+        ]
+        if uncovered_voiced:
+            print(
+                f"note: {len(uncovered_voiced)} active voiced story(ies) have no cover in "
+                f"{MEDIA_MANIFEST.name} (e.g. {uncovered_voiced[0]})"
+            )
     print(f"wrote pilot_site: {n} stories ({voiced} voiced), {t} topics -> {OUT_DIR}")
     return 0
 

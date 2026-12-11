@@ -25,6 +25,7 @@ from typing import Any
 
 from jubu_datastore.knowledge_graph.graph_loader import load_default_registry
 from jubu_datastore.knowledge_graph.graph_validator import BANNED_LANGUAGE_PATTERNS
+import story_lifecycle
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 STORIES_DIR = REPO_ROOT / "story_definitions" / "stories" / "pilot"
@@ -277,7 +278,14 @@ def load_stories() -> list[dict[str, Any]]:
     stories = []
     for path in sorted(STORIES_DIR.glob("*.json")):
         with open(path, encoding="utf-8") as f:
-            stories.append(json.load(f))
+            story = json.load(f)
+        if story_lifecycle.is_retired_story(story):
+            print(
+                f"WARNING: skipping retired story still in {STORIES_DIR.name}/: "
+                f"{path.name} (move to story_definitions/stories/retired/)"
+            )
+            continue
+        stories.append(story)
     return stories
 
 
@@ -374,6 +382,38 @@ def _sphere_points(count: int, radius: float) -> list[tuple[float, float, float]
     return points
 
 
+def active_categories(
+    stories: list[dict[str, Any]], registry: Any
+) -> list[str]:
+    """Base pilot categories plus any top-level topic needed by an ingested story.
+
+    Every story in ``stories/pilot/`` must appear on both the explorer and the
+    parent map without requiring manual edits to ``PILOT_CATEGORIES``. Deep-dive
+    stories bring in their ``subtopic_of`` root category (which pulls in all of
+    its sibling deep dives via ``registry.children_of``); standalone topics are
+    appended directly.
+    """
+    categories = list(PILOT_CATEGORIES)
+    seen = set(categories)
+    extras: set[str] = set()
+    for story in stories:
+        topic_id = primary_topic_id(story)
+        if not topic_id or not registry.has_node(topic_id):
+            continue
+        root = registry.get_node(topic_id)
+        visited = {root.id}
+        while root.subtopic_of and registry.has_node(root.subtopic_of):
+            if root.subtopic_of in visited:
+                break
+            root = registry.get_node(root.subtopic_of)
+            visited.add(root.id)
+        if root.id not in seen:
+            extras.add(root.id)
+    for topic_id in sorted(extras):
+        categories.append(topic_id)
+    return categories
+
+
 def build_explorer_data(stories: list[dict[str, Any]]) -> dict[str, Any]:
     """Categories + deep dives as 3D points, with edges and stories."""
     registry = load_default_registry()
@@ -383,11 +423,12 @@ def build_explorer_data(stories: list[dict[str, Any]]) -> dict[str, Any]:
         if topic_key:
             stories_by_topic.setdefault(topic_key, []).append(story)
 
+    categories = active_categories(stories, registry)
     topics: list[dict[str, Any]] = []
     shown: dict[str, dict[str, Any]] = {}
-    category_points = _sphere_points(len(PILOT_CATEGORIES), CATEGORY_SPHERE_RADIUS)
+    category_points = _sphere_points(len(categories), CATEGORY_SPHERE_RADIUS)
 
-    for cluster_index, category_id in enumerate(PILOT_CATEGORIES):
+    for cluster_index, category_id in enumerate(categories):
         category = registry.get_node(category_id)
         cx, cy, cz = category_points[cluster_index]
         treatment = registry.effective_treatment(category.id, 6)
@@ -466,7 +507,7 @@ def build_explorer_data(stories: list[dict[str, Any]]) -> dict[str, Any]:
             )
 
     shown_stories = [
-        story for story in stories if story["topics"]["knowledge_domain"] in shown
+        story for story in stories if primary_topic_id(story) in shown
     ]
     return {
         "topics": topics,
@@ -474,7 +515,7 @@ def build_explorer_data(stories: list[dict[str, Any]]) -> dict[str, Any]:
         "stories": shown_stories,
         "categories": [
             {"id": cid, "cluster": i, "display_name": shown[cid]["display_name"]}
-            for i, cid in enumerate(PILOT_CATEGORIES)
+            for i, cid in enumerate(categories)
         ],
     }
 
