@@ -8,15 +8,7 @@
   "age_bands": {
     "3-4": {
       "sentence_pause_ms": 400,
-      "speed": 0.92,
-      "languages": {
-        "zh": {
-          "provider": "openrouter",
-          "model_id": "bytedance-seed/seed-tts-3-0",
-          "voice_id": "multi_female_wenrouzhishijieshuonv_v3_uranus_bigtts",
-          "sentence_pause_ms": 0
-        }
-      }
+      "speed": 0.92
     },
     "5-6": {
       "speed": 0.95,
@@ -25,26 +17,13 @@
       "short_sentence_pause_ms": 200
     },
     "7-8": {
-      "sentence_pause_ms": 300,
-      "languages": {
-        "zh": {
-          "provider": "openrouter",
-          "model_id": "bytedance-seed/seed-tts-3-0",
-          "voice_id": "multi_female_wenrouzhishijieshuonv_v3_uranus_bigtts",
-          "sentence_pause_ms": 0
-        }
-      }
+      "sentence_pause_ms": 300
     },
     "9-10": {
       "sentence_pause_ms": 250
     },
     "11-12": {
-      "sentence_pause_ms": 200,
-      "languages": {
-        "en": {
-          "voice_id": "f039066f-cdb7-45ed-b51d-1034ae2f04a0"
-        }
-      }
+      "sentence_pause_ms": 200
     }
   },
   "tellers": {
@@ -67,13 +46,97 @@
   },
   "languages": {
     "en": {
-      "voice_id": "32b3f3c5-7171-46aa-abe7-b598964aa793"
+      "provider": "openrouter",
+      "model_id": "fish-audio/s3-pro:free",
+      "voice_id": null,
+      "speed": 1.0,
+      "sentence_pause_ms": 0,
+      "short_sentence_chars": 0,
+      "short_sentence_pause_ms": null
     },
     "hi": {
       "voice_id": "47f3bbb1-e98f-4e0c-92c5-5f0325e1e206"
     },
     "zh": {
-      "voice_id": "6eb8965c-e295-47bd-a9e4-3eeebb3abcff"
+      "provider": "openrouter",
+      "model_id": "bytedance-seed/seed-tts-3-0",
+      "voice_id": "multi_female_wenrouzhishijieshuonv_v3_uranus_bigtts",
+      "sentence_pause_ms": 0,
+      "short_sentence_chars": 0,
+      "short_sentence_pause_ms": null
+    }
+  },
+  "character_voices": {
+    "_readme": "Approved English dialogue casting by character registry ID. The current generator reads one narrator per story. Child dialogue casting is pending.",
+    "en": {
+      "provider": "cartesia",
+      "accent": "general-american",
+      "cast": {
+        "mae": {
+          "voice_id": "b87d697c-0af2-4617-a72f-a17444b32d1b",
+          "voice_name": "Natalie - Caring Specialist"
+        },
+        "hal": {
+          "voice_id": "aec42b73-8c46-4528-a377-537b5ecb8e7b",
+          "voice_name": "Warren - Seasoned Pragmatist"
+        },
+        "dot": {
+          "voice_id": "a2364c9d-1fe3-4553-9eff-100c4fe5ffc8",
+          "voice_name": "Marge - Seasoned Grace"
+        },
+        "lu": {
+          "voice_id": "ed82c17b-4704-4d34-be43-5d19065acdf1",
+          "voice_name": "Carl - Steady Storyteller"
+        },
+        "vee": {
+          "voice_id": "3308b492-50cc-417e-89dd-1f446c574546",
+          "voice_name": "Tara - Confident Ally"
+        },
+        "hana": {
+          "voice_id": "e5a6cd18-d552-4192-9533-82a08cac8f23",
+          "voice_name": "Patricia - Veteran Support"
+        },
+        "marnie": {
+          "voice_id": "fdf6303b-4cfa-4f8e-b7ae-acb398984cf9",
+          "voice_name": "Harley - Comforting Voice"
+        },
+        "bel": {
+          "voice_id": "489b647b-5662-408f-8c95-82e26ef8d29e",
+          "voice_name": "Kate - Practical Voice"
+        },
+        "oz": {
+          "voice_id": "23112795-d54e-4560-9568-791a87c30201",
+          "voice_name": "Darius - Engaging Narrator"
+        },
+        "gus": {
+          "voice_id": "db69127a-dbaf-4fa9-b425-2fe67680c348",
+          "voice_name": "Clint - Rugged Actor"
+        },
+        "zia": {
+          "voice_id": "320f7211-3dc3-4292-89b1-3661e8cac27c",
+          "voice_name": "Evelyn - Peaceful Whisper"
+        },
+        "kip": {
+          "voice_id": "fbf7d2ec-ebea-49f2-8889-a482b9b0a7ed",
+          "voice_name": "Wade 2.0 - Storytelling Host"
+        },
+        "fen": {
+          "voice_id": "050f5a7a-9d2b-4b76-84e3-2d056a0a3eb0",
+          "voice_name": "Kelsey - Ball of energy"
+        },
+        "perdie": {
+          "voice_id": "f4e8781b-a420-4080-81cf-576331238efa",
+          "voice_name": "Samantha - Support Leader"
+        },
+        "ash": {
+          "voice_id": "921034a2-aace-4ef7-87b1-b9bc455c9a15",
+          "voice_name": "Edric - Refined Mentor"
+        },
+        "omi": {
+          "voice_id": "19e399df-5b30-4fba-9d1d-99434f993614",
+          "voice_name": "Edna - Graceful Veteran"
+        }
+      }
     }
   }
 }
