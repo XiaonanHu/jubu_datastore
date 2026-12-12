@@ -673,7 +673,7 @@ def character_card(
         lines.append(f"  write the name as the token {token} every time (a family may rename); default {c.name}")
     if c.job:
         lines.append(f"  {c.job}")
-    if c.ties:
+    if c.ties and purpose == "plan":
         lines.append(f"  who they are to the others: {c.ties}")
     if c.place and purpose == "plan":
         lines.append(f"  usually works at: {c.place} (may also appear elsewhere if the story travels)")
@@ -681,35 +681,29 @@ def character_card(
         lines.append(f"  knows about: {c.expertise}")
     if c.expertise_shows:
         lines.append(f"  how they share it: {c.expertise_shows}")
-    if c.interests_note and purpose == "plan":
-        lines.append(f"  interests: {c.interests_note}")
-    lines.append(f"  wants (standing, across stories): {c.want}")
+    lines.append(f"  temperament: {c.want}")
     if want_here:
-        lines.append(f"  wants in THIS story (the planner's decision): {want_here}")
+        lines.append(f"  wants in THIS story: {want_here}")
     if c.flaw:
         lines.append(f"  flaw: {c.flaw}")
     if c.contradiction:
         lines.append(f"  but also: {c.contradiction}")
-    if c.habit:
-        lines.append(f"  optional habit (light seasoning — use ONLY if it fits this scene naturally; skip if forced): {c.habit}")
-    if c.signature:
-        lines.append(f"  optional signature detail (light touch only, skip if out of place): {c.signature}")
     if c.facets and purpose == "plan":
         sampled = sample_character_facets(c, seed=seed)
         lines.append("  personality expressions dealt for THIS story (pick whichever ONE fits this topic's world best; ignore the other):")
         for facet in sampled:
             lines.append(f"    - {facet}")
     if c.voice_note:
-        lines.append(f"  voice (underlying rhythm — vary phrasing fresh every story, NEVER repeat a stock catchphrase): {c.voice_note}")
+        lines.append(f"  voice: {c.voice_note}")
     seen = c.by_band.get(age_band)
     if seen:
-        lines.append(f"  at {age_band}, what the listener sees of them: {seen}")
+        lines.append(f"  at {age_band}: {seen}")
     if c.safety_beat and purpose == "plan":
-        lines.append(f"  carries the safety beat naturally: {c.safety_beat}")
+        lines.append(f"  safety beat: {c.safety_beat}")
     if c.gifts and purpose == "plan":
-        lines.append("  may give the child ONE small thing from their place to take home (the keepsake), e.g. " + "; ".join(c.gifts))
+        lines.append("  optional keepsake from their place: " + "; ".join(c.gifts))
     if c.storyteller_of and purpose == "plan":
-        lines.append(f"  if they tell the tale, it is from: {c.storyteller_of}")
+        lines.append(f"  if they tell the tale: {c.storyteller_of}")
     for n in c.never:
         if n.lower().startswith("is the lead at"):
             continue
@@ -755,31 +749,17 @@ CAST_RULES = (
 )
 
 CAST_RULES_PLAN = (
-    "Cast rules: the lead MUST appear and the story is about what they want. The others are AVAILABLE: stage them "
-    "only if the story needs them, never just because they were offered. Invent no new named humans (unnamed people "
-    "from the topic's world—such as a street cook, pyramid builder, ferry captain, or passer-by—are welcome and stay "
-    "unnamed; animals and whimsical creatures may be named and given comic personality while keeping real biology). "
-    "Do not stage or mention anyone from a card's 'who they are to the others' line who does not have their own card "
-    "in THE CAST above. Grown-ups know their own field and share what they know when the child asks, looks confused, "
-    "or has tried first — they never take over the child's activity or lecture unprompted. A grown-up may be wrong "
-    "once about a plan, timing, or mood, never about a plain fact in their own field. Write each person's want_here "
-    "as what they want TODAY in fresh words (do not paste the card's standing want or recycle stock catchphrases). "
-    "WORLD-BELONGING & PREMISE: every invented prop, toy, animal, or funny name MUST grow organically out of THIS "
-    "story's real setting and biology — never staple an unrelated animal/toy or anatomically mismatched name (such as "
-    "a knee-named walrus in a bakery) onto the scene. If a character gets excited and launches a pretend game or "
-    "mini-show, ground it in one quick, humorous beat so a first-time listener immediately understands what they are "
-    "doing and who (if anyone) is watching."
+    "Cast rules: the lead MUST appear and drives what happens; others are AVAILABLE only if needed. "
+    "No new named humans (unnamed world people—cook, teacher, pilot—are welcome; animals/creatures may be named while keeping real biology). "
+    "Never mention anyone from a card's 'who they are' line who has no card above. Grown-ups share knowledge when the child asks or tries first, never taking over or lecturing. "
+    "Write each person's want_here fresh for THIS scene — every prop, creature, or activity must belong organically to this setting and be clearly introduced for a first-time listener."
 )
 
 CAST_RULES_PROSE = (
-    "Cast rules: use only the named humans listed above; do not invent new named humans (unnamed people such as a "
-    "passer-by are fine; animals and objects may be named ONLY when they belong naturally to this scene and keep real "
-    "biology). Do not mention anyone from a card's 'who they are to the others' line who does not have their own card "
-    "above. Capture each person's underlying temperament and speech rhythm in fresh, natural dialogue every story — "
-    "NEVER recycle verbatim stock catchphrases, and use an optional habit/signature detail lightly only when it fits "
-    "this scene; do not describe their looks. Use a person's name at most once per paragraph, then pronouns or their "
-    "relationship to the lead. Follow each grown-up's 'how they share it' manner, and give the child their own "
-    "paragraph to look, try, or answer after a grown-up asks a question."
+    "Cast rules: use only the named humans above (unnamed world people are fine; named animals must keep real biology). "
+    "Never mention anyone without a card above. Write fresh, natural dialogue true to each person's temperament without repeating mechanical catchphrases or describing looks. "
+    "Introduce any prop, grown-up, or group naturally on first mention so a first-time audio listener immediately pictures the scene. "
+    "Use a person's name at most once per paragraph, follow each grown-up's sharing manner, and give the child their own paragraph to act or answer."
 )
 
 
