@@ -347,8 +347,8 @@ def validate(registry: Registry) -> List[str]:
             problems.append(f"region {r} has more than 2 locals")
 
     cores = [c for c in registry.mains.values() if c.tier == "core"]
-    if len(cores) != 10:
-        problems.append(f"expected 10 core mains, found {len(cores)}")
+    if len(cores) != 11:
+        problems.append(f"expected 11 core mains, found {len(cores)}")
 
     for h, spec in registry.households.items():
         for m in spec.get("members", []) or []:
@@ -631,6 +631,64 @@ def sample_character_facets(c: Character, seed: int, count: int = SAMPLED_FACETS
     return rng.sample(list(c.facets), count)
 
 
+def _filter_ties_for_cast(
+    ties: str,
+    dealt_names: Optional[Sequence[str]],
+    all_registered_names: Optional[Sequence[str]],
+) -> str:
+    """
+    Keep only sentences/clauses in `ties` that do not name undealt registered
+    characters, preventing character-card background names (e.g. Marnie or Pickle
+    when undealt) from leaking into plans.
+    """
+    if not ties or dealt_names is None or all_registered_names is None:
+        return ties
+    allowed = {n.strip() for n in dealt_names if n and n.strip()}
+    forbidden = [n.strip() for n in all_registered_names if n and n.strip() and n.strip() not in allowed]
+    if not forbidden:
+        return ties
+    pattern = re.compile(r"\b(" + "|".join(re.escape(n) for n in forbidden) + r")\b")
+    kept_clauses: List[str] = []
+    for clause in re.split(r"(?<=[.;])\s+", ties.strip()):
+        if clause and not pattern.search(clause):
+            kept_clauses.append(clause)
+    return " ".join(kept_clauses).strip()
+
+
+def pick_companion_for_lone_lead(
+    pick: CastPick,
+    age_band: str,
+    registry: Registry,
+    seed: int = 0,
+) -> Optional[Character]:
+    """
+    Pick an eligible second main character when dropping a town local (e.g. for
+    wonder_leap) would otherwise leave the lead completely alone. Prefers
+    household/related mains, then age-band-compatible child peers.
+    """
+    if pick.second is not None or pick.local is not None:
+        return pick.second
+    rng = random.Random(f"lone_companion|{pick.lead.id}|{age_band}|{seed}")
+    related = pick.lead.related_ids()
+    kin = [
+        c for c in registry.mains.values()
+        if c.id != pick.lead.id
+        and ((c.household and c.household == pick.lead.household) or c.id in related)
+    ]
+    pool = kin or [
+        c for c in registry.mains.values()
+        if c.id != pick.lead.id and c.kind == "child"
+    ]
+    if not pool:
+        return None
+    weights = [
+        max(c.weight_for_band(age_band), 0.1)
+        * (2.0 if c.household and c.household == pick.lead.household else 1.0)
+        for c in pool
+    ]
+    return _weighted_choice(rng, pool, weights)
+
+
 def character_card(
     c: Character,
     age_band: str,
@@ -641,6 +699,10 @@ def character_card(
     fixed_names: bool = True,
     want_here: Optional[str] = None,
     seed: int = 0,
+    dealt_names: Optional[Sequence[str]] = None,
+    all_registered_names: Optional[Sequence[str]] = None,
+    story_mode: str = "",
+    include_flaw: bool = True,
 ) -> str:
     """
     One character as prompt text.
@@ -651,6 +713,12 @@ def character_card(
     want_here: the planner's decision for THIS story (prose cards only), so
              the segment writer sees the standing want and today's want side
              by side.
+    story_mode: when "wonder_leap" on plan cards, omit local job/place/gifts/
+             storyteller_of so a character's town workplace never hijacks an
+             off-town wonder setting.
+    include_flaw: when False on plan cards (world-driven stakes), omit the
+             standing `flaw:` bullet so the planner builds tension from the
+             topic's world instead of a recurring character-blunder arc.
     """
     token = _name_token(c, fixed_names)
     if purpose == "image":
@@ -659,6 +727,7 @@ def character_card(
             lines.append(f"  always: {c.signature}")
         return "\n".join(lines)
 
+    off_town_plan = purpose == "plan" and story_mode == "wonder_leap" and c.role != "local"
     head = f"{token}"
     if c.kind == "child" and c.age:
         head += f", {c.age}"
@@ -671,11 +740,13 @@ def character_card(
     lines = [head]
     if c.name_slot and not fixed_names:
         lines.append(f"  write the name as the token {token} every time (a family may rename); default {c.name}")
-    if c.job:
+    if c.job and not off_town_plan:
         lines.append(f"  {c.job}")
     if c.ties and purpose == "plan":
-        lines.append(f"  who they are to the others: {c.ties}")
-    if c.place and purpose == "plan":
+        filtered_ties = _filter_ties_for_cast(c.ties, dealt_names, all_registered_names)
+        if filtered_ties:
+            lines.append(f"  who they are to the others: {filtered_ties}")
+    if c.place and purpose == "plan" and not off_town_plan:
         lines.append(f"  usually works at: {c.place} (may also appear elsewhere if the story travels)")
     if c.expertise:
         lines.append(f"  knows about: {c.expertise}")
@@ -684,7 +755,7 @@ def character_card(
     lines.append(f"  temperament: {c.want}")
     if want_here:
         lines.append(f"  wants in THIS story: {want_here}")
-    if c.flaw:
+    if c.flaw and (include_flaw or purpose != "plan"):
         lines.append(f"  flaw: {c.flaw}")
     if c.contradiction:
         lines.append(f"  but also: {c.contradiction}")
@@ -696,13 +767,13 @@ def character_card(
     if c.voice_note:
         lines.append(f"  voice: {c.voice_note}")
     seen = c.by_band.get(age_band)
-    if seen:
+    if seen and (include_flaw or purpose != "plan"):
         lines.append(f"  at {age_band}: {seen}")
     if c.safety_beat and purpose == "plan":
         lines.append(f"  safety beat: {c.safety_beat}")
-    if c.gifts and purpose == "plan":
+    if c.gifts and purpose == "plan" and not off_town_plan:
         lines.append("  optional keepsake from their place: " + "; ".join(c.gifts))
-    if c.storyteller_of and purpose == "plan":
+    if c.storyteller_of and purpose == "plan" and not off_town_plan:
         lines.append(f"  if they tell the tale: {c.storyteller_of}")
     for n in c.never:
         if n.lower().startswith("is the lead at"):
@@ -771,6 +842,8 @@ def cast_block(
     wants_here: Optional[Dict[str, str]] = None,
     used_ids: Optional[Sequence[str]] = None,
     seed: int = 0,
+    story_mode: str = "",
+    include_flaw: bool = True,
 ) -> str:
     """
     The cast as one prompt block, with the rule that closes the door on strangers.
@@ -793,20 +866,34 @@ def cast_block(
     second_role = "companion" if purpose == "prose" else "available: also in the story if it needs them, with a want of their own"
     local_role = "local" if purpose == "prose" else "available: familiar town grown-up; stage only if the story fits them, not a guide or teacher"
 
+    dealt_members = [m for m in (pick.lead, pick.second, pick.local, pick.fixture) if wanted(m)]
+    dealt_names = [m.name for m in dealt_members]
+    all_registered_names = [
+        *(c.name for c in registry.mains.values()),
+        *(c.name for c in registry.locals.values()),
+        *(f.name for f in registry.fixtures.values()),
+    ]
+
     parts: List[str] = ["--- THE CAST (these people, and no other named humans) ---"]
     parts.append(character_card(
         pick.lead, age_band, purpose, lead_role,
         _ledger_entries(registry, pick.lead.id), shown, fixed, wants_here.get(pick.lead.id), seed=seed,
+        dealt_names=dealt_names, all_registered_names=all_registered_names,
+        story_mode=story_mode, include_flaw=include_flaw,
     ))
     if wanted(pick.second):
         parts.append(character_card(
             pick.second, age_band, purpose, second_role,
             _ledger_entries(registry, pick.second.id), shown, fixed, wants_here.get(pick.second.id), seed=seed,
+            dealt_names=dealt_names, all_registered_names=all_registered_names,
+            story_mode=story_mode, include_flaw=include_flaw,
         ))
     if wanted(pick.local):
         parts.append(character_card(
             pick.local, age_band, purpose, local_role,
             None, shown, fixed, wants_here.get(pick.local.id), seed=seed,
+            dealt_names=dealt_names, all_registered_names=all_registered_names,
+            story_mode=story_mode, include_flaw=include_flaw,
         ))
     if wanted(pick.fixture):
         parts.append(f"{pick.fixture.name}: {pick.fixture.note} Available; may appear; never the subject.")
