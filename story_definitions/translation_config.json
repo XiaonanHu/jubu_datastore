@@ -1,0 +1,181 @@
+{
+  "_readme": "Configuration for scripts/translate_stories.py — two-stage multilingual translation + native editorial revision pipeline for pilot stories. Every language configures its translate model, independent native-revision model, automatic fallback chain (e.g. Option B OpenRouter -> Option A Vertex AI Gemini if OpenRouter credits run out), canonical character glossary, and language-specific read-aloud / anti-translationese / quantifier / slot-grammar rubrics.",
+  "defaults": {
+    "vertex_project": "buju-backend",
+    "vertex_location": "global",
+    "translate_temperature": 0.4,
+    "revise_temperature": 0.25,
+    "max_output_tokens": 16384,
+    "openrouter_reasoning_effort": "low",
+    "max_repair_attempts": 2,
+    "request_timeout_seconds": 180
+  },
+  "languages": {
+    "zh": {
+      "name": "Simplified Chinese (Mainland Mandarin)",
+      "register": "Warm, idiomatic Mainland Mandarin children's picture-book read-aloud style (普通话绘本风格)",
+      "translate": {
+        "provider": "vertex",
+        "model": "gemini-3.5-flash",
+        "fallbacks": [
+          {
+            "provider": "openrouter",
+            "model": "deepseek/deepseek-v3.2"
+          }
+        ]
+      },
+      "revise": {
+        "provider": "openrouter",
+        "model": "deepseek/deepseek-v3.2",
+        "fallbacks": [
+          {
+            "provider": "vertex",
+            "model": "gemini-3.5-flash"
+          }
+        ]
+      },
+      "character_names": {
+        "Bo": "小波",
+        "Suki": "苏琪",
+        "Felix": "菲利克斯",
+        "Juno": "朱诺",
+        "Rafi": "拉菲",
+        "Tilly": "蒂莉",
+        "Arlo": "阿洛",
+        "Noor": "努尔",
+        "Dot": "多特",
+        "Bracken": "布莱肯",
+        "Mae": "梅",
+        "Vee": "薇",
+        "Chroma": "克罗玛",
+        "Miss Humb": "哼哼小姐",
+        "Sir Goldie": "金闪闪爵士",
+        "Sir Wobble-Knee": "晃膝盖爵士",
+        "Grandma Hana": "哈娜奶奶",
+        "Mum": "妈妈",
+        "Papa": "爸爸"
+      },
+      "style_rules": [
+        "MEASURE WORDS / QUANTIFIERS (量词): Use exact, vivid, idiomatic Chinese classifiers — never default lazily to 一个 or pair mismatched verbs/classifiers (e.g. 一道彩虹, 一颗雨滴, 一片金箔, 一根管子, 一只狐狸, 一缕鬃毛, 一阵嗡嗡声, 一声轻响, 一道缝隙, 一块环冰, 一撮红土, 一把剪刀, 一顶纸皇冠, 一副望远镜, 一条小路).",
+        "ZERO TRANSLATIONESE (去翻译腔): Restructure English subordinate/relative clauses and passive constructions into natural spoken Chinese short clauses. Avoid stacked 的/了/着, avoid '当……的时候' when a simple clause works, and drop redundant third-person pronouns (他/她/它) whenever the subject is already clear.",
+        "NO AWKWARD COLLOCATIONS OR DOUBLED MODIFIERS: Watch closely for verb-object mismatches (e.g. never say '发出两下脚尖轻点' — use natural verbs like '用脚尖悄悄点两下' or '轻轻点两下脚尖') and never stack the same adverb/adjective twice in one clause (e.g. never '轻轻地发出一声轻轻的……').",
+        "SLOT INTERPOLATION PERFECTION: Every {slot_name} placeholder MUST read 100% naturally when replaced with EACH allowed variant. Adjust both the surrounding Chinese template sentence AND the Chinese slot_variants together so neither variant has a broken verb, awkward classifier, or repeated word.",
+        "AGE-BAND CALIBRATION: For ages 3-4, keep sentences short, musical, concrete, and bedtime-gentle with lively everyday words and natural onomatopoeia (叮咚, 哗啦, 咔嚓, 咚). For ages 5-6, keep clear picture-book rhythm. For ages 7-8 and older, write crisp, engaging children's literary Mandarin with natural kid dialogue and accurate, approachable science terms.",
+        "SPOKEN INTERACTIVE PROMPTS & CHOICES: Micro-interaction prompts, spoken_sentence options, reactions, and choice questions must sound like a warm storyteller chatting aloud with a child — never stiff translated quiz prompts. Keep match_keywords short, natural spoken words a child would actually say.",
+        "READ-ALOUD & TTS HYGIENE: Use standard Simplified Chinese punctuation (，。！？——“”‘’), never use parenthetical asides （...） in story prose (fold explanations into smooth spoken clauses instead), never output markdown asterisks (*), and check that every sentence flows smoothly when spoken aloud."
+      ]
+    },
+    "hi": {
+      "name": "Hindi (Conversational Hindustani)",
+      "register": "Warm, everyday conversational Hindustani/Hindi children's storybook read-aloud style",
+      "translate": {
+        "provider": "vertex",
+        "model": "gemini-3.5-flash",
+        "fallbacks": [
+          {
+            "provider": "vertex",
+            "model": "gemini-3.1-pro"
+          },
+          {
+            "provider": "openrouter",
+            "model": "google/gemini-3.5-flash"
+          }
+        ]
+      },
+      "revise": {
+        "provider": "vertex",
+        "model": "gemini-3.5-flash",
+        "fallbacks": [
+          {
+            "provider": "vertex",
+            "model": "gemini-3.1-pro"
+          },
+          {
+            "provider": "openrouter",
+            "model": "google/gemini-3.5-flash"
+          }
+        ]
+      },
+      "character_names": {
+        "Bo": "बो",
+        "Suki": "सुकी",
+        "Felix": "फ़ेलिक्स",
+        "Juno": "जूनो",
+        "Rafi": "रफ़ी",
+        "Tilly": "टिली",
+        "Arlo": "आर्लो",
+        "Noor": "नूर",
+        "Dot": "डॉट",
+        "Bracken": "ब्रैकन",
+        "Mae": "मे",
+        "Vee": "वी",
+        "Chroma": "क्रोमा",
+        "Mum": "माँ",
+        "Papa": "पापा"
+      },
+      "style_rules": [
+        "NATURAL SPOKEN REGISTER: Write warm, everyday conversational Hindustani/Hindi suitable for children listening aloud. Avoid overly formal or stiff Sanskritized vocabulary when familiar spoken Hindi/Urdu words sound warmer and clearer.",
+        "GRAMMATICAL GENDER & NUMBER AGREEMENT (लिंग/वचन): Verify verb, adjective, and postposition (का/की/के, था/थी/थे, रहा/रही) agreement in every sentence — especially when a {slot_name} swaps between two allowed values. Ensure both slot variants produce 100% grammatical Hindi (pick same-gender phrasing or include agreement inside the variant).",
+        "ZERO ENGLISH CALQUES: Use natural Hindi SOV word order, idiomatic compound verbs (कर दिया, चल पड़ा, देख लिया), and natural spoken dialogue with warm 'तुम' address for child listeners.",
+        "QUANTIFIERS & MEASURE EXPRESSIONS: Use natural Hindi counting, reduplication (धीरे-धीरे, हल्का-सा, छोटे-छोटे), and measure words rather than literal English 'a/an/one' translations.",
+        "READ-ALOUD & TTS HYGIENE: Use clean Devanagari script and punctuation (।, ?, !, —), never output markdown asterisks (*), and calibrate sentence length to the story's age band."
+      ]
+    },
+    "es": {
+      "name": "Spanish (Neutral Latin American)",
+      "register": "Warm, natural neutral Latin American children's picture-book read-aloud style",
+      "translate": {
+        "provider": "vertex",
+        "model": "gemini-3.5-flash",
+        "fallbacks": [
+          {
+            "provider": "vertex",
+            "model": "gemini-3.1-pro"
+          },
+          {
+            "provider": "openrouter",
+            "model": "google/gemini-3.5-flash"
+          }
+        ]
+      },
+      "revise": {
+        "provider": "vertex",
+        "model": "gemini-3.5-flash",
+        "fallbacks": [
+          {
+            "provider": "vertex",
+            "model": "gemini-3.1-pro"
+          },
+          {
+            "provider": "openrouter",
+            "model": "google/gemini-3.5-flash"
+          }
+        ]
+      },
+      "character_names": {
+        "Bo": "Bo",
+        "Suki": "Suki",
+        "Felix": "Félix",
+        "Juno": "Juno",
+        "Rafi": "Rafi",
+        "Tilly": "Tilly",
+        "Arlo": "Arlo",
+        "Noor": "Noor",
+        "Dot": "Dot",
+        "Bracken": "Bracken",
+        "Mae": "Mae",
+        "Vee": "Vee",
+        "Chroma": "Croma",
+        "Mum": "Mamá",
+        "Papa": "Papá"
+      },
+      "style_rules": [
+        "NEUTRAL LATIN AMERICAN REGISTER: Warm, natural, kid-friendly neutral Latin American Spanish (use 'tú' and 'ustedes', avoid Spain-only 'vosotros' and avoid narrow regional slang).",
+        "ARTICLE, GENDER & NUMBER AGREEMENT: Verify strict gender/number agreement across every sentence — especially when a {slot_name} swaps between two allowed values. If the two variants differ in grammatical gender or number, include the article/determiner inside slot_variants and phrase the template so BOTH substituted sentences are 100% grammatical.",
+        "ZERO ANGLICISMS OR LITERAL CALQUES: Restructure English phrasing into natural Spanish storybook syntax, use natural diminutives (-ito/-ita) sparingly and warmly for ages 3-4, and use natural Spanish dialogue punctuation.",
+        "NATURAL QUANTIFIERS & IDIOMS: Use idiomatic Spanish quantifiers and expressions (un chorrito, una pizca, un par de, de pronto) instead of wooden literal translations.",
+        "READ-ALOUD & TTS HYGIENE: Always use proper opening and closing punctuation (¡...! and ¿...?), never output markdown asterisks (*), and calibrate sentence length and vocabulary to the story's age band."
+      ]
+    }
+  }
+}
