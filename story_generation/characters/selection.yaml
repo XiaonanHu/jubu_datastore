@@ -25,9 +25,12 @@ lead:
   # Asymmetric age window for child leads (founder decision 2026-12-05): kids
   # happily "read up" (+1 to +3 years), almost never "read down" to a much
   # younger protagonist (e.g. 5yo Bo leading an 8yo's story). Lead age must sit
-  # in [listener_age + min_age_offset, listener_age + max_age_offset]. If no
-  # child main sits in that window, the closest in age are used.
-  min_age_offset: -1
+  # in [listener_age + min_age_offset, listener_age + max_age_offset]. On 11-12
+  # min_age_offset is -2 so Tilly (10) joins Arlo (11) and Noor (12) for age-12
+  # stories (while Rafi has band_weight 0.0 on 11-12).
+  min_age_offset:
+    "11-12": -2
+    default: -1
   max_age_offset: 3
   # Child mains are weighted by listener band (mains.yaml: band_weight), so
   # a 3-4 listener mostly meets Bo and Juno and an 11-12 listener mostly

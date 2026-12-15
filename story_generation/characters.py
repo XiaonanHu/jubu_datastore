@@ -489,8 +489,10 @@ def select_cast(
     pool = [c for c in registry.mains.values() if (c.kind == "child") == want_child]
     if want_child:
         pool = [c for c in pool if not (c.id == "bo" and band in ("9-10", "11-12"))]
-        min_offset = lead_cfg.get("min_age_offset")
-        max_offset = lead_cfg.get("max_age_offset")
+        raw_min = lead_cfg.get("min_age_offset")
+        raw_max = lead_cfg.get("max_age_offset")
+        min_offset = raw_min.get(band, raw_min.get("default")) if isinstance(raw_min, dict) else raw_min
+        max_offset = raw_max.get(band, raw_max.get("default")) if isinstance(raw_max, dict) else raw_max
         gap = lead_cfg.get("max_age_gap")
         aged = [c for c in pool if isinstance(c.age, int)]
         if aged and (min_offset is not None or max_offset is not None):
@@ -514,15 +516,17 @@ def select_cast(
         # while staying strictly inside the age-eligible pool (never fall back
         # to adults or wrong-age children).
         fallback_pool = pool or list(registry.mains.values())
-        weights = [max(c.weight_for_band(band), 0.05) for c in fallback_pool]
+        weights = [c.weight_for_band(band) for c in fallback_pool]
+        if sum(weights) <= 0:
+            weights = [max(c.weight_for_band(band), 0.05) for c in fallback_pool]
         pool = fallback_pool
         lead = _weighted_choice(rng, pool, weights)
     rules["lead"] = {
         "roll_child": round(roll_child, 3),
         "p_child": p_child,
         "want_child": want_child,
-        "min_age_offset": lead_cfg.get("min_age_offset") if want_child else None,
-        "max_age_offset": lead_cfg.get("max_age_offset") if want_child else None,
+        "min_age_offset": min_offset if want_child else None,
+        "max_age_offset": max_offset if want_child else None,
         "max_age_gap": lead_cfg.get("max_age_gap") if want_child else None,
         "candidates": {c.id: round(w, 3) for c, w in zip(pool, weights)},
         "chosen": lead.id,

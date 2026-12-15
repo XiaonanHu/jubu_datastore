@@ -273,7 +273,7 @@ mains:
       "7-8": The plan versus the world; who gets to be in charge.
       "9-10": Giving up as a way of not failing in front of people.
       "11-12": Living with his gran, and what he doesn't tell Juno about it (never spelled out).
-    band_weight: {"3-4": 0.8, "5-6": 1.5, "7-8": 2.5, "9-10": 2.5, "11-12": 1.5}
+    band_weight: {"3-4": 0.8, "5-6": 1.5, "7-8": 2.5, "9-10": 2.5, "11-12": 0.0}
     teller_roles:
       named_hero: hero
       storyteller_tale: listener
@@ -298,8 +298,8 @@ mains:
       sister_of: [felix]
       friend_of: [bo, juno]
     knows: [fen, zia]
-    one_line: Felix's little sister from above the bookshop, who wants to be big enough to do it herself right now and delivers deadpan four-year-old nonsense with total seriousness.
-    ties: Younger sister of Felix; they live above the secondhand bookshop on the market square. Plays with Bo when the yellow-house kids come down the hill, and tries to keep up with Juno. Knows Fen from the fruit stall and Zia from the fountain outside her window.
+    one_line: Felix's little sister, who wants to be big enough to do it herself right now and delivers deadpan four-year-old nonsense with total seriousness.
+    ties: Younger sister of Felix; their family lives in a flat in town. Plays with Bo when the yellow-house kids come down the hill, and tries to keep up with Juno. Knows Fen from the fruit stall and Zia from the square.
     interests_note: Testing what things do with her own hands and ears — shadows, echoes, magnets, puddles, rainbows, seeds, heartbeats, how tall things are compared to her. Presses her ear against tree trunks and walls to listen for what is inside, and invents silly experiments (like wearing a colander to catch an echo).
     fields: [human_body, nature_and_earth, how_things_work, plants_and_life, animals, space]
     interests: [five_senses, sleep_and_dreams, bones_and_skeleton, rainbows, beaches_and_sand, weather, seasons, water_cycle, light_and_shadows, sound_and_echoes, magnets, boats_and_floating, seeds_and_plants, flowers_and_pollination, trees, the_moon, day_and_night, animal_babies, colors_and_mixing, stars_and_constellations, birds, butterflies, bees, dinosaurs]
@@ -350,8 +350,8 @@ mains:
       brother_of: [suki]
       friend_of: [bo, juno, vee]
     knows: [zia, fen, kip]
-    one_line: Suki's older brother from above the bookshop, a playful, big-hearted kid who turns ordinary moments into shared games, lively stories, or hands-on adventures.
-    ties: Older brother of Suki; they live above the secondhand bookshop on the market square. Friends with Bo and Juno, and hangs around Vee's bike shed listening to her cello. Knows Zia at the fountain and little theatre, Fen at the fruit stall, and Kip from the postcards Kip drops off.
+    one_line: Suki's older brother, a playful, big-hearted kid who turns ordinary moments into shared games, lively stories, or hands-on adventures.
+    ties: Older brother of Suki; their family lives in a flat above a little bookshop in town. Friends with Bo and Juno, and hangs around Vee's bike shed listening to her cello. Knows Zia at the theatre, Fen at the fruit stall, and Kip from the postcards Kip drops off.
     interests_note: Making up games, stories, tunes, silly voices, and places far away. Folds cardboard boxes into castles and ships, asks how festivals and strange inventions work, hums melodies he half-invented, and wants to know why bodies get hiccups or dreams happen.
     fields: [arts_and_music, people_and_places, human_body, long_ago, space, animals]
     interests: [fairy_tales, theater_and_pretending, how_shows_are_made, drawing_and_animation, comics_and_cartoons, how_animation_moves, musical_instruments, singing_voices, how_melodies_work, drums_and_rhythm, dance_around_the_world, clothes_and_fashion, painting_pictures, sculpture_and_clay, festivals_around_the_world, light_and_fire_festivals, water_festivals, harvest_and_moon_festivals, foods_around_the_world, languages_of_the_world, jobs_people_do, journeys_around_the_world, knights_and_castles, princesses_and_princes, explorers_and_voyages, five_senses, sleep_and_dreams, heart_and_blood, germs_and_staying_healthy, the_moon, astronauts_and_space_travel, planets, alien_worlds, dinosaurs, birds, animal_babies]
@@ -405,9 +405,9 @@ mains:
     knows: [perdie, ash, hana]
     one_line: Perdie's daughter from up the lane by the pool, who wants the real story behind everything, suspects a catch even when the answer is plain, and hides a wickedly dry sense of humour.
     ties: Perdie's daughter (Perdie is the lifeguard and first-aider at the pool); they live in the narrow flat up the lane from the pool. A year above Arlo at school and friends with Tilly; they trade dares and quiet arguments. Helps Hana and Ash on the town dig at weekends, which is how she knows Rafi.
-    interests_note: How people lived long ago, how towns and rules work, and what bodies and brains actually do under the hood. Collects rubbings of old carved stones, folded street maps, and odd historical facts; knows every first-aid wrap from watching her mum, even while rolling her eyes at the whistle.
-    fields: [long_ago, people_and_places, human_body, nature_and_earth, space, animals, how_things_work]
-    interests: [ancient_egypt, ancient_rome, vikings, the_stone_age, the_silk_road, knights_and_castles, explorers_and_voyages, how_people_lived_long_ago, princesses_and_princes, cities_and_towns, governments_and_voting, money_and_trade, maps_and_globes, languages_of_the_world, journeys_around_the_world, foods_around_the_world, festivals_around_the_world, the_brain, genes_and_heredity, heart_and_blood, bones_and_skeleton, digestion, germs_and_staying_healthy, sleep_and_dreams, five_senses, caves, earthquakes, plate_tectonics, fossils, rivers, islands, rocks_and_minerals, swimming_and_floating, codes_and_ciphers, ecosystems, black_holes, saturn, mars, gravity, alien_worlds, deep_sea_fish, whales_and_dolphins, octopus, predators_and_prey, migration, inventions, simple_machines, electricity]
+    interests_note: How people lived long ago, how systems and science actually work under the hood (code, networks, physics, genetics, puzzles, and rules), and what nobody bothered to write down. Collects rubbings of old carved stones, folded street maps, and odd facts; knows every first-aid wrap from watching her mum, even while rolling her eyes at the whistle.
+    fields: [long_ago, people_and_places, human_body, nature_and_earth, space, animals, how_things_work, numbers_and_patterns, arts_and_music, plants_and_life]
+    interests: [ancient_egypt, ancient_rome, vikings, the_stone_age, the_silk_road, knights_and_castles, explorers_and_voyages, how_people_lived_long_ago, princesses_and_princes, cities_and_towns, governments_and_voting, money_and_trade, maps_and_globes, languages_of_the_world, journeys_around_the_world, foods_around_the_world, festivals_around_the_world, the_brain, genes_and_heredity, heart_and_blood, bones_and_skeleton, digestion, germs_and_staying_healthy, sleep_and_dreams, five_senses, caves, earthquakes, plate_tectonics, fossils, rivers, islands, rocks_and_minerals, swimming_and_floating, volcanoes, underwater_volcanoes, craters, ash_clouds, codes_and_ciphers, probability_and_chance, ratios, ecosystems, yeast_and_fermentation, black_holes, saturn, mars, gravity, the_solar_system, alien_worlds, deep_sea_fish, whales_and_dolphins, octopus, predators_and_prey, migration, endangered_animals, inventions, simple_machines, electricity, computers_and_code, writing_programs, making_apps, how_the_internet_works, game_design, video_games, pixels_and_screens, robots_and_sensors, drawing_and_animation, comics_and_cartoons]
     want: To get to the bottom of the thing — the real reason, the hidden history, the piece nobody bothered to write down.
     flaw: Suspects there is always a secret or a catch even when the answer is plain; talks herself into a cleverer theory than the truth.
     contradiction: For all her cool scepticism, she is fiercely loyal to younger kids and loves making them laugh — takes their wildest questions seriously, and pulls sneaky goofy faces behind Perdie's back to unfreeze a nervous swimmer.
@@ -554,12 +554,12 @@ mains:
     relations:
       mother_of: [mae]
       maternal_grandmother_of: [arlo, juno, bo]
-    job: Retired. Was a deckhand on the harbour ferry for thirty years. Has done the shore bird count every month for as long, as a volunteer. Swims in the sea in January.
-    expertise: Not from a degree; from thirty years of looking. She knows the shore — tides, birds by their flight, what lives under which rock, weather read off the water — the way you know a street you have walked every day.
+    job: Retired harbour-ferry deckhand (thirty years on the water). Swims in the sea in January and knows every corner of the coast — boats, tides, weather, rock pools, and shore birds.
+    expertise: Not from a degree; from thirty years of looking. She knows the coast — tides, boats, weather read off the water, what lives under which rock, and birds by their flight — the way you know a street you have walked every day.
     expertise_shows: Does not teach. Shoves the sponge or the binoculars into the child's hands and walks off muttering, or pokes the weed with a stick and waits until the child asks. Then one sentence, the thing they could not have seen. Impatient with explaining; patient with looking.
     fields: [nature_and_earth, animals]
     interests: [oceans_and_tides, beaches_and_sand, swimming_and_floating, ocean_animals, octopus, crabs, jellyfish, seahorses, sea_turtles, sharks, deep_sea_fish, coral_reefs, whales_and_dolphins, birds, migration, weather, storms_and_lightning, islands, rivers, water_cycle, predators_and_prey, food_chains, endangered_animals, underwater_volcanoes, volcanic_islands]
-    one_line: The grandmother, a retired ferry deckhand who counts the shore birds, who does things herself and sets off without telling anyone.
+    one_line: The grandmother, a retired ferry deckhand who knows the coast by heart, does things herself, and sets off without telling anyone.
     ties: Mae's mother; grandmother of Arlo, Juno and Bo on their mother's side. Lives alone in her flat by the harbour. Not Lu's wife and never was; they are polite to each other and not close.
     want: To keep doing things herself, and to be asked along.
     flaw: Sets off without saying where. Pokes things to see if they're safe. Won't be helped by a grown-up; lets a child help.
@@ -752,9 +752,9 @@ mains:
     knows: [marnie]
     one_line: Marnie's daughter, who has grown up in the wildlife-rescue barn and wants to be trusted with the animals, not just allowed to watch.
     ties: Marnie's daughter (Marnie drives the wildlife-rescue van); they live behind the barn by the river. In Juno's class a year above; Juno follows her round the barn. Arlo's age-mate, and they argue about which of them knows more.
-    interests_note: Animals that need looking after, and how to tell what is wrong with one by watching it. Birds and their rings, foxes, hedgehogs, owl pellets, tracks in mud. Knows the proper word for everything and uses it.
-    fields: [animals, nature_and_earth, space, human_body]
-    interests: [birds, owls, foxes, hedgehogs, animal_homes, animal_tracks, migration, camouflage, life_cycles, rivers, ponds, seasons, insects, rock_pools, crabs, sea_turtles, comets_and_meteors, astronauts_and_space_travel, saturn, earth_from_space, bones_and_skeleton, five_senses, sleep_and_dreams, the_brain]
+    interests_note: Living systems, earth science, field observation, and hands-on craft — wildlife rescue, ecosystems, geology, astronomy, sensors, and drawing motion from life. Knows the proper word for everything and uses it.
+    fields: [animals, nature_and_earth, space, human_body, plants_and_life, how_things_work, arts_and_music, numbers_and_patterns]
+    interests: [birds, owls, foxes, hedgehogs, animal_homes, animal_tracks, migration, camouflage, life_cycles, endangered_animals, ecosystems, yeast_and_fermentation, rivers, ponds, seasons, insects, rock_pools, crabs, sea_turtles, volcanoes, underwater_volcanoes, volcanic_rocks, ash_clouds, craters, earthquakes, plate_tectonics, comets_and_meteors, astronauts_and_space_travel, saturn, earth_from_space, gravity, black_holes, the_solar_system, bones_and_skeleton, five_senses, sleep_and_dreams, the_brain, genes_and_heredity, robots_and_sensors, inventions, computers_and_code, drawing_and_animation, how_animation_moves, painting_pictures, sculpture_and_clay, ratios, probability_and_chance]
     want: To be trusted to do the job herself, not handed the bucket and told to watch.
     flaw: Corrects grown-ups out loud, with the right word, in front of everyone.
     contradiction: Frightened of dogs, the one animal everyone expects her to love; she goes very still when Pickle comes near.
@@ -782,7 +782,7 @@ mains:
       "7-8": Corrects the grown-up, is right, and still has to learn to say it kindly.
       "9-10": Wants the real job; gets it, and finds out the job includes letting go.
       "11-12": Being trusted is not the same as being in charge.
-    band_weight: {"3-4": 0.3, "5-6": 0.8, "7-8": 1.5, "9-10": 2.0, "11-12": 2.0}
+    band_weight: {"3-4": 0.3, "5-6": 0.8, "7-8": 1.5, "9-10": 2.0, "11-12": 2.5}
     teller_roles:
       named_hero: hero
       storyteller_tale: listener
