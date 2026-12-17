@@ -7,23 +7,31 @@
   "emotions_enabled": false,
   "age_bands": {
     "3-4": {
-      "sentence_pause_ms": 400,
-      "speed": 0.92
+      "speed": 0.90,
+      "sentence_pause_ms": 400
     },
     "5-6": {
-      "speed": 0.95,
-      "sentence_pause_ms": 300,
+      "speed": 0.94,
+      "sentence_pause_ms": 320,
       "short_sentence_chars": 25,
       "short_sentence_pause_ms": 200
     },
     "7-8": {
-      "sentence_pause_ms": 300
+      "speed": 0.97,
+      "sentence_pause_ms": 280
     },
     "9-10": {
-      "sentence_pause_ms": 250
+      "speed": 1.00,
+      "sentence_pause_ms": 240
     },
     "11-12": {
-      "sentence_pause_ms": 200
+      "speed": 1.03,
+      "sentence_pause_ms": 200,
+      "languages": {
+        "en": {
+          "voice_id": "f039066f-cdb7-45ed-b51d-1034ae2f04a0"
+        }
+      }
     }
   },
   "tellers": {
@@ -46,13 +54,9 @@
   },
   "languages": {
     "en": {
-      "provider": "openrouter",
-      "model_id": "fish-audio/s3-pro:free",
-      "voice_id": null,
-      "speed": 1.0,
-      "sentence_pause_ms": 0,
-      "short_sentence_chars": 0,
-      "short_sentence_pause_ms": null
+      "provider": "cartesia",
+      "model_id": "sonic-3",
+      "voice_id": "32b3f3c5-7171-46aa-abe7-b598964aa793"
     },
     "hi": {
       "voice_id": "47f3bbb1-e98f-4e0c-92c5-5f0325e1e206"
