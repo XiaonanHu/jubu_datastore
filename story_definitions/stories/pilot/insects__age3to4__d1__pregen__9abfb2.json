@@ -1,0 +1,1098 @@
+{
+  "id": "story.insects.age3to4.d1.pregen.9abfb2",
+  "title": "A Handful of Slow Light",
+  "age_band": "3-4",
+  "topics": {
+    "knowledge_domain": "knowledge_domain.insects",
+    "sel_theme": null,
+    "value_lesson": null,
+    "story_element": null,
+    "secondary": []
+  },
+  "pattern": "quiet_hour",
+  "teller": "named_hero",
+  "tone": {
+    "dominant": "curious_wonder",
+    "accent": null
+  },
+  "spine": "Bo wants to catch a firefly's flash in his hands, and learns that the only way to hold the light is to stop chasing and become still enough to be trusted with it.",
+  "shape": "linear",
+  "slots": {
+    "still_signal": {
+      "role": "The small sound Bo makes to show the fireflies he is a safe, steady place",
+      "kind": "playthrough",
+      "ask_child": false,
+      "default": "one soft hum",
+      "allowed_values": [
+        "one soft hum",
+        "three slow breaths"
+      ]
+    }
+  },
+  "start_segment": "s1",
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Bo kneels by the rain puddle, chin nearly touching the water, watching a beetle drag its shiny shell through the mud. Up on the bank, big sister Juno kneels back from the edge to count the first fireflies. \"One blink... two blinks...\"\n\nThe pondweed, plants growing in the water, fizzes like soda pop. Bo shrinks small as a pea. The puddle turns into a wide dark lake, and the grass shoots up tall as trees.\n\nA green-gold light blinks on above him. Slow. Then another answers far away. Bo cups his hands. \"I want to hold one.\" Juno's voice floats down soft. \"Bo, the lights are answering each other!\"",
+      "next": {
+        "kind": "segment",
+        "id": "s2"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "Bo cannot wait. He lunges at the nearest blink, hands grabbing air. Every light snaps off at once. Little bodies drop into the grass. The whole meadow goes dark, and Bo stands all alone.\n\n\"They're talking,\" Juno calls softly from the bank. \"Blink, blink-blink. Like little hellos.\"\n\nBo sinks to his knees in the cool moss. He holds his cupped hands out, empty and open, and waits in the dark.",
+      "next": {
+        "kind": "segment",
+        "id": "s3"
+      }
+    },
+    {
+      "id": "s3",
+      "text": "Slowly, one light comes back. Then another. Near Bo's foot, a firefly on a grass stem lifts its hard wing cases like little doors, unfolds its soft wings, and floats up.\n\nBo makes {still_signal}. A resting firefly drifts down and lands in his cupped hands. The light sits there, glowing green-gold, and it is not warm at all.\n\nThen a small firefly tumbles down by his toes, blinking fast-fast-fast, all alone and out of step.",
+      "next": {
+        "kind": "segment",
+        "id": "s4"
+      }
+    },
+    {
+      "id": "s4",
+      "text": "Bo stays still as a stone. He gives {still_signal}, and his cupped hands glow steady and gentle, like a tiny lighthouse.\n\nThe small firefly climbs onto his finger. Its fast blinking slows. Slow... slow... until it matches the calm meadow lights. Then it lifts off, flying toward the answering flashes.\n\nThe pondweed fizzes. Bo grows big beside Juno again. One real firefly rests on his knuckle. It gives one last slow blink, then floats away into the soft summer dark.",
+      "next": null
+    }
+  ],
+  "choice_points": [],
+  "micro_interactions": [
+    {
+      "id": "m1",
+      "after_segment": "s1",
+      "kind": "functional_callback",
+      "prompt": "The fireflies blink so slowly, and Bo wants them to feel safe near him. What should Bo do to show he is a calm, quiet friend? Say: \"Let's hum one soft hum.\" or \"Let's take three slow breaths.\"",
+      "options": [
+        {
+          "spoken_sentence": "Let's hum one soft hum.",
+          "match_keywords": [
+            "hum",
+            "soft"
+          ],
+          "label": "one soft hum",
+          "sets_slots": {
+            "still_signal": "one soft hum"
+          },
+          "scout_signal": null,
+          "reaction": "One soft hum, low and slow. The nearest blink stays on a little longer, like it is listening."
+        },
+        {
+          "spoken_sentence": "Let's take three slow breaths.",
+          "match_keywords": [
+            "breaths",
+            "three"
+          ],
+          "label": "three slow breaths",
+          "sets_slots": {
+            "still_signal": "three slow breaths"
+          },
+          "scout_signal": null,
+          "reaction": "Three slow breaths, in and out. The grass stops wiggling, and the nearest blink stays on a little longer."
+        }
+      ],
+      "prompt_draft": "The fireflies blink so slowly, and Bo wants them to feel safe near him. What should Bo do to show he is a calm, quiet friend? Say: \"Let's hum one soft hum.\" or \"Let's take three slow breaths.\""
+    },
+    {
+      "id": "m2",
+      "after_segment": "s2",
+      "kind": "perspective_read",
+      "prompt": "Bo grabbed, and all the fireflies turned their lights off and dropped down into the grass. Why do you think they did that? Say: \"They got scared and hid.\" or \"They are playing hide-and-seek.\"",
+      "options": [
+        {
+          "spoken_sentence": "They got scared and hid.",
+          "match_keywords": [
+            "scared",
+            "hid"
+          ],
+          "label": "scared and hiding",
+          "sets_slots": {},
+          "scout_signal": null,
+          "reaction": "Yes — a big rushing shape is scary when you are small and glowy. Hiding in the grass keeps them safe until things feel quiet again."
+        },
+        {
+          "spoken_sentence": "They are playing hide-and-seek.",
+          "match_keywords": [
+            "hide",
+            "seek"
+          ],
+          "label": "hide-and-seek",
+          "sets_slots": {},
+          "scout_signal": null,
+          "reaction": "It does look like hide-and-seek, all those lights popping out at once. Down in the dark grass they wait, still as seeds, until the meadow feels calm again."
+        }
+      ],
+      "prompt_draft": "Bo grabbed, and all the fireflies turned their lights off and dropped down into the grass. Why do you think they did that? Say: \"They got scared and hid.\" or \"They are playing hide-and-seek.\""
+    }
+  ],
+  "callback_sentences": [
+    {
+      "segment_id": "s3",
+      "slot": "still_signal",
+      "template": "Bo makes {still_signal}.",
+      "variants": {
+        "one soft hum": "Bo makes one soft hum.",
+        "three slow breaths": "Bo makes three slow breaths."
+      }
+    },
+    {
+      "segment_id": "s4",
+      "slot": "still_signal",
+      "template": "He gives {still_signal}, and his cupped hands glow steady and gentle, like a tiny lighthouse.",
+      "variants": {
+        "one soft hum": "He gives one soft hum, and his cupped hands glow steady and gentle, like a tiny lighthouse.",
+        "three slow breaths": "He gives three slow breaths, and his cupped hands glow steady and gentle, like a tiny lighthouse."
+      }
+    }
+  ],
+  "status": "draft",
+  "build_record": {
+    "request": {
+      "topic": "knowledge_domain.insects",
+      "topic_tier": "curriculum",
+      "parent_topic": null,
+      "age_band": "3-4",
+      "age": 3,
+      "shape": "linear",
+      "include_micro_interactions": true,
+      "family_context": "none — library story for everyone",
+      "seed": 397
+    },
+    "prompt_version": "segment_writing_v3.5+plan_once_v7e",
+    "pattern_choice": {
+      "chosen": "quiet_hour",
+      "why": "plan-once: The premise is an unhurried evening of watching fireflies blink, waiting still, and sheltering one small lost light — a mood piece, not a quest.",
+      "backup": "quiet_hour",
+      "candidates": []
+    },
+    "tone_choice": {
+      "chosen": {
+        "dominant": "curious_wonder",
+        "accent": null
+      },
+      "accent_carrier": "",
+      "why": "house world tone (curious_wonder)"
+    },
+    "teller_choice": {
+      "chosen": "named_hero",
+      "why": "chosen by the planner in the plan-once call, from the tellers the cast allows: ['named_hero']"
+    },
+    "value_decision": {
+      "included": false
+    },
+    "cast": [
+      {
+        "id": "bo",
+        "role_in_story": "The lead, shrunk to pea size in the puddle meadow, learning to be still among the fireflies.",
+        "want_here": "To hold one firefly flash in his cupped hands.",
+        "function": "the_lead",
+        "enters_in": "s1"
+      },
+      {
+        "id": "juno",
+        "role_in_story": "Bo's sister, kneeling at the puddle's edge at her own size, watching the same fireflies from above and spotting what Bo cannot see from down inside the grass.",
+        "want_here": "To be the first to notice how the fireflies signal each other and to have Bo believe her.",
+        "function": "knows_the_place",
+        "enters_in": "s1"
+      }
+    ],
+    "materials": {
+      "selected": [
+        "Fireflies blink in patterns to find each other, and their light is cold — it does not burn (moment: in s2 Bo cups a flash and is surprised the light sitting in his hands is not warm at all).",
+        "A firefly's hard wing cases lift like little doors so the soft folded wings can come out (moment: in s3, holding very still, Bo watches a firefly on a grass stem open its wing cases before it lifts off).",
+        "Fireflies go dark and drop into the grass when something big rushes at them (moment: in s2 Bo lunges for a blink and every light near him snaps off and vanishes into the green)."
+      ],
+      "gathered_but_unused": []
+    },
+    "safety_beat": "Juno stays kneeling at the puddle's edge at her own size, showing a child where to watch water from — close enough to see, back from the edge — lightly, in s1.",
+    "motif": "A slow blink of green-gold light answering another slow blink across the dark.",
+    "shelf_at_build_time": [
+      {
+        "story_id": "story.insects.age5to6.d1.authored.20a1d7",
+        "title": "The Grand Bug Hotel",
+        "pattern": "make_and_build",
+        "teller": "we_adventure",
+        "tone_dominant": "curious_wonder",
+        "tone_accent": "silly",
+        "cast": [],
+        "soul": null
+      }
+    ],
+    "authored_by": "generated by plan-once (one planning call) + the pipeline's prose stages (storytelling.generation.plan_once)",
+    "polish_pass": {
+      "applied": false,
+      "reason": "polish disabled in config",
+      "drafts_before_polish": {
+        "s1": "Bo kneels by the rain puddle, chin nearly touching the water, watching a beetle drag its shiny shell through the mud. Up on the bank, big sister Juno kneels back from the edge, close enough to see, counting the first fireflies. \"One blink... two blinks...\"\n\nThe pondweed fizzes like soda pop. Bo shrinks small as a pea. The puddle turns into a wide dark lake, and the grass shoots up tall as trees.\n\nA green-gold light blinks on above him. Slow. Then another answers far away. Bo cups his hands. \"I want to hold one.\" Juno's voice floats down soft. \"Bo, the lights are answering each other!\"",
+        "s2": "Bo cannot wait. He lunges at the nearest blink, hands grabbing air. Every light snaps off at once. Little bodies drop into the grass. The whole meadow goes dark, and Bo stands alone with nothing.\n\n\"They're talking,\" Juno calls softly from the bank. \"Blink, blink-blink. Like little hellos.\"\n\nBo sinks to his knees in the cool moss. He holds his cupped hands out, empty and open, and waits in the dark.",
+        "s3": "Slowly, one light comes back. Then another. Near Bo's foot, a firefly on a grass stem lifts its hard wing cases like little doors, unfolds its soft wings, and floats up.\n\nBo makes {still_signal}. A resting firefly drifts down and lands in his cupped hands. The light sits there, glowing green-gold, and it is not warm at all.\n\nThen a small firefly tumbles down by his toes, blinking fast-fast-fast, all alone and out of step.",
+        "s4": "Bo stays still as a stone. He gives {still_signal}, and his cupped hands glow steady and gentle, like a tiny lighthouse.\n\nThe small firefly climbs onto his finger. Its fast blinking slows. Slow... slow... until it matches the calm meadow lights. Then it lifts off, flying toward the answering flashes.\n\nThe pondweed fizzes. Bo grows big beside Juno again. One real firefly rests on his knuckle. It gives one last slow blink, then floats away into the soft summer dark."
+      }
+    },
+    "read_through": null,
+    "revision": {
+      "order": [
+        "facts",
+        "hard_words",
+        "sound"
+      ],
+      "not_in_story_before": [],
+      "uncommon_nominated": [
+        "kneels",
+        "puddle",
+        "fireflies",
+        "pondweed",
+        "fizzes",
+        "juno's",
+        "firefly",
+        "unfolds",
+        "tumbles",
+        "knuckle"
+      ],
+      "proper_nouns_nominated": [
+        "Near Bo's"
+      ],
+      "keep_names": [
+        "Bo",
+        "Juno"
+      ],
+      "topic_words": [
+        "ants",
+        "beetles",
+        "blink",
+        "butterflies",
+        "dragonflies",
+        "fireflies",
+        "firefly",
+        "firefly's",
+        "glimpse",
+        "ladybugs",
+        "neighbours",
+        "vanishes"
+      ],
+      "before": {
+        "s1": "Bo kneels by the rain puddle, chin nearly touching the water, watching a beetle drag its shiny shell through the mud. Up on the bank, big sister Juno kneels back from the edge, close enough to see, counting the first fireflies. \"One blink... two blinks...\"\n\nThe pondweed fizzes like soda pop. Bo shrinks small as a pea. The puddle turns into a wide dark lake, and the grass shoots up tall as trees.\n\nA green-gold light blinks on above him. Slow. Then another answers far away. Bo cups his hands. \"I want to hold one.\" Juno's voice floats down soft. \"Bo, the lights are answering each other!\"",
+        "s2": "Bo cannot wait. He lunges at the nearest blink, hands grabbing air. Every light snaps off at once. Little bodies drop into the grass. The whole meadow goes dark, and Bo stands alone with nothing.\n\n\"They're talking,\" Juno calls softly from the bank. \"Blink, blink-blink. Like little hellos.\"\n\nBo sinks to his knees in the cool moss. He holds his cupped hands out, empty and open, and waits in the dark.",
+        "s3": "Slowly, one light comes back. Then another. Near Bo's foot, a firefly on a grass stem lifts its hard wing cases like little doors, unfolds its soft wings, and floats up.\n\nBo makes {still_signal}. A resting firefly drifts down and lands in his cupped hands. The light sits there, glowing green-gold, and it is not warm at all.\n\nThen a small firefly tumbles down by his toes, blinking fast-fast-fast, all alone and out of step.",
+        "s4": "Bo stays still as a stone. He gives {still_signal}, and his cupped hands glow steady and gentle, like a tiny lighthouse.\n\nThe small firefly climbs onto his finger. Its fast blinking slows. Slow... slow... until it matches the calm meadow lights. Then it lifts off, flying toward the answering flashes.\n\nThe pondweed fizzes. Bo grows big beside Juno again. One real firefly rests on his knuckle. It gives one last slow blink, then floats away into the soft summer dark.",
+        "m1_prompt": "The fireflies blink so slowly, and Bo wants them to feel safe near him. What should Bo do to show he is a calm, quiet friend? Say: \"Let's hum one soft hum.\" or \"Let's take three slow breaths.\"",
+        "m1_r0": "One soft hum, low and slow. The nearest blink stays on a little longer, like it is listening.",
+        "m1_r1": "Three slow breaths, in and out. The grass stops wiggling, and the nearest blink stays on a little longer.",
+        "m2_prompt": "Bo grabbed, and all the fireflies turned their lights off and dropped down into the grass. Why do you think they did that? Say: \"They got scared and hid.\" or \"They are playing hide-and-seek.\"",
+        "m2_r0": "Yes — a big rushing shape is scary when you are small and glowy. Hiding in the grass keeps them safe until things feel quiet again.",
+        "m2_r1": "It does look like hide-and-seek, all those lights popping out at once. Down in the dark grass they wait, still as seeds, until the meadow feels calm again."
+      },
+      "facts": {
+        "fixes": [],
+        "extra": {
+          "notes": []
+        },
+        "applied": 0,
+        "refused": 0
+      },
+      "hard_words": {
+        "fixes": [
+          {
+            "unit": "s1",
+            "kind": "unfamiliar_word",
+            "problem": "A three-year-old may not know what pondweed is.",
+            "find": "The pondweed fizzes like soda pop.",
+            "replace": "The pondweed, plants growing in the water, fizzes like soda pop.",
+            "applied": true,
+            "paragraph_before": "The pondweed fizzes like soda pop. Bo shrinks small as a pea. The puddle turns into a wide dark lake, and the grass shoots up tall as trees.",
+            "paragraph_after": "The pondweed, plants growing in the water, fizzes like soda pop. Bo shrinks small as a pea. The puddle turns into a wide dark lake, and the grass shoots up tall as trees."
+          }
+        ],
+        "extra": {},
+        "applied": 1,
+        "refused": 0
+      },
+      "sound": {
+        "fixes": [
+          {
+            "unit": "s1",
+            "kind": "sound",
+            "problem": "Multiple comma-separated phrases make this sentence a stumbling block to read aloud.",
+            "find": "Up on the bank, big sister Juno kneels back from the edge, close enough to see, counting the first fireflies.",
+            "replace": "Up on the bank, big sister Juno kneels back from the edge to count the first fireflies.",
+            "applied": true,
+            "paragraph_before": "Bo kneels by the rain puddle, chin nearly touching the water, watching a beetle drag its shiny shell through the mud. Up on the bank, big sister Juno kneels back from the edge, close enough to see, counting the first fireflies. \"One blink... two blinks...\"",
+            "paragraph_after": "Bo kneels by the rain puddle, chin nearly touching the water, watching a beetle drag its shiny shell through the mud. Up on the bank, big sister Juno kneels back from the edge to count the first fireflies. \"One blink... two blinks...\""
+          },
+          {
+            "unit": "s1",
+            "kind": "sound",
+            "problem": "The phrase 'plants growing in the water' sounds like a textbook definition interrupting the story.",
+            "find": "The pondweed, plants growing in the water, fizzes like soda pop.",
+            "replace": "The pondweed fizzes like soda pop.",
+            "applied": false,
+            "why_not": "an earlier pass already rewrote this text"
+          },
+          {
+            "unit": "s2",
+            "kind": "sound",
+            "problem": "The phrase 'stands alone with nothing' is an unearned melodramatic tag for a toddler who just missed catching a bug.",
+            "find": "The whole meadow goes dark, and Bo stands alone with nothing.",
+            "replace": "The whole meadow goes dark, and Bo stands all alone.",
+            "applied": true,
+            "paragraph_before": "Bo cannot wait. He lunges at the nearest blink, hands grabbing air. Every light snaps off at once. Little bodies drop into the grass. The whole meadow goes dark, and Bo stands alone with nothing.",
+            "paragraph_after": "Bo cannot wait. He lunges at the nearest blink, hands grabbing air. Every light snaps off at once. Little bodies drop into the grass. The whole meadow goes dark, and Bo stands all alone."
+          }
+        ],
+        "extra": {},
+        "applied": 2,
+        "refused": 1
+      }
+    },
+    "choice_questions_written": {},
+    "endings_reask": null,
+    "length_reasks": [],
+    "plan_style": "short",
+    "plan_length": {
+      "words": {
+        "summary": 268,
+        "want": 73,
+        "tension": 92
+      },
+      "total_words": 433,
+      "over": [
+        "s1.summary (75 words, cap 32)",
+        "s1.want (11 words, cap 8)",
+        "s1.tension (22 words, cap 10)",
+        "s2.summary (63 words, cap 32)",
+        "s2.want (12 words, cap 8)",
+        "s2.tension (14 words, cap 10)",
+        "s3.summary (61 words, cap 32)",
+        "s3.want (29 words, cap 8)",
+        "s3.tension (30 words, cap 10)",
+        "s4.summary (69 words, cap 32)",
+        "s4.want (21 words, cap 8)",
+        "s4.tension (26 words, cap 10)"
+      ]
+    },
+    "plan_check": null,
+    "plan_tournament": null,
+    "outline": {
+      "pattern": "quiet_hour",
+      "pattern_why": "The premise is an unhurried evening of watching fireflies blink, waiting still, and sheltering one small lost light — a mood piece, not a quest.",
+      "teller": "named_hero",
+      "title": "A Handful of Slow Light",
+      "opening_premise": "On a soft summer evening Bo kneels by a rain puddle to watch a beetle, when a fizz of pondweed magic shrinks him to the size of a pea, so the puddle becomes a wide dark lake and the grass a towering forest. He lands among fireflies beginning their evening light-up, and wants one thing: to hold a single green-gold flash in his cupped hands.",
+      "spine": "Bo wants to catch a firefly's flash in his hands, and learns that the only way to hold the light is to stop chasing and become still enough to be trusted with it.",
+      "protagonist_want": "To catch one firefly flash in his cupped hands and hold the light for a moment.",
+      "stakes_beat": {
+        "segment": "s2",
+        "cost": "Bo lunges at the first blink and every firefly nearby turns its light off and drops into the grass, leaving him in full dark with nothing to hold.",
+        "undone_in": "s4"
+      },
+      "motif": "A slow blink of green-gold light answering another slow blink across the dark.",
+      "cast": [
+        {
+          "id": "bo",
+          "role_in_story": "The lead, shrunk to pea size in the puddle meadow, learning to be still among the fireflies.",
+          "want_here": "To hold one firefly flash in his cupped hands.",
+          "function": "the_lead",
+          "enters_in": "s1"
+        },
+        {
+          "id": "juno",
+          "role_in_story": "Bo's sister, kneeling at the puddle's edge at her own size, watching the same fireflies from above and spotting what Bo cannot see from down inside the grass.",
+          "want_here": "To be the first to notice how the fireflies signal each other and to have Bo believe her.",
+          "function": "knows_the_place",
+          "enters_in": "s1"
+        }
+      ],
+      "keepsake": null,
+      "soul": {
+        "theme": "time",
+        "both_true": "Bo wanted the light right now, and the light only came to him because he waited.",
+        "how_it_lives": "In s3 Bo kneels in the moss with his hands cupped and empty, breathing slow, doing nothing at all while the dark slowly fills back up with blinks around him. Waiting stops feeling like losing and starts feeling like the thing itself.",
+        "why_none": ""
+      },
+      "slots": {
+        "still_signal": {
+          "role": "The small sound Bo makes to show the fireflies he is a safe, steady place",
+          "kind": "playthrough",
+          "ask_child": false,
+          "default": "one soft hum",
+          "allowed_values": [
+            "one soft hum",
+            "three slow breaths"
+          ]
+        }
+      },
+      "selected_materials": [
+        "Fireflies blink in patterns to find each other, and their light is cold — it does not burn (moment: in s2 Bo cups a flash and is surprised the light sitting in his hands is not warm at all).",
+        "A firefly's hard wing cases lift like little doors so the soft folded wings can come out (moment: in s3, holding very still, Bo watches a firefly on a grass stem open its wing cases before it lifts off).",
+        "Fireflies go dark and drop into the grass when something big rushes at them (moment: in s2 Bo lunges for a blink and every light near him snaps off and vanishes into the green)."
+      ],
+      "segments": [
+        {
+          "id": "s1",
+          "summary": "Bo kneels by the rain puddle to watch a beetle while Juno watches the first fireflies from the bank; a fizz of pondweed magic shrinks him to pea size, and the puddle becomes a dark lake under a grass forest where fireflies are beginning their slow evening light-up. His want blooms at once — one flash held in his cupped hands — and Juno calls down that the lights seem to be answering each other.",
+          "character_want": "Bo wants to catch one green-gold flash in his cupped hands.",
+          "dramatic_tension": "The lights blink far apart and slow — how does a small boy catch something that only glows when it chooses to?"
+        },
+        {
+          "id": "s2",
+          "summary": "Bo cannot wait and lunges at the nearest blink; every firefly around him snaps its light off and drops into the grass, and the meadow goes completely dark. Juno's voice comes softly from the bank — she noticed the lights blink in little back-and-forth patterns, like talking — so Bo kneels in the moss and tries simply holding his cupped hands out, empty.",
+          "character_want": "Bo wants the lights to come back so he can try again.",
+          "dramatic_tension": "Bo scared every light away by grabbing; can staying still really bring them back?"
+        },
+        {
+          "id": "s3",
+          "summary": "Kneeling still, Bo watches one firefly on a stem lift its wing cases like little doors and float up, and one by one the blinks return around him; a resting firefly's light sits cold in his cupped hands, not warm at all. Then a small firefly tumbles near his feet, blinking fast and alone after losing the meadow's slow blinking pattern.",
+          "character_want": "Bo wants to keep his stillness long enough for a light to come to him — and now the small firefly needs help finding the meadow's slow blinking pattern.",
+          "dramatic_tension": "Bo finally has light near his hands, but the small firefly is blinking out of rhythm — his one chance or the little one's way back into the meadow's signals?"
+        },
+        {
+          "id": "s4",
+          "summary": "Bo stays perfectly still and offers {still_signal}, and his cupped hands become a steady gentle glow; the small firefly climbs onto his finger, matches its blink to the calm meadow lights, and lifts off toward the answering flashes. The pondweed fizz lifts Bo back to his own size beside Juno, where one real firefly rests on his knuckle, gives one last slow blink, and floats away into the evening.",
+          "character_want": "Bo wants to be a steady lighthouse for the small firefly, even though it means giving his handful of light away.",
+          "dramatic_tension": "Will the small firefly trust Bo's still light long enough to match the meadow's signals — and will Bo's own flash be gone when it does?"
+        }
+      ],
+      "choice_points": [],
+      "micro_interactions": [
+        {
+          "id": "m1",
+          "after_segment": "s1",
+          "kind": "functional_callback",
+          "prompt": "The fireflies blink so slowly, and Bo wants them to feel safe near him. What should Bo do to show he is a calm, quiet friend? Say: \"Let's hum one soft hum.\" or \"Let's take three slow breaths.\"",
+          "options": [
+            {
+              "spoken_sentence": "Let's hum one soft hum.",
+              "match_keywords": [
+                "hum",
+                "soft"
+              ],
+              "label": "one soft hum",
+              "sets_slots": {
+                "still_signal": "one soft hum"
+              },
+              "scout_signal": null,
+              "reaction": "One soft hum, low and slow. The nearest blink stays on a little longer, like it is listening."
+            },
+            {
+              "spoken_sentence": "Let's take three slow breaths.",
+              "match_keywords": [
+                "breaths",
+                "three"
+              ],
+              "label": "three slow breaths",
+              "sets_slots": {
+                "still_signal": "three slow breaths"
+              },
+              "scout_signal": null,
+              "reaction": "Three slow breaths, in and out. The grass stops wiggling, and the nearest blink stays on a little longer."
+            }
+          ],
+          "prompt_draft": "The fireflies blink so slowly, and Bo wants them to feel safe near him. What should Bo do to show he is a calm, quiet friend? Say: \"Let's hum one soft hum.\" or \"Let's take three slow breaths.\""
+        },
+        {
+          "id": "m2",
+          "after_segment": "s2",
+          "kind": "perspective_read",
+          "prompt": "Bo grabbed, and all the fireflies turned their lights off and dropped down into the grass. Why do you think they did that? Say: \"They got scared and hid.\" or \"They are playing hide-and-seek.\"",
+          "options": [
+            {
+              "spoken_sentence": "They got scared and hid.",
+              "match_keywords": [
+                "scared",
+                "hid"
+              ],
+              "label": "scared and hiding",
+              "sets_slots": {},
+              "scout_signal": null,
+              "reaction": "Yes — a big rushing shape is scary when you are small and glowy. Hiding in the grass keeps them safe until things feel quiet again."
+            },
+            {
+              "spoken_sentence": "They are playing hide-and-seek.",
+              "match_keywords": [
+                "hide",
+                "seek"
+              ],
+              "label": "hide-and-seek",
+              "sets_slots": {},
+              "scout_signal": null,
+              "reaction": "It does look like hide-and-seek, all those lights popping out at once. Down in the dark grass they wait, still as seeds, until the meadow feels calm again."
+            }
+          ],
+          "prompt_draft": "Bo grabbed, and all the fireflies turned their lights off and dropped down into the grass. Why do you think they did that? Say: \"They got scared and hid.\" or \"They are playing hide-and-seek.\""
+        }
+      ],
+      "safety_beat": "Juno stays kneeling at the puddle's edge at her own size, showing a child where to watch water from — close enough to see, back from the edge — lightly, in s1.",
+      "tone": {
+        "dominant": "curious_wonder",
+        "accent": null
+      },
+      "accent_carrier": "",
+      "cast_dropped": [],
+      "cast_left_out": [],
+      "plan_style": "short",
+      "story_mode": "wonder_leap",
+      "stakes_driver": "world_driven",
+      "story_energy": "quiet_awe"
+    },
+    "protagonist_want": "To catch one firefly flash in his cupped hands and hold the light for a moment.",
+    "stakes_beat": {
+      "segment": "s2",
+      "cost": "Bo lunges at the first blink and every firefly nearby turns its light off and drops into the grass, leaving him in full dark with nothing to hold.",
+      "undone_in": "s4"
+    },
+    "resolution": "final",
+    "story_mode": "wonder_leap",
+    "stakes_driver": "world_driven",
+    "story_energy": "quiet_awe",
+    "segment_word_ceiling": 116,
+    "pattern_candidates": [
+      "problem_and_fix",
+      "quiet_hour",
+      "journey"
+    ],
+    "premise_first": true,
+    "premise_text": null,
+    "echo_context": {
+      "topic_id": "knowledge_domain.insects",
+      "hops": 2,
+      "has_registry": true,
+      "neighbourhood_story_count": 26,
+      "near_names": [
+        "Pip",
+        "Storyteller",
+        "Mama",
+        "Mama Hen",
+        "Mama Duck",
+        "Grandma June",
+        "Grandma",
+        "Scout",
+        "Grandma Nell",
+        "Abuela Rosa",
+        "Monarch Waystation",
+        "Elena"
+      ],
+      "near_props": [
+        "what did you find",
+        "jar",
+        "lantern",
+        "map",
+        "notebook",
+        "backpack",
+        "telescope",
+        "compass",
+        "clipboard",
+        "bucket",
+        "microscope",
+        "tin"
+      ],
+      "near_titles": [
+        "Peep Peep, Follow Mama",
+        "The Great Puddle Bridge",
+        "Runway Lights for Bees",
+        "The Humming Road to the Hive",
+        "The Great Birdie Copycat",
+        "Grandma Nell and the Dawn Chorus",
+        "The Great-Grandchild's Map",
+        "The Great Reef Repair & The All-Night Cafe",
+        "The Meadow Behind Grandpa Milo's House",
+        "The Pool That Paints Itself",
+        "The Grand Bug Hotel",
+        "The Night the Bay Turned Into a Lamp"
+      ],
+      "near_openings": [
+        "You wake up in a soft grass nest.",
+        "The rain has stopped.",
+        "The festival tent smelled of grass and warm sugar, and in the middle stood a hive made of glass, so everyone could see the bees.",
+        "When I was nine, my Grandma June kept bees in wooden hives at the edge of a wildflower meadow, and she knew every one of them by name.",
+        "We are snuggled on the couch by {window_spot}.",
+        "Grandma Nell turns off the lamp beside her chair."
+      ],
+      "global_names": [
+        "Pip",
+        "Grandpa",
+        "Maya",
+        "Storyteller",
+        "Grandma",
+        "Okafor",
+        "Wren",
+        "Theo",
+        "Grandmother",
+        "Nico",
+        "Dr Okafor",
+        "Sam"
+      ],
+      "global_roles": [
+        "dr (19 stories)",
+        "grandma (18 stories)",
+        "grandpa (18 stories)",
+        "captain (8 stories)",
+        "storyteller (7 stories)",
+        "ranger (6 stories)"
+      ],
+      "global_props": [
+        "what did you find (55 stories)",
+        "map (39 stories)",
+        "notebook (31 stories)",
+        "jar (25 stories)",
+        "lantern (17 stories)",
+        "tin (15 stories)",
+        "magnifying glass (12 stories)",
+        "bucket (11 stories)",
+        "camera (11 stories)",
+        "radio (11 stories)",
+        "photograph (10 stories)",
+        "telescope (9 stories)"
+      ]
+    },
+    "material_sheet": null,
+    "topic_brief": "TOPIC: Insects (knowledge_domain.insects)\nAt this age the topic is: \nDeeper doors (same topic, closer up): Ants, Bees, Beetles, Butterflies, Crickets, Dragonflies, Fireflies, Ladybugs\nWider doors (neighbours a branch could glimpse): Animal Homes",
+    "trace": [
+      {
+        "kind": "rules",
+        "stage": "topic_brief",
+        "label": "KG · topic brief (from the knowledge graph)",
+        "inputs": {
+          "topic_id": "knowledge_domain.insects",
+          "age": 3,
+          "shape": "linear"
+        },
+        "decision": {
+          "brief": "TOPIC: Insects (knowledge_domain.insects)\nAt this age the topic is: \nDeeper doors (same topic, closer up): Ants, Bees, Beetles, Butterflies, Crickets, Dragonflies, Fireflies, Ladybugs\nWider doors (neighbours a branch could glimpse): Animal Homes"
+        }
+      },
+      {
+        "kind": "rules",
+        "stage": "teller_rule",
+        "label": "3e · tellers this cast allows (rules, no model)",
+        "inputs": {
+          "cast": [
+            "bo",
+            "juno"
+          ],
+          "storytellers_in_cast": []
+        },
+        "decision": {
+          "allowed": [
+            "named_hero"
+          ]
+        }
+      },
+      {
+        "kind": "rules",
+        "stage": "echo",
+        "label": "3c · anti-echo: what the 26 nearby stories used (rules, no model)",
+        "inputs": {
+          "hops": 2,
+          "neighbourhood_topics": [
+            "knowledge_domain.animal_babies",
+            "knowledge_domain.animal_homes",
+            "knowledge_domain.ants",
+            "knowledge_domain.bees",
+            "knowledge_domain.beetles",
+            "knowledge_domain.birds",
+            "knowledge_domain.butterflies",
+            "knowledge_domain.camouflage",
+            "knowledge_domain.coral_reefs",
+            "knowledge_domain.crickets",
+            "knowledge_domain.dragonflies",
+            "knowledge_domain.fireflies",
+            "knowledge_domain.flowers_and_pollination",
+            "knowledge_domain.gardens_and_growing_food",
+            "knowledge_domain.hot_springs",
+            "knowledge_domain.insects",
+            "knowledge_domain.jellyfish",
+            "knowledge_domain.ladybugs",
+            "knowledge_domain.mars",
+            "knowledge_domain.ocean_animals",
+            "knowledge_domain.predators_and_prey",
+            "knowledge_domain.pterosaurs",
+            "knowledge_domain.saturn",
+            "knowledge_domain.seahorses",
+            "knowledge_domain.seeds_and_plants",
+            "knowledge_domain.volcanic_islands",
+            "knowledge_domain.volcanic_rocks"
+          ]
+        },
+        "decision": {
+          "near_names": [
+            "Pip",
+            "Storyteller",
+            "Mama",
+            "Mama Hen",
+            "Mama Duck",
+            "Grandma June",
+            "Grandma",
+            "Scout",
+            "Grandma Nell",
+            "Abuela Rosa",
+            "Monarch Waystation",
+            "Elena"
+          ],
+          "near_props": [
+            "what did you find",
+            "jar",
+            "lantern",
+            "map",
+            "notebook",
+            "backpack",
+            "telescope",
+            "compass",
+            "clipboard",
+            "bucket",
+            "microscope",
+            "tin"
+          ],
+          "near_titles": [
+            "Peep Peep, Follow Mama",
+            "The Great Puddle Bridge",
+            "Runway Lights for Bees",
+            "The Humming Road to the Hive",
+            "The Great Birdie Copycat",
+            "Grandma Nell and the Dawn Chorus",
+            "The Great-Grandchild's Map",
+            "The Great Reef Repair & The All-Night Cafe",
+            "The Meadow Behind Grandpa Milo's House",
+            "The Pool That Paints Itself",
+            "The Grand Bug Hotel",
+            "The Night the Bay Turned Into a Lamp"
+          ],
+          "near_openings": [
+            "You wake up in a soft grass nest.",
+            "The rain has stopped.",
+            "The festival tent smelled of grass and warm sugar, and in the middle stood a hive made of glass, so everyone could see the bees.",
+            "When I was nine, my Grandma June kept bees in wooden hives at the edge of a wildflower meadow, and she knew every one of them by name.",
+            "We are snuggled on the couch by {window_spot}.",
+            "Grandma Nell turns off the lamp beside her chair."
+          ],
+          "global_names": [
+            "Pip",
+            "Grandpa",
+            "Maya",
+            "Storyteller",
+            "Grandma",
+            "Okafor",
+            "Wren",
+            "Theo",
+            "Grandmother",
+            "Nico",
+            "Dr Okafor",
+            "Sam"
+          ],
+          "global_roles": [
+            "dr (19 stories)",
+            "grandma (18 stories)",
+            "grandpa (18 stories)",
+            "captain (8 stories)",
+            "storyteller (7 stories)",
+            "ranger (6 stories)"
+          ],
+          "global_props": [
+            "what did you find (55 stories)",
+            "map (39 stories)",
+            "notebook (31 stories)",
+            "jar (25 stories)",
+            "lantern (17 stories)",
+            "tin (15 stories)",
+            "magnifying glass (12 stories)",
+            "bucket (11 stories)",
+            "camera (11 stories)",
+            "radio (11 stories)",
+            "photograph (10 stories)",
+            "telescope (9 stories)"
+          ]
+        }
+      },
+      {
+        "kind": "model",
+        "stage": "outline",
+        "label": "1–4 · plan REUSED from catalog_250_plans/95_insects_age3__planonce_hybrid_cast_soul_premise_tournament__k3_v9.json (no planning call)",
+        "model": "moonshotai/kimi-k3",
+        "prompt": "You are designing one linear children's story, then outlining it. Do not write prose yet.\n\nTOPIC: Insects (knowledge_domain.insects)\nAt this age the topic is: \nDeeper doors (same topic, closer up): Ants, Bees, Beetles, Butterflies, Crickets, Dragonflies, Fireflies, Ladybugs\nWider doors (neighbours a branch could glimpse): Animal Homes\n\nAge: 3. Choice points: none.\n\n--- WORLD & IMAGINATION (WONDER LEAP) ---\nThe world around these children is quietly porous. Take the lead into a playful, joyful experience worthy of this topic — a cozy magical ride, stepping down to a tiny creature's scale, visiting a faraway street or meadow, or meeting a deadpan talking animal (who still keeps real animal biology).\nOPENING ENTRY BRIDGE (essential for audio listeners of 3): NEVER drop a 3-year-old cold into an unexplained scene. Open s1 with a warm, simple 1–2 sentence entry transition showing HOW the lead steps into the wonder world (a backyard puddle lifting their boots into the clouds, a windowsill tipping onto the moon, a garden gate opening onto giant ferns) plus one clear immediate goal, so the child immediately thinks 'Oh! That's what's happening!' Keep the leap easy to picture — no complicated magic rules, no character superpowers. Once they arrive, real nature and real feelings hold, and the child handles the snag with their own hands and wits.\n\n--- 1. PATTERN ---\nPick the pattern this topic's material can best feed for a child of 3:\n  - problem_and_fix: Something is wrong or blocked; try, fail differently, try again, solve it.\n  - quiet_hour: Almost nothing happens, beautifully. A mood, a small encounter, a warm glow.\n  - journey: Being taken somewhere amazing; the movement itself is the plot.\nBeats in order (jobs to accomplish, not a script):\n  problem_and_fix: the ordinary thing the lead cares about -> the snag arrives -> a first try that charmingly does not work -> what the failure revealed -> the try that works, earned by that clue -> warm landing\n  quiet_hour: the lead settled somewhere, with one small thing to wait for -> the waiting, made pleasurable -> the first sign -> the small wonder itself -> it passes, gently -> warm landing\n  journey: who the lead is and where they stand -> the way in -> a marvel that could only be here -> deeper, and stranger -> the place the whole trip was heading for -> warm landing, one discovery carried home\n\n--- 2. TRUE MATERIAL ---\nChoose 2 to 3 distinct, cool, age-right facts covering different aspects of this subject (not the same single fact repeated), clear of any avoid items in the topic brief. Spread them across different segments so a listener discovers several fascinating things naturally through action, sensory noticing, and curiosity — never as a stiff lecture or trivia dump, and never cram extra facts if fewer fit the story more naturally. Tie each fact to a concrete story moment: \"<fact> (moment: <what the lead sees, tries, asks, or is shown, and in which segment>)\". A grown-up may explain a fact when the lead asks, looks confused, or has tried first; facts never arrive as an unasked list.\n\n--- 3. TELLER ---\nTeller: named_hero — Third person about the lead. The narrator never addresses the listening child. A character in the scene asks the choice questions.\n\n--- 3b. WHO IS IN IT (the cast) ---\nThe cast is dealt, not invented. Stage the people below; the lead's want is the protagonist_want.\n--- THE CAST (these people, and no other named humans) ---\n\nBo, 5 — the lead: MUST appear; the story is about what THEY want\n  who they are to the others: The youngest;\n  temperament: To hold onto a wonderful thing he finds and explore it up close.\n  but also: Gives away the thing he loves most, at once, to whoever is sad or stuck.\n  personality expressions dealt for THIS story (pick whichever ONE fits this topic's world best; ignore the other):\n    - Treating an object, animal, or natural thing with hilarious five-year-old literalness and asking the question that stops everyone\n    - Spotting someone sad or stuck and immediately handing over the exact treasure he was guarding a minute ago\n  voice: In his SPEECH only (never in the narration about him): natural five-year-old talk — sometimes rambling, sometimes blunt and short. Takes everything literally. Asks the question that stops the grown-ups. Changes his mind out loud.\n  never: is comic relief or the mascot; what he notices is what the planners in the room missed\n\nJuno, 8 — available: also in the story if it needs them, with a want of their own\n  who they are to the others: The middle one;\n  temperament: To be the first to notice something real in living things or old places, and to be believed when she says so.\n  but also: When she really is right, she goes unexpectedly shy and quietly hands the credit to a younger kid.\n  personality expressions dealt for THIS story (pick whichever ONE fits this topic's world best; ignore the other):\n    - Backing down with red ears after an impulsive guess, then noticing the quieter true clue right beside it\n    - Spotting a tiny movement, creature, or trail sign quickly and learning to check closely before calling it\n  voice: Fast. Questions come in threes. Stops herself and restarts.\n  never: recites what a creature is; she draws it, or watches it do something\n\nCast rules: the lead MUST appear and drives what happens; others are AVAILABLE only if needed. No new named humans (unnamed world people—cook, teacher, pilot—are welcome; animals/creatures may be named while keeping real biology). Never mention anyone from a card's 'who they are' line who has no card above. Grown-ups share knowledge when the child asks or tries first, never taking over or lecturing. Write each person's want_here fresh for THIS scene — every prop, creature, or activity must belong organically to this setting and be clearly introduced for a first-time listener.\n\nRecord in \"cast\" exactly the people from this block you stage, by registry id, each with role_in_story, want_here (one concrete thing they want in THIS story), a function (what the story needs them for) and the segment they first enter. A staged person is never a silent prop: if you cannot name their function, do not stage them. Every person from this block you do NOT stage goes in \"left_out\" with one plain reason.\n\n--- 3c. THE QUESTION UNDER THE STORY ---\nA story worth hearing twice stands between two things that are both true, and does not choose. Below are three such tensions. Choose ONE that this topic's material and this cast can carry, or none if none fits (say why). Write the two truths of THIS story in your own words (not a line from the list), joined by 'and', and how they live here in one moment the lead does or notices. Nobody in the story states the two truths or resolves them. Record it as \"soul\".\nThe soul is a quiet thread, not the plot. The plot is the lead's want and stakes; do not force the want, the setback, or the choices to fit the theme. A theme that lives only in a remark or in the last line does not count; it has to be in something that happens.\nIn this world-driven story, let the soul live through awe, noticing, persistence, care, or collaboration in a surprising world — NEVER manufacture an arrogant mistake or embarrassment just to carry the theme.\n  - id=\"time\" (Waiting): I wanted it right now, and it was better because I waited.\n      the question under it: Why is waiting so hard, and what happens when I wait?\n      at this age it tends to live as: The lead wants something now (the cake out of the oven, the seed to come up, a turn on the swing) and has to wait. They find something to do with their hands while they wait.\n      the trap: The wait is skipped, or the reward comes early as a surprise, or someone says good things come to those who wait.\n  - id=\"wanting\" (Wanting): I got the thing I wanted, and the wanting was the better part.\n      the question under it: Why do I want what I want, and what happens when I get it or do not?\n      at this age it tends to live as: Mine, and then yours; the whole story can be that one turn.\n      the trap: Both things are obtained, or giving feels wonderful at once.\n  - id=\"courage\" (Daring to try): I was a bit scared to try it, and I tried it anyway, in the safe way.\n      the question under it: Do I dare to try the thing I want to do, and can I still try after someone tells me I did it wrong?\n      at this age it tends to live as: The lead wants to do something new (the climbing frame, the cold water, saying hello to a new child) and does it a little way, in a safe place, with someone near.\n      the trap: Ignoring a safety rule is called brave; or the correction is shown as unfair; or going ahead is praised as brave afterwards.\n\n--- 4. OUTLINE ---\nCRAFT RULES THAT SHAPE THE OUTLINE:\n- The opening establishes who the story is about, where they are, and the pull that takes them in.\n- The ending lands cleanly (a setback does not need to be completely undone; a keepsake is optional).\n- Third-person narration about the lead (no 'we/us/our' outside dialogue; inside a storyteller's tale, the storyteller says 'I').\n- Where the story visits a real place a child could stand in, a character shows once, lightly, that they know where to stand. Competence, never warning.\n\n\nTHE WANT, UNITY, AND COST:\n- ONE unifying situation & goal: build the whole story (s1 through s4) around ONE clear occasion/activity and ONE concrete, tangible thing the lead wants to reach, make, find, or experience — never an abstract goal ('understand', 'prove', 'explain'), never a pasted character-card tic, and never a scattered chain of props introduced in s1 and abandoned in s2. Every person, group, prop, and scale detail must be grounded clearly on first appearance for a first-time audio listener.\n- Real cost: one concrete setback, miss, wrong turn, or refusal lands in s2a/s2b/s3 (never the s1 opening) and is felt, never brushed off. Magic never fixes the setback — the child handles or adapts to it with their own wits, patience, and hands. No peril or menace.\n- Grown-ups have a small want of their own and never take over the child's activity.\nTHE SIZE OF THE COST: At this age a cost is small and physical: a loud move that scares a shy creature away, taking the wrong path first, a small game tumbling, putting something down, waiting a turn, or handing something over for one minute. Never shame, never a telling-off, never a thing lost or broken for good.\n\nWHERE THE TURN LANDS: in the FINAL segment. The cost is still unrepaired when the segment before it ends; the last segment earns the repair, adaptation, or landing. Do not resolve early. (For this story that means: s4.)\n\n--- ALREADY USED NEARBY — AVOID REPEATING ---\n26 nearby stories already exist. Choose a fresh title and fresh props:\nProps already used nearby: jar, lantern, map, notebook, backpack, telescope, compass, clipboard, bucket, microscope, tin.\nTitles already taken nearby: “Peep Peep, Follow Mama”; “The Great Puddle Bridge”; “Runway Lights for Bees”; “The Humming Road to the Hive”; “The Great Birdie Copycat”; “Grandma Nell and the Dawn Chorus”; “The Great-Grandchild's Map”; “The Great Reef Repair & The All-Night Cafe”; “The Meadow Behind Grandpa Milo's House”; “The Pool That Paints Itself”; “The Grand Bug Hotel”; “The Night the Bay Turned Into a Lamp”.\nOverused props library-wide: map (39 stories), notebook (31 stories), jar (25 stories), lantern (17 stories), tin (15 stories), magnifying glass (12 stories), bucket (11 stories), camera (11 stories).\n\nThe story is LINEAR: four segments, s1 -> s2 -> s3 -> s4, one ending, no choice points. Each segment is one movement of the story. The whole is the same listened length as one path of a branching story, so it must still open, turn, and land inside four segments.\n\nHOW MUCH THE PLAN SAYS: a crisp blueprint, not a draft. A writer turns this plan into prose, so leave scene craft to them. For each segment write 1–2 tight blueprint sentences (~30–55 words) saying what turns and where things stand when the segment ends — no dialogue lines, no similes, no jokes, and no blow-by-blow choreography. Keep every causal link clear (never compress away why something happens or how the world works). Say each thing once: what is in opening_premise, protagonist_want, stakes_beat, keepsake, or selected_materials does not need to be repeated in segment lines. Everywhere else in the JSON, keep each field to one short plain sentence; selected_materials holds 2 to 3 distinct facts, each a plain statement a grown-up would agree is true. Use everyday words: the plan is read by the writer, and its words end up in a story for a child of 3.\n\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema:\n{\n  \"pattern\": \"<one of: problem_and_fix, quiet_hour, journey>\",\n  \"pattern_why\": \"<one plain sentence>\",\n  \"teller\": \"<one of: named_hero>\",\n  \"title\": \"<2 to 5 vivid, warm, memorable words evoking the heart of this story; avoid putting a character's name in the title unless it truly cannot work without one (most titles should have NO character name), and avoid formulaic 'The X That Y', 'The X of/in/on the Y', or repetitive number-plus-noun patterns>\",\n  \"opening_premise\": \"<1-2 crisp sentences preserving HOW/WHY the lead enters this setting and any key world rule from the brainstorm, so a first-time audio listener immediately pictures what is happening>\",\n  \"spine\": \"<the one thread holding it together, one line>\",\n  \"protagonist_want\": \"<ONE concrete, tangible thing the LEAD is trying to get, make, reach, or do — never 'understand', 'explain', 'prove', 'finish a chart showing why', or a feeling-word>\",\n  \"stakes_beat\": {\"segment\": \"<s2 or s3 — where the cost lands, never the s1 opening snag>\", \"cost\": \"<what is lost, broken, missed, traded, or refused — concrete>\", \"undone_in\": \"<segment id where it is repaired or adapted to, or null if left open>\"},\n  \"motif\": \"<the single image grown through the story>\",\n  \"cast\": [{\"id\": \"<registry id from THE CAST block; the lead always>\", \"role_in_story\": \"<what they do in this story>\", \"want_here\": \"<one concrete thing they want in THIS story>\", \"function\": \"<one of: source_of_friction | keepsake_giver | knows_the_place | asks_the_choice | foil | carer | the_lead>\", \"enters_in\": \"<segment id where they first appear>\"}],\n  \"keepsake\": <null, unless the story itself produces a small thing that goes home; then {\"item\": \"<a thing the lead has already seen or handled earlier>\", \"from\": \"<'found', 'made', or the registry id of who gives it>\", \"why\": \"<one short phrase: what it has to do with what happened>\"}. Prefer a thing the lead finds or makes. Never a reward, a certificate or a token handed over to mark a lesson.>,\n  \"left_out\": [{\"id\": \"<a registry id from THE CAST block you did NOT stage>\", \"why\": \"<one plain sentence>\"}],\n  \"soul\": {\"theme\": \"<one of the dealt theme ids, or null>\", \"both_true\": \"<the two truths of THIS story, in your words, joined by 'and'>\", \"how_it_lives\": \"<two sentences: the moment that carries it (what the lead does or notices) and the segment it happens in; and what it means to the lead there>\", \"why_none\": \"<only if theme is null>\"},\n  \"slots\": {\"<slot_name>\": {\"role\": \"<what the child picked in playful_callback>\", \"kind\": \"playthrough\", \"ask_child\": false, \"default\": \"<option A value>\", \"allowed_values\": [\"<option A value>\", \"<option B value>\"]}},\n  \"selected_materials\": [\"<fact> (moment: <what the lead sees, tries, asks or is shown, and where>)\"],\n  \"segments\": [{\"id\": \"s1\", \"summary\": \"<1-2 crisp blueprint sentences (~30-55 words): what turns and where things stand when this segment ends — never a full prose paragraph>\", \"character_want\": \"<one crisp concrete pursuit>\", \"dramatic_tension\": \"<one crisp line: what is still open>\"}],\n  \"choice_points\": [],\n  \"micro_interactions\": [{\"id\": \"m1\", \"after_segment\": \"s1\", \"kind\": \"functional_callback|science_prediction|perspective_read|clue_detective|developmental_probe\", \"developmental_domain\": \"<only for developmental_probe, else null>\", \"erikson_stage\": \"<only for developmental_probe, else null>\", \"prompt\": \"<direct-to-child spoken prompt modeling both full-sentence options>\", \"options\": [{\"spoken_sentence\": \"<full sentence the child says back>\", \"match_keywords\": [\"<keyword>\"], \"label\": \"<short label>\", \"sets_slots\": {\"<slot_name>\": \"<value>\"}, \"scout_signal\": \"<plain signal tag for developmental_probe, else null>\", \"reaction\": \"<1-3 warm spoken sentences flowing right back into the story>\"}]}],\n  \"safety_beat\": \"<where calm competence is shown, or 'not needed: setting is not a real place a child could stand in'>\"\n}\nInclude exactly four segments (s1, s2, s3, s4) and an empty choice_points list. Include every requested light micro-interaction with strictly two full-sentence A/B options.\n",
+        "response": "{\"pattern\": \"quiet_hour\", \"pattern_why\": \"The premise is an unhurried evening of watching fireflies blink, waiting still, and sheltering one small lost light — a mood piece, not a quest.\", \"teller\": \"named_hero\", \"title\": \"A Handful of Slow Light\", \"opening_premise\": \"On a soft summer evening Bo kneels by a rain puddle to watch a beetle, when a fizz of pondweed magic shrinks him to the size of a pea, so the puddle becomes a wide dark lake and the grass a towering forest. He lands among fireflies beginning their evening light-up, and wants one thing: to hold a single green-gold flash in his cupped hands.\", \"spine\": \"Bo wants to catch a firefly's flash in his hands, and learns that the only way to hold the light is to stop chasing and become still enough to be trusted with it.\", \"protagonist_want\": \"To catch one firefly flash in his cupped hands and hold the light for a moment.\", \"stakes_beat\": {\"segment\": \"s2\", \"cost\": \"Bo lunges at the first blink and every firefly nearby turns its light off and drops into the grass, leaving him in full dark with nothing to hold.\", \"undone_in\": \"s4\"}, \"motif\": \"A slow blink of green-gold light answering another slow blink across the dark.\", \"cast\": [{\"id\": \"bo\", \"role_in_story\": \"The lead, shrunk to pea size in the puddle meadow, learning to be still among the fireflies.\", \"want_here\": \"To hold one firefly flash in his cupped hands.\", \"function\": \"the_lead\", \"enters_in\": \"s1\"}, {\"id\": \"juno\", \"role_in_story\": \"Bo's sister, kneeling at the puddle's edge at her own size, watching the same fireflies from above and spotting what Bo cannot see from down inside the grass.\", \"want_here\": \"To be the first to notice how the fireflies signal each other and to have Bo believe her.\", \"function\": \"knows_the_place\", \"enters_in\": \"s1\"}], \"keepsake\": null, \"soul\": {\"theme\": \"time\", \"both_true\": \"Bo wanted the light right now, and the light only came to him because he waited.\", \"how_it_lives\": \"In s3 Bo kneels in the moss with his hands cupped and empty, breathing slow, doing nothing at all while the dark slowly fills back up with blinks around him. Waiting stops feeling like losing and starts feeling like the thing itself.\", \"why_none\": \"\"}, \"slots\": {\"still_signal\": {\"role\": \"The small sound Bo makes to show the fireflies he is a safe, steady place\", \"kind\": \"playthrough\", \"ask_child\": false, \"default\": \"one soft hum\", \"allowed_values\": [\"one soft hum\", \"three slow breaths\"]}}, \"selected_materials\": [\"Fireflies blink in patterns to find each other, and their light is cold — it does not burn (moment: in s2 Bo cups a flash and is surprised the light sitting in his hands is not warm at all).\", \"A firefly's hard wing cases lift like little doors so the soft folded wings can come out (moment: in s3, holding very still, Bo watches a firefly on a grass stem open its wing cases before it lifts off).\", \"Fireflies go dark and drop into the grass when something big rushes at them (moment: in s2 Bo lunges for a blink and every light near him snaps off and vanishes into the green).\"], \"segments\": [{\"id\": \"s1\", \"summary\": \"Bo kneels by the rain puddle to watch a beetle while Juno watches the first fireflies from the bank; a fizz of pondweed magic shrinks him to pea size, and the puddle becomes a dark lake under a grass forest where fireflies are beginning their slow evening light-up. His want blooms at once — one flash held in his cupped hands — and Juno calls down that the lights seem to be answering each other.\", \"character_want\": \"Bo wants to catch one green-gold flash in his cupped hands.\", \"dramatic_tension\": \"The lights blink far apart and slow — how does a small boy catch something that only glows when it chooses to?\"}, {\"id\": \"s2\", \"summary\": \"Bo cannot wait and lunges at the nearest blink; every firefly around him snaps its light off and drops into the grass, and the meadow goes completely dark. Juno's voice comes softly from the bank — she noticed the lights blink in little back-and-forth patterns, like talking — so Bo kneels in the moss and tries simply holding his cupped hands out, empty.\", \"character_want\": \"Bo wants the lights to come back so he can try again.\", \"dramatic_tension\": \"Bo scared every light away by grabbing; can staying still really bring them back?\"}, {\"id\": \"s3\", \"summary\": \"Kneeling still, Bo watches one firefly on a stem lift its wing cases like little doors and float up, and one by one the blinks return around him; a resting firefly's light sits cold in his cupped hands, not warm at all. Then a small firefly tumbles near his feet, blinking fast and alone after losing the meadow's slow blinking pattern.\", \"character_want\": \"Bo wants to keep his stillness long enough for a light to come to him — and now the small firefly needs help finding the meadow's slow blinking pattern.\", \"dramatic_tension\": \"Bo finally has light near his hands, but the small firefly is blinking out of rhythm — his one chance or the little one's way back into the meadow's signals?\"}, {\"id\": \"s4\", \"summary\": \"Bo stays perfectly still and offers {still_signal}, and his cupped hands become a steady gentle glow; the small firefly climbs onto his finger, matches its blink to the calm meadow lights, and lifts off toward the answering flashes. The pondweed fizz lifts Bo back to his own size beside Juno, where one real firefly rests on his knuckle, gives one last slow blink, and floats away into the evening.\", \"character_want\": \"Bo wants to be a steady lighthouse for the small firefly, even though it means giving his handful of light away.\", \"dramatic_tension\": \"Will the small firefly trust Bo's still light long enough to match the meadow's signals — and will Bo's own flash be gone when it does?\"}], \"choice_points\": [], \"micro_interactions\": [{\"id\": \"m1\", \"after_segment\": \"s1\", \"kind\": \"functional_callback\", \"prompt\": \"The fireflies blink so slowly, and Bo wants them to feel safe near him. What should Bo do to show he is a calm, quiet friend? Say: \\\"Let's hum one soft hum.\\\" or \\\"Let's take three slow breaths.\\\"\", \"options\": [{\"spoken_sentence\": \"Let's hum one soft hum.\", \"match_keywords\": [\"hum\", \"soft\"], \"label\": \"one soft hum\", \"sets_slots\": {\"still_signal\": \"one soft hum\"}, \"scout_signal\": null, \"reaction\": \"One soft hum, low and slow. The nearest blink stays on a little longer, like it is listening.\"}, {\"spoken_sentence\": \"Let's take three slow breaths.\", \"match_keywords\": [\"breaths\", \"three\"], \"label\": \"three slow breaths\", \"sets_slots\": {\"still_signal\": \"three slow breaths\"}, \"scout_signal\": null, \"reaction\": \"Three slow breaths, in and out. The grass stops wiggling, and the nearest blink stays on a little longer.\"}]}, {\"id\": \"m2\", \"after_segment\": \"s2\", \"kind\": \"perspective_read\", \"prompt\": \"Bo grabbed, and all the fireflies turned their lights off and dropped down into the grass. Why do you think they did that? Say: \\\"They got scared and hid.\\\" or \\\"They are playing hide-and-seek.\\\"\", \"options\": [{\"spoken_sentence\": \"They got scared and hid.\", \"match_keywords\": [\"scared\", \"hid\"], \"label\": \"scared and hiding\", \"sets_slots\": {}, \"scout_signal\": null, \"reaction\": \"Yes — a big rushing shape is scary when you are small and glowy. Hiding in the grass keeps them safe until things feel quiet again.\"}, {\"spoken_sentence\": \"They are playing hide-and-seek.\", \"match_keywords\": [\"hide\", \"seek\"], \"label\": \"hide-and-seek\", \"sets_slots\": {}, \"scout_signal\": null, \"reaction\": \"It does look like hide-and-seek, all those lights popping out at once. Down in the dark grass they wait, still as seeds, until the meadow feels calm again.\"}]}], \"safety_beat\": \"Juno stays kneeling at the puddle's edge at her own size, showing a child where to watch water from — close enough to see, back from the edge — lightly, in s1.\", \"tone\": {\"dominant\": \"curious_wonder\", \"accent\": null}, \"accent_carrier\": \"\", \"cast_dropped\": [], \"cast_left_out\": [], \"plan_style\": \"short\", \"story_mode\": \"wonder_leap\", \"stakes_driver\": \"world_driven\", \"story_energy\": \"quiet_awe\"}",
+        "attempts": 0,
+        "elapsed_seconds": 0.0,
+        "error": null,
+        "reused": true
+      },
+      {
+        "kind": "model",
+        "stage": "prose",
+        "label": "5 · prose — all segments",
+        "model": "moonshotai/kimi-k3",
+        "prompt": "Write the complete prose for a children's story that will be HEARD aloud, not read. Write all segments in this one reply so the voice, controlling image, and facts stay consistent from start to finish.\n\n# Segment Writing Guide\n\nWrite a children's story meant to be **heard aloud**, not read silently. Every sentence should make a child of the given age lean in rather than drift.\n\n## Voice, rhythm, and age register\n- Tell the story in the **third person** about the lead. Never use \"we\", \"us\", \"our\", or \"let's\" in the narration. Characters may say \"we\" inside spoken dialogue. (The only exception is a storyteller's tale, where the storyteller says \"I\".)\n- **Vary sentence length and rhythm.** Build a picture with a longer sentence, then land the moment with a short one. Never write a string of flat, same-length sentences (such as four-word sentences stacked in a row).\n- **Match register to the listener's age.** Younger children (3–6) enjoy crisp action, short and medium sentences, and occasional playful repetition. Older children (9–12) need fuller syntax, real ideas, and quieter beats—never talk down to them with primer-level sentences or childish decoration.\n- Use everyday words the listener knows. When a topic word or real name is unfamiliar, show or briefly explain what it means in the same sentence or the next.\n\n## Craft, specificity, and character\n- **Let dialogue and physical action carry the scene.** Avoid flat summary narration (\"he looked at X, he looked at Y, he thought hard\"). Show what people do, notice, and say.\n- **Use concrete, fresh sensory details** drawn from a child's everyday world—what a thing feels like, weighs, sounds like, or looks like. Never repeat the same simile, joke, or character tic across segments; keep each beat fresh and particular to this story.\n- **Make characters sound like themselves.** Use their habits and voice naturally when the moment invites it, not as a mechanical tag repeated in every scene.\n- **Introduce grown-ups briefly** the first time they appear (who they are or what they are doing at their place), so a child starting with this story can follow. Children need no introduction.\n- **Grown-ups speak in complete sentences** a child can follow. They answer when the child asks, help after the child has tried, and share why a thing is interesting—never explaining before the child has looked or tried, never delivering the whole answer in a long speech, and never restating what the child has already worked out.\n- Do not refer to a character's habit or history unless the sentence makes sense on its own to a first-time listener.\n\n## Story tension, facts, and safety\n- The plan fixes only where each segment ends. Invent the small incidents, dialogue, and sensory details along the way.\n- **Let the topic arrive through doing, trying, and noticing.** The child works out the discovery through action rather than having a grown-up hand it over or announce facts out of nowhere.\n- **No morals or takeaways anywhere.** Neither the narrator nor any character may state what the story or a mistake \"teaches\" (in dialogue or narration, at any point in the story—not only in the final paragraph). Do not repeat the same catchphrase or refrain across segments.\n- **Make the cost felt.** When something goes wrong, misses, or is refused, let it land in the character's body and in what they do next—do not brush it off in the next sentence.\n- Keep every physical and topic fact **true and consistent** (the same colours, numbers, times, and objects throughout).\n- Stay completely clear of the topic's avoid list. No injury detail, peril, menace, or scolding. In a real place a child could stand in, show calm, matter-of-fact competence once without fear or warning.\n- Feelings are mostly shown through what people do and say. If the story's underlying theme is about an emotion, name the feeling plainly once or twice beside what the body does.\n- Never use developmental evaluation words: assessment, mastery, milestone, delayed, gifted, grade level.\n\n## Choices and endings\n- When asked to write a choice question, write it as the last spoken line of the scene, by a character present, naming both options in words the child can say back. Do not repeat the question inside the segment.\n- Before the final paragraph of an ending, make clear how the lead's want turned out. End on a plain physical detail or action—never on a lesson, moral, or realisation. If an object goes home, it must have appeared earlier.\n- The two endings must differ in what happens and share no sentences.\n\n## Audio format\n- Break each segment into **several short paragraphs** (one beat or spoken line per paragraph), separated by a blank line. Never return one unbroken block.\n- Use plain spellings for text-to-speech: no markdown, no asterisks, no parentheses or stage directions, no stretched spellings, no word repeated three times, and no invented sound-words.\n\n\n--- THIS STORY ---\nTOPIC: Insects (knowledge_domain.insects)\nAt this age the topic is: \nDeeper doors (same topic, closer up): Ants, Bees, Beetles, Butterflies, Crickets, Dragonflies, Fireflies, Ladybugs\nWider doors (neighbours a branch could glimpse): Animal Homes\nPattern: quiet_hour. Teller: named_hero. Tone: curious_wonder. Age: 3.\nTitle: A Handful of Slow Light\nOpening premise & world entry (ground this cleanly in s1 so a first-time audio listener immediately gets it): On a soft summer evening Bo kneels by a rain puddle to watch a beetle, when a fizz of pondweed magic shrinks him to the size of a pea, so the puddle becomes a wide dark lake and the grass a towering forest. He lands among fireflies beginning their evening light-up, and wants one thing: to hold a single green-gold flash in his cupped hands.\nMotif to grow: A slow blink of green-gold light answering another slow blink across the dark.\nWhat the lead wants: To catch one firefly flash in his cupped hands and hold the light for a moment.\nWhat it costs: lands in s2: Bo lunges at the first blink and every firefly nearby turns its light off and drops into the grass, leaving him in full dark with nothing to hold. (repaired in s4)\nWHERE THE TURN LANDS: in the FINAL segment. The cost is still unrepaired when the segment before it ends; the last segment earns the repair, adaptation, or landing. Do not resolve early.\nStory energy (quiet_awe): unhurried sensory hush, lingering wonder, and gentle breathing room — let small sounds and stillness carry the feeling without rushing.\nSlots available (use as {slot_name} placeholders): {\"still_signal\": {\"role\": \"The small sound Bo makes to show the fireflies he is a safe, steady place\", \"kind\": \"playthrough\", \"ask_child\": false, \"default\": \"one soft hum\", \"allowed_values\": [\"one soft hum\", \"three slow breaths\"], \"usable_only_after\": \"s1\", \"never_use_in\": \"s1\"}}\nSafety / competence beat (weave lightly in action, never lecture): Juno stays kneeling at the puddle's edge at her own size, showing a child where to watch water from — close enough to see, back from the edge — lightly, in s1.\nTwo things are true at once in this story, and the story does not choose between them: Bo wanted the light right now, and the light only came to him because he waited.\n  How it lives here: In s3 Bo kneels in the moss with his hands cupped and empty, breathing slow, doing nothing at all while the dark slowly fills back up with blinks around him. Waiting stops feeling like losing and starts feeling like the thing itself.\n  Rules: nobody says either truth and nobody resolves them; no grown-up explains; a child may say one half in their own words once, and nobody answers with the other half. It shows in what the lead does and what it costs.\n  The trap to avoid: The wait is skipped, or the reward comes early as a surprise, or someone says good things come to those who wait.\n\n--- PLANNED SUBJECT DISCOVERIES (weave naturally through action, zero lecturing) ---\n- Fireflies blink in patterns to find each other, and their light is cold — it does not burn (moment: in s2 Bo cups a flash and is surprised the light sitting in his hands is not warm at all).\n- A firefly's hard wing cases lift like little doors so the soft folded wings can come out (moment: in s3, holding very still, Bo watches a firefly on a grass stem open its wing cases before it lifts off).\n- Fireflies go dark and drop into the grass when something big rushes at them (moment: in s2 Bo lunges for a blink and every light near him snaps off and vanishes into the green).\n\n--- THE CAST (these people, and no other named humans) ---\n\nBo, 5 — the lead\n  temperament: To hold onto a wonderful thing he finds and explore it up close.\n  wants in THIS story: To hold one firefly flash in his cupped hands.\n  flaw: Fiercely possessive of exciting finds and acts on five-year-old impulse before thinking twice.\n  but also: Gives away the thing he loves most, at once, to whoever is sad or stuck.\n  voice: In his SPEECH only (never in the narration about him): natural five-year-old talk — sometimes rambling, sometimes blunt and short. Takes everything literally. Asks the question that stops the grown-ups. Changes his mind out loud.\n  at 3-4: Wants the thing. Keeps it. Gives it away.\n  never: is comic relief or the mascot; what he notices is what the planners in the room missed\n\nJuno, 8 — companion\n  temperament: To be the first to notice something real in living things or old places, and to be believed when she says so.\n  wants in THIS story: To be the first to notice how the fireflies signal each other and to have Bo believe her.\n  flaw: Calls out a discovery before checking twice, then hates having to take it back.\n  but also: When she really is right, she goes unexpectedly shy and quietly hands the credit to a younger kid.\n  voice: Fast. Questions come in threes. Stops herself and restarts.\n  at 3-4: The eager one who points and splashes right in.\n  never: recites what a creature is; she draws it, or watches it do something\n\nCast rules: use only the named humans above (unnamed world people are fine; named animals must keep real biology). Never mention anyone without a card above. Write fresh, natural dialogue true to each person's temperament without repeating mechanical catchphrases or describing looks. Introduce any prop, grown-up, or group naturally on first mention so a first-time audio listener immediately pictures the scene. Use a person's name at most once per paragraph, follow each grown-up's sharing manner, and give the child their own paragraph to act or answer.\n\n--- STRUCTURE ---\nFour segments in order: s1 -> s2 -> s3 -> s4, one ending, no choice questions.\n\n--- THE PLAN ---\nThe plan below fixes only where each segment ends. What happens on the way, what is said, and which objects appear are yours to invent.\ns1: by the end: Bo kneels by the rain puddle to watch a beetle while Juno watches the first fireflies from the bank; a fizz of pondweed magic shrinks him to pea size, and the puddle becomes a dark lake under a grass forest where fireflies are beginning their slow evening light-up. His want blooms at once — one flash held in his cupped hands — and Juno calls down that the lights seem to be answering each other.\n  what the lead is after: Bo wants to catch one green-gold flash in his cupped hands.\n  what is still open: The lights blink far apart and slow — how does a small boy catch something that only glows when it chooses to?\nMICRO-INTERACTION PROMPT AFTER s1 (\"m1_prompt\", kind: functional_callback): Write the narrator's lead-in in warm, lively voice anchored in the exact action, expression, sound, or joke you just wrote in s1 — NEVER use stock phrasing like '<name> has gone very quiet. What do you think is going on inside <name>?' Keep it crisp (34 words at most), address the child directly, avoid nested double quotes, and end with the exact verbatim options: Say: \"Let's hum one soft hum.\" or \"Let's take three slow breaths.\". Plan draft for meaning only (revoice warmly from the scene you just wrote): The fireflies blink so slowly, and Bo wants them to feel safe near him. What should Bo do to show he is a calm, quiet friend? Say: \"Let's hum one soft hum.\" or \"Let's take three slow breaths.\"\nAFTER s1, this light micro-interaction plays to the child: The fireflies blink so slowly, and Bo wants them to feel safe near him. What should Bo do to show he is a calm, quiet friend? Say: \"Let's hum one soft hum.\" or \"Let's take three slow breaths.\" — end s1 cleanly on the scene action so that moment flows naturally, and do NOT repeat, ask, or paraphrase that prompt sentence inside s1.\ns2: by the end: Bo cannot wait and lunges at the nearest blink; every firefly around him snaps its light off and drops into the grass, and the meadow goes completely dark. Juno's voice comes softly from the bank — she noticed the lights blink in little back-and-forth patterns, like talking — so Bo kneels in the moss and tries simply holding his cupped hands out, empty.\n  what the lead is after: Bo wants the lights to come back so he can try again.\n  what is still open: Bo scared every light away by grabbing; can staying still really bring them back?\nMICRO-INTERACTION PROMPT AFTER s2 (\"m2_prompt\", kind: perspective_read): Write the narrator's lead-in in warm, lively voice anchored in the exact action, expression, sound, or joke you just wrote in s2 — NEVER use stock phrasing like '<name> has gone very quiet. What do you think is going on inside <name>?' Keep it crisp (34 words at most), address the child directly, avoid nested double quotes, and end with the exact verbatim options: Say: \"They got scared and hid.\" or \"They are playing hide-and-seek.\". Plan draft for meaning only (revoice warmly from the scene you just wrote): Bo grabbed, and all the fireflies turned their lights off and dropped down into the grass. Why do you think they did that? Say: \"They got scared and hid.\" or \"They are playing hide-and-seek.\"\nCALLBACK CONTINUITY for s2: NEVER hardcode either literal choice ('one soft hum' or 'three slow breaths') in prose — either refer to it neutrally (e.g., 'her signal' or 'the sound they picked') OR use `{still_signal}` in its own standalone sentence so the text never contradicts what the child chose.\nAFTER s2, this light micro-interaction plays to the child: Bo grabbed, and all the fireflies turned their lights off and dropped down into the grass. Why do you think they did that? Say: \"They got scared and hid.\" or \"They are playing hide-and-seek.\" — end s2 cleanly on the scene action so that moment flows naturally, and do NOT repeat, ask, or paraphrase that prompt sentence inside s2. IMPORTANT: Make sure s2 visibly plants EVERY concrete clue or body-language cue referenced in that prompt before the segment ends, so nothing in the question appears out of nowhere.\ns3: by the end: Kneeling still, Bo watches one firefly on a stem lift its wing cases like little doors and float up, and one by one the blinks return around him; a resting firefly's light sits cold in his cupped hands, not warm at all. Then a small firefly tumbles near his feet, blinking fast and alone after losing the meadow's slow blinking pattern.\n  what the lead is after: Bo wants to keep his stillness long enough for a light to come to him — and now the small firefly needs help finding the meadow's slow blinking pattern.\n  what is still open: Bo finally has light near his hands, but the small firefly is blinking out of rhythm — his one chance or the little one's way back into the meadow's signals?\nCALLBACK REQUIREMENT for s3: naturally call back the child's earlier pick using the exact placeholder `{still_signal}` (bare spoken values: 'one soft hum' or 'three slow breaths') in ONE standalone sentence that reads smoothly and physically makes sense when you silently test-read the sentence with BOTH values substituted (never put 'the'/'a' before a verb phrase or shout, never use a verb like 'snatched up' if one option is a body part or sound, and put quotation marks around spoken calls). Keep at most ONE `{slot}` per sentence. NEVER use `{still_signal}` in s1 (before the child picks it), and NEVER hardcode either literal option ('one soft hum' or 'three slow breaths') anywhere outside `{still_signal}`.\ns4: by the end: Bo stays perfectly still and offers {still_signal}, and his cupped hands become a steady gentle glow; the small firefly climbs onto his finger, matches its blink to the calm meadow lights, and lifts off toward the answering flashes. The pondweed fizz lifts Bo back to his own size beside Juno, where one real firefly rests on his knuckle, gives one last slow blink, and floats away into the evening.\n  what the lead is after: Bo wants to be a steady lighthouse for the small firefly, even though it means giving his handful of light away.\n  what is still open: Will the small firefly trust Bo's still light long enough to match the meadow's signals — and will Bo's own flash be gone when it does?\nCALLBACK REQUIREMENT for s4: naturally call back the child's earlier pick using the exact placeholder `{still_signal}` (bare spoken values: 'one soft hum' or 'three slow breaths') in ONE standalone sentence that reads smoothly and physically makes sense when you silently test-read the sentence with BOTH values substituted (never put 'the'/'a' before a verb phrase or shout, never use a verb like 'snatched up' if one option is a body part or sound, and put quotation marks around spoken calls). Keep at most ONE `{slot}` per sentence. NEVER use `{still_signal}` in s1 (before the child picks it), and NEVER hardcode either literal option ('one soft hum' or 'three slow breaths') anywhere outside `{still_signal}`.\n\nTHE LAST BEAT (this unit contains the ending): end the final paragraph on a plain physical detail, sound, or ordinary action—never on what anyone felt, learned, understood, or realised. No sentence in the final paragraph may contain: realised, realized, knew then, understood, learned that, remembered that, after all, meant that, that was enough, didn't matter, didn't need to.\nTHE ENDING MUST BE FOLLOWABLE by a child who has heard only this story: (1) before the last paragraph, show how the lead's want turned out (got, not got, or changed); (2) rest the last paragraph on something the listener has already seen earlier; (3) if something goes home, the listener already knows where it came from and nobody hands it over with a speech.\n\nLength: aim for about 76 words per segment. 116 is a HARD CEILING per segment — a single word past it fails the story, so land near the target with room to spare. If a segment's beat is done in fewer words, stop there; padding is a failure.\nClarity aloud: if you use an unfamiliar term, historical/science noun, or real place name a child of 3 might not know, slip a natural 3–6 word clue right beside it in narration on first mention — NEVER stuff a dictionary gloss inside a professional announcement or urgent character quote.\nAudio-first imageability & opening hook: this story has NO illustrations, and listening alone carries heavy mental load for young children. Open s1 inside a vivid sound, physical movement, or intriguing moment within the first 1–2 sentences (slipping plain grounding context right alongside it — avoid generic \"On a Saturday morning...\" throat-clearing). Make every beat effortlessly imageable with eyes closed: translate visual charts, logs, sketches, or silent noticing into concrete sounds, textures, physical actions, and lively dialogue. When a goal or ticking clock from s1 returns after a full segment, anchor it in 2–4 plain words (\"Mum's wildlife van\" rather than bare \"the van\"). Do not repeat the same incidental setting image three times unless it is the story's motif, and skip tacked-on melodramatic emotion clauses (\"her hand only shook a little\") unless the moment truly earned it.\nEqual-joy endings: when writing sibling endings (s4a and s4b), make BOTH feel equally satisfying, earned, and emotionally vivid — never make one branch feel like a lesser consolation prize — and vary the closing image beyond \"pockets a keepsake and walks home\" whenever a fresher physical or sensory landing fits.\nFormat: break every segment into 2–5 short spoken paragraphs separated by a blank line (two newline characters in the JSON string) — never write a whole segment as one wall of text — and ALWAYS wrap every spoken character line in double quotation marks (\"...\", escaped properly in JSON).\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"s1\": \"<the prose>\", \"s2\": \"<the prose>\", \"s3\": \"<the prose>\", \"s4\": \"<the prose>\", \"m1_prompt\": \"<fresh narrator micro-interaction prompt after s1 (keep Say: options verbatim)>\", \"m2_prompt\": \"<fresh narrator micro-interaction prompt after s2 (keep Say: options verbatim)>\"}\n",
+        "response": "{\"s1\":\"Bo kneels by the rain puddle, chin nearly touching the water, watching a beetle drag its shiny shell through the mud. Up on the bank, big sister Juno kneels back from the edge, close enough to see, counting the first fireflies. \\\"One blink... two blinks...\\\"\\n\\nThe pondweed fizzes like soda pop. Bo shrinks small as a pea. The puddle turns into a wide dark lake, and the grass shoots up tall as trees.\\n\\nA green-gold light blinks on above him. Slow. Then another answers far away. Bo cups his hands. \\\"I want to hold one.\\\" Juno's voice floats down soft. \\\"Bo, the lights are answering each other!\\\"\",\"s2\":\"Bo cannot wait. He lunges at the nearest blink, hands grabbing air. Every light snaps off at once. Little bodies drop into the grass. The whole meadow goes dark, and Bo stands alone with nothing.\\n\\n\\\"They're talking,\\\" Juno calls softly from the bank. \\\"Blink, blink-blink. Like little hellos.\\\"\\n\\nBo sinks to his knees in the cool moss. He holds his cupped hands out, empty and open, and waits in the dark.\",\"s3\":\"Slowly, one light comes back. Then another. Near Bo's foot, a firefly on a grass stem lifts its hard wing cases like little doors, unfolds its soft wings, and floats up.\\n\\nBo makes {still_signal}. A resting firefly drifts down and lands in his cupped hands. The light sits there, glowing green-gold, and it is not warm at all.\\n\\nThen a small firefly tumbles down by his toes, blinking fast-fast-fast, all alone and out of step.\",\"s4\":\"Bo stays still as a stone. He gives {still_signal}, and his cupped hands glow steady and gentle, like a tiny lighthouse.\\n\\nThe small firefly climbs onto his finger. Its fast blinking slows. Slow... slow... until it matches the calm meadow lights. Then it lifts off, flying toward the answering flashes.\\n\\nThe pondweed fizzes. Bo grows big beside Juno again. One real firefly rests on his knuckle. It gives one last slow blink, then floats away into the soft summer dark.\",\"m1_prompt\":\"The fireflies blink so slowly, and Bo wants them to feel safe near him. What should Bo do to show he is a calm, quiet friend? Say: \\\"Let's hum one soft hum.\\\" or \\\"Let's take three slow breaths.\\\"\",\"m2_prompt\":\"Bo grabbed, and all the fireflies turned their lights off and dropped down into the grass. Why do you think they did that? Say: \\\"They got scared and hid.\\\" or \\\"They are playing hide-and-seek.\\\"\"}",
+        "attempts": 1,
+        "elapsed_seconds": 10.9,
+        "error": null
+      },
+      {
+        "kind": "model",
+        "stage": "revise_facts",
+        "label": "5c · revise — facts",
+        "model": "openai/gpt-5.6-terra",
+        "prompt": "You are one of several careful readers who check a children's story before it is recorded. It will be HEARD by a child of 3. Your job in this pass, and your only job, is: the facts and prompt alignment. Find every sentence that says something plainly FALSE about the topic or the physical world (including physical similes that get material properties backwards), OR any micro-interaction/choice prompt that contradicts what just happened in the prose, and fix it with the smallest true change.\n\nKinds of fault:\n- false: not true about the real world (a magnet sticking to a wooden wall; a small earthquake far away cracking a floor; OR a physical simile that gets real material properties backwards, such as 'the wood felt soft, like old bread' when old bread goes hard/stale — swap to a true material like 'damp sponge').\n- inconsistent_fact: the story states two incompatible facts. Fix the sentence that is WRONG, and keep the true, specific one (if a story says 'ice floats because it is lighter than water' and later has ice sink, fix the sinking, not the true sentence).\n- prompt_drift: a micro-interaction prompt/reaction (m1_prompt, m2_prompt, m1_r0, ...) or choice question (c1, c2) contradicts what actually happened in the segment right before it (e.g., asking to 'watch Bracken quietly' right after s2 ends with 'Bracken was gone', or blaming 'Felix's big voice' when s2 says his shoulder bumped lunch), OR an ending segment (s4a/s4b) contradicts the option the child just picked in c1 (e.g., c1 promises 'Blink it brighter' for s4a, yet s4a opens by dimming the lamp). Fix ONLY the mismatched choice/prompt line (or the contradicting opening sentence of s4a/s4b) so the choice and its branch agree cleanly while keeping both quoted Say: \"...\" options clear, distinct, and speakable.\nSomething that is only simplified, said with confidence, or still argued about by scientists is NOT a fault for this pass: a children's story may say it plainly. Do not soften it, and never replace a specific true fact with a vaguer one. If you think such a claim is a real problem, list it in \"notes\" and change nothing.\nDo not remove a grown-up's explanation because it is an explanation; only fix what is wrong in it. Keep the science in the story.\n\nWhat is NOT a fault, and must be left alone (2026-11-23: an earlier version of this pass flattened stories):\n- play, pretend and a child's imagination: a three-year-old's stomp that makes the ground boom, a child who says her stomp is too high up to be loud;\n- a child's wrong guess or wrong idea that the story is about (the story may correct it later, or leave it);\n- playful personification ('the marble thinks about it') and models or analogies a character uses, as long as the physical properties in a simile are not backwards and the story does not say the model IS the real thing;\n- small exaggeration in how something feels or sounds.\nFix only a sentence that would leave a child believing something false about the real world, a backwards physical simile, or a prompt/reaction that disagrees with the prose. Make the smallest change that makes it true, in the story's own voice. Never add hedging such as 'not really, but' or 'it would seem to'; if a sentence needs that, rewrite it plainly or leave it.\n\nA fix must leave the story consistent around it (2026-11-24):\n- If correcting a sentence makes the sentences after it wrong (they explain or react to the thing you changed), correct them in the same fix, up to three neighbouring sentences. If more than that would have to change, make no fix and list the problem in \"notes\".\n- When the true answer is that nobody knows, the person who says it says so briefly, in their own voice and the way they talk everywhere else in the story. Never in textbook wording, and never longer than what it replaces.\n- Keep every person, object and event. A fix changes what is claimed, not who is there or what happens.\n\nTOPIC: Insects (knowledge_domain.insects)\nAt this age the topic is: \nDeeper doors (same topic, closer up): Ants, Bees, Beetles, Butterflies, Crickets, Dragonflies, Fireflies, Ladybugs\nWider doors (neighbours a branch could glimpse): Animal Homes\n\nThe facts the plan meant to use: Fireflies blink in patterns to find each other, and their light is cold — it does not burn (moment: in s2 Bo cups a flash and is surprised the light sitting in his hands is not warm at all).; A firefly's hard wing cases lift like little doors so the soft folded wings can come out (moment: in s3, holding very still, Bo watches a firefly on a grass stem open its wing cases before it lifts off).; Fireflies go dark and drop into the grass when something big rushes at them (moment: in s2 Bo lunges for a blink and every light near him snaps off and vanishes into the green).\nHow the story is heard: s1, s2, s3, s4, in order.\n\n--- THE STORY ---\n[s1]\nBo kneels by the rain puddle, chin nearly touching the water, watching a beetle drag its shiny shell through the mud. Up on the bank, big sister Juno kneels back from the edge, close enough to see, counting the first fireflies. \"One blink... two blinks...\"\n\nThe pondweed fizzes like soda pop. Bo shrinks small as a pea. The puddle turns into a wide dark lake, and the grass shoots up tall as trees.\n\nA green-gold light blinks on above him. Slow. Then another answers far away. Bo cups his hands. \"I want to hold one.\" Juno's voice floats down soft. \"Bo, the lights are answering each other!\"\n\n[m1_prompt] (micro-interaction after s1)\nThe fireflies blink so slowly, and Bo wants them to feel safe near him. What should Bo do to show he is a calm, quiet friend? Say: \"Let's hum one soft hum.\" or \"Let's take three slow breaths.\"\n\n[m1_r0] (reaction to option 1 of m1)\nOne soft hum, low and slow. The nearest blink stays on a little longer, like it is listening.\n\n[m1_r1] (reaction to option 2 of m1)\nThree slow breaths, in and out. The grass stops wiggling, and the nearest blink stays on a little longer.\n\n[s2]\nBo cannot wait. He lunges at the nearest blink, hands grabbing air. Every light snaps off at once. Little bodies drop into the grass. The whole meadow goes dark, and Bo stands alone with nothing.\n\n\"They're talking,\" Juno calls softly from the bank. \"Blink, blink-blink. Like little hellos.\"\n\nBo sinks to his knees in the cool moss. He holds his cupped hands out, empty and open, and waits in the dark.\n\n[m2_prompt] (micro-interaction after s2)\nBo grabbed, and all the fireflies turned their lights off and dropped down into the grass. Why do you think they did that? Say: \"They got scared and hid.\" or \"They are playing hide-and-seek.\"\n\n[m2_r0] (reaction to option 1 of m2)\nYes — a big rushing shape is scary when you are small and glowy. Hiding in the grass keeps them safe until things feel quiet again.\n\n[m2_r1] (reaction to option 2 of m2)\nIt does look like hide-and-seek, all those lights popping out at once. Down in the dark grass they wait, still as seeds, until the meadow feels calm again.\n\n[s3]\nSlowly, one light comes back. Then another. Near Bo's foot, a firefly on a grass stem lifts its hard wing cases like little doors, unfolds its soft wings, and floats up.\n\nBo makes {still_signal}. A resting firefly drifts down and lands in his cupped hands. The light sits there, glowing green-gold, and it is not warm at all.\n\nThen a small firefly tumbles down by his toes, blinking fast-fast-fast, all alone and out of step.\n\n[s4]\nBo stays still as a stone. He gives {still_signal}, and his cupped hands glow steady and gentle, like a tiny lighthouse.\n\nThe small firefly climbs onto his finger. Its fast blinking slows. Slow... slow... until it matches the calm meadow lights. Then it lifts off, flying toward the answering flashes.\n\nThe pondweed fizzes. Bo grows big beside Juno again. One real firefly rests on his knuckle. It gives one last slow blink, then floats away into the soft summer dark.\n\nRules for every fix:\n- \"find\" is copied EXACTLY from the story, character for character: one whole sentence, or two or three neighbouring sentences in the same paragraph. It must appear only once in its unit. A unit is a segment id (s1, s2a, ...), a choice question (c1, c2), or a micro-interaction unit (m1_prompt, m1_r0, m1_r1, ...).\n- \"replace\" is what goes in its place, in the same voice, about the same length, never more than 14 words longer. Do not add events, people or explanations of what the story means.\n- At most 8 fixes. Change only what is wrong for the reason this pass exists. If nothing is wrong, return an empty list: that is the most common and the best answer.\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"fixes\": [{\"unit\": \"<s1|s2a|...|c1|c2|m1_prompt|m1_r0|...>\", \"kind\": \"false|inconsistent_fact|prompt_drift\", \"problem\": \"<one plain sentence>\", \"find\": \"<exact text>\", \"replace\": \"<the corrected text>\"}], \"notes\": [\"<a simplified or contested claim worth a human look, quoted; never edited>\"]}\n",
+        "response": "{\"fixes\":[],\"notes\":[]}",
+        "attempts": 1,
+        "elapsed_seconds": 0.8,
+        "error": null
+      },
+      {
+        "kind": "model",
+        "stage": "revise_hard_words",
+        "label": "5c · revise — hard_words",
+        "model": "openai/gpt-5.6-terra",
+        "prompt": "You are one of several careful readers who check a children's story before it is recorded. It will be HEARD by a child of 3. Your job in this pass, and your only job, is: unfamiliar words, jargon, or place names. Find any difficult noun, scientific/historical term, or real place/group name that a child of {age} listening aloud would not immediately understand, and either swap it for a plainer everyday word or slip in a brief 3–6 word natural clue on its first appearance.\n\nKinds of fault:\n- unfamiliar_word: a rare vocabulary word, technical/science term, or historical noun (such as 'dirham', 'knarr', 'hyphae', 'polyalphabetic', 'fulcrum') that a child of 3 would not know AND that the surrounding sentences neither show nor explain. If it is not important to the topic, swap it for a simpler everyday word. If it is a cool topic or historical word worth keeping, KEEP the word and add a natural 3–6 word spoken clue right beside its first mention (e.g., 'a dirham, an old silver coin', 'a knarr, a wide wooden cargo boat').\n- unfamiliar_place_or_name: an unfamiliar real place name, cultural festival, or historical group/machine (such as 'Bletchley', 'Wren', 'Baghdad', 'Enigma', 'Songkran') that is NOT one of the story's characters and is never briefly explained. KEEP the name and add a natural 3–6 word spoken clue on its first mention (e.g., 'a Wren, one of the young women running the code machines').\n\nWhat is NOT a fault, and must be left alone:\n- any word or name the scene ALREADY explains or paraphrases in the same sentence or an adjacent sentence (for example, 'a narrow arm of sea walled in by steep dark hills — a fjord' ALREADY defines 'fjord' — NEVER tack on a duplicate gloss like '— a fjord, a sea valley between hills');\n- everyday words children of 3 hear at home, vivid sensory verbs/adjectives, and playful sound words;\n- the story's own characters (listed below — never alter or remove a character's name);\n- second or later appearances of a word already clear from its first appearance.\n\nRules for every gloss:\n- Never delete a topic word or historical/place name; clarify it in place.\n- For non-topic everyday modifiers or regional nouns (like 'wellies', 'burly', 'fluted', 'gravel', 'footlights'), simply SWAP cleanly for the plain word ('red rain boots', 'big, strong baker', 'stage lights') instead of stuffing a choppy comma-gloss inside a noun phrase (NEVER write 'a real brass, yellow metal, knob' or 'red wellies, rain boots, all morning').\n- NEVER splice a comma-gloss into the middle of a compound noun (NEVER write 'the hangar, a big spacecraft building, attendant' or 'bathhouse, a public bathing place, roof tile') — rephrase smoothly after the compound noun or leave it plain.\n- For ages 9–12, skip widely known places and everyday objects ('Rome', 'Paris', 'crater', 'mold', 'marigold') and words whose meaning is already vivid in action ('bellows' puffing air) — reserve glosses for genuinely unfamiliar terms.\n- Reserve inline glosses for genuine topic, science, historical, or place words, and place the 3–6 word clue smoothly at the end of a clause ('Geminid night—the shooting-star shower', 'orbiting, going round and round').\n- NEVER stuff a dictionary appositive INSIDE any character's spoken dialogue where that speaker would never stop to define the word (not in a PA announcement like '\"seed tube loose in the hydroponics bay, where plants grow in water\"', not in a historical/trader quote like '\"I traded it for a whetstone, a stone for sharpening blades\"', and not in casual speech). Instead, either place the brief clue in narration right before or after the quote, or swap a non-topic word cleanly ('a sharpening stone').\n- Keep the storyteller's warm spoken voice — never sound like a dictionary or textbook.\n- Keep every person, object, fact, and event unchanged.\n\nStory characters (never alter or remove these names): Bo, Juno.\nTopic words (never delete these; clarify with a brief 3-6 word gloss if unfamiliar): ants, beetles, blink, butterflies, dragonflies, fireflies, firefly, firefly's, glimpse, ladybugs, neighbours, vanishes.\nUncommon words nominated for age 3 (most are fine if the scene already makes them clear): kneels, puddle, fireflies, pondweed, fizzes, juno's, firefly, unfolds, tumbles, knuckle.\nProper nouns / place or historical names in the prose (outside the cast): Near Bo's.\nHow the story is heard: s1, s2, s3, s4, in order.\n\n--- THE STORY ---\n[s1]\nBo kneels by the rain puddle, chin nearly touching the water, watching a beetle drag its shiny shell through the mud. Up on the bank, big sister Juno kneels back from the edge, close enough to see, counting the first fireflies. \"One blink... two blinks...\"\n\nThe pondweed fizzes like soda pop. Bo shrinks small as a pea. The puddle turns into a wide dark lake, and the grass shoots up tall as trees.\n\nA green-gold light blinks on above him. Slow. Then another answers far away. Bo cups his hands. \"I want to hold one.\" Juno's voice floats down soft. \"Bo, the lights are answering each other!\"\n\n[m1_prompt] (micro-interaction after s1)\nThe fireflies blink so slowly, and Bo wants them to feel safe near him. What should Bo do to show he is a calm, quiet friend? Say: \"Let's hum one soft hum.\" or \"Let's take three slow breaths.\"\n\n[m1_r0] (reaction to option 1 of m1)\nOne soft hum, low and slow. The nearest blink stays on a little longer, like it is listening.\n\n[m1_r1] (reaction to option 2 of m1)\nThree slow breaths, in and out. The grass stops wiggling, and the nearest blink stays on a little longer.\n\n[s2]\nBo cannot wait. He lunges at the nearest blink, hands grabbing air. Every light snaps off at once. Little bodies drop into the grass. The whole meadow goes dark, and Bo stands alone with nothing.\n\n\"They're talking,\" Juno calls softly from the bank. \"Blink, blink-blink. Like little hellos.\"\n\nBo sinks to his knees in the cool moss. He holds his cupped hands out, empty and open, and waits in the dark.\n\n[m2_prompt] (micro-interaction after s2)\nBo grabbed, and all the fireflies turned their lights off and dropped down into the grass. Why do you think they did that? Say: \"They got scared and hid.\" or \"They are playing hide-and-seek.\"\n\n[m2_r0] (reaction to option 1 of m2)\nYes — a big rushing shape is scary when you are small and glowy. Hiding in the grass keeps them safe until things feel quiet again.\n\n[m2_r1] (reaction to option 2 of m2)\nIt does look like hide-and-seek, all those lights popping out at once. Down in the dark grass they wait, still as seeds, until the meadow feels calm again.\n\n[s3]\nSlowly, one light comes back. Then another. Near Bo's foot, a firefly on a grass stem lifts its hard wing cases like little doors, unfolds its soft wings, and floats up.\n\nBo makes {still_signal}. A resting firefly drifts down and lands in his cupped hands. The light sits there, glowing green-gold, and it is not warm at all.\n\nThen a small firefly tumbles down by his toes, blinking fast-fast-fast, all alone and out of step.\n\n[s4]\nBo stays still as a stone. He gives {still_signal}, and his cupped hands glow steady and gentle, like a tiny lighthouse.\n\nThe small firefly climbs onto his finger. Its fast blinking slows. Slow... slow... until it matches the calm meadow lights. Then it lifts off, flying toward the answering flashes.\n\nThe pondweed fizzes. Bo grows big beside Juno again. One real firefly rests on his knuckle. It gives one last slow blink, then floats away into the soft summer dark.\n\nRules for every fix:\n- \"find\" is copied EXACTLY from the story, character for character: one whole sentence, or two or three neighbouring sentences in the same paragraph. It must appear only once in its unit. A unit is a segment id (s1, s2a, ...), a choice question (c1, c2), or a micro-interaction unit (m1_prompt, m1_r0, m1_r1, ...).\n- \"replace\" is what goes in its place, in the same voice, about the same length, never more than 12 words longer. Do not add events, people or explanations of what the story means.\n- At most 5 fixes. Change only what is wrong for the reason this pass exists. If nothing is wrong, return an empty list: that is the most common and the best answer.\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"fixes\": [{\"unit\": \"<s1|s2a|...|c1|c2|m1_prompt|m1_r0|...>\", \"kind\": \"unfamiliar_word|unfamiliar_place_or_name\", \"problem\": \"<one plain sentence>\", \"find\": \"<exact text>\", \"replace\": \"<the corrected text>\"}]}\n",
+        "response": "{\"fixes\":[{\"unit\":\"s1\",\"kind\":\"unfamiliar_word\",\"problem\":\"A three-year-old may not know what pondweed is.\",\"find\":\"The pondweed fizzes like soda pop.\",\"replace\":\"The pondweed, plants growing in the water, fizzes like soda pop.\"}]}",
+        "attempts": 1,
+        "elapsed_seconds": 1.3,
+        "error": null
+      },
+      {
+        "kind": "model",
+        "stage": "revise_sound",
+        "label": "5c · revise — sound",
+        "model": "gemini-3.1-pro-preview",
+        "prompt": "You are one of several careful readers who check a children's story before it is recorded. It will be HEARD by a child of 3. Your job in this pass, and your only job, is: how it sounds read aloud. Find the few sentences that read worst aloud (a tongue-twister, a run-on, a line that sounds like a textbook, a sentence a parent would stumble on, an incidental setting image repeated three times with the same wording, or a tacked-on physical-emotion cliché that the scene did not earn) and rewrite only those.\n\nRules for this pass:\n- A rewrite is the same length or shorter, keeps the same meaning and every fact, and keeps the speaker's voice; a child's speech stays a child's speech.\n- No new similes or metaphors unless one replaces a weaker one. No sound-words. No word repeated three times.\n- Leave a sentence alone if it is merely plain. Plain is good. Change only what a parent reading aloud would trip on, an obviously recycled incidental detail, or an unearned melodramatic tag ('her hand only shook a little').\n\nThe listener is 3. Plain sentences are good; only fix what a parent would trip on.\nHow the story is heard: s1, s2, s3, s4, in order.\n\n--- THE STORY ---\n[s1]\nBo kneels by the rain puddle, chin nearly touching the water, watching a beetle drag its shiny shell through the mud. Up on the bank, big sister Juno kneels back from the edge, close enough to see, counting the first fireflies. \"One blink... two blinks...\"\n\nThe pondweed, plants growing in the water, fizzes like soda pop. Bo shrinks small as a pea. The puddle turns into a wide dark lake, and the grass shoots up tall as trees.\n\nA green-gold light blinks on above him. Slow. Then another answers far away. Bo cups his hands. \"I want to hold one.\" Juno's voice floats down soft. \"Bo, the lights are answering each other!\"\n\n[m1_prompt] (micro-interaction after s1)\nThe fireflies blink so slowly, and Bo wants them to feel safe near him. What should Bo do to show he is a calm, quiet friend? Say: \"Let's hum one soft hum.\" or \"Let's take three slow breaths.\"\n\n[m1_r0] (reaction to option 1 of m1)\nOne soft hum, low and slow. The nearest blink stays on a little longer, like it is listening.\n\n[m1_r1] (reaction to option 2 of m1)\nThree slow breaths, in and out. The grass stops wiggling, and the nearest blink stays on a little longer.\n\n[s2]\nBo cannot wait. He lunges at the nearest blink, hands grabbing air. Every light snaps off at once. Little bodies drop into the grass. The whole meadow goes dark, and Bo stands alone with nothing.\n\n\"They're talking,\" Juno calls softly from the bank. \"Blink, blink-blink. Like little hellos.\"\n\nBo sinks to his knees in the cool moss. He holds his cupped hands out, empty and open, and waits in the dark.\n\n[m2_prompt] (micro-interaction after s2)\nBo grabbed, and all the fireflies turned their lights off and dropped down into the grass. Why do you think they did that? Say: \"They got scared and hid.\" or \"They are playing hide-and-seek.\"\n\n[m2_r0] (reaction to option 1 of m2)\nYes — a big rushing shape is scary when you are small and glowy. Hiding in the grass keeps them safe until things feel quiet again.\n\n[m2_r1] (reaction to option 2 of m2)\nIt does look like hide-and-seek, all those lights popping out at once. Down in the dark grass they wait, still as seeds, until the meadow feels calm again.\n\n[s3]\nSlowly, one light comes back. Then another. Near Bo's foot, a firefly on a grass stem lifts its hard wing cases like little doors, unfolds its soft wings, and floats up.\n\nBo makes {still_signal}. A resting firefly drifts down and lands in his cupped hands. The light sits there, glowing green-gold, and it is not warm at all.\n\nThen a small firefly tumbles down by his toes, blinking fast-fast-fast, all alone and out of step.\n\n[s4]\nBo stays still as a stone. He gives {still_signal}, and his cupped hands glow steady and gentle, like a tiny lighthouse.\n\nThe small firefly climbs onto his finger. Its fast blinking slows. Slow... slow... until it matches the calm meadow lights. Then it lifts off, flying toward the answering flashes.\n\nThe pondweed fizzes. Bo grows big beside Juno again. One real firefly rests on his knuckle. It gives one last slow blink, then floats away into the soft summer dark.\n\nRules for every fix:\n- \"find\" is copied EXACTLY from the story, character for character: one whole sentence, or two or three neighbouring sentences in the same paragraph. It must appear only once in its unit. A unit is a segment id (s1, s2a, ...), a choice question (c1, c2), or a micro-interaction unit (m1_prompt, m1_r0, m1_r1, ...).\n- \"replace\" is what goes in its place, in the same voice, about the same length, never longer than the original. Do not add events, people or explanations of what the story means.\n- At most 3 fixes. Change only what is wrong for the reason this pass exists. If nothing is wrong, return an empty list: that is the most common and the best answer.\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"fixes\": [{\"unit\": \"<s1|s2a|...|c1|c2|m1_prompt|m1_r0|...>\", \"kind\": \"sound\", \"problem\": \"<one plain sentence>\", \"find\": \"<exact text>\", \"replace\": \"<the corrected text>\"}]}\n",
+        "response": "{\n  \"fixes\": [\n    {\n      \"unit\": \"s1\",\n      \"kind\": \"sound\",\n      \"problem\": \"Multiple comma-separated phrases make this sentence a stumbling block to read aloud.\",\n      \"find\": \"Up on the bank, big sister Juno kneels back from the edge, close enough to see, counting the first fireflies.\",\n      \"replace\": \"Up on the bank, big sister Juno kneels back from the edge to count the first fireflies.\"\n    },\n    {\n      \"unit\": \"s1\",\n      \"kind\": \"sound\",\n      \"problem\": \"The phrase 'plants growing in the water' sounds like a textbook definition interrupting the story.\",\n      \"find\": \"The pondweed, plants growing in the water, fizzes like soda pop.\",\n      \"replace\": \"The pondweed fizzes like soda pop.\"\n    },\n    {\n      \"unit\": \"s2\",\n      \"kind\": \"sound\",\n      \"problem\": \"The phrase 'stands alone with nothing' is an unearned melodramatic tag for a toddler who just missed catching a bug.\",\n      \"find\": \"The whole meadow goes dark, and Bo stands alone with nothing.\",\n      \"replace\": \"The whole meadow goes dark, and Bo stands all alone.\"\n    }\n  ]\n}",
+        "attempts": 1,
+        "elapsed_seconds": 27.6,
+        "error": null
+      }
+    ],
+    "plan_reused_from": "catalog_250_plans/95_insects_age3__planonce_hybrid_cast_soul_premise_tournament__k3_v9.json",
+    "soul": {
+      "id": "time",
+      "theme_question": "Why is waiting so hard, and what happens when I wait?",
+      "both_true": "Bo wanted the light right now, and the light only came to him because he waited.",
+      "how_it_lives": "In s3 Bo kneels in the moss with his hands cupped and empty, breathing slow, doing nothing at all while the dark slowly fills back up with blinks around him. Waiting stops feeling like losing and starts feeling like the thing itself.",
+      "why_none": "",
+      "candidates": [
+        "time",
+        "wanting",
+        "courage"
+      ]
+    },
+    "cast_ids": [
+      "bo",
+      "juno"
+    ],
+    "cast_dealt": [
+      "bo",
+      "juno"
+    ],
+    "cast_lead": "bo",
+    "cast_rules": {
+      "seed_key": "cast|knowledge_domain.insects|3|397",
+      "band": "3-4",
+      "region": "animals",
+      "topic_labels": [
+        "insects"
+      ],
+      "field_match": {
+        "arlo": "region",
+        "juno": "topic",
+        "bo": "region",
+        "suki": "region",
+        "felix": "region",
+        "noor": "region",
+        "dot": "region",
+        "tilly": "topic"
+      },
+      "lead": {
+        "roll_child": 0.84,
+        "p_child": 1.0,
+        "want_child": true,
+        "min_age_offset": -1,
+        "max_age_offset": 3,
+        "max_age_gap": null,
+        "candidates": {
+          "bo": 3.0,
+          "suki": 3.0,
+          "felix": 1.8
+        },
+        "chosen": "bo",
+        "shelf_excluded": []
+      },
+      "second": {
+        "roll": 0.307,
+        "candidates": {
+          "arlo": 3.0,
+          "juno": 9.0,
+          "rafi": 0.32,
+          "suki": 3.0,
+          "felix": 1.8,
+          "noor": 0.2,
+          "mae": 3.0,
+          "hal": 3.0,
+          "dot": 6.0,
+          "lu": 0.6,
+          "vee": 0.21,
+          "hana": 0.144,
+          "tilly": 0.6
+        },
+        "chosen": "juno"
+      },
+      "local": {
+        "roll": 0.267,
+        "region_locals": [
+          "marnie"
+        ],
+        "interest_locals": [],
+        "chosen": null
+      },
+      "fixture": {
+        "roll": 0.697,
+        "chosen": null
+      },
+      "reused_from_saved_plan": true
+    },
+    "cast_dropped": [],
+    "cast_left_out": [],
+    "keepsake": null,
+    "fixed_names": true,
+    "gates": [
+      {
+        "gate": "whole-story read of every path",
+        "result": "pass",
+        "notes": "0 blocking, 7 warning. [s2] flat rhythm: sentence lengths vary little (spread 3.5); [s3] no voices: segment carries no spoken line; [s4] flat rhythm: sentence lengths vary little (spread 4.2); [s4] no voices: segment carries no spoken line; [s4] narration heavy: only 17% of sentences carry speech or action; [story] uncommon words: 11 word(s) uncommon for 3-4; check each is shown or explained: kneels, puddle, fireflies, pondweed, fizzes, juno's, juno, firefly, unfolds, tumbles, knuckle; [m1] indirect micro-interaction prompt: prompt may not unmistakably address the child listener directly"
+      }
+    ],
+    "writers_notes": [
+      "[m1] prompt voiced with the prose",
+      "[m2] prompt voiced with the prose",
+      "[s2] flat rhythm: sentence lengths vary little (spread 3.6)",
+      "[s3] no voices: segment carries no spoken line",
+      "[s4] flat rhythm: sentence lengths vary little (spread 4.2)",
+      "[s4] no voices: segment carries no spoken line",
+      "[s4] narration heavy: only 17% of sentences carry speech or action",
+      "revise facts: 0 fix(es) applied, 0 refused",
+      "revise hard_words: 1 fix(es) applied, 0 refused",
+      "revise sound: 2 fix(es) applied, 1 refused",
+      "[s2] flat rhythm: sentence lengths vary little (spread 3.5)",
+      "[s3] no voices: segment carries no spoken line",
+      "[s4] flat rhythm: sentence lengths vary little (spread 4.2)",
+      "[s4] no voices: segment carries no spoken line",
+      "[s4] narration heavy: only 17% of sentences carry speech or action",
+      "[story] uncommon words: 11 word(s) uncommon for 3-4; check each is shown or explained: kneels, puddle, fireflies, pondweed, fizzes, juno's, juno, firefly, unfolds, tumbles, knuckle",
+      "[m1] indirect micro-interaction prompt: prompt may not unmistakably address the child listener directly"
+    ],
+    "library_ingest": {
+      "provenance": "pregen_batch",
+      "generator": "kimi-k3",
+      "source_run": "catalog_250_prose",
+      "source_file": "95_insects_age3__planonce_hybrid_cast_soul_premise_tournament__k3_v9.json",
+      "depth": 1,
+      "ingested_at": "2026-12-17T05:51:59Z"
+    }
+  },
+  "depth": 1,
+  "narration": {
+    "zh": {
+      "title": "一捧慢悠悠的光",
+      "spine": "小波想用双手捧住萤火虫的光。他明白了，想要捧住光，不能急着去抓，要安安静静地等，等萤火虫信任他。",
+      "slots": {
+        "still_signal": "轻轻地哼了一声"
+      },
+      "slot_variants": {
+        "still_signal": {
+          "one soft hum": "轻轻地哼了一声",
+          "three slow breaths": "慢慢地、深深地吸了三口气"
+        }
+      },
+      "segments": {
+        "s1": "小波趴在雨水洼旁，下巴差一点儿就贴到水面了。他看着一只小甲虫在泥里爬。它的壳亮闪闪的。岸上，姐姐朱诺往后挪了挪，跪在草地上，正数着刚飞出来的萤火虫：“一闪……两闪……”\n\n水里的池塘草噗噜噗噜地冒着泡，就像刚打开的汽水。小波缩呀缩，缩得像一颗小豌豆那么大。小水洼变成了一片宽阔漆黑的大湖，一根根小草也拔地而起，变得像大树一样高。\n\n一点绿金色的光在他头顶亮了起来，慢悠悠的。接着，远处也亮起了一点光，好像在回答。小波捧起双手：“我想捧住一只。”朱诺温柔的声音从上面飘了下来：“小波，它们在互相说话呢！”",
+        "s2": "小波等不及啦！他猛地朝最近的那点亮光扑过去，双手抓了个空。一下子，所有的光亮瞬间熄灭了。萤火虫们纷纷落进草丛里。整片草地变得黑漆漆的，只剩下小波孤零零地站在那里。\n\n“它们在聊天呢，”朱诺在岸上轻轻地喊道，“闪一下，闪两下，好像在说：你好呀，你好呀。”\n\n小波跪在凉丝丝的苔藓上。他伸出双手，手心空空的、敞开着，在黑暗中静静地等待。",
+        "s3": "慢慢地，一点小灯又亮了起来。接着，又亮了一点。草茎上，一只萤火虫抬起硬硬的小翅膀，像推开小门。它展开软乎乎的翅膀，轻飘飘地飞了起来。\n\n小波{still_signal}。一只正歇着的萤火虫慢悠悠地飘落下来，落在他捧起的手心里。那道绿金色的微光静静地待在手心，一点儿也不热。\n\n这时，一只小小的萤火虫摇摇晃晃地落在他的脚趾旁。它闪得特别快——闪呀闪呀闪，孤零零的，跟不上大家的节奏。",
+        "s4": "小波像石头一样一动不动。他{still_signal}，捧起的手心里，亮起了温和又稳定的光，像一座小小的灯塔。\n\n那只小萤火虫爬上了他的手指。它急促的闪烁慢了下来。慢……慢……直到和草地上那些安静的光芒变得一模一样。接着，它扇扇翅膀飞走了，朝那些回应它的微光飞去。\n\n池塘草又噗噜噗噜地冒起泡来。小波又变回原来的大小，坐在朱诺身边。一只真正的萤火虫正停在他的指节上。它最后慢吞吞地闪了一下，然后轻飘飘地飞进了温柔的夏夜里。"
+      },
+      "choice_points": {},
+      "choice_options": {},
+      "micro_interactions": {
+        "m1": {
+          "prompt": "萤火虫闪得好慢好慢呀，小波想让它们觉得待在自己身边很安全。小波该怎么做，才能证明自己是一个安静、温柔的好朋友呢？你说：“我们来轻轻地哼一声吧。”或者“我们来慢慢地、深深地吸三口气吧。”",
+          "options": [
+            {
+              "spoken_sentence": "我们来轻轻地哼一声吧。",
+              "match_keywords": [
+                "哼",
+                "轻轻"
+              ],
+              "label": "轻轻哼一声",
+              "reaction": "轻轻地哼一声，声音低低的，慢慢的。最近的那点亮光多亮了一会儿，就像在认真听呢。"
+            },
+            {
+              "spoken_sentence": "我们来慢慢地、深深地吸三口气吧。",
+              "match_keywords": [
+                "吸气",
+                "三口"
+              ],
+              "label": "慢慢深呼吸三次",
+              "reaction": "慢慢地、深深地吸气，呼气，一共三次。小草不摇晃了，最近的那点亮光也多亮了一会儿。"
+            }
+          ]
+        },
+        "m2": {
+          "prompt": "小波伸手去抓，结果萤火虫全都熄灭了光，落进了草丛里。你觉得它们为什么会这样呢？你说：“它们害怕了，藏了起来。”或者“它们在玩捉迷藏呢。”",
+          "options": [
+            {
+              "spoken_sentence": "它们害怕了，藏了起来。",
+              "match_keywords": [
+                "害怕",
+                "藏"
+              ],
+              "label": "害怕才躲起来",
+              "reaction": "对呀——小小的、亮亮的身子，看到大影子扑过来，当然会害怕啦！藏在草丛里能保护它们，直到周围重新变得安安静静。"
+            },
+            {
+              "spoken_sentence": "它们在玩捉迷藏呢。",
+              "match_keywords": [
+                "捉迷藏",
+                "玩"
+              ],
+              "label": "在玩捉迷藏",
+              "reaction": "看起来真的很像在玩捉迷藏呢，那么多小灯一下子全不见了！它们像小种子一样，一动不动地躲在黑漆漆的草丛里，静静地等待草地重新变得安静下来。"
+            }
+          ]
+        }
+      },
+      "callback_sentences": [
+        {
+          "segment_id": "s3",
+          "slot": "still_signal",
+          "template": "小波{still_signal}。一只正歇着的萤火虫慢悠悠地飘落下来，落在他捧起的手心里。那道绿金色的微光静静地待在手心，一点儿也不热。",
+          "variants": {
+            "one soft hum": "小波轻轻地哼了一声。一只正歇着的萤火虫慢悠悠地飘落下来，落在他捧起的手心里。那道绿金色的微光静静地待在手心，一点儿也不热。",
+            "three slow breaths": "小波慢慢地、深深地吸了三口气。一只正歇着的萤火虫慢悠悠地飘落下来，落在他捧起的手心里。那道绿金色的微光静静地待在手心，一点儿也不热。"
+          }
+        },
+        {
+          "segment_id": "s4",
+          "slot": "still_signal",
+          "template": "小波像石头一样一动不动。他{still_signal}，捧起的手心里，亮起了温和又稳定的光，像一座小小的灯塔。",
+          "variants": {
+            "one soft hum": "小波像石头一样一动不动。他轻轻地哼了一声，捧起的手心里，亮起了温和又稳定的光，像一座小小的灯塔。",
+            "three slow breaths": "小波像石头一样一动不动。他慢慢地、深深地吸了三口气，捧起的手心里，亮起了温和又稳定的光，像一座小小的灯塔。"
+          }
+        }
+      ],
+      "translator": "translate=vertex/gemini-3.5-flash, revise=openrouter/deepseek/deepseek-v3.2, date=2026-12-17, fixes=23",
+      "revision_meta": {
+        "date": "2026-12-17",
+        "translate_model": "vertex/gemini-3.5-flash",
+        "revise_model": "openrouter/deepseek/deepseek-v3.2",
+        "issues_fixed": 23
+      }
+    }
+  },
+  "cover_direction": {
+    "scene": "A friendly, scientifically accurate firefly resting in profile on a single green blade of grass, its abdomen glowing with a soft, warm green-gold light.",
+    "mood": "Quiet, magical, and warm; filled with gentle wonder and soft light, never scary, dark, or overly complex.",
+    "topic_only": true,
+    "derived_by": "gemini-3.5-flash-plan-topic-first"
+  }
+}

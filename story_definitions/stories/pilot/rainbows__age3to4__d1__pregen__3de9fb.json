@@ -1,0 +1,1125 @@
+{
+  "id": "story.rainbows.age3to4.d1.pregen.3de9fb",
+  "title": "The Littlest Rainbow",
+  "age_band": "3-4",
+  "topics": {
+    "knowledge_domain": "knowledge_domain.rainbows",
+    "sel_theme": null,
+    "value_lesson": null,
+    "story_element": null,
+    "secondary": []
+  },
+  "pattern": "problem_and_fix",
+  "teller": "named_hero",
+  "tone": {
+    "dominant": "curious_wonder",
+    "accent": "silly"
+  },
+  "spine": "One faded sky rainbow, three homemade tries, and a little rainbow that finally hangs where Suki's own hands put it.",
+  "shape": "linear",
+  "slots": {
+    "wait_tactic": {
+      "role": "How Suki passes the time while she waits for the sun to come back",
+      "kind": "playthrough",
+      "ask_child": false,
+      "default": "slow counting",
+      "allowed_values": [
+        "slow counting",
+        "puddle watching"
+      ]
+    }
+  },
+  "start_segment": "s1",
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Drip, drip, drip. The morning rain had just stopped over the market square. Suki, who was four and lived above the bookshop, stood on the shop steps and looked up. There it was — a real rainbow leaning over the rooftops, red and orange and yellow and green and blue and purple. \"The raindrops and the sunlight made that,\" Suki said, very quietly.\n\nThen, slowly, the rainbow faded away to nothing. Suki pressed her lips together. \"Fine,\" she said. \"I will make a small one. Down here.\"\n\nShe stepped around the deep puddle by the drain and kept to the non-slippery cobbles. In the bookshop's doorstep plant box she found a big watering can and a little flower mister. Overhead, the sun ducked behind a cloud, then peeked out again.",
+      "next": {
+        "kind": "segment",
+        "id": "s2"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "First, Suki tried the watering can. Fat drops drummed down onto the cobbles — drup, drup, drup — and were gone. No colors came. Not one.\n\nSuki crouched and looked at the wet splat. \"The colors fell out,\" she said. \"Too heavy.\" Big drops fall straight down. They do not float like little raindrops.\n\nSo she picked up the flower mister, both hands, and squeezed. Puff. A cloud of tiny drops floated up and hung there, soft as breath. \"There you are,\" Suki whispered.\n\nAnd right then a cloud slid over the sun. The whole square went grey. The little mist hung in the dim air. No red. No anything. Suki stood still and stared at the grey sky.",
+      "next": {
+        "kind": "segment",
+        "id": "s3"
+      }
+    },
+    {
+      "id": "s3",
+      "text": "The grey stayed. And stayed. Suki did the {wait_tactic} while she waited, one hand still on the mister's trigger.\n\nThen — the sun popped back. The wet cobbles shone again. Suki lifted the mister and puffed a soft cloud toward the light. Tiny drops floated. Sparkles twinkled. But no rainbow. Nothing but sparkles.\n\n\"Oh, come ON,\" Suki said.\n\nHer mouth turned down hard. Her own long shadow stretched out dark on the cobbles in front of her, and that was simply too much. Suki spun round to stamp at it — stamp, stamp — while her mist drifted quietly in the air behind her.",
+      "next": {
+        "kind": "segment",
+        "id": "s4"
+      }
+    },
+    {
+      "id": "s4",
+      "text": "Behind Suki, something glowed. The drifting mist had lit up — red, orange, yellow, green, blue, purple. A whole little rainbow, hanging in the air. The sun was at her back, the tiny drops in front of her.\n\n\"Oh,\" Suki breathed. \"Hello, little rainbow.\"\n\nShe took one slow step. The colors stayed. Another step. Still there, floating beside her.\n\nThen the mist settled onto the cobbles, and the little rainbow folded away, gentle as a yawn. Suki did not mind. Her hands knew the way now — puff, turn, sun at her back.\n\nShe picked up the mister again and did the {wait_tactic}, watching the sky for her next patch of sun.",
+      "next": null
+    }
+  ],
+  "choice_points": [],
+  "micro_interactions": [
+    {
+      "id": "m1",
+      "after_segment": "s1",
+      "kind": "functional_callback",
+      "prompt": "The sun keeps hiding behind those drifting clouds, and Suki has gear in both hands and nowhere to point it. What should she do while she waits? Say: \"Count slowly to ten.\" or \"Watch the puddles for sun.\"",
+      "options": [
+        {
+          "spoken_sentence": "Count slowly to ten.",
+          "match_keywords": [
+            "count",
+            "ten"
+          ],
+          "label": "slow counting",
+          "sets_slots": {
+            "wait_tactic": "slow counting"
+          },
+          "scout_signal": null,
+          "reaction": "Slow counting — Suki is good at that. She picks up the big watering can for her first try."
+        },
+        {
+          "spoken_sentence": "Watch the puddles for sun.",
+          "match_keywords": [
+            "watch",
+            "puddles"
+          ],
+          "label": "puddle watching",
+          "sets_slots": {
+            "wait_tactic": "puddle watching"
+          },
+          "scout_signal": null,
+          "reaction": "Clever — the puddles shine the moment the sun does. Suki picks up the big watering can for her first try."
+        }
+      ],
+      "prompt_draft": "The sun keeps ducking behind clouds today, so Suki will have to wait for it. What should she do while she waits? Say: \"Count slowly to ten.\" or \"Watch the puddles for sun.\""
+    },
+    {
+      "id": "m2",
+      "after_segment": "s3",
+      "kind": "perspective_read",
+      "prompt": "Suki's mouth is turned down hard and she is stamping at her own shadow on the cobbles. What is she feeling? Say: \"She feels really cross.\" or \"She won't give up.\"",
+      "options": [
+        {
+          "spoken_sentence": "She feels really cross.",
+          "match_keywords": [
+            "cross"
+          ],
+          "label": "cross",
+          "sets_slots": {},
+          "scout_signal": null,
+          "reaction": "Yes — two tries and still no rainbow would make anyone cross. But look what her spinning just did to the mist behind her."
+        },
+        {
+          "spoken_sentence": "She won't give up.",
+          "match_keywords": [
+            "give",
+            "up"
+          ],
+          "label": "determined",
+          "sets_slots": {},
+          "scout_signal": null,
+          "reaction": "That's right — even cross, her hands are still on the mister. And look what her spinning just did to the mist behind her."
+        }
+      ],
+      "prompt_draft": "Look at Suki — her mouth is turned down and she is stamping at her shadow. What is she feeling? Say: \"She feels really cross.\" or \"She won't give up.\""
+    }
+  ],
+  "callback_sentences": [
+    {
+      "segment_id": "s3",
+      "slot": "wait_tactic",
+      "template": "Suki did the {wait_tactic} while she waited, one hand still on the mister's trigger.",
+      "variants": {
+        "slow counting": "Suki did the slow counting while she waited, one hand still on the mister's trigger.",
+        "puddle watching": "Suki did the puddle watching while she waited, one hand still on the mister's trigger."
+      }
+    },
+    {
+      "segment_id": "s4",
+      "slot": "wait_tactic",
+      "template": "She picked up the mister again and did the {wait_tactic}, watching the sky for her next patch of sun.",
+      "variants": {
+        "slow counting": "She picked up the mister again and did the slow counting, watching the sky for her next patch of sun.",
+        "puddle watching": "She picked up the mister again and did the puddle watching, watching the sky for her next patch of sun."
+      }
+    }
+  ],
+  "status": "draft",
+  "build_record": {
+    "request": {
+      "topic": "knowledge_domain.rainbows",
+      "topic_tier": "curriculum",
+      "parent_topic": null,
+      "age_band": "3-4",
+      "age": 4,
+      "shape": "linear",
+      "include_micro_interactions": true,
+      "family_context": "none — library story for everyone",
+      "seed": 1
+    },
+    "prompt_version": "segment_writing_v3.5+plan_once_v7e",
+    "pattern_choice": {
+      "chosen": "problem_and_fix",
+      "why": "plan-once: A faded sky rainbow and a child determined to make her own gives a natural chain of tries, failures that reveal clues, and an earned fix.",
+      "backup": "problem_and_fix",
+      "candidates": []
+    },
+    "tone_choice": {
+      "chosen": {
+        "dominant": "curious_wonder",
+        "accent": "silly"
+      },
+      "accent_carrier": "Suki's deadpan four-year-old asides",
+      "why": "house world tone (curious_wonder)"
+    },
+    "teller_choice": {
+      "chosen": "named_hero",
+      "why": "chosen by the planner in the plan-once call, from the tellers the cast allows: ['named_hero']"
+    },
+    "value_decision": {
+      "included": false
+    },
+    "cast": [
+      {
+        "id": "suki",
+        "role_in_story": "The lead, a four-year-old from above the bookshop who tries three ways to make her own small rainbow",
+        "want_here": "To make a small rainbow down in the square that stays",
+        "function": "the_lead",
+        "enters_in": "s1"
+      }
+    ],
+    "materials": {
+      "selected": [
+        "A rainbow is sunlight shining through little raindrops and splitting into red, orange, yellow, green, blue, and purple (moment: s1 — Suki watches the real rainbow lean over the wet rooftops just as the sun breaks through after the rain).",
+        "Tiny mist drops hang floating in the air, while big heavy drops fall straight down (moment: s2 — the watering can's fat drops drum the cobbles and vanish, so Suki tries the flower mister whose tiny drops float like real little raindrops).",
+        "You see a rainbow with the sun behind you and the raindrops in front of you (moment: s4 — spraying toward the sun shows only sparkles, but when Suki spins around, the mist drifting behind her lights up into colors)."
+      ],
+      "gathered_but_unused": []
+    },
+    "safety_beat": "s1 — Suki knows her square after rain: she steps around the deep puddle by the drain and keeps to the grippy cobbles, the way she always does.",
+    "motif": "tiny drops holding sunlight",
+    "shelf_at_build_time": [
+      {
+        "story_id": "story.rainbows.age3to4.d1.pregen.79ae00",
+        "title": "Colors That Won't Sit Still",
+        "pattern": "mystery",
+        "teller": "named_hero",
+        "tone_dominant": "curious_wonder",
+        "tone_accent": "silly",
+        "cast": [
+          "bo",
+          "juno",
+          "pickle"
+        ],
+        "soul": "wanting"
+      },
+      {
+        "story_id": "story.rainbows.age3to4.d1.pregen.935ada",
+        "title": "Suki Climbs the Rainbow",
+        "pattern": "journey",
+        "teller": "named_hero",
+        "tone_dominant": "curious_wonder",
+        "tone_accent": "silly",
+        "cast": [
+          "suki",
+          "felix"
+        ],
+        "soul": "courage"
+      }
+    ],
+    "authored_by": "generated by plan-once (one planning call) + the pipeline's prose stages (storytelling.generation.plan_once)",
+    "polish_pass": {
+      "applied": false,
+      "reason": "polish disabled in config",
+      "drafts_before_polish": {
+        "s1": "Drip, drip, drip. The morning rain had just stopped over the market square. Suki, who was four and lived above the bookshop, stood on the shop steps and looked up. There it was — a real rainbow leaning over the rooftops, red and orange and yellow and green and blue and purple. \"The raindrops and the sunlight made that,\" Suki said, very quietly.\n\nThen, slowly, the rainbow faded away to nothing. Suki pressed her lips together. \"Fine,\" she said. \"I will make a small one. Down here.\"\n\nShe stepped around the deep puddle by the drain and kept to the grippy cobbles. In the bookshop's doorstep plant box she found a big watering can and a little flower mister. Overhead, the sun ducked behind a cloud, then peeked out again.",
+        "s2": "First, Suki tried the watering can. Fat drops drummed down onto the cobbles — drup, drup, drup — and were gone. No colors came. Not one.\n\nSuki crouched and looked at the wet splat. \"The colors fell out,\" she said. \"Too heavy.\" Big drops fall straight down. They do not float like little raindrops.\n\nSo she picked up the flower mister, both hands, and squeezed. Puff. A cloud of tiny drops floated up and hung there, soft as breath. \"There you are,\" Suki whispered.\n\nAnd right then a cloud slid over the sun. The whole square went grey. The little mist hung in the dim air. No red. No anything. Suki stood still and stared at the grey sky.",
+        "s3": "The grey stayed. And stayed. Suki did the {wait_tactic} while she waited, one hand still on the mister's trigger.\n\nThen — the sun popped back. The wet cobbles shone again. Suki lifted the mister and puffed a soft cloud toward the light. Tiny drops floated. Sparkles twinkled. But no rainbow. Nothing but sparkles.\n\n\"Oh, come ON,\" Suki said.\n\nHer mouth turned down hard. Her own long shadow stretched out dark on the cobbles in front of her, and that was simply too much. Suki spun round to stamp at it — stamp, stamp — while her mist drifted quietly in the air behind her.",
+        "s4": "Behind Suki, something glowed. The drifting mist had lit up — red, orange, yellow, green, blue, purple. A whole little rainbow, hanging in the air. The sun was at her back, the tiny drops in front of her.\n\n\"Oh,\" Suki breathed. \"Hello, little rainbow.\"\n\nShe took one slow step. The colors stayed. Another step. Still there, floating beside her.\n\nThen the mist settled onto the cobbles, and the little rainbow folded away, gentle as a yawn. Suki was not crushed. Her hands knew the way now — puff, turn, sun at her back.\n\nShe picked up the mister again and did the {wait_tactic}, watching the sky for her next patch of sun."
+      }
+    },
+    "read_through": null,
+    "revision": {
+      "order": [
+        "facts",
+        "hard_words",
+        "sound"
+      ],
+      "not_in_story_before": [],
+      "uncommon_nominated": [
+        "bookshop",
+        "raindrops",
+        "puddle",
+        "grippy",
+        "cobbles",
+        "bookshop's",
+        "drup",
+        "crouched",
+        "splat",
+        "shone",
+        "sparkles",
+        "twinkled",
+        "yawn"
+      ],
+      "proper_nouns_nominated": [
+        "Behind Suki"
+      ],
+      "keep_names": [
+        "Suki"
+      ],
+      "topic_words": [
+        "cobbles",
+        "drifting",
+        "float",
+        "frustrating",
+        "glimpse",
+        "inherited",
+        "mist",
+        "mister",
+        "neighbours",
+        "raindrops",
+        "rooftops",
+        "sparkles",
+        "suki",
+        "sunlight",
+        "vanish"
+      ],
+      "before": {
+        "s1": "Drip, drip, drip. The morning rain had just stopped over the market square. Suki, who was four and lived above the bookshop, stood on the shop steps and looked up. There it was — a real rainbow leaning over the rooftops, red and orange and yellow and green and blue and purple. \"The raindrops and the sunlight made that,\" Suki said, very quietly.\n\nThen, slowly, the rainbow faded away to nothing. Suki pressed her lips together. \"Fine,\" she said. \"I will make a small one. Down here.\"\n\nShe stepped around the deep puddle by the drain and kept to the grippy cobbles. In the bookshop's doorstep plant box she found a big watering can and a little flower mister. Overhead, the sun ducked behind a cloud, then peeked out again.",
+        "s2": "First, Suki tried the watering can. Fat drops drummed down onto the cobbles — drup, drup, drup — and were gone. No colors came. Not one.\n\nSuki crouched and looked at the wet splat. \"The colors fell out,\" she said. \"Too heavy.\" Big drops fall straight down. They do not float like little raindrops.\n\nSo she picked up the flower mister, both hands, and squeezed. Puff. A cloud of tiny drops floated up and hung there, soft as breath. \"There you are,\" Suki whispered.\n\nAnd right then a cloud slid over the sun. The whole square went grey. The little mist hung in the dim air. No red. No anything. Suki stood still and stared at the grey sky.",
+        "s3": "The grey stayed. And stayed. Suki did the {wait_tactic} while she waited, one hand still on the mister's trigger.\n\nThen — the sun popped back. The wet cobbles shone again. Suki lifted the mister and puffed a soft cloud toward the light. Tiny drops floated. Sparkles twinkled. But no rainbow. Nothing but sparkles.\n\n\"Oh, come ON,\" Suki said.\n\nHer mouth turned down hard. Her own long shadow stretched out dark on the cobbles in front of her, and that was simply too much. Suki spun round to stamp at it — stamp, stamp — while her mist drifted quietly in the air behind her.",
+        "s4": "Behind Suki, something glowed. The drifting mist had lit up — red, orange, yellow, green, blue, purple. A whole little rainbow, hanging in the air. The sun was at her back, the tiny drops in front of her.\n\n\"Oh,\" Suki breathed. \"Hello, little rainbow.\"\n\nShe took one slow step. The colors stayed. Another step. Still there, floating beside her.\n\nThen the mist settled onto the cobbles, and the little rainbow folded away, gentle as a yawn. Suki was not crushed. Her hands knew the way now — puff, turn, sun at her back.\n\nShe picked up the mister again and did the {wait_tactic}, watching the sky for her next patch of sun.",
+        "m1_prompt": "The sun keeps hiding behind those drifting clouds, and Suki has gear in both hands and nowhere to point it. What should she do while she waits? Say: \"Count slowly to ten.\" or \"Watch the puddles for sun.\"",
+        "m1_r0": "Slow counting — Suki is good at that. She picks up the big watering can for her first try.",
+        "m1_r1": "Clever — the puddles shine the moment the sun does. Suki picks up the big watering can for her first try.",
+        "m2_prompt": "Suki's mouth is turned down hard and she is stamping at her own shadow on the cobbles. What is she feeling? Say: \"She feels really cross.\" or \"She won't give up.\"",
+        "m2_r0": "Yes — two tries and still no rainbow would make anyone cross. But look what her spinning just did to the mist behind her.",
+        "m2_r1": "That's right — even cross, her hands are still on the mister. And look what her spinning just did to the mist behind her."
+      },
+      "facts": {
+        "fixes": [],
+        "extra": {
+          "notes": []
+        },
+        "applied": 0,
+        "refused": 0
+      },
+      "hard_words": {
+        "fixes": [
+          {
+            "unit": "s1",
+            "kind": "unfamiliar_word",
+            "problem": "“Grippy” may be unfamiliar to a four-year-old.",
+            "find": "She stepped around the deep puddle by the drain and kept to the grippy cobbles.",
+            "replace": "She stepped around the deep puddle by the drain and kept to the non-slippery cobbles.",
+            "applied": true,
+            "paragraph_before": "She stepped around the deep puddle by the drain and kept to the grippy cobbles. In the bookshop's doorstep plant box she found a big watering can and a little flower mister. Overhead, the sun ducked behind a cloud, then peeked out again.",
+            "paragraph_after": "She stepped around the deep puddle by the drain and kept to the non-slippery cobbles. In the bookshop's doorstep plant box she found a big watering can and a little flower mister. Overhead, the sun ducked behind a cloud, then peeked out again."
+          }
+        ],
+        "extra": {},
+        "applied": 1,
+        "refused": 0
+      },
+      "sound": {
+        "fixes": [
+          {
+            "unit": "s1",
+            "kind": "sound",
+            "problem": "The phrase 'bookshop's doorstep plant box' is a tongue-twister with stacked nouns and sibilant sounds.",
+            "find": "In the bookshop's doorstep plant box she found a big watering can and a little flower mister.",
+            "replace": "In the plant box by the door she found a big watering can and a little flower mister.",
+            "applied": false,
+            "why_not": "this pass may not make text longer"
+          },
+          {
+            "unit": "s2",
+            "kind": "sound",
+            "problem": "This line breaks the story's narrative voice and sounds like a science textbook.",
+            "find": "Big drops fall straight down. They do not float like little raindrops.",
+            "replace": "The big drops fell straight down. They did not float in the air.",
+            "applied": false,
+            "why_not": "this pass may not make text longer"
+          },
+          {
+            "unit": "s4",
+            "kind": "sound",
+            "problem": "This is an unearned melodramatic tag for a four-year-old watching her homemade mist fade.",
+            "find": "Suki was not crushed.",
+            "replace": "Suki did not mind.",
+            "applied": true,
+            "paragraph_before": "Then the mist settled onto the cobbles, and the little rainbow folded away, gentle as a yawn. Suki was not crushed. Her hands knew the way now — puff, turn, sun at her back.",
+            "paragraph_after": "Then the mist settled onto the cobbles, and the little rainbow folded away, gentle as a yawn. Suki did not mind. Her hands knew the way now — puff, turn, sun at her back."
+          }
+        ],
+        "extra": {},
+        "applied": 1,
+        "refused": 2
+      }
+    },
+    "choice_questions_written": {},
+    "endings_reask": null,
+    "length_reasks": [
+      {
+        "segment": "s1",
+        "words_before": 159,
+        "words_after": 130,
+        "ceiling": 130,
+        "taken": true,
+        "now_within_allowance": true
+      },
+      {
+        "segment": "s2",
+        "words_before": 141,
+        "words_after": 119,
+        "ceiling": 130,
+        "taken": true,
+        "now_within_allowance": true
+      },
+      {
+        "segment": "s4",
+        "words_before": 137,
+        "words_after": 112,
+        "ceiling": 130,
+        "taken": true,
+        "now_within_allowance": true
+      }
+    ],
+    "plan_style": "short",
+    "plan_length": {
+      "words": {
+        "summary": 210,
+        "want": 39,
+        "tension": 71
+      },
+      "total_words": 320,
+      "over": [
+        "s1.summary (57 words, cap 32)",
+        "s1.want (11 words, cap 8)",
+        "s1.tension (16 words, cap 10)",
+        "s2.summary (53 words, cap 32)",
+        "s2.tension (20 words, cap 10)",
+        "s3.want (12 words, cap 8)",
+        "s3.tension (19 words, cap 10)",
+        "s4.summary (60 words, cap 32)",
+        "s4.tension (16 words, cap 10)"
+      ]
+    },
+    "plan_check": null,
+    "plan_tournament": null,
+    "outline": {
+      "pattern": "problem_and_fix",
+      "pattern_why": "A faded sky rainbow and a child determined to make her own gives a natural chain of tries, failures that reveal clues, and an earned fix.",
+      "teller": "named_hero",
+      "tone": {
+        "dominant": "curious_wonder",
+        "accent": "silly"
+      },
+      "title": "The Littlest Rainbow",
+      "opening_premise": "After a morning of rain, the market square shines wet, the sun breaks through, and a real rainbow leans right over the rooftops. When it fades, four-year-old Suki, who lives above the bookshop, announces the only sensible plan: borrow the flower stall's gear and make a small rainbow down here where she can keep it.",
+      "spine": "One faded sky rainbow, three homemade tries, and a little rainbow that finally hangs where Suki's own hands put it.",
+      "protagonist_want": "To make one small rainbow in the square that she can keep and walk beside",
+      "stakes_beat": {
+        "segment": "s2",
+        "cost": "Mid-spray, a cloud slides over the sun and the square goes grey — the sunlight she needs is gone, so no colors can come and her rainbow plan stops cold.",
+        "undone_in": "s4"
+      },
+      "motif": "tiny drops holding sunlight",
+      "accent_carrier": "Suki's deadpan four-year-old asides",
+      "cast": [
+        {
+          "id": "suki",
+          "role_in_story": "The lead, a four-year-old from above the bookshop who tries three ways to make her own small rainbow",
+          "want_here": "To make a small rainbow down in the square that stays",
+          "function": "the_lead",
+          "enters_in": "s1"
+        }
+      ],
+      "keepsake": null,
+      "soul": {
+        "theme": "self",
+        "both_true": "Her first tries did not work at all, and she is still someone who can make a rainbow.",
+        "how_it_lives": "In s2 Suki looks straight at the fat drops that failed, names what went wrong in her deadpan way, and picks up the mister herself; in s4, when her little rainbow folds away with the settling mist, she is not crushed because her own hands now know how to call it back. The trying, never a grown-up, is what tells her she can."
+      },
+      "slots": {
+        "wait_tactic": {
+          "role": "How Suki passes the time while she waits for the sun to come back",
+          "kind": "playthrough",
+          "ask_child": false,
+          "default": "slow counting",
+          "allowed_values": [
+            "slow counting",
+            "puddle watching"
+          ]
+        }
+      },
+      "selected_materials": [
+        "A rainbow is sunlight shining through little raindrops and splitting into red, orange, yellow, green, blue, and purple (moment: s1 — Suki watches the real rainbow lean over the wet rooftops just as the sun breaks through after the rain).",
+        "Tiny mist drops hang floating in the air, while big heavy drops fall straight down (moment: s2 — the watering can's fat drops drum the cobbles and vanish, so Suki tries the flower mister whose tiny drops float like real little raindrops).",
+        "You see a rainbow with the sun behind you and the raindrops in front of you (moment: s4 — spraying toward the sun shows only sparkles, but when Suki spins around, the mist drifting behind her lights up into colors)."
+      ],
+      "segments": [
+        {
+          "id": "s1",
+          "summary": "After morning rain the square shines wet and a real rainbow leans over the rooftops; Suki watches from the bookshop steps until it fades, then declares she will make a small one herself. In the bookshop's doorstep plant box, she finds a big watering can and a little mister while the sun keeps ducking behind drifting clouds.",
+          "character_want": "Borrow the right gear to make a rainbow of her own",
+          "dramatic_tension": "The sky's rainbow is gone — can a small one be made down here at all?"
+        },
+        {
+          "id": "s2",
+          "summary": "First try: the watering can drums big drops onto the cobbles and no colors come; Suki sees the fat drops fall straight down and announces the colors fell out. Second try: the mister puffs tiny drops that float in the air, but a cloud slides over the sun mid-spray and everything goes grey.",
+          "character_want": "Get colors to show in falling water",
+          "dramatic_tension": "No sunlight, no colors — Suki waits, hand on the trigger, with no idea how long the cloud will stay."
+        },
+        {
+          "id": "s3",
+          "summary": "Suki waits out the grey using {wait_tactic} until the sun comes back. She sprays toward the light and sees only sparkles, no rainbow; cross, she spins round to stamp at her own long shadow while the mist drifts behind her.",
+          "character_want": "Make the colors appear now that sun and mist are both here",
+          "dramatic_tension": "Sunlight and floating drops are finally together, yet the colors still will not show — where are they hiding?"
+        },
+        {
+          "id": "s4",
+          "summary": "The spray drifting behind her lights up red, orange, yellow, green, blue, purple — a whole little rainbow hanging in air, because the sun is at her back and the mist is in front. Hushed, Suki takes one slow step, finds the colors again, and watches them fold away as the mist settles, knowing exactly how to call them back.",
+          "character_want": "Keep and walk beside the rainbow she just made",
+          "dramatic_tension": "Her rainbow is real but brief — it hangs only as long as the mist does."
+        }
+      ],
+      "choice_points": [],
+      "micro_interactions": [
+        {
+          "id": "m1",
+          "after_segment": "s1",
+          "kind": "functional_callback",
+          "prompt": "The sun keeps hiding behind those drifting clouds, and Suki has gear in both hands and nowhere to point it. What should she do while she waits? Say: \"Count slowly to ten.\" or \"Watch the puddles for sun.\"",
+          "options": [
+            {
+              "spoken_sentence": "Count slowly to ten.",
+              "match_keywords": [
+                "count",
+                "ten"
+              ],
+              "label": "slow counting",
+              "sets_slots": {
+                "wait_tactic": "slow counting"
+              },
+              "scout_signal": null,
+              "reaction": "Slow counting — Suki is good at that. She picks up the big watering can for her first try."
+            },
+            {
+              "spoken_sentence": "Watch the puddles for sun.",
+              "match_keywords": [
+                "watch",
+                "puddles"
+              ],
+              "label": "puddle watching",
+              "sets_slots": {
+                "wait_tactic": "puddle watching"
+              },
+              "scout_signal": null,
+              "reaction": "Clever — the puddles shine the moment the sun does. Suki picks up the big watering can for her first try."
+            }
+          ],
+          "prompt_draft": "The sun keeps ducking behind clouds today, so Suki will have to wait for it. What should she do while she waits? Say: \"Count slowly to ten.\" or \"Watch the puddles for sun.\""
+        },
+        {
+          "id": "m2",
+          "after_segment": "s3",
+          "kind": "perspective_read",
+          "prompt": "Suki's mouth is turned down hard and she is stamping at her own shadow on the cobbles. What is she feeling? Say: \"She feels really cross.\" or \"She won't give up.\"",
+          "options": [
+            {
+              "spoken_sentence": "She feels really cross.",
+              "match_keywords": [
+                "cross"
+              ],
+              "label": "cross",
+              "sets_slots": {},
+              "scout_signal": null,
+              "reaction": "Yes — two tries and still no rainbow would make anyone cross. But look what her spinning just did to the mist behind her."
+            },
+            {
+              "spoken_sentence": "She won't give up.",
+              "match_keywords": [
+                "give",
+                "up"
+              ],
+              "label": "determined",
+              "sets_slots": {},
+              "scout_signal": null,
+              "reaction": "That's right — even cross, her hands are still on the mister. And look what her spinning just did to the mist behind her."
+            }
+          ],
+          "prompt_draft": "Look at Suki — her mouth is turned down and she is stamping at her shadow. What is she feeling? Say: \"She feels really cross.\" or \"She won't give up.\""
+        }
+      ],
+      "safety_beat": "s1 — Suki knows her square after rain: she steps around the deep puddle by the drain and keeps to the grippy cobbles, the way she always does.",
+      "cast_dropped": [],
+      "cast_left_out": [],
+      "plan_style": "short",
+      "story_mode": "grounded",
+      "stakes_driver": "world_driven"
+    },
+    "protagonist_want": "To make one small rainbow in the square that she can keep and walk beside",
+    "stakes_beat": {
+      "segment": "s2",
+      "cost": "Mid-spray, a cloud slides over the sun and the square goes grey — the sunlight she needs is gone, so no colors can come and her rainbow plan stops cold.",
+      "undone_in": "s4"
+    },
+    "resolution": "final",
+    "story_mode": "grounded",
+    "stakes_driver": "world_driven",
+    "story_energy": null,
+    "segment_word_ceiling": 130,
+    "pattern_candidates": [
+      "problem_and_fix",
+      "journey",
+      "mystery"
+    ],
+    "premise_first": true,
+    "premise_text": null,
+    "echo_context": {
+      "topic_id": "knowledge_domain.rainbows",
+      "hops": 2,
+      "has_registry": true,
+      "neighbourhood_story_count": 8,
+      "near_names": [
+        "Grandpa",
+        "Mixmaster Max",
+        "Maya",
+        "Hoot",
+        "Dad",
+        "Grandmother",
+        "Theo",
+        "Nana June",
+        "Miso",
+        "Granny Rosa",
+        "Pip",
+        "Wren"
+      ],
+      "near_props": [
+        "map",
+        "what did you find",
+        "flashlight",
+        "camera",
+        "look closer",
+        "lantern"
+      ],
+      "near_titles": [
+        "The Great Orange Sunset Machine",
+        "The Great Spinning Breakfast",
+        "The Jump That Wouldn't Land",
+        "Colors That Won't Sit Still",
+        "Suki Climbs the Rainbow",
+        "The Chocolate That Wouldn't Melt",
+        "The Long Way Round the Sun",
+        "The Day the Sky Played Copycat"
+      ],
+      "near_openings": [
+        "Grandpa's garage smells like sawdust and old rain boots.",
+        "Maya is eating {breakfast_food} at the kitchen table, and I am sitting right beside her, because that is where I always sit when something smells this good.",
+        "The back corner of the library smells like peppermint tea and old paper, which is our favourite smell in the world.",
+        "Rain came quick, then stopped.",
+        "After the rain, the market square shone like a giant mirror.",
+        "The garden club meets after school, between the raised beds, where the sundial points its long shadow across the path."
+      ],
+      "global_names": [
+        "Pip",
+        "Grandpa",
+        "Maya",
+        "Storyteller",
+        "Grandma",
+        "Okafor",
+        "Wren",
+        "Theo",
+        "Grandmother",
+        "Nico",
+        "Dr Okafor",
+        "Sam"
+      ],
+      "global_roles": [
+        "dr (19 stories)",
+        "grandma (18 stories)",
+        "grandpa (18 stories)",
+        "captain (8 stories)",
+        "storyteller (7 stories)",
+        "ranger (6 stories)"
+      ],
+      "global_props": [
+        "what did you find (55 stories)",
+        "map (39 stories)",
+        "notebook (31 stories)",
+        "jar (25 stories)",
+        "lantern (17 stories)",
+        "tin (15 stories)",
+        "magnifying glass (12 stories)",
+        "bucket (11 stories)",
+        "radio (11 stories)",
+        "camera (11 stories)",
+        "photograph (10 stories)",
+        "telescope (9 stories)"
+      ]
+    },
+    "material_sheet": null,
+    "topic_brief": "TOPIC: Rainbows (knowledge_domain.rainbows)\nAt this age the topic is: sunlight and little raindrops painting red, orange, yellow, green, blue, and purple across the sky\nWords to use naturally: rainbow, raindrops, sunlight\nNEVER include (own + inherited avoid list): chasing a rainbow as frustrating or impossible in a sad way\nWider doors (neighbours a branch could glimpse): Weather, Colors and Mixing",
+    "trace": [
+      {
+        "kind": "rules",
+        "stage": "topic_brief",
+        "label": "KG · topic brief (from the knowledge graph)",
+        "inputs": {
+          "topic_id": "knowledge_domain.rainbows",
+          "age": 4,
+          "shape": "linear"
+        },
+        "decision": {
+          "brief": "TOPIC: Rainbows (knowledge_domain.rainbows)\nAt this age the topic is: sunlight and little raindrops painting red, orange, yellow, green, blue, and purple across the sky\nWords to use naturally: rainbow, raindrops, sunlight\nNEVER include (own + inherited avoid list): chasing a rainbow as frustrating or impossible in a sad way\nWider doors (neighbours a branch could glimpse): Weather, Colors and Mixing"
+        }
+      },
+      {
+        "kind": "rules",
+        "stage": "teller_rule",
+        "label": "3e · tellers this cast allows (rules, no model)",
+        "inputs": {
+          "cast": [
+            "suki"
+          ],
+          "storytellers_in_cast": []
+        },
+        "decision": {
+          "allowed": [
+            "named_hero"
+          ]
+        }
+      },
+      {
+        "kind": "rules",
+        "stage": "echo",
+        "label": "3c · anti-echo: what the 8 nearby stories used (rules, no model)",
+        "inputs": {
+          "hops": 2,
+          "neighbourhood_topics": [
+            "knowledge_domain.colors_and_mixing",
+            "knowledge_domain.day_and_night",
+            "knowledge_domain.drawing_and_animation",
+            "knowledge_domain.flowers_and_pollination",
+            "knowledge_domain.light_and_shadows",
+            "knowledge_domain.rainbows",
+            "knowledge_domain.seasons",
+            "knowledge_domain.storms_and_lightning",
+            "knowledge_domain.the_sun",
+            "knowledge_domain.water_cycle",
+            "knowledge_domain.weather"
+          ]
+        },
+        "decision": {
+          "near_names": [
+            "Grandpa",
+            "Mixmaster Max",
+            "Maya",
+            "Hoot",
+            "Dad",
+            "Grandmother",
+            "Theo",
+            "Nana June",
+            "Miso",
+            "Granny Rosa",
+            "Pip",
+            "Wren"
+          ],
+          "near_props": [
+            "map",
+            "what did you find",
+            "flashlight",
+            "camera",
+            "look closer",
+            "lantern"
+          ],
+          "near_titles": [
+            "The Great Orange Sunset Machine",
+            "The Great Spinning Breakfast",
+            "The Jump That Wouldn't Land",
+            "Colors That Won't Sit Still",
+            "Suki Climbs the Rainbow",
+            "The Chocolate That Wouldn't Melt",
+            "The Long Way Round the Sun",
+            "The Day the Sky Played Copycat"
+          ],
+          "near_openings": [
+            "Grandpa's garage smells like sawdust and old rain boots.",
+            "Maya is eating {breakfast_food} at the kitchen table, and I am sitting right beside her, because that is where I always sit when something smells this good.",
+            "The back corner of the library smells like peppermint tea and old paper, which is our favourite smell in the world.",
+            "Rain came quick, then stopped.",
+            "After the rain, the market square shone like a giant mirror.",
+            "The garden club meets after school, between the raised beds, where the sundial points its long shadow across the path."
+          ],
+          "global_names": [
+            "Pip",
+            "Grandpa",
+            "Maya",
+            "Storyteller",
+            "Grandma",
+            "Okafor",
+            "Wren",
+            "Theo",
+            "Grandmother",
+            "Nico",
+            "Dr Okafor",
+            "Sam"
+          ],
+          "global_roles": [
+            "dr (19 stories)",
+            "grandma (18 stories)",
+            "grandpa (18 stories)",
+            "captain (8 stories)",
+            "storyteller (7 stories)",
+            "ranger (6 stories)"
+          ],
+          "global_props": [
+            "what did you find (55 stories)",
+            "map (39 stories)",
+            "notebook (31 stories)",
+            "jar (25 stories)",
+            "lantern (17 stories)",
+            "tin (15 stories)",
+            "magnifying glass (12 stories)",
+            "bucket (11 stories)",
+            "radio (11 stories)",
+            "camera (11 stories)",
+            "photograph (10 stories)",
+            "telescope (9 stories)"
+          ]
+        }
+      },
+      {
+        "kind": "model",
+        "stage": "outline",
+        "label": "1–4 · plan REUSED from catalog_250_plans/02_rainbows_age4__planonce_hybrid_cast_soul_premise_tournament__k3_v9.json (no planning call)",
+        "model": "moonshotai/kimi-k3",
+        "prompt": "You are designing one linear children's story, then outlining it. Do not write prose yet.\n\nTOPIC: Rainbows (knowledge_domain.rainbows)\nAt this age the topic is: sunlight and little raindrops painting red, orange, yellow, green, blue, and purple across the sky\nWords to use naturally: rainbow, raindrops, sunlight\nNEVER include (own + inherited avoid list): chasing a rainbow as frustrating or impossible in a sad way\nWider doors (neighbours a branch could glimpse): Weather, Colors and Mixing\n\nAge: 4. Choice points: none.\n\n--- WORLD & IMAGINATION (GROUNDED WONDER) ---\nSet this story in the real everyday world (home, garden, shore, park, street, workshop, or out on a real outing). Find genuine surprise, sensory delight, or playful scale-shift inside ordinary life without forcing magical travel. Never reduce an invisible-science topic (like the brain, germs, or electricity) to an unrelated mechanical toy analogy — either test the phenomenon directly in the child's own body and senses, or let the real phenomenon itself drive the action. In s1, give a crisp 1–2 sentence orienting premise so a first-time listener immediately knows where the characters are and what game, project, or outing they are starting.\n\n--- 1. PATTERN ---\nPick the pattern this topic's material can best feed for a child of 4:\n  - problem_and_fix: Something is wrong or blocked; try, fail differently, try again, solve it.\n  - journey: Being taken somewhere amazing; the movement itself is the plot.\n  - mystery: A gentle question opens; clues accumulate; the answer satisfies.\nBeats in order (jobs to accomplish, not a script):\n  problem_and_fix: the ordinary thing the lead cares about -> the snag arrives -> a first try that charmingly does not work -> what the failure revealed -> the try that works, earned by that clue -> warm landing\n  journey: who the lead is and where they stand -> the way in -> a marvel that could only be here -> deeper, and stranger -> the place the whole trip was heading for -> warm landing, one discovery carried home\n  mystery: the odd thing the lead notices -> the question said out loud -> a first clue -> a second clue that changes the first -> the answer, true and satisfying -> warm landing\n\n--- 2. TRUE MATERIAL ---\nChoose 2 to 3 distinct, cool, age-right facts covering different aspects of this subject (not the same single fact repeated), clear of any avoid items in the topic brief. Spread them across different segments so a listener discovers several fascinating things naturally through action, sensory noticing, and curiosity — never as a stiff lecture or trivia dump, and never cram extra facts if fewer fit the story more naturally. Tie each fact to a concrete story moment: \"<fact> (moment: <what the lead sees, tries, asks, or is shown, and in which segment>)\". A grown-up may explain a fact when the lead asks, looks confused, or has tried first; facts never arrive as an unasked list.\n\n--- 3. TELLER ---\nTeller: named_hero — Third person about the lead. The narrator never addresses the listening child. A character in the scene asks the choice questions.\n\n--- 3b. WHO IS IN IT (the cast) ---\nThe cast is dealt, not invented. Stage the people below; the lead's want is the protagonist_want.\n--- THE CAST (these people, and no other named humans) ---\n\nSuki, 4 — the lead: MUST appear; the story is about what THEY want\n  who they are to the others: their family lives in a flat in town.\n  temperament: To be big enough to handle big-kid tasks on her own.\n  but also: The second something is tiny, wobbly, or frightened (a worm on the pavement, a baby bird, a tower someone else built), her fast hands go impossibly slow and gentle.\n  personality expressions dealt for THIS story (pick whichever ONE fits this topic's world best; ignore the other):\n    - Going impossibly slow and gentle the instant she meets something tiny, wobbly, or frightened\n    - Delivering deadpan four-year-old absurd logic when a small attempt tips over, before calmly trying again\n  voice: In her SPEECH only (never in the narration about her): bright, blunt four-year-old sentences — never baby talk. Proud when insisting, deadpan-silly when inventing excuses, suddenly hushed when something surprises her.\n  never: speaks in baby talk (no \"wittle\" or mispronounced letters); she is four, not a caricature\n  never: is played as helpless or purely cute; her physical tests genuinely turn up clues\n\nCast rules: the lead MUST appear and drives what happens; others are AVAILABLE only if needed. No new named humans (unnamed world people—cook, teacher, pilot—are welcome; animals/creatures may be named while keeping real biology). Never mention anyone from a card's 'who they are' line who has no card above. Grown-ups share knowledge when the child asks or tries first, never taking over or lecturing. Write each person's want_here fresh for THIS scene — every prop, creature, or activity must belong organically to this setting and be clearly introduced for a first-time listener.\n\nRecord in \"cast\" exactly the people from this block you stage, by registry id, each with role_in_story, want_here (one concrete thing they want in THIS story), a function (what the story needs them for) and the segment they first enter. A staged person is never a silent prop: if you cannot name their function, do not stage them. Every person from this block you do NOT stage goes in \"left_out\" with one plain reason.\n\n--- 3c. THE QUESTION UNDER THE STORY ---\nA story worth hearing twice stands between two things that are both true, and does not choose. Below are three such tensions. Choose ONE that this topic's material and this cast can carry, or none if none fits (say why). Write the two truths of THIS story in your own words (not a line from the list), joined by 'and', and how they live here in one moment the lead does or notices. Nobody in the story states the two truths or resolves them. Record it as \"soul\".\nThe soul is a quiet thread, not the plot. The plot is the lead's want and stakes; do not force the want, the setback, or the choices to fit the theme. A theme that lives only in a remark or in the last line does not count; it has to be in something that happens.\nIn this world-driven story, let the soul live through awe, noticing, persistence, care, or collaboration in a surprising world — NEVER manufacture an arrogant mistake or embarrassment just to carry the theme.\n  - id=\"self\" (What I can do): It did not work when I tried, and I am still someone who can do it.\n      the question under it: What can I do by myself, and what does trying tell me about who I am?\n      at this age it tends to live as: The lead tries something they want to do, with their own hands. It works and they feel sure of themselves; or it goes wrong, they look straight at what went wrong, and a grown-up helps only after the lead has had a go.\n      the trap: An adult tells the child who they are or how clever they are; or the grown-up does the hard part for them.\n  - id=\"wanting\" (Wanting): I got the thing I wanted, and the wanting was the better part.\n      the question under it: Why do I want what I want, and what happens when I get it or do not?\n      at this age it tends to live as: Mine, and then yours; the whole story can be that one turn.\n      the trap: Both things are obtained, or giving feels wonderful at once.\n  - id=\"time\" (Waiting): I wanted it right now, and it was better because I waited.\n      the question under it: Why is waiting so hard, and what happens when I wait?\n      at this age it tends to live as: The lead wants something now (the cake out of the oven, the seed to come up, a turn on the swing) and has to wait. They find something to do with their hands while they wait.\n      the trap: The wait is skipped, or the reward comes early as a surprise, or someone says good things come to those who wait.\n\n--- 4. OUTLINE ---\nCRAFT RULES THAT SHAPE THE OUTLINE:\n- The opening establishes who the story is about, where they are, and the pull that takes them in.\n- The ending lands cleanly (a setback does not need to be completely undone; a keepsake is optional).\n- Third-person narration about the lead (no 'we/us/our' outside dialogue; inside a storyteller's tale, the storyteller says 'I').\n- Where the story visits a real place a child could stand in, a character shows once, lightly, that they know where to stand. Competence, never warning.\n\n\nTHE WANT, UNITY, AND COST:\n- ONE unifying situation & goal: build the whole story (s1 through s4) around ONE clear occasion/activity and ONE concrete, tangible thing the lead wants to reach, make, find, or experience — never an abstract goal ('understand', 'prove', 'explain'), never a pasted character-card tic, and never a scattered chain of props introduced in s1 and abandoned in s2. Every person, group, prop, and scale detail must be grounded clearly on first appearance for a first-time audio listener.\n- Real cost: one concrete setback, miss, wrong turn, or refusal lands in s2a/s2b/s3 (never the s1 opening) and is felt, never brushed off. Magic never fixes the setback — the child handles or adapts to it with their own wits, patience, and hands. No peril or menace.\n- Grown-ups have a small want of their own and never take over the child's activity.\nTHE SIZE OF THE COST: At this age a cost is small and physical: a loud move that scares a shy creature away, taking the wrong path first, a small game tumbling, putting something down, waiting a turn, or handing something over for one minute. Never shame, never a telling-off, never a thing lost or broken for good.\n\nWHERE THE TURN LANDS: in the FINAL segment. The cost is still unrepaired when the segment before it ends; the last segment earns the repair, adaptation, or landing. Do not resolve early. (For this story that means: s4.)\n\n--- ALREADY USED NEARBY — AVOID REPEATING ---\n8 nearby stories already exist. Choose a fresh title and fresh props:\nProps already used nearby: map, flashlight, camera, lantern.\nTitles already taken nearby: “The Great Orange Sunset Machine”; “The Great Spinning Breakfast”; “The Jump That Wouldn't Land”; “Colors That Won't Sit Still”; “Suki Climbs the Rainbow”; “The Chocolate That Wouldn't Melt”; “The Long Way Round the Sun”; “The Day the Sky Played Copycat”.\nOverused props library-wide: map (39 stories), notebook (31 stories), jar (25 stories), lantern (17 stories), tin (15 stories), magnifying glass (12 stories), bucket (11 stories), radio (11 stories).\n\nThe story is LINEAR: four segments, s1 -> s2 -> s3 -> s4, one ending, no choice points. Each segment is one movement of the story. The whole is the same listened length as one path of a branching story, so it must still open, turn, and land inside four segments.\n\nHOW MUCH THE PLAN SAYS: a crisp blueprint, not a draft. A writer turns this plan into prose, so leave scene craft to them. For each segment write 1–2 tight blueprint sentences (~30–55 words) saying what turns and where things stand when the segment ends — no dialogue lines, no similes, no jokes, and no blow-by-blow choreography. Keep every causal link clear (never compress away why something happens or how the world works). Say each thing once: what is in opening_premise, protagonist_want, stakes_beat, keepsake, or selected_materials does not need to be repeated in segment lines. Everywhere else in the JSON, keep each field to one short plain sentence; selected_materials holds 2 to 3 distinct facts, each a plain statement a grown-up would agree is true. Use everyday words: the plan is read by the writer, and its words end up in a story for a child of 4.\n\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema:\n{\n  \"pattern\": \"<one of: problem_and_fix, journey, mystery>\",\n  \"pattern_why\": \"<one plain sentence>\",\n  \"teller\": \"<one of: named_hero>\",\n  \"title\": \"<2 to 5 vivid, warm, memorable words evoking the heart of this story; avoid putting a character's name in the title unless it truly cannot work without one (most titles should have NO character name), and avoid formulaic 'The X That Y', 'The X of/in/on the Y', or repetitive number-plus-noun patterns>\",\n  \"opening_premise\": \"<1-2 crisp sentences preserving HOW/WHY the lead enters this setting and any key world rule from the brainstorm, so a first-time audio listener immediately pictures what is happening>\",\n  \"spine\": \"<the one thread holding it together, one line>\",\n  \"protagonist_want\": \"<ONE concrete, tangible thing the LEAD is trying to get, make, reach, or do — never 'understand', 'explain', 'prove', 'finish a chart showing why', or a feeling-word>\",\n  \"stakes_beat\": {\"segment\": \"<s2 or s3 — where the cost lands, never the s1 opening snag>\", \"cost\": \"<what is lost, broken, missed, traded, or refused — concrete>\", \"undone_in\": \"<segment id where it is repaired or adapted to, or null if left open>\"},\n  \"motif\": \"<the single image grown through the story>\",\n  \"cast\": [{\"id\": \"<registry id from THE CAST block; the lead always>\", \"role_in_story\": \"<what they do in this story>\", \"want_here\": \"<one concrete thing they want in THIS story>\", \"function\": \"<one of: source_of_friction | keepsake_giver | knows_the_place | asks_the_choice | foil | carer | the_lead>\", \"enters_in\": \"<segment id where they first appear>\"}],\n  \"keepsake\": <null, unless the story itself produces a small thing that goes home; then {\"item\": \"<a thing the lead has already seen or handled earlier>\", \"from\": \"<'found', 'made', or the registry id of who gives it>\", \"why\": \"<one short phrase: what it has to do with what happened>\"}. Prefer a thing the lead finds or makes. Never a reward, a certificate or a token handed over to mark a lesson.>,\n  \"left_out\": [{\"id\": \"<a registry id from THE CAST block you did NOT stage>\", \"why\": \"<one plain sentence>\"}],\n  \"soul\": {\"theme\": \"<one of the dealt theme ids, or null>\", \"both_true\": \"<the two truths of THIS story, in your words, joined by 'and'>\", \"how_it_lives\": \"<two sentences: the moment that carries it (what the lead does or notices) and the segment it happens in; and what it means to the lead there>\", \"why_none\": \"<only if theme is null>\"},\n  \"slots\": {\"<slot_name>\": {\"role\": \"<what the child picked in playful_callback>\", \"kind\": \"playthrough\", \"ask_child\": false, \"default\": \"<option A value>\", \"allowed_values\": [\"<option A value>\", \"<option B value>\"]}},\n  \"selected_materials\": [\"<fact> (moment: <what the lead sees, tries, asks or is shown, and where>)\"],\n  \"segments\": [{\"id\": \"s1\", \"summary\": \"<1-2 crisp blueprint sentences (~30-55 words): what turns and where things stand when this segment ends — never a full prose paragraph>\", \"character_want\": \"<one crisp concrete pursuit>\", \"dramatic_tension\": \"<one crisp line: what is still open>\"}],\n  \"choice_points\": [],\n  \"micro_interactions\": [{\"id\": \"m1\", \"after_segment\": \"s1\", \"kind\": \"functional_callback|science_prediction|perspective_read|clue_detective|developmental_probe\", \"developmental_domain\": \"<only for developmental_probe, else null>\", \"erikson_stage\": \"<only for developmental_probe, else null>\", \"prompt\": \"<direct-to-child spoken prompt modeling both full-sentence options>\", \"options\": [{\"spoken_sentence\": \"<full sentence the child says back>\", \"match_keywords\": [\"<keyword>\"], \"label\": \"<short label>\", \"sets_slots\": {\"<slot_name>\": \"<value>\"}, \"scout_signal\": \"<plain signal tag for developmental_probe, else null>\", \"reaction\": \"<1-3 warm spoken sentences flowing right back into the story>\"}]}],\n  \"safety_beat\": \"<where calm competence is shown, or 'not needed: setting is not a real place a child could stand in'>\"\n}\nInclude exactly four segments (s1, s2, s3, s4) and an empty choice_points list. Include every requested light micro-interaction with strictly two full-sentence A/B options.\n",
+        "response": "{\"pattern\": \"problem_and_fix\", \"pattern_why\": \"A faded sky rainbow and a child determined to make her own gives a natural chain of tries, failures that reveal clues, and an earned fix.\", \"teller\": \"named_hero\", \"tone\": {\"dominant\": \"curious_wonder\", \"accent\": \"silly\"}, \"title\": \"The Littlest Rainbow\", \"opening_premise\": \"After a morning of rain, the market square shines wet, the sun breaks through, and a real rainbow leans right over the rooftops. When it fades, four-year-old Suki, who lives above the bookshop, announces the only sensible plan: borrow the flower stall's gear and make a small rainbow down here where she can keep it.\", \"spine\": \"One faded sky rainbow, three homemade tries, and a little rainbow that finally hangs where Suki's own hands put it.\", \"protagonist_want\": \"To make one small rainbow in the square that she can keep and walk beside\", \"stakes_beat\": {\"segment\": \"s2\", \"cost\": \"Mid-spray, a cloud slides over the sun and the square goes grey — the sunlight she needs is gone, so no colors can come and her rainbow plan stops cold.\", \"undone_in\": \"s4\"}, \"motif\": \"tiny drops holding sunlight\", \"accent_carrier\": \"Suki's deadpan four-year-old asides\", \"cast\": [{\"id\": \"suki\", \"role_in_story\": \"The lead, a four-year-old from above the bookshop who tries three ways to make her own small rainbow\", \"want_here\": \"To make a small rainbow down in the square that stays\", \"function\": \"the_lead\", \"enters_in\": \"s1\"}], \"keepsake\": null, \"soul\": {\"theme\": \"self\", \"both_true\": \"Her first tries did not work at all, and she is still someone who can make a rainbow.\", \"how_it_lives\": \"In s2 Suki looks straight at the fat drops that failed, names what went wrong in her deadpan way, and picks up the mister herself; in s4, when her little rainbow folds away with the settling mist, she is not crushed because her own hands now know how to call it back. The trying, never a grown-up, is what tells her she can.\"}, \"slots\": {\"wait_tactic\": {\"role\": \"How Suki passes the time while she waits for the sun to come back\", \"kind\": \"playthrough\", \"ask_child\": false, \"default\": \"slow counting\", \"allowed_values\": [\"slow counting\", \"puddle watching\"]}}, \"selected_materials\": [\"A rainbow is sunlight shining through little raindrops and splitting into red, orange, yellow, green, blue, and purple (moment: s1 — Suki watches the real rainbow lean over the wet rooftops just as the sun breaks through after the rain).\", \"Tiny mist drops hang floating in the air, while big heavy drops fall straight down (moment: s2 — the watering can's fat drops drum the cobbles and vanish, so Suki tries the flower mister whose tiny drops float like real little raindrops).\", \"You see a rainbow with the sun behind you and the raindrops in front of you (moment: s4 — spraying toward the sun shows only sparkles, but when Suki spins around, the mist drifting behind her lights up into colors).\"], \"segments\": [{\"id\": \"s1\", \"summary\": \"After morning rain the square shines wet and a real rainbow leans over the rooftops; Suki watches from the bookshop steps until it fades, then declares she will make a small one herself. In the bookshop's doorstep plant box, she finds a big watering can and a little mister while the sun keeps ducking behind drifting clouds.\", \"character_want\": \"Borrow the right gear to make a rainbow of her own\", \"dramatic_tension\": \"The sky's rainbow is gone — can a small one be made down here at all?\"}, {\"id\": \"s2\", \"summary\": \"First try: the watering can drums big drops onto the cobbles and no colors come; Suki sees the fat drops fall straight down and announces the colors fell out. Second try: the mister puffs tiny drops that float in the air, but a cloud slides over the sun mid-spray and everything goes grey.\", \"character_want\": \"Get colors to show in falling water\", \"dramatic_tension\": \"No sunlight, no colors — Suki waits, hand on the trigger, with no idea how long the cloud will stay.\"}, {\"id\": \"s3\", \"summary\": \"Suki waits out the grey using {wait_tactic} until the sun comes back. She sprays toward the light and sees only sparkles, no rainbow; cross, she spins round to stamp at her own long shadow while the mist drifts behind her.\", \"character_want\": \"Make the colors appear now that sun and mist are both here\", \"dramatic_tension\": \"Sunlight and floating drops are finally together, yet the colors still will not show — where are they hiding?\"}, {\"id\": \"s4\", \"summary\": \"The spray drifting behind her lights up red, orange, yellow, green, blue, purple — a whole little rainbow hanging in air, because the sun is at her back and the mist is in front. Hushed, Suki takes one slow step, finds the colors again, and watches them fold away as the mist settles, knowing exactly how to call them back.\", \"character_want\": \"Keep and walk beside the rainbow she just made\", \"dramatic_tension\": \"Her rainbow is real but brief — it hangs only as long as the mist does.\"}], \"choice_points\": [], \"micro_interactions\": [{\"id\": \"m1\", \"after_segment\": \"s1\", \"kind\": \"functional_callback\", \"prompt\": \"The sun keeps ducking behind clouds today, so Suki will have to wait for it. What should she do while she waits? Say: \\\"Count slowly to ten.\\\" or \\\"Watch the puddles for sun.\\\"\", \"options\": [{\"spoken_sentence\": \"Count slowly to ten.\", \"match_keywords\": [\"count\", \"ten\"], \"label\": \"slow counting\", \"sets_slots\": {\"wait_tactic\": \"slow counting\"}, \"scout_signal\": null, \"reaction\": \"Slow counting — Suki is good at that. She picks up the big watering can for her first try.\"}, {\"spoken_sentence\": \"Watch the puddles for sun.\", \"match_keywords\": [\"watch\", \"puddles\"], \"label\": \"puddle watching\", \"sets_slots\": {\"wait_tactic\": \"puddle watching\"}, \"scout_signal\": null, \"reaction\": \"Clever — the puddles shine the moment the sun does. Suki picks up the big watering can for her first try.\"}]}, {\"id\": \"m2\", \"after_segment\": \"s3\", \"kind\": \"perspective_read\", \"prompt\": \"Look at Suki — her mouth is turned down and she is stamping at her shadow. What is she feeling? Say: \\\"She feels really cross.\\\" or \\\"She won't give up.\\\"\", \"options\": [{\"spoken_sentence\": \"She feels really cross.\", \"match_keywords\": [\"cross\"], \"label\": \"cross\", \"sets_slots\": {}, \"scout_signal\": null, \"reaction\": \"Yes — two tries and still no rainbow would make anyone cross. But look what her spinning just did to the mist behind her.\"}, {\"spoken_sentence\": \"She won't give up.\", \"match_keywords\": [\"give\", \"up\"], \"label\": \"determined\", \"sets_slots\": {}, \"scout_signal\": null, \"reaction\": \"That's right — even cross, her hands are still on the mister. And look what her spinning just did to the mist behind her.\"}]}], \"safety_beat\": \"s1 — Suki knows her square after rain: she steps around the deep puddle by the drain and keeps to the grippy cobbles, the way she always does.\", \"cast_dropped\": [], \"cast_left_out\": [], \"plan_style\": \"short\", \"story_mode\": \"grounded\", \"stakes_driver\": \"world_driven\"}",
+        "attempts": 0,
+        "elapsed_seconds": 0.0,
+        "error": null,
+        "reused": true
+      },
+      {
+        "kind": "model",
+        "stage": "prose",
+        "label": "5 · prose — all segments",
+        "model": "moonshotai/kimi-k3",
+        "prompt": "Write the complete prose for a children's story that will be HEARD aloud, not read. Write all segments in this one reply so the voice, controlling image, and facts stay consistent from start to finish.\n\n# Segment Writing Guide\n\nWrite a children's story meant to be **heard aloud**, not read silently. Every sentence should make a child of the given age lean in rather than drift.\n\n## Voice, rhythm, and age register\n- Tell the story in the **third person** about the lead. Never use \"we\", \"us\", \"our\", or \"let's\" in the narration. Characters may say \"we\" inside spoken dialogue. (The only exception is a storyteller's tale, where the storyteller says \"I\".)\n- **Vary sentence length and rhythm.** Build a picture with a longer sentence, then land the moment with a short one. Never write a string of flat, same-length sentences (such as four-word sentences stacked in a row).\n- **Match register to the listener's age.** Younger children (3–6) enjoy crisp action, short and medium sentences, and occasional playful repetition. Older children (9–12) need fuller syntax, real ideas, and quieter beats—never talk down to them with primer-level sentences or childish decoration.\n- Use everyday words the listener knows. When a topic word or real name is unfamiliar, show or briefly explain what it means in the same sentence or the next.\n\n## Craft, specificity, and character\n- **Let dialogue and physical action carry the scene.** Avoid flat summary narration (\"he looked at X, he looked at Y, he thought hard\"). Show what people do, notice, and say.\n- **Use concrete, fresh sensory details** drawn from a child's everyday world—what a thing feels like, weighs, sounds like, or looks like. Never repeat the same simile, joke, or character tic across segments; keep each beat fresh and particular to this story.\n- **Make characters sound like themselves.** Use their habits and voice naturally when the moment invites it, not as a mechanical tag repeated in every scene.\n- **Introduce grown-ups briefly** the first time they appear (who they are or what they are doing at their place), so a child starting with this story can follow. Children need no introduction.\n- **Grown-ups speak in complete sentences** a child can follow. They answer when the child asks, help after the child has tried, and share why a thing is interesting—never explaining before the child has looked or tried, never delivering the whole answer in a long speech, and never restating what the child has already worked out.\n- Do not refer to a character's habit or history unless the sentence makes sense on its own to a first-time listener.\n\n## Story tension, facts, and safety\n- The plan fixes only where each segment ends. Invent the small incidents, dialogue, and sensory details along the way.\n- **Let the topic arrive through doing, trying, and noticing.** The child works out the discovery through action rather than having a grown-up hand it over or announce facts out of nowhere.\n- **No morals or takeaways anywhere.** Neither the narrator nor any character may state what the story or a mistake \"teaches\" (in dialogue or narration, at any point in the story—not only in the final paragraph). Do not repeat the same catchphrase or refrain across segments.\n- **Make the cost felt.** When something goes wrong, misses, or is refused, let it land in the character's body and in what they do next—do not brush it off in the next sentence.\n- Keep every physical and topic fact **true and consistent** (the same colours, numbers, times, and objects throughout).\n- Stay completely clear of the topic's avoid list. No injury detail, peril, menace, or scolding. In a real place a child could stand in, show calm, matter-of-fact competence once without fear or warning.\n- Feelings are mostly shown through what people do and say. If the story's underlying theme is about an emotion, name the feeling plainly once or twice beside what the body does.\n- Never use developmental evaluation words: assessment, mastery, milestone, delayed, gifted, grade level.\n\n## Choices and endings\n- When asked to write a choice question, write it as the last spoken line of the scene, by a character present, naming both options in words the child can say back. Do not repeat the question inside the segment.\n- Before the final paragraph of an ending, make clear how the lead's want turned out. End on a plain physical detail or action—never on a lesson, moral, or realisation. If an object goes home, it must have appeared earlier.\n- The two endings must differ in what happens and share no sentences.\n\n## Audio format\n- Break each segment into **several short paragraphs** (one beat or spoken line per paragraph), separated by a blank line. Never return one unbroken block.\n- Use plain spellings for text-to-speech: no markdown, no asterisks, no parentheses or stage directions, no stretched spellings, no word repeated three times, and no invented sound-words.\n\n\n--- THIS STORY ---\nTOPIC: Rainbows (knowledge_domain.rainbows)\nAt this age the topic is: sunlight and little raindrops painting red, orange, yellow, green, blue, and purple across the sky\nWords to use naturally: rainbow, raindrops, sunlight\nNEVER include (own + inherited avoid list): chasing a rainbow as frustrating or impossible in a sad way\nWider doors (neighbours a branch could glimpse): Weather, Colors and Mixing\nPattern: problem_and_fix. Teller: named_hero. Tone: curious_wonder + silly. Age: 4.\nTitle: The Littlest Rainbow\nOpening premise & world entry (ground this cleanly in s1 so a first-time audio listener immediately gets it): After a morning of rain, the market square shines wet, the sun breaks through, and a real rainbow leans right over the rooftops. When it fades, four-year-old Suki, who lives above the bookshop, announces the only sensible plan: borrow the flower stall's gear and make a small rainbow down here where she can keep it.\nMotif to grow: tiny drops holding sunlight\nWhat the lead wants: To make one small rainbow in the square that she can keep and walk beside\nWhat it costs: lands in s2: Mid-spray, a cloud slides over the sun and the square goes grey — the sunlight she needs is gone, so no colors can come and her rainbow plan stops cold. (repaired in s4)\nWHERE THE TURN LANDS: in the FINAL segment. The cost is still unrepaired when the segment before it ends; the last segment earns the repair, adaptation, or landing. Do not resolve early.\nAccent carried by: Suki's deadpan four-year-old asides\nSlots available (use as {slot_name} placeholders): {\"wait_tactic\": {\"role\": \"How Suki passes the time while she waits for the sun to come back\", \"kind\": \"playthrough\", \"ask_child\": false, \"default\": \"slow counting\", \"allowed_values\": [\"slow counting\", \"puddle watching\"]}}\nSafety / competence beat (weave lightly in action, never lecture): s1 — Suki knows her square after rain: she steps around the deep puddle by the drain and keeps to the grippy cobbles, the way she always does.\nTwo things are true at once in this story, and the story does not choose between them: Her first tries did not work at all, and she is still someone who can make a rainbow.\n  How it lives here: In s2 Suki looks straight at the fat drops that failed, names what went wrong in her deadpan way, and picks up the mister herself; in s4, when her little rainbow folds away with the settling mist, she is not crushed because her own hands now know how to call it back. The trying, never a grown-up, is what tells her she can.\n  Rules: nobody says either truth and nobody resolves them; no grown-up explains; a child may say one half in their own words once, and nobody answers with the other half. It shows in what the lead does and what it costs.\n  The trap to avoid: An adult tells the child who they are or how clever they are; or the grown-up does the hard part for them.\n\n--- PLANNED SUBJECT DISCOVERIES (weave naturally through action, zero lecturing) ---\n- A rainbow is sunlight shining through little raindrops and splitting into red, orange, yellow, green, blue, and purple (moment: s1 — Suki watches the real rainbow lean over the wet rooftops just as the sun breaks through after the rain).\n- Tiny mist drops hang floating in the air, while big heavy drops fall straight down (moment: s2 — the watering can's fat drops drum the cobbles and vanish, so Suki tries the flower mister whose tiny drops float like real little raindrops).\n- You see a rainbow with the sun behind you and the raindrops in front of you (moment: s4 — spraying toward the sun shows only sparkles, but when Suki spins around, the mist drifting behind her lights up into colors).\n\n--- THE CAST (these people, and no other named humans) ---\n\nSuki, 4 — the lead\n  temperament: To be big enough to handle big-kid tasks on her own.\n  wants in THIS story: To make a small rainbow down in the square that stays\n  flaw: Refuses help until the thing wobbles, spills, or is plainly too high — then insists she meant to do that with deadpan four-year-old logic.\n  but also: The second something is tiny, wobbly, or frightened (a worm on the pavement, a baby bird, a tower someone else built), her fast hands go impossibly slow and gentle.\n  voice: In her SPEECH only (never in the narration about her): bright, blunt four-year-old sentences — never baby talk. Proud when insisting, deadpan-silly when inventing excuses, suddenly hushed when something surprises her.\n  at 3-4: Wants to reach it herself; spills it; invents a deadpan excuse; tries a cleverer way.\n  never: speaks in baby talk (no \"wittle\" or mispronounced letters); she is four, not a caricature\n  never: is played as helpless or purely cute; her physical tests genuinely turn up clues\n\nCast rules: use only the named humans above (unnamed world people are fine; named animals must keep real biology). Never mention anyone without a card above. Write fresh, natural dialogue true to each person's temperament without repeating mechanical catchphrases or describing looks. Introduce any prop, grown-up, or group naturally on first mention so a first-time audio listener immediately pictures the scene. Use a person's name at most once per paragraph, follow each grown-up's sharing manner, and give the child their own paragraph to act or answer.\n\n--- STRUCTURE ---\nFour segments in order: s1 -> s2 -> s3 -> s4, one ending, no choice questions.\n\n--- THE PLAN ---\nThe plan below fixes only where each segment ends. What happens on the way, what is said, and which objects appear are yours to invent.\ns1: by the end: After morning rain the square shines wet and a real rainbow leans over the rooftops; Suki watches from the bookshop steps until it fades, then declares she will make a small one herself. In the bookshop's doorstep plant box, she finds a big watering can and a little mister while the sun keeps ducking behind drifting clouds.\n  what the lead is after: Borrow the right gear to make a rainbow of her own\n  what is still open: The sky's rainbow is gone — can a small one be made down here at all?\nMICRO-INTERACTION PROMPT AFTER s1 (\"m1_prompt\", kind: functional_callback): Write the narrator's lead-in in warm, lively voice anchored in the exact action, expression, sound, or joke you just wrote in s1 — NEVER use stock phrasing like '<name> has gone very quiet. What do you think is going on inside <name>?' Keep it crisp (34 words at most), address the child directly, avoid nested double quotes, and end with the exact verbatim options: Say: \"Count slowly to ten.\" or \"Watch the puddles for sun.\". Plan draft for meaning only (revoice warmly from the scene you just wrote): The sun keeps ducking behind clouds today, so Suki will have to wait for it. What should she do while she waits? Say: \"Count slowly to ten.\" or \"Watch the puddles for sun.\"\nAFTER s1, this light micro-interaction plays to the child: The sun keeps ducking behind clouds today, so Suki will have to wait for it. What should she do while she waits? Say: \"Count slowly to ten.\" or \"Watch the puddles for sun.\" — end s1 cleanly on the scene action so that moment flows naturally, and do NOT repeat, ask, or paraphrase that prompt sentence inside s1.\ns2: by the end: First try: the watering can drums big drops onto the cobbles and no colors come; Suki sees the fat drops fall straight down and announces the colors fell out. Second try: the mister puffs tiny drops that float in the air, but a cloud slides over the sun mid-spray and everything goes grey.\n  what the lead is after: Get colors to show in falling water\n  what is still open: No sunlight, no colors — Suki waits, hand on the trigger, with no idea how long the cloud will stay.\nCALLBACK CONTINUITY for s2: NEVER hardcode either literal choice ('slow counting' or 'puddle watching') in prose — either refer to it neutrally (e.g., 'her signal' or 'the sound they picked') OR use `{wait_tactic}` in its own standalone sentence so the text never contradicts what the child chose.\ns3: by the end: Suki waits out the grey using {wait_tactic} until the sun comes back. She sprays toward the light and sees only sparkles, no rainbow; cross, she spins round to stamp at her own long shadow while the mist drifts behind her.\n  what the lead is after: Make the colors appear now that sun and mist are both here\n  what is still open: Sunlight and floating drops are finally together, yet the colors still will not show — where are they hiding?\nMICRO-INTERACTION PROMPT AFTER s3 (\"m2_prompt\", kind: perspective_read): Write the narrator's lead-in in warm, lively voice anchored in the exact action, expression, sound, or joke you just wrote in s3 — NEVER use stock phrasing like '<name> has gone very quiet. What do you think is going on inside <name>?' Keep it crisp (34 words at most), address the child directly, avoid nested double quotes, and end with the exact verbatim options: Say: \"She feels really cross.\" or \"She won't give up.\". Plan draft for meaning only (revoice warmly from the scene you just wrote): Look at Suki — her mouth is turned down and she is stamping at her shadow. What is she feeling? Say: \"She feels really cross.\" or \"She won't give up.\"\nCALLBACK REQUIREMENT for s3: naturally call back the child's earlier pick using the exact placeholder `{wait_tactic}` (bare spoken values: 'slow counting' or 'puddle watching') in ONE standalone sentence that reads smoothly with either value (include 'the' or 'a' before the placeholder when grammar needs an article, since bare slot values omit leading articles) and contains NO other `{slot}` placeholders (so audio pre-renders cleanly as 2 clips). NEVER hardcode either literal option ('slow counting' or 'puddle watching') anywhere outside `{wait_tactic}`.\nAFTER s3, this light micro-interaction plays to the child: Look at Suki — her mouth is turned down and she is stamping at her shadow. What is she feeling? Say: \"She feels really cross.\" or \"She won't give up.\" — end s3 cleanly on the scene action so that moment flows naturally, and do NOT repeat, ask, or paraphrase that prompt sentence inside s3. IMPORTANT: Make sure s3 visibly plants EVERY concrete clue or body-language cue referenced in that prompt before the segment ends, so nothing in the question appears out of nowhere.\ns4: by the end: The spray drifting behind her lights up red, orange, yellow, green, blue, purple — a whole little rainbow hanging in air, because the sun is at her back and the mist is in front. Hushed, Suki takes one slow step, finds the colors again, and watches them fold away as the mist settles, knowing exactly how to call them back.\n  what the lead is after: Keep and walk beside the rainbow she just made\n  what is still open: Her rainbow is real but brief — it hangs only as long as the mist does.\nCALLBACK REQUIREMENT for s4: naturally call back the child's earlier pick using the exact placeholder `{wait_tactic}` (bare spoken values: 'slow counting' or 'puddle watching') in ONE standalone sentence that reads smoothly with either value (include 'the' or 'a' before the placeholder when grammar needs an article, since bare slot values omit leading articles) and contains NO other `{slot}` placeholders (so audio pre-renders cleanly as 2 clips). NEVER hardcode either literal option ('slow counting' or 'puddle watching') anywhere outside `{wait_tactic}`.\n\nTHE LAST BEAT (this unit contains the ending): end the final paragraph on a plain physical detail, sound, or ordinary action—never on what anyone felt, learned, understood, or realised. No sentence in the final paragraph may contain: realised, realized, knew then, understood, learned that, remembered that, after all, meant that, that was enough, didn't matter, didn't need to.\nTHE ENDING MUST BE FOLLOWABLE by a child who has heard only this story: (1) before the last paragraph, show how the lead's want turned out (got, not got, or changed); (2) rest the last paragraph on something the listener has already seen earlier; (3) if something goes home, the listener already knows where it came from and nobody hands it over with a speech.\n\nLength: aim for about 85 words per segment. 130 is a HARD CEILING per segment — a single word past it fails the story, so land near the target with room to spare. If a segment's beat is done in fewer words, stop there; padding is a failure.\nClarity aloud: if you use an unfamiliar term, historical/science noun, or real place name a child of 4 might not know, slip a natural 3–6 word clue right beside it in narration on first mention — NEVER stuff a dictionary gloss inside a professional announcement or urgent character quote.\nAudio-first imageability & opening hook: this story has NO illustrations, and listening alone carries heavy mental load for young children. Open s1 inside a vivid sound, physical movement, or intriguing moment within the first 1–2 sentences (slipping plain grounding context right alongside it — avoid generic \"On a Saturday morning...\" throat-clearing). Make every beat effortlessly imageable with eyes closed: translate visual charts, logs, sketches, or silent noticing into concrete sounds, textures, physical actions, and lively dialogue. When a goal or ticking clock from s1 returns after a full segment, anchor it in 2–4 plain words (\"Mum's wildlife van\" rather than bare \"the van\"). Do not repeat the same incidental setting image three times unless it is the story's motif, and skip tacked-on melodramatic emotion clauses (\"her hand only shook a little\") unless the moment truly earned it.\nEqual-joy endings: when writing sibling endings (s4a and s4b), make BOTH feel equally satisfying, earned, and emotionally vivid — never make one branch feel like a lesser consolation prize — and vary the closing image beyond \"pockets a keepsake and walks home\" whenever a fresher physical or sensory landing fits.\nFormat: break every segment into 2–5 short spoken paragraphs separated by a blank line (two newline characters in the JSON string) — never write a whole segment as one wall of text — and ALWAYS wrap every spoken character line in double quotation marks (\"...\", escaped properly in JSON).\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"s1\": \"<the prose>\", \"s2\": \"<the prose>\", \"s3\": \"<the prose>\", \"s4\": \"<the prose>\", \"m1_prompt\": \"<fresh narrator micro-interaction prompt after s1 (keep Say: options verbatim)>\", \"m2_prompt\": \"<fresh narrator micro-interaction prompt after s3 (keep Say: options verbatim)>\"}\n",
+        "response": "{\"s1\": \"Drip, drip, drip. The morning rain had just stopped over the market square, and every cobble shone wet and dark. Suki, who was four and lived above the bookshop, stood on the shop steps and looked up. The sun had broken through the clouds, and there it was — a real rainbow leaning right over the rooftops, red and orange and yellow and green and blue and purple, all painted across the sky. \\\"The raindrops and the sunlight made that,\\\" Suki said, very quietly.\\n\\nThen, slowly, the rainbow faded away to nothing. Suki pressed her lips together. \\\"Fine,\\\" she said. \\\"I will make a small one. Down here.\\\"\\n\\nShe stepped around the deep puddle by the drain and kept to the grippy cobbles, the way she always did after rain. In the bookshop's doorstep plant box she found a big watering can and a little flower mister. Overhead, the sun ducked behind a drifting cloud, then peeked out again.\", \"s2\": \"First, Suki tried the watering can. She tipped it high, and fat drops drummed down onto the cobbles — drup, drup, drup — and splashed flat and were gone. No colors came. Not one.\\n\\nSuki crouched and looked straight at the wet splat. \\\"The colors fell out,\\\" she said. \\\"Too heavy.\\\" Big drops fall straight down. They do not float like little raindrops.\\n\\nSo she picked up the flower mister herself, both hands, and squeezed the trigger. Puff. A cloud of tiny drops floated up into the air and hung there, soft as breath. \\\"There you are,\\\" Suki whispered.\\n\\nAnd right then a cloud slid over the sun. The whole square went grey. The little mist hung in the dim air, plain as plain. No red. No anything. Suki stood still, hand on the trigger, and stared at the grey sky.\", \"s3\": \"The grey stayed. And stayed. Suki did the {wait_tactic} while she waited, one hand still on the mister's trigger.\\n\\nThen — the sun popped back. The wet cobbles shone again. Suki lifted the mister and puffed a soft cloud toward the light. Tiny drops floated. Sparkles twinkled. But no rainbow. Nothing but sparkles.\\n\\n\\\"Oh, come ON,\\\" Suki said.\\n\\nHer mouth turned down hard. Her own long shadow stretched out dark on the cobbles in front of her, and that was simply too much. Suki spun round to stamp at it — stamp, stamp — while her mist drifted quietly in the air behind her.\", \"s4\": \"Behind Suki, something glowed. She looked over her shoulder and went very still. The drifting mist had lit up — red, orange, yellow, green, blue, purple. A whole little rainbow, hanging in the air. The sun was at her back, and the tiny drops floated in front of her, and there it was.\\n\\n\\\"Oh,\\\" Suki breathed. \\\"Hello, little rainbow.\\\"\\n\\nShe took one slow step, the way her feet went soft near small things. The colors stayed. Another step. Still there, floating beside her.\\n\\nThen the mist settled down onto the cobbles, and the little rainbow folded away, gentle as a yawn. Suki was not crushed. Her hands knew the way now — puff, turn, sun at her back.\\n\\nShe picked up the mister again and did the {wait_tactic}, watching the sky for her next patch of sun.\", \"m1_prompt\": \"The sun keeps hiding behind those drifting clouds, and Suki has gear in both hands and nowhere to point it. What should she do while she waits? Say: \\\"Count slowly to ten.\\\" or \\\"Watch the puddles for sun.\\\"\", \"m2_prompt\": \"Suki's mouth is turned down hard and she is stamping at her own shadow on the cobbles. What is she feeling? Say: \\\"She feels really cross.\\\" or \\\"She won't give up.\\\"\"}",
+        "attempts": 1,
+        "elapsed_seconds": 5.9,
+        "error": null
+      },
+      {
+        "kind": "model",
+        "stage": "prose",
+        "label": "5 · prose — s1 (re-ask: length)",
+        "model": "moonshotai/kimi-k3",
+        "prompt": "Trim segment s1 of a children's read-aloud story so it fits strictly under its word ceiling.\n\nCurrent length: 159 words. Hard ceiling: 130 words. Aim for about 85 words (cut roughly 74 words).\nRules: keep the same events, facts, characters, voice, ending beat, and every {{slot_name}} placeholder exactly as written. Cut extra description, repeated beats, and filler. Keep short paragraphs separated by a blank line. No markdown or asterisks.\n\n--- CURRENT SEGMENT (s1) ---\nDrip, drip, drip. The morning rain had just stopped over the market square, and every cobble shone wet and dark. Suki, who was four and lived above the bookshop, stood on the shop steps and looked up. The sun had broken through the clouds, and there it was — a real rainbow leaning right over the rooftops, red and orange and yellow and green and blue and purple, all painted across the sky. \"The raindrops and the sunlight made that,\" Suki said, very quietly.\n\nThen, slowly, the rainbow faded away to nothing. Suki pressed her lips together. \"Fine,\" she said. \"I will make a small one. Down here.\"\n\nShe stepped around the deep puddle by the drain and kept to the grippy cobbles, the way she always did after rain. In the bookshop's doorstep plant box she found a big watering can and a little flower mister. Overhead, the sun ducked behind a drifting cloud, then peeked out again.\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"s1\": \"<the trimmed prose>\"}",
+        "response": "{\"s1\":\"Drip, drip, drip. The morning rain had just stopped over the market square. Suki, who was four and lived above the bookshop, stood on the shop steps and looked up. There it was — a real rainbow leaning over the rooftops, red and orange and yellow and green and blue and purple. \\\"The raindrops and the sunlight made that,\\\" Suki said, very quietly.\\n\\nThen, slowly, the rainbow faded away to nothing. Suki pressed her lips together. \\\"Fine,\\\" she said. \\\"I will make a small one. Down here.\\\"\\n\\nShe stepped around the deep puddle by the drain and kept to the grippy cobbles. In the bookshop's doorstep plant box she found a big watering can and a little flower mister. Overhead, the sun ducked behind a cloud, then peeked out again.\"}",
+        "attempts": 1,
+        "elapsed_seconds": 1.2,
+        "error": null
+      },
+      {
+        "kind": "model",
+        "stage": "prose",
+        "label": "5 · prose — s2 (re-ask: length)",
+        "model": "moonshotai/kimi-k3",
+        "prompt": "Trim segment s2 of a children's read-aloud story so it fits strictly under its word ceiling.\n\nCurrent length: 141 words. Hard ceiling: 130 words. Aim for about 85 words (cut roughly 56 words).\nRules: keep the same events, facts, characters, voice, ending beat, and every {{slot_name}} placeholder exactly as written. Cut extra description, repeated beats, and filler. Keep short paragraphs separated by a blank line. No markdown or asterisks.\n\n--- CURRENT SEGMENT (s2) ---\nFirst, Suki tried the watering can. She tipped it high, and fat drops drummed down onto the cobbles — drup, drup, drup — and splashed flat and were gone. No colors came. Not one.\n\nSuki crouched and looked straight at the wet splat. \"The colors fell out,\" she said. \"Too heavy.\" Big drops fall straight down. They do not float like little raindrops.\n\nSo she picked up the flower mister herself, both hands, and squeezed the trigger. Puff. A cloud of tiny drops floated up into the air and hung there, soft as breath. \"There you are,\" Suki whispered.\n\nAnd right then a cloud slid over the sun. The whole square went grey. The little mist hung in the dim air, plain as plain. No red. No anything. Suki stood still, hand on the trigger, and stared at the grey sky.\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"s2\": \"<the trimmed prose>\"}",
+        "response": "{\"s2\": \"First, Suki tried the watering can. Fat drops drummed down onto the cobbles — drup, drup, drup — and were gone. No colors came. Not one.\\n\\nSuki crouched and looked at the wet splat. \\\"The colors fell out,\\\" she said. \\\"Too heavy.\\\" Big drops fall straight down. They do not float like little raindrops.\\n\\nSo she picked up the flower mister, both hands, and squeezed. Puff. A cloud of tiny drops floated up and hung there, soft as breath. \\\"There you are,\\\" Suki whispered.\\n\\nAnd right then a cloud slid over the sun. The whole square went grey. The little mist hung in the dim air. No red. No anything. Suki stood still and stared at the grey sky.\"}",
+        "attempts": 1,
+        "elapsed_seconds": 0.7,
+        "error": null
+      },
+      {
+        "kind": "model",
+        "stage": "prose",
+        "label": "5 · prose — s4 (re-ask: length)",
+        "model": "moonshotai/kimi-k3",
+        "prompt": "Trim segment s4 of a children's read-aloud story so it fits strictly under its word ceiling.\n\nCurrent length: 137 words. Hard ceiling: 130 words. Aim for about 85 words (cut roughly 52 words).\nRules: keep the same events, facts, characters, voice, ending beat, and every {{slot_name}} placeholder exactly as written. Cut extra description, repeated beats, and filler. Keep short paragraphs separated by a blank line. No markdown or asterisks.\n\n--- CURRENT SEGMENT (s4) ---\nBehind Suki, something glowed. She looked over her shoulder and went very still. The drifting mist had lit up — red, orange, yellow, green, blue, purple. A whole little rainbow, hanging in the air. The sun was at her back, and the tiny drops floated in front of her, and there it was.\n\n\"Oh,\" Suki breathed. \"Hello, little rainbow.\"\n\nShe took one slow step, the way her feet went soft near small things. The colors stayed. Another step. Still there, floating beside her.\n\nThen the mist settled down onto the cobbles, and the little rainbow folded away, gentle as a yawn. Suki was not crushed. Her hands knew the way now — puff, turn, sun at her back.\n\nShe picked up the mister again and did the {wait_tactic}, watching the sky for her next patch of sun.\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"s4\": \"<the trimmed prose>\"}",
+        "response": "{\"s4\":\"Behind Suki, something glowed. The drifting mist had lit up — red, orange, yellow, green, blue, purple. A whole little rainbow, hanging in the air. The sun was at her back, the tiny drops in front of her.\\n\\n\\\"Oh,\\\" Suki breathed. \\\"Hello, little rainbow.\\\"\\n\\nShe took one slow step. The colors stayed. Another step. Still there, floating beside her.\\n\\nThen the mist settled onto the cobbles, and the little rainbow folded away, gentle as a yawn. Suki was not crushed. Her hands knew the way now — puff, turn, sun at her back.\\n\\nShe picked up the mister again and did the {wait_tactic}, watching the sky for her next patch of sun.\"}",
+        "attempts": 1,
+        "elapsed_seconds": 0.8,
+        "error": null
+      },
+      {
+        "kind": "model",
+        "stage": "revise_facts",
+        "label": "5c · revise — facts",
+        "model": "openai/gpt-5.6-terra",
+        "prompt": "You are one of several careful readers who check a children's story before it is recorded. It will be HEARD by a child of 4. Your job in this pass, and your only job, is: the facts and prompt alignment. Find every sentence that says something plainly FALSE about the topic or the physical world (including physical similes that get material properties backwards), OR any micro-interaction/choice prompt that contradicts what just happened in the prose, and fix it with the smallest true change.\n\nKinds of fault:\n- false: not true about the real world (a magnet sticking to a wooden wall; a small earthquake far away cracking a floor; OR a physical simile that gets real material properties backwards, such as 'the wood felt soft, like old bread' when old bread goes hard/stale — swap to a true material like 'damp sponge').\n- inconsistent_fact: the story states two incompatible facts. Fix the sentence that is WRONG, and keep the true, specific one (if a story says 'ice floats because it is lighter than water' and later has ice sink, fix the sinking, not the true sentence).\n- prompt_drift: a micro-interaction prompt/reaction (m1_prompt, m2_prompt, m1_r0, ...) or choice question (c1, c2) contradicts what actually happened in the segment right before it (e.g., asking to 'watch Bracken quietly' right after s2 ends with 'Bracken was gone', or blaming 'Felix's big voice' when s2 says his shoulder bumped lunch), OR an ending segment (s4a/s4b) contradicts the option the child just picked in c1 (e.g., c1 promises 'Blink it brighter' for s4a, yet s4a opens by dimming the lamp). Fix ONLY the mismatched choice/prompt line (or the contradicting opening sentence of s4a/s4b) so the choice and its branch agree cleanly while keeping both quoted Say: \"...\" options clear, distinct, and speakable.\nSomething that is only simplified, said with confidence, or still argued about by scientists is NOT a fault for this pass: a children's story may say it plainly. Do not soften it, and never replace a specific true fact with a vaguer one. If you think such a claim is a real problem, list it in \"notes\" and change nothing.\nDo not remove a grown-up's explanation because it is an explanation; only fix what is wrong in it. Keep the science in the story.\n\nWhat is NOT a fault, and must be left alone (2026-11-23: an earlier version of this pass flattened stories):\n- play, pretend and a child's imagination: a three-year-old's stomp that makes the ground boom, a child who says her stomp is too high up to be loud;\n- a child's wrong guess or wrong idea that the story is about (the story may correct it later, or leave it);\n- playful personification ('the marble thinks about it') and models or analogies a character uses, as long as the physical properties in a simile are not backwards and the story does not say the model IS the real thing;\n- small exaggeration in how something feels or sounds.\nFix only a sentence that would leave a child believing something false about the real world, a backwards physical simile, or a prompt/reaction that disagrees with the prose. Make the smallest change that makes it true, in the story's own voice. Never add hedging such as 'not really, but' or 'it would seem to'; if a sentence needs that, rewrite it plainly or leave it.\n\nA fix must leave the story consistent around it (2026-11-24):\n- If correcting a sentence makes the sentences after it wrong (they explain or react to the thing you changed), correct them in the same fix, up to three neighbouring sentences. If more than that would have to change, make no fix and list the problem in \"notes\".\n- When the true answer is that nobody knows, the person who says it says so briefly, in their own voice and the way they talk everywhere else in the story. Never in textbook wording, and never longer than what it replaces.\n- Keep every person, object and event. A fix changes what is claimed, not who is there or what happens.\n\nTOPIC: Rainbows (knowledge_domain.rainbows)\nAt this age the topic is: sunlight and little raindrops painting red, orange, yellow, green, blue, and purple across the sky\nWords to use naturally: rainbow, raindrops, sunlight\nNEVER include (own + inherited avoid list): chasing a rainbow as frustrating or impossible in a sad way\nWider doors (neighbours a branch could glimpse): Weather, Colors and Mixing\n\nThe facts the plan meant to use: A rainbow is sunlight shining through little raindrops and splitting into red, orange, yellow, green, blue, and purple (moment: s1 — Suki watches the real rainbow lean over the wet rooftops just as the sun breaks through after the rain).; Tiny mist drops hang floating in the air, while big heavy drops fall straight down (moment: s2 — the watering can's fat drops drum the cobbles and vanish, so Suki tries the flower mister whose tiny drops float like real little raindrops).; You see a rainbow with the sun behind you and the raindrops in front of you (moment: s4 — spraying toward the sun shows only sparkles, but when Suki spins around, the mist drifting behind her lights up into colors).\nHow the story is heard: s1, s2, s3, s4, in order.\n\n--- THE STORY ---\n[s1]\nDrip, drip, drip. The morning rain had just stopped over the market square. Suki, who was four and lived above the bookshop, stood on the shop steps and looked up. There it was — a real rainbow leaning over the rooftops, red and orange and yellow and green and blue and purple. \"The raindrops and the sunlight made that,\" Suki said, very quietly.\n\nThen, slowly, the rainbow faded away to nothing. Suki pressed her lips together. \"Fine,\" she said. \"I will make a small one. Down here.\"\n\nShe stepped around the deep puddle by the drain and kept to the grippy cobbles. In the bookshop's doorstep plant box she found a big watering can and a little flower mister. Overhead, the sun ducked behind a cloud, then peeked out again.\n\n[m1_prompt] (micro-interaction after s1)\nThe sun keeps hiding behind those drifting clouds, and Suki has gear in both hands and nowhere to point it. What should she do while she waits? Say: \"Count slowly to ten.\" or \"Watch the puddles for sun.\"\n\n[m1_r0] (reaction to option 1 of m1)\nSlow counting — Suki is good at that. She picks up the big watering can for her first try.\n\n[m1_r1] (reaction to option 2 of m1)\nClever — the puddles shine the moment the sun does. Suki picks up the big watering can for her first try.\n\n[s2]\nFirst, Suki tried the watering can. Fat drops drummed down onto the cobbles — drup, drup, drup — and were gone. No colors came. Not one.\n\nSuki crouched and looked at the wet splat. \"The colors fell out,\" she said. \"Too heavy.\" Big drops fall straight down. They do not float like little raindrops.\n\nSo she picked up the flower mister, both hands, and squeezed. Puff. A cloud of tiny drops floated up and hung there, soft as breath. \"There you are,\" Suki whispered.\n\nAnd right then a cloud slid over the sun. The whole square went grey. The little mist hung in the dim air. No red. No anything. Suki stood still and stared at the grey sky.\n\n[s3]\nThe grey stayed. And stayed. Suki did the {wait_tactic} while she waited, one hand still on the mister's trigger.\n\nThen — the sun popped back. The wet cobbles shone again. Suki lifted the mister and puffed a soft cloud toward the light. Tiny drops floated. Sparkles twinkled. But no rainbow. Nothing but sparkles.\n\n\"Oh, come ON,\" Suki said.\n\nHer mouth turned down hard. Her own long shadow stretched out dark on the cobbles in front of her, and that was simply too much. Suki spun round to stamp at it — stamp, stamp — while her mist drifted quietly in the air behind her.\n\n[m2_prompt] (micro-interaction after s3)\nSuki's mouth is turned down hard and she is stamping at her own shadow on the cobbles. What is she feeling? Say: \"She feels really cross.\" or \"She won't give up.\"\n\n[m2_r0] (reaction to option 1 of m2)\nYes — two tries and still no rainbow would make anyone cross. But look what her spinning just did to the mist behind her.\n\n[m2_r1] (reaction to option 2 of m2)\nThat's right — even cross, her hands are still on the mister. And look what her spinning just did to the mist behind her.\n\n[s4]\nBehind Suki, something glowed. The drifting mist had lit up — red, orange, yellow, green, blue, purple. A whole little rainbow, hanging in the air. The sun was at her back, the tiny drops in front of her.\n\n\"Oh,\" Suki breathed. \"Hello, little rainbow.\"\n\nShe took one slow step. The colors stayed. Another step. Still there, floating beside her.\n\nThen the mist settled onto the cobbles, and the little rainbow folded away, gentle as a yawn. Suki was not crushed. Her hands knew the way now — puff, turn, sun at her back.\n\nShe picked up the mister again and did the {wait_tactic}, watching the sky for her next patch of sun.\n\nRules for every fix:\n- \"find\" is copied EXACTLY from the story, character for character: one whole sentence, or two or three neighbouring sentences in the same paragraph. It must appear only once in its unit. A unit is a segment id (s1, s2a, ...), a choice question (c1, c2), or a micro-interaction unit (m1_prompt, m1_r0, m1_r1, ...).\n- \"replace\" is what goes in its place, in the same voice, about the same length, never more than 14 words longer. Do not add events, people or explanations of what the story means.\n- At most 8 fixes. Change only what is wrong for the reason this pass exists. If nothing is wrong, return an empty list: that is the most common and the best answer.\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"fixes\": [{\"unit\": \"<s1|s2a|...|c1|c2|m1_prompt|m1_r0|...>\", \"kind\": \"false|inconsistent_fact|prompt_drift\", \"problem\": \"<one plain sentence>\", \"find\": \"<exact text>\", \"replace\": \"<the corrected text>\"}], \"notes\": [\"<a simplified or contested claim worth a human look, quoted; never edited>\"]}\n",
+        "response": "{\"fixes\":[],\"notes\":[]}",
+        "attempts": 1,
+        "elapsed_seconds": 1.0,
+        "error": null
+      },
+      {
+        "kind": "model",
+        "stage": "revise_hard_words",
+        "label": "5c · revise — hard_words",
+        "model": "openai/gpt-5.6-terra",
+        "prompt": "You are one of several careful readers who check a children's story before it is recorded. It will be HEARD by a child of 4. Your job in this pass, and your only job, is: unfamiliar words, jargon, or place names. Find any difficult noun, scientific/historical term, or real place/group name that a child of {age} listening aloud would not immediately understand, and either swap it for a plainer everyday word or slip in a brief 3–6 word natural clue on its first appearance.\n\nKinds of fault:\n- unfamiliar_word: a rare vocabulary word, technical/science term, or historical noun (such as 'dirham', 'knarr', 'hyphae', 'polyalphabetic', 'fulcrum') that a child of 4 would not know AND that the surrounding sentences neither show nor explain. If it is not important to the topic, swap it for a simpler everyday word. If it is a cool topic or historical word worth keeping, KEEP the word and add a natural 3–6 word spoken clue right beside its first mention (e.g., 'a dirham, an old silver coin', 'a knarr, a wide wooden cargo boat').\n- unfamiliar_place_or_name: an unfamiliar real place name, cultural festival, or historical group/machine (such as 'Bletchley', 'Wren', 'Baghdad', 'Enigma', 'Songkran') that is NOT one of the story's characters and is never briefly explained. KEEP the name and add a natural 3–6 word spoken clue on its first mention (e.g., 'a Wren, one of the young women running the code machines').\n\nWhat is NOT a fault, and must be left alone:\n- any word or name the scene ALREADY explains or paraphrases in the same sentence or an adjacent sentence (for example, 'a narrow arm of sea walled in by steep dark hills — a fjord' ALREADY defines 'fjord' — NEVER tack on a duplicate gloss like '— a fjord, a sea valley between hills');\n- everyday words children of 4 hear at home, vivid sensory verbs/adjectives, and playful sound words;\n- the story's own characters (listed below — never alter or remove a character's name);\n- second or later appearances of a word already clear from its first appearance.\n\nRules for every gloss:\n- Never delete a topic word or historical/place name; clarify it in place.\n- For non-topic everyday modifiers or regional nouns (like 'wellies', 'burly', 'fluted', 'gravel', 'footlights'), simply SWAP cleanly for the plain word ('red rain boots', 'big, strong baker', 'stage lights') instead of stuffing a choppy comma-gloss inside a noun phrase (NEVER write 'a real brass, yellow metal, knob' or 'red wellies, rain boots, all morning').\n- Reserve inline glosses for genuine topic, science, historical, or place words, and place the 3–6 word clue smoothly at the end of a clause ('Geminid night—the shooting-star shower', 'orbiting, going round and round').\n- NEVER stuff a dictionary appositive INSIDE any character's spoken dialogue where that speaker would never stop to define the word (not in a PA announcement like '\"seed tube loose in the hydroponics bay, where plants grow in water\"', not in a historical/trader quote like '\"I traded it for a whetstone, a stone for sharpening blades\"', and not in casual speech). Instead, either place the brief clue in narration right before or after the quote, or swap a non-topic word cleanly ('a sharpening stone').\n- Keep the storyteller's warm spoken voice — never sound like a dictionary or textbook.\n- Keep every person, object, fact, and event unchanged.\n\nStory characters (never alter or remove these names): Suki.\nTopic words (never delete these; clarify with a brief 3-6 word gloss if unfamiliar): cobbles, drifting, float, frustrating, glimpse, inherited, mist, mister, neighbours, raindrops, rooftops, sparkles, suki, sunlight, vanish.\nUncommon words nominated for age 4 (most are fine if the scene already makes them clear): bookshop, raindrops, puddle, grippy, cobbles, bookshop's, drup, crouched, splat, shone, sparkles, twinkled, yawn.\nProper nouns / place or historical names in the prose (outside the cast): Behind Suki.\nHow the story is heard: s1, s2, s3, s4, in order.\n\n--- THE STORY ---\n[s1]\nDrip, drip, drip. The morning rain had just stopped over the market square. Suki, who was four and lived above the bookshop, stood on the shop steps and looked up. There it was — a real rainbow leaning over the rooftops, red and orange and yellow and green and blue and purple. \"The raindrops and the sunlight made that,\" Suki said, very quietly.\n\nThen, slowly, the rainbow faded away to nothing. Suki pressed her lips together. \"Fine,\" she said. \"I will make a small one. Down here.\"\n\nShe stepped around the deep puddle by the drain and kept to the grippy cobbles. In the bookshop's doorstep plant box she found a big watering can and a little flower mister. Overhead, the sun ducked behind a cloud, then peeked out again.\n\n[m1_prompt] (micro-interaction after s1)\nThe sun keeps hiding behind those drifting clouds, and Suki has gear in both hands and nowhere to point it. What should she do while she waits? Say: \"Count slowly to ten.\" or \"Watch the puddles for sun.\"\n\n[m1_r0] (reaction to option 1 of m1)\nSlow counting — Suki is good at that. She picks up the big watering can for her first try.\n\n[m1_r1] (reaction to option 2 of m1)\nClever — the puddles shine the moment the sun does. Suki picks up the big watering can for her first try.\n\n[s2]\nFirst, Suki tried the watering can. Fat drops drummed down onto the cobbles — drup, drup, drup — and were gone. No colors came. Not one.\n\nSuki crouched and looked at the wet splat. \"The colors fell out,\" she said. \"Too heavy.\" Big drops fall straight down. They do not float like little raindrops.\n\nSo she picked up the flower mister, both hands, and squeezed. Puff. A cloud of tiny drops floated up and hung there, soft as breath. \"There you are,\" Suki whispered.\n\nAnd right then a cloud slid over the sun. The whole square went grey. The little mist hung in the dim air. No red. No anything. Suki stood still and stared at the grey sky.\n\n[s3]\nThe grey stayed. And stayed. Suki did the {wait_tactic} while she waited, one hand still on the mister's trigger.\n\nThen — the sun popped back. The wet cobbles shone again. Suki lifted the mister and puffed a soft cloud toward the light. Tiny drops floated. Sparkles twinkled. But no rainbow. Nothing but sparkles.\n\n\"Oh, come ON,\" Suki said.\n\nHer mouth turned down hard. Her own long shadow stretched out dark on the cobbles in front of her, and that was simply too much. Suki spun round to stamp at it — stamp, stamp — while her mist drifted quietly in the air behind her.\n\n[m2_prompt] (micro-interaction after s3)\nSuki's mouth is turned down hard and she is stamping at her own shadow on the cobbles. What is she feeling? Say: \"She feels really cross.\" or \"She won't give up.\"\n\n[m2_r0] (reaction to option 1 of m2)\nYes — two tries and still no rainbow would make anyone cross. But look what her spinning just did to the mist behind her.\n\n[m2_r1] (reaction to option 2 of m2)\nThat's right — even cross, her hands are still on the mister. And look what her spinning just did to the mist behind her.\n\n[s4]\nBehind Suki, something glowed. The drifting mist had lit up — red, orange, yellow, green, blue, purple. A whole little rainbow, hanging in the air. The sun was at her back, the tiny drops in front of her.\n\n\"Oh,\" Suki breathed. \"Hello, little rainbow.\"\n\nShe took one slow step. The colors stayed. Another step. Still there, floating beside her.\n\nThen the mist settled onto the cobbles, and the little rainbow folded away, gentle as a yawn. Suki was not crushed. Her hands knew the way now — puff, turn, sun at her back.\n\nShe picked up the mister again and did the {wait_tactic}, watching the sky for her next patch of sun.\n\nRules for every fix:\n- \"find\" is copied EXACTLY from the story, character for character: one whole sentence, or two or three neighbouring sentences in the same paragraph. It must appear only once in its unit. A unit is a segment id (s1, s2a, ...), a choice question (c1, c2), or a micro-interaction unit (m1_prompt, m1_r0, m1_r1, ...).\n- \"replace\" is what goes in its place, in the same voice, about the same length, never more than 12 words longer. Do not add events, people or explanations of what the story means.\n- At most 5 fixes. Change only what is wrong for the reason this pass exists. If nothing is wrong, return an empty list: that is the most common and the best answer.\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"fixes\": [{\"unit\": \"<s1|s2a|...|c1|c2|m1_prompt|m1_r0|...>\", \"kind\": \"unfamiliar_word|unfamiliar_place_or_name\", \"problem\": \"<one plain sentence>\", \"find\": \"<exact text>\", \"replace\": \"<the corrected text>\"}]}\n",
+        "response": "{\"fixes\":[{\"unit\":\"s1\",\"kind\":\"unfamiliar_word\",\"problem\":\"“Grippy” may be unfamiliar to a four-year-old.\",\"find\":\"She stepped around the deep puddle by the drain and kept to the grippy cobbles.\",\"replace\":\"She stepped around the deep puddle by the drain and kept to the non-slippery cobbles.\"}]}",
+        "attempts": 1,
+        "elapsed_seconds": 1.9,
+        "error": null
+      },
+      {
+        "kind": "model",
+        "stage": "revise_sound",
+        "label": "5c · revise — sound",
+        "model": "gemini-3.1-pro-preview",
+        "prompt": "You are one of several careful readers who check a children's story before it is recorded. It will be HEARD by a child of 4. Your job in this pass, and your only job, is: how it sounds read aloud. Find the few sentences that read worst aloud (a tongue-twister, a run-on, a line that sounds like a textbook, a sentence a parent would stumble on, an incidental setting image repeated three times with the same wording, or a tacked-on physical-emotion cliché that the scene did not earn) and rewrite only those.\n\nRules for this pass:\n- A rewrite is the same length or shorter, keeps the same meaning and every fact, and keeps the speaker's voice; a child's speech stays a child's speech.\n- No new similes or metaphors unless one replaces a weaker one. No sound-words. No word repeated three times.\n- Leave a sentence alone if it is merely plain. Plain is good. Change only what a parent reading aloud would trip on, an obviously recycled incidental detail, or an unearned melodramatic tag ('her hand only shook a little').\n\nThe listener is 4. Plain sentences are good; only fix what a parent would trip on.\nHow the story is heard: s1, s2, s3, s4, in order.\n\n--- THE STORY ---\n[s1]\nDrip, drip, drip. The morning rain had just stopped over the market square. Suki, who was four and lived above the bookshop, stood on the shop steps and looked up. There it was — a real rainbow leaning over the rooftops, red and orange and yellow and green and blue and purple. \"The raindrops and the sunlight made that,\" Suki said, very quietly.\n\nThen, slowly, the rainbow faded away to nothing. Suki pressed her lips together. \"Fine,\" she said. \"I will make a small one. Down here.\"\n\nShe stepped around the deep puddle by the drain and kept to the non-slippery cobbles. In the bookshop's doorstep plant box she found a big watering can and a little flower mister. Overhead, the sun ducked behind a cloud, then peeked out again.\n\n[m1_prompt] (micro-interaction after s1)\nThe sun keeps hiding behind those drifting clouds, and Suki has gear in both hands and nowhere to point it. What should she do while she waits? Say: \"Count slowly to ten.\" or \"Watch the puddles for sun.\"\n\n[m1_r0] (reaction to option 1 of m1)\nSlow counting — Suki is good at that. She picks up the big watering can for her first try.\n\n[m1_r1] (reaction to option 2 of m1)\nClever — the puddles shine the moment the sun does. Suki picks up the big watering can for her first try.\n\n[s2]\nFirst, Suki tried the watering can. Fat drops drummed down onto the cobbles — drup, drup, drup — and were gone. No colors came. Not one.\n\nSuki crouched and looked at the wet splat. \"The colors fell out,\" she said. \"Too heavy.\" Big drops fall straight down. They do not float like little raindrops.\n\nSo she picked up the flower mister, both hands, and squeezed. Puff. A cloud of tiny drops floated up and hung there, soft as breath. \"There you are,\" Suki whispered.\n\nAnd right then a cloud slid over the sun. The whole square went grey. The little mist hung in the dim air. No red. No anything. Suki stood still and stared at the grey sky.\n\n[s3]\nThe grey stayed. And stayed. Suki did the {wait_tactic} while she waited, one hand still on the mister's trigger.\n\nThen — the sun popped back. The wet cobbles shone again. Suki lifted the mister and puffed a soft cloud toward the light. Tiny drops floated. Sparkles twinkled. But no rainbow. Nothing but sparkles.\n\n\"Oh, come ON,\" Suki said.\n\nHer mouth turned down hard. Her own long shadow stretched out dark on the cobbles in front of her, and that was simply too much. Suki spun round to stamp at it — stamp, stamp — while her mist drifted quietly in the air behind her.\n\n[m2_prompt] (micro-interaction after s3)\nSuki's mouth is turned down hard and she is stamping at her own shadow on the cobbles. What is she feeling? Say: \"She feels really cross.\" or \"She won't give up.\"\n\n[m2_r0] (reaction to option 1 of m2)\nYes — two tries and still no rainbow would make anyone cross. But look what her spinning just did to the mist behind her.\n\n[m2_r1] (reaction to option 2 of m2)\nThat's right — even cross, her hands are still on the mister. And look what her spinning just did to the mist behind her.\n\n[s4]\nBehind Suki, something glowed. The drifting mist had lit up — red, orange, yellow, green, blue, purple. A whole little rainbow, hanging in the air. The sun was at her back, the tiny drops in front of her.\n\n\"Oh,\" Suki breathed. \"Hello, little rainbow.\"\n\nShe took one slow step. The colors stayed. Another step. Still there, floating beside her.\n\nThen the mist settled onto the cobbles, and the little rainbow folded away, gentle as a yawn. Suki was not crushed. Her hands knew the way now — puff, turn, sun at her back.\n\nShe picked up the mister again and did the {wait_tactic}, watching the sky for her next patch of sun.\n\nRules for every fix:\n- \"find\" is copied EXACTLY from the story, character for character: one whole sentence, or two or three neighbouring sentences in the same paragraph. It must appear only once in its unit. A unit is a segment id (s1, s2a, ...), a choice question (c1, c2), or a micro-interaction unit (m1_prompt, m1_r0, m1_r1, ...).\n- \"replace\" is what goes in its place, in the same voice, about the same length, never longer than the original. Do not add events, people or explanations of what the story means.\n- At most 3 fixes. Change only what is wrong for the reason this pass exists. If nothing is wrong, return an empty list: that is the most common and the best answer.\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"fixes\": [{\"unit\": \"<s1|s2a|...|c1|c2|m1_prompt|m1_r0|...>\", \"kind\": \"sound\", \"problem\": \"<one plain sentence>\", \"find\": \"<exact text>\", \"replace\": \"<the corrected text>\"}]}\n",
+        "response": "{\n  \"fixes\": [\n    {\n      \"unit\": \"s1\",\n      \"kind\": \"sound\",\n      \"problem\": \"The phrase 'bookshop's doorstep plant box' is a tongue-twister with stacked nouns and sibilant sounds.\",\n      \"find\": \"In the bookshop's doorstep plant box she found a big watering can and a little flower mister.\",\n      \"replace\": \"In the plant box by the door she found a big watering can and a little flower mister.\"\n    },\n    {\n      \"unit\": \"s2\",\n      \"kind\": \"sound\",\n      \"problem\": \"This line breaks the story's narrative voice and sounds like a science textbook.\",\n      \"find\": \"Big drops fall straight down. They do not float like little raindrops.\",\n      \"replace\": \"The big drops fell straight down. They did not float in the air.\"\n    },\n    {\n      \"unit\": \"s4\",\n      \"kind\": \"sound\",\n      \"problem\": \"This is an unearned melodramatic tag for a four-year-old watching her homemade mist fade.\",\n      \"find\": \"Suki was not crushed.\",\n      \"replace\": \"Suki did not mind.\"\n    }\n  ]\n}",
+        "attempts": 1,
+        "elapsed_seconds": 54.3,
+        "error": null
+      }
+    ],
+    "plan_reused_from": "catalog_250_plans/02_rainbows_age4__planonce_hybrid_cast_soul_premise_tournament__k3_v9.json",
+    "soul": {
+      "id": "self",
+      "theme_question": "What can I do by myself, and what does trying tell me about who I am?",
+      "both_true": "Her first tries did not work at all, and she is still someone who can make a rainbow.",
+      "how_it_lives": "In s2 Suki looks straight at the fat drops that failed, names what went wrong in her deadpan way, and picks up the mister herself; in s4, when her little rainbow folds away with the settling mist, she is not crushed because her own hands now know how to call it back. The trying, never a grown-up, is what tells her she can.",
+      "why_none": "",
+      "candidates": [
+        "self",
+        "wanting",
+        "time"
+      ]
+    },
+    "cast_ids": [
+      "suki"
+    ],
+    "cast_dealt": [
+      "suki"
+    ],
+    "cast_lead": "suki",
+    "cast_rules": {
+      "seed_key": "cast|knowledge_domain.rainbows|4|1",
+      "band": "3-4",
+      "region": "nature_and_earth",
+      "topic_labels": [
+        "rainbows"
+      ],
+      "field_match": {
+        "arlo": "region",
+        "juno": "region",
+        "bo": "topic",
+        "suki": "topic",
+        "noor": "region",
+        "dot": "region",
+        "tilly": "region"
+      },
+      "lead": {
+        "roll_child": 0.201,
+        "p_child": 1.0,
+        "want_child": true,
+        "min_age_offset": -1,
+        "max_age_offset": 3,
+        "max_age_gap": null,
+        "candidates": {
+          "bo": 3.0,
+          "suki": 3.0,
+          "felix": 1.8
+        },
+        "chosen": "suki",
+        "shelf_excluded": [
+          "bo",
+          "felix",
+          "juno",
+          "pickle",
+          "suki"
+        ]
+      },
+      "second": {
+        "roll": 0.818,
+        "chosen": null
+      },
+      "local": {
+        "roll": 0.467,
+        "region_locals": [
+          "bel"
+        ],
+        "interest_locals": [],
+        "chosen": null
+      },
+      "fixture": {
+        "roll": 0.015,
+        "chosen": null
+      },
+      "lone_lead_companion": {
+        "candidates": {
+          "juno": 0.0,
+          "bo": 0.0,
+          "felix": 0.0
+        },
+        "chosen": null
+      },
+      "reused_from_saved_plan": true
+    },
+    "cast_dropped": [],
+    "cast_left_out": [],
+    "keepsake": null,
+    "fixed_names": true,
+    "gates": [
+      {
+        "gate": "whole-story read of every path",
+        "result": "pass",
+        "notes": "0 blocking, 11 warning. [s1] read-aloud device: tripled or stretched word, read badly by the synthetic voice: Drip, drip, drip; [s2] read-aloud device: tripled or stretched word, read badly by the synthetic voice: drup, drup, drup; [s2] flat rhythm: sentence lengths vary little (spread 3.8); [s2] flat rhythm: 4 sentences in a row of near-identical length; [s2] narration heavy: only 22% of sentences carry speech or action; [s3] flat rhythm: 4 sentences in a row of near-identical length; [s3] narration heavy: only 29% of sentences carry speech or action; [s4] flat rhythm: 4 sentences in a row of near-identical length; [story] uncommon words: 13 word(s) uncommon for 3-4; check each is shown or explained: suki, bookshop, raindrops, puddle, cobbles, bookshop's, drup, crouched, splat, shone, sparkles, twinkled, yawn; [m1] indirect micro-interaction prompt: prompt may not unmistakably address the child listener directly; [m2] indirect micro-interaction prompt: prompt may not unmistakably address the child listener directly"
+      }
+    ],
+    "writers_notes": [
+      "[m1] prompt voiced with the prose",
+      "[m2] prompt voiced with the prose",
+      "[s1] length re-ask: 159 words -> 130 (kept)",
+      "[s2] length re-ask: 141 words -> 119 (kept)",
+      "[s4] length re-ask: 137 words -> 112 (kept)",
+      "[s1] read-aloud device: tripled or stretched word, read badly by the synthetic voice: Drip, drip, drip",
+      "[s2] read-aloud device: tripled or stretched word, read badly by the synthetic voice: drup, drup, drup",
+      "[s2] flat rhythm: sentence lengths vary little (spread 3.8)",
+      "[s2] flat rhythm: 4 sentences in a row of near-identical length",
+      "[s2] narration heavy: only 22% of sentences carry speech or action",
+      "[s3] flat rhythm: 4 sentences in a row of near-identical length",
+      "[s3] narration heavy: only 29% of sentences carry speech or action",
+      "[s4] flat rhythm: 4 sentences in a row of near-identical length",
+      "revise facts: 0 fix(es) applied, 0 refused",
+      "revise hard_words: 1 fix(es) applied, 0 refused",
+      "revise sound: 1 fix(es) applied, 2 refused",
+      "[s1] read-aloud device: tripled or stretched word, read badly by the synthetic voice: Drip, drip, drip",
+      "[s2] read-aloud device: tripled or stretched word, read badly by the synthetic voice: drup, drup, drup",
+      "[s2] flat rhythm: sentence lengths vary little (spread 3.8)",
+      "[s2] flat rhythm: 4 sentences in a row of near-identical length",
+      "[s2] narration heavy: only 22% of sentences carry speech or action",
+      "[s3] flat rhythm: 4 sentences in a row of near-identical length",
+      "[s3] narration heavy: only 29% of sentences carry speech or action",
+      "[s4] flat rhythm: 4 sentences in a row of near-identical length",
+      "[story] uncommon words: 13 word(s) uncommon for 3-4; check each is shown or explained: suki, bookshop, raindrops, puddle, cobbles, bookshop's, drup, crouched, splat, shone, sparkles, twinkled, yawn",
+      "[m1] indirect micro-interaction prompt: prompt may not unmistakably address the child listener directly",
+      "[m2] indirect micro-interaction prompt: prompt may not unmistakably address the child listener directly"
+    ],
+    "library_ingest": {
+      "provenance": "pregen_batch",
+      "generator": "kimi-k3",
+      "source_run": "catalog_250_prose",
+      "source_file": "02_rainbows_age4__planonce_hybrid_cast_soul_premise_tournament__k3_v9.json",
+      "depth": 1,
+      "ingested_at": "2026-12-17T05:51:42Z"
+    }
+  },
+  "depth": 1,
+  "narration": {
+    "zh": {
+      "title": "小小的彩虹",
+      "spine": "天空中的彩虹消失了。经过三次有趣的尝试，苏琪终于用自己的双手，变出了一道挂在空中的小小彩虹。",
+      "slots": {
+        "wait_tactic": "慢慢数着数"
+      },
+      "slot_variants": {
+        "wait_tactic": {
+          "slow counting": "慢慢数着数",
+          "puddle watching": "盯着小水洼"
+        }
+      },
+      "segments": {
+        "s1": "滴答，滴答，滴答。集市广场上的晨雨刚刚停下。四岁的苏琪住在书店楼上，她站在书店门口的台阶上，抬起头往上看。哇，那儿有一道真正的彩虹，正斜斜地挂在屋顶上，红的、橙的、黄的、绿的、蓝的、紫的，真好看。“那是雨滴和阳光一起变出来的，”苏琪小声地自言自语。\n\n接着，彩虹慢慢地变淡了，最后消失得无影无踪。苏琪抿了抿小嘴巴。“好吧，”她说，“那我就自己做一个小的。就在这儿做。”\n\n她绕开排水口旁那处深深的水洼，小心地踩在不滑的鹅卵石上。在书店门口的花盆旁，她找到了一把大浇水壶和一个小小的花朵喷雾器。头顶上，太阳躲进云里，又偷偷钻出来。",
+        "s2": "首先，苏琪试了试大浇水壶。一颗颗胖胖的雨滴啪嗒啪嗒地砸在鹅卵石上——啪嗒，啪嗒，啪嗒——然后就消失了。一点儿颜色也没有，一丁点儿都没有。\n\n苏琪蹲下身子，看着地上湿漉漉的水印。“颜色太重，都掉下去啦，”她说，“它们太重啦。”大水滴只会直直地往下掉，可不像小雨滴那样能飘在空中。\n\n于是，她用两只小手抓起喷雾器，轻轻一捏。呼——一团细细密密的小水雾飘了起来，软软的，像哈气一样，停在半空中。“找到你们啦，”苏琪轻轻地说。\n\n就在这时，一朵云飘过来，遮住了太阳。整个广场顿时变得灰蒙蒙的。小水雾飘在暗淡的空气里。没有红色，什么颜色也没有。苏琪静静地站着，望着灰蒙蒙的天空。",
+        "s3": "天空一直是灰蒙蒙的，怎么也不变亮。苏琪一边等，一边{wait_tactic}，一只手还搭在喷雾器的开关上。\n\n突然——太阳又跳了出来！湿漉漉的鹅卵石重新亮了起来。苏琪举起喷雾器，朝着光亮喷出一团轻柔的水雾。细小的水滴飘啊飘，闪烁着亮晶晶的光芒。可是，没有彩虹。除了亮晶晶的光，什么也没有。\n\n“哎呀，快出来呀！”苏琪说。\n\n她气得噘起了嘴巴。她自己的长影子黑乎乎地映在面前的鹅卵石上，这下她可受不了啦。苏琪猛地转过身，冲着影子跺脚——咚，咚！而她喷出的水雾，正静静地飘在她身后的空气里。",
+        "s4": "在苏琪身后，有什么东西亮了起来。飘着的水雾忽然亮了起来——红的、橙的、黄的、绿的、蓝的、紫的。那是一整道小小的彩虹，正挂在半空中呢！原来，太阳在她的背后，而细小的水滴就在她的面前。\n\n“哇，”苏琪轻轻地吸了一口气，“你好呀，小彩虹。”\n\n她轻轻地往前迈了一步，彩虹的颜色没有变。又迈了一步，它还在那儿，就飘在她的身边。\n\n接着，水雾落在了鹅卵石上，小彩虹也收了起来，轻轻巧巧地，像打了个哈欠。苏琪一点儿也不介意。现在，她的小手已经知道该怎么做啦——喷一下，转个身，让太阳留在背后。\n\n她又拿起喷雾器，开始{wait_tactic}，眼睛望着天空，盼着下一抹阳光洒下来。"
+      },
+      "choice_points": {},
+      "choice_options": {},
+      "micro_interactions": {
+        "m1": {
+          "prompt": "太阳一直躲在飘来飘去的云朵后面，苏琪两只手都拿着工具，不知道该往哪儿喷。她等待的时候该做点什么呢？你说：“慢慢数到十。”或者“看水洼，等太阳。”",
+          "options": [
+            {
+              "spoken_sentence": "慢慢数到十。",
+              "match_keywords": [
+                "数",
+                "十"
+              ],
+              "label": "慢慢数数",
+              "reaction": "慢慢数数——这可是苏琪的拿手好戏。她拿起大浇水壶，准备进行第一次尝试。"
+            },
+            {
+              "spoken_sentence": "看水洼，等太阳。",
+              "match_keywords": [
+                "看",
+                "水洼"
+              ],
+              "label": "看着小水洼",
+              "reaction": "真聪明——太阳一出来，水洼就会亮起来。苏琪拿起大浇水壶，准备进行第一次尝试。"
+            }
+          ]
+        },
+        "m2": {
+          "prompt": "苏琪气得噘起了嘴，还在鹅卵石上使劲跺着自己的影子。你觉得她现在感觉怎么样？你说：“她好生气。”或者“她不会放弃的。”",
+          "options": [
+            {
+              "spoken_sentence": "她好生气。",
+              "match_keywords": [
+                "生气",
+                "不高兴"
+              ],
+              "label": "有点生气",
+              "reaction": "没错——试了两次都变不出彩虹，换成谁都会生气的。不过，快瞧瞧她刚才一转身，身后的水雾发生了什么变化！"
+            },
+            {
+              "spoken_sentence": "她不会放弃的。",
+              "match_keywords": [
+                "不放弃",
+                "坚持"
+              ],
+              "label": "很坚定",
+              "reaction": "对呀——虽然很生气，可她的小手还紧紧抓着喷雾器呢。快瞧瞧她刚才一转身，身后的水雾发生了什么变化！"
+            }
+          ]
+        }
+      },
+      "callback_sentences": [
+        {
+          "segment_id": "s3",
+          "slot": "wait_tactic",
+          "template": "天空一直是灰蒙蒙的，怎么也不变亮。苏琪一边等，一边{wait_tactic}，一只手还搭在喷雾器的开关上。",
+          "variants": {
+            "slow counting": "天空一直是灰蒙蒙的，怎么也不变亮。苏琪一边等，一边慢慢数着数，一只手还搭在喷雾器的开关上。",
+            "puddle watching": "天空一直是灰蒙蒙的，怎么也不变亮。苏琪一边等，一边盯着小水洼，一只手还搭在喷雾器的开关上。"
+          }
+        },
+        {
+          "segment_id": "s4",
+          "slot": "wait_tactic",
+          "template": "她又拿起喷雾器，开始{wait_tactic}，眼睛望着天空，盼着下一抹阳光洒下来。",
+          "variants": {
+            "slow counting": "她又拿起喷雾器，开始慢慢数着数，眼睛望着天空，盼着下一抹阳光洒下来。",
+            "puddle watching": "她又拿起喷雾器，开始盯着小水洼，眼睛望着天空，盼着下一抹阳光洒下来。"
+          }
+        }
+      ],
+      "translator": "translate=vertex/gemini-3.5-flash, revise=openrouter/deepseek/deepseek-v3.2, date=2026-12-17, fixes=19",
+      "revision_meta": {
+        "date": "2026-12-17",
+        "translate_model": "vertex/gemini-3.5-flash",
+        "revise_model": "openrouter/deepseek/deepseek-v3.2",
+        "issues_fixed": 19
+      }
+    }
+  },
+  "cover_direction": {
+    "scene": "A single, plump, translucent raindrop suspended in mid-air, with a warm golden sunbeam striking it to reveal a perfect, vibrant spectrum of red, orange, yellow, green, blue, and purple arching beautifully inside its curved glass-like body.",
+    "mood": "Curious, bright, and filled with wonder; warm, soft, and magical, never dark, scary, or cluttered with background details.",
+    "topic_only": true,
+    "derived_by": "gemini-3.5-flash-plan-topic-first"
+  }
+}
