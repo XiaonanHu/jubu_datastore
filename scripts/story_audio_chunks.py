@@ -32,9 +32,9 @@ from typing import Any
 # Cartesia warns that break tags segment generation and that several in
 # quick succession can make the model hallucinate — hence one per boundary
 # at most, and never after a very short exclamation.
-SENTENCE_FINAL = ".!?…"
+SENTENCE_FINAL = ".!?…।"
 SENTENCE_CLOSERS = "\"'”’)»"
-SENTENCE_OPENERS = "\"'“‘(«—"
+SENTENCE_OPENERS = "\"'“‘(«—¡¿"
 # Don't mistake "Mr. Whiskers" for a sentence boundary.
 ABBREVIATIONS = {"mr", "mrs", "ms", "dr", "st", "prof", "sgt", "mt", "vs"}
 # Skip the pause after very short sentences ("Beep." / "Yes.") so a burst of
@@ -75,7 +75,7 @@ def _is_abbreviation(text: str, terminal_index: int) -> bool:
 
 
 def _opens_sentence(char: str) -> bool:
-    return char.isupper() or char in SENTENCE_OPENERS
+    return char.isupper() or char in SENTENCE_OPENERS or (char.isalpha() and not char.islower())
 
 
 def to_transcript(

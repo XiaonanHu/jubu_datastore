@@ -1,0 +1,1475 @@
+{
+  "id": "story.ants.age5to6.d1.pregen.114ad2",
+  "title": "Where the Crumbs Go",
+  "age_band": "5-6",
+  "topics": {
+    "knowledge_domain": "knowledge_domain.ants",
+    "sel_theme": null,
+    "value_lesson": null,
+    "story_element": null,
+    "secondary": []
+  },
+  "pattern": "problem_and_fix",
+  "teller": "named_hero",
+  "tone": {
+    "dominant": "curious_wonder",
+    "accent": "cozy"
+  },
+  "spine": "Juno follows the ant line to find where the crumbs go, and must mend the road her own shove breaks before she can reach the end.",
+  "shape": "single_branch",
+  "slots": {
+    "door_tool": {
+      "role": "the tool Juno picks up at the road's edge and uses at the tunnel door",
+      "kind": "playthrough",
+      "ask_child": false,
+      "default": "twig",
+      "allowed_values": [
+        "twig",
+        "leaf"
+      ]
+    }
+  },
+  "start_segment": "s1",
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Mae was folding the picnic blanket, snapping crumbs off the corners, when she called, \"Ten minutes, June-bug!\" Juno's sandwich crust hit the grass with a soft thump. Before she could pick it up, an ant climbed aboard. Then another. Then a whole line of them, hurrying in a row like tiny trains, and the crust began to move.\n\n\"It's walking,\" Juno said. She dropped to her knees and put her eye right down level with the marchers. The grass rose up around her like a jungle, and the road the ants walked was a road of smell. Each worker tapped the ground with its feelers—little smell-and-touch arms—tap tap, tap tap, keeping the smell-road fresh for the ones behind.\n\nThe crust trundled along, bigger than any ant, carried by many at once. Ahead of it stood a little round doorway in the garden step, and it looked far too small.\n\nBy the road's edge lay a twig and a leaf. Juno reached toward them.",
+      "next": {
+        "kind": "segment",
+        "id": "s2"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "Juno hurried after the crust-boulder, her knees swishing through the giant grass. The line of workers carried it in a slow scramble, all pushing one way, then another, and the round doorway in the step-cliff grew closer. Too small. It was plainly too small.\n\n\"It'll fit,\" Juno said, before she had checked twice. \"Just needs a push.\"\n\nShe set her hands on the crust and shoved. It jammed in the doorway with a crunch, and grains of soil rained down on her knuckles. Behind her the tapping stopped. The smell-road broke where her feet had squashed it, and the ants in line began to wander in wobbly lost loops, bumping feelers, turning, turning.\n\n\"Oh,\" Juno said, very small. The stuck crust sat in the doorway like a cork in a bottle. Her push had done all of it.",
+      "next": {
+        "kind": "segment",
+        "id": "s3"
+      }
+    },
+    {
+      "id": "s3",
+      "text": "Juno crouched by the plugged-up door. The loopy ants wandered past her knees, and saying it out loud was hard. \"I was wrong about the door,\" she said. It stung. Nobody answered. The workers just kept turning their wobbly circles.\n\nShe wrapped her arms around the crust and heaved. It did not move one crumb's width. Too big for one Juno.\n\nThen she stopped and watched. Down the road, six ants were turning a seed twice their size, slow as a roundabout, each one pushing a different side. Together. They did not lift it. They turned it.\n\nJuno pulled her tool from her fist and drew in the dirt: the crust's true shape. Fat end, thin end. A wedge. \"You went in fat end first,\" she said. \"That's the whole mistake.\" The {door_tool} was still tight in her hand.\n\n\"Five minutes, June-bug!\" Mae's voice floated down from the blanket world.",
+      "next": {
+        "kind": "choice",
+        "id": "c1"
+      }
+    },
+    {
+      "id": "s4a",
+      "text": "Juno dug her fingers under the crust and rocked it, thin end, fat end, until it popped free. She broke it into pieces, small ones, and posted them through the doorway narrow end first, the way the wedge wanted to go. Behind her, feelers went tap tap, tap tap, and the smell-road knitted itself back together. The loops straightened. The line marched again.\n\nOne piece left. Juno lay flat and rode it down the tunnel, the soil cool and gritty on her elbows. A worker hurried past her the other way, carrying one grain of soil at a time, widening the door bit by tiny bit.\n\nThe tunnel opened into a busy underground room, humming with ants, and the workers took the last piece and carried it deeper into the colony.\n\n\"Time, June-bug!\" Juno popped up, dusty-kneed, and went suddenly shy. She said nothing. She only pointed at the line. Mae came over, crouched down slow, and looked a long while. Then she held out her hand, and Juno took it, and the ants kept marching beside their shoes.",
+      "next": null
+    },
+    {
+      "id": "s4b",
+      "text": "Juno dug her fingers under the crust and rocked it, thin end, fat end, until it popped free. She broke it into pieces and worked beside the line, passing each piece to the doorway, and the ants took them, turning the big ones slowly, many legs pushing together. A worker toiled past her carrying out one grain of soil at a time, widening the door bit by tiny bit.\n\nThe feelers went tap tap, tap tap. The smell-road mended. The line marched again.\n\nBeing first could wait. Juno scrambled up, grass flying, and tugged Mae by the sleeve. \"Quick. Come and see before it ends.\"\n\nMae came, and they crouched together at the garden step, knees touching. Mae showed Juno where to put her knees and fingers so the line could walk around them, and it did, flowing past like water round a stone. The last piece reached the door, and the ants turned it, and it vanished inside.\n\n\"They did the heavy part,\" Juno whispered. Mae's watch beeped softly. The line walked on between their hands, carrying nothing, going home.",
+      "next": null
+    }
+  ],
+  "choice_points": [
+    {
+      "id": "c1",
+      "rejoins": false,
+      "question": "The door is nearly open, the last piece is ready, and Mum's five minutes are nearly gone. What should Juno do? Say: \"Juno should ride the last piece down.\" or \"Juno should go and get Mum.\"",
+      "options": [
+        {
+          "say_word": "Ride down",
+          "spoken_sentence": "Juno should ride the last piece down.",
+          "match_keywords": [
+            "ride",
+            "down"
+          ],
+          "label": "Ride the last piece into the tunnel",
+          "tone_lean": "bold",
+          "curiosity_lean": "what_its_for",
+          "next_segment": "s4a",
+          "sets_slots": {}
+        },
+        {
+          "say_word": "Get Mum",
+          "spoken_sentence": "Juno should go and get Mum.",
+          "match_keywords": [
+            "get",
+            "mum"
+          ],
+          "label": "Pop back up and fetch Mae",
+          "tone_lean": "gentle",
+          "curiosity_lean": "just_experience",
+          "next_segment": "s4b",
+          "sets_slots": {}
+        }
+      ]
+    }
+  ],
+  "micro_interactions": [
+    {
+      "id": "m1",
+      "after_segment": "s1",
+      "kind": "functional_callback",
+      "prompt": "A twig and a leaf lie beside the ant road, and that crust is already on the move. Juno's hand is reaching out. Which one should she take? Say: \"Juno should take the twig.\" or \"Juno should take the leaf.\"",
+      "options": [
+        {
+          "spoken_sentence": "Juno should take the twig.",
+          "match_keywords": [
+            "twig"
+          ],
+          "label": "Take the twig",
+          "sets_slots": {
+            "door_tool": "twig"
+          },
+          "scout_signal": null,
+          "reaction": "Good pick — a twig can scratch lines in dirt. Juno grabs it and hurries after her crust."
+        },
+        {
+          "spoken_sentence": "Juno should take the leaf.",
+          "match_keywords": [
+            "leaf"
+          ],
+          "label": "Take the leaf",
+          "sets_slots": {
+            "door_tool": "leaf"
+          },
+          "scout_signal": null,
+          "reaction": "A leaf makes a fine little shovel. Juno grabs it and hurries after her crust."
+        }
+      ],
+      "prompt_draft": "A twig and a leaf are lying by the ant road, and the line is already moving. Which should Juno take with her? Say: 'Juno should take the twig.' or 'Juno should take the leaf.'"
+    },
+    {
+      "id": "m2",
+      "after_segment": "s2",
+      "kind": "developmental_probe",
+      "prompt": "The crust is wedged tight, soil is still pattering down, and the poor ants are walking in loopy circles. Juno's shove did all of it. What should she do? Say: \"Juno should say she was wrong.\" or \"Juno should fix it quietly alone.\"",
+      "options": [
+        {
+          "spoken_sentence": "Juno should say she was wrong.",
+          "match_keywords": [
+            "say",
+            "wrong"
+          ],
+          "label": "Say it out loud",
+          "sets_slots": {},
+          "scout_signal": "names the mistake out loud",
+          "reaction": "Saying it out loud is the hard part. Juno gulps and tells the line, 'I was wrong about the door.'"
+        },
+        {
+          "spoken_sentence": "Juno should fix it quietly alone.",
+          "match_keywords": [
+            "fix",
+            "quietly",
+            "alone"
+          ],
+          "label": "Fix it quietly",
+          "sets_slots": {},
+          "scout_signal": "tries to repair quietly by herself",
+          "reaction": "Fixing it quietly feels safer right now. Juno keeps the words in her pocket and grabs the crust to pull."
+        }
+      ],
+      "developmental_domain": "mistake_repair",
+      "erikson_stage": "initiative_vs_guilt",
+      "prompt_draft": "Oh no — the crust is stuck, the ant line is all loopy, and Juno's shove did it. What should she do? Say: 'Juno should say she was wrong.' or 'Juno should fix it quietly alone.'"
+    }
+  ],
+  "callback_sentences": [
+    {
+      "segment_id": "s3",
+      "slot": "door_tool",
+      "template": "\"That's the whole mistake.\" The {door_tool} was still tight in her hand.",
+      "variants": {
+        "twig": "\"That's the whole mistake.\" The twig was still tight in her hand.",
+        "leaf": "\"That's the whole mistake.\" The leaf was still tight in her hand."
+      }
+    }
+  ],
+  "status": "draft",
+  "build_record": {
+    "request": {
+      "topic": "knowledge_domain.ants",
+      "topic_tier": "deep_dive",
+      "parent_topic": "knowledge_domain.insects",
+      "age_band": "5-6",
+      "age": 5,
+      "shape": "single_branch",
+      "include_micro_interactions": true,
+      "family_context": "none — library story for everyone",
+      "seed": 98
+    },
+    "prompt_version": "segment_writing_v3.5+plan_once_v7e",
+    "pattern_choice": {
+      "chosen": "problem_and_fix",
+      "why": "plan-once: A blocked tunnel doorway, a failed shove, a clue gathered by watching the ants, and an earned hands-on fix give a five-year-old a clean problem-and-fix spine.",
+      "backup": "problem_and_fix",
+      "candidates": []
+    },
+    "tone_choice": {
+      "chosen": {
+        "dominant": "curious_wonder",
+        "accent": "cozy"
+      },
+      "accent_carrier": "Mae",
+      "why": "house world tone (curious_wonder)"
+    },
+    "teller_choice": {
+      "chosen": "named_hero",
+      "why": "chosen by the planner in the plan-once call, from the tellers the cast allows: ['named_hero']"
+    },
+    "value_decision": {
+      "included": false
+    },
+    "cast": [
+      {
+        "id": "juno",
+        "role_in_story": "The lead; shrinks her viewpoint to ant size, follows the line, blocks the door, and works the fix with her own hands.",
+        "want_here": "To follow the ant line to its very end before Mum's ten minutes are up.",
+        "function": "the_lead",
+        "enters_in": "s1"
+      },
+      {
+        "id": "mae",
+        "role_in_story": "Packing the picnic; her calls mark the ticking clock over the whole adventure, and at the end she stops mid-hurry to crouch and see the line herself.",
+        "want_here": "To get the picnic packed and everyone home on time.",
+        "function": "source_of_friction",
+        "enters_in": "s1"
+      }
+    ],
+    "materials": {
+      "selected": [
+        "Ants follow a road made of smell and keep it by tapping the ground with their antennae (moment: s1 — Juno kneels into the line and watches workers tap-tap the road she means to follow).",
+        "One ant can carry a crumb bigger than itself, and the heaviest loads are moved by many ants together, turning them slowly (moment: s2 and s3 — the crust-boulder trundles ahead of her, and later she cannot lift it alone but watches the line rotate a big load).",
+        "Ant nests are tunnels underground, and workers widen tight doorways by carrying out soil grains one at a time (moment: s3 into s4 — a worker totes soil grains past Juno to widen the round door while the fix happens).",
+        "Ant nests have underground chambers where workers carry food deeper into the colony. (moment: s4a — Juno rides the last piece down and sees it disappear into a busy inner chamber.)"
+      ],
+      "gathered_but_unused": []
+    },
+    "safety_beat": "s4: at the real garden step, Mae shows Juno where knees and fingers go so the line can walk around them — calm competence, never a warning.",
+    "motif": "The line: first a road to follow, then a thing Juno breaks, then a thing she mends and shares.",
+    "shelf_at_build_time": [
+      {
+        "story_id": "story.ants.age5to6.d1.authored.f72b04",
+        "title": "The Great Puddle Bridge",
+        "pattern": "make_and_build",
+        "teller": "we_adventure",
+        "tone_dominant": "curious_wonder",
+        "tone_accent": "silly",
+        "cast": [],
+        "soul": null
+      },
+      {
+        "story_id": "story.insects.age5to6.d1.authored.20a1d7",
+        "title": "The Grand Bug Hotel",
+        "pattern": "make_and_build",
+        "teller": "we_adventure",
+        "tone_dominant": "curious_wonder",
+        "tone_accent": "silly",
+        "cast": [],
+        "soul": null
+      }
+    ],
+    "authored_by": "generated by plan-once (one planning call) + the pipeline's prose stages (storytelling.generation.plan_once)",
+    "polish_pass": {
+      "applied": false,
+      "reason": "polish disabled in config",
+      "drafts_before_polish": {
+        "s1": "Mae was folding the picnic blanket, snapping crumbs off the corners, when she called, \"Ten minutes, June-bug!\" Juno's sandwich crust hit the grass with a soft thump. Before she could pick it up, an ant climbed aboard. Then another. Then a whole line of them, hurrying in a row like tiny trains, and the crust began to move.\n\n\"It's walking,\" Juno said. She dropped to her knees and put her eye right down level with the marchers. The grass rose up around her like a jungle, and the road the ants walked was a road of smell. Each worker tapped the ground with its feelers, tap tap, tap tap, keeping the smell-road fresh for the ones behind.\n\nThe crust trundled along, bigger than any ant, carried by many at once. Ahead of it stood a little round doorway in the garden step, and it looked far too small.\n\nBy the road's edge lay a twig and a leaf. Juno reached toward them.",
+        "s2": "Juno hurried after the crust-boulder, her knees swishing through the giant grass. The line of workers carried it in a slow scramble, all pushing one way, then another, and the round doorway in the step-cliff grew closer. Too small. It was plainly too small.\n\n\"It'll fit,\" Juno said, before she had checked twice. \"Just needs a push.\"\n\nShe set her hands on the crust and shoved. It jammed in the doorway with a crunch, and grains of soil rained down on her knuckles. Behind her the tapping stopped. The smell-road broke where her feet had trampled it, and the ants in line began to wander in wobbly lost loops, bumping feelers, turning, turning.\n\n\"Oh,\" Juno said, very small. The stuck crust sat in the doorway like a cork in a bottle. Her push had done all of it.",
+        "s3": "Juno crouched by the plugged-up door. The loopy ants wandered past her knees, and saying it out loud felt like swallowing a stone. \"I was wrong about the door,\" she said. It stung. Nobody answered. The workers just kept turning their wobbly circles.\n\nShe wrapped her arms around the crust and heaved. It did not move one crumb's width. Too big for one Juno.\n\nThen she stopped and watched. Down the road, six ants were turning a seed twice their size, slow as a roundabout, each one pushing a different side. Together. They did not lift it. They turned it.\n\nJuno pulled her tool from her fist and drew in the dirt: the crust's true shape. Fat end, thin end. A wedge. \"You went in fat end first,\" she said. \"That's the whole mistake.\" The {door_tool} was still tight in her hand.\n\n\"Five minutes, June-bug!\" Mae's voice floated down from the blanket world.",
+        "s4a": "Juno dug her fingers under the crust and rocked it, thin end, fat end, until it popped free. She broke it into pieces, small ones, and posted them through the doorway narrow end first, the way the wedge wanted to go. Behind her, feelers went tap tap, tap tap, and the smell-road knitted itself back together. The loops straightened. The line marched again.\n\nOne piece left. Juno lay flat and rode it down the tunnel, the soil cool and gritty on her elbows. A worker hurried past her the other way, carrying one grain of soil at a time, widening the door bit by tiny bit.\n\nThe tunnel opened into a busy underground room, humming with ants, and the workers took the last piece and carried it deeper, into the colony, where the crumbs go.\n\n\"Time, June-bug!\" Juno popped up, dusty-kneed, and went suddenly shy. She said nothing. She only pointed at the line. Mae came over, crouched down slow, and looked a long while. Then she held out her hand, and Juno took it, and the ants kept marching beside their shoes.",
+        "s4b": "Juno dug her fingers under the crust and rocked it, thin end, fat end, until it popped free. She broke it into pieces and worked beside the line, passing each piece to the doorway, and the ants took them, turning the big ones slowly, many legs pushing together. A worker toiled past her carrying out one grain of soil at a time, widening the door bit by tiny bit.\n\nThe feelers went tap tap, tap tap. The smell-road mended. The line marched again.\n\nBeing first could wait. Juno scrambled up, grass flying, and tugged Mae by the sleeve. \"Quick. Come and see before it ends.\"\n\nMae came, and they crouched together at the garden step, knees touching. Mae showed Juno where to put her knees and fingers so the line could walk around them, and it did, flowing past like water round a stone. The last piece reached the door, and the ants turned it, and it vanished inside.\n\n\"They did the heavy part,\" Juno whispered. Mae's watch beeped softly. The line walked on between their hands, carrying nothing, going home."
+      }
+    },
+    "read_through": null,
+    "revision": {
+      "order": [
+        "facts",
+        "hard_words",
+        "sound"
+      ],
+      "not_in_story_before": [],
+      "uncommon_nominated": [
+        "juno's",
+        "thump",
+        "marchers",
+        "feelers",
+        "trundled",
+        "twig",
+        "hurried",
+        "swishing",
+        "trampled",
+        "wobbly",
+        "loopy",
+        "heaved",
+        "crumb's",
+        "toiled"
+      ],
+      "proper_nouns_nominated": [],
+      "keep_names": [
+        "Juno",
+        "Mae",
+        "Pickle"
+      ],
+      "topic_words": [
+        "antennae",
+        "ants",
+        "boulder",
+        "coral",
+        "crumb",
+        "crumbs",
+        "crust",
+        "doorways",
+        "frightening",
+        "glimpse",
+        "heaviest",
+        "inherited",
+        "juno",
+        "kneels",
+        "menacing",
+        "neighbours",
+        "reefs",
+        "rotate",
+        "rotating",
+        "stings",
+        "swarm",
+        "totes",
+        "trundles",
+        "volcanic",
+        "widen"
+      ],
+      "before": {
+        "s1": "Mae was folding the picnic blanket, snapping crumbs off the corners, when she called, \"Ten minutes, June-bug!\" Juno's sandwich crust hit the grass with a soft thump. Before she could pick it up, an ant climbed aboard. Then another. Then a whole line of them, hurrying in a row like tiny trains, and the crust began to move.\n\n\"It's walking,\" Juno said. She dropped to her knees and put her eye right down level with the marchers. The grass rose up around her like a jungle, and the road the ants walked was a road of smell. Each worker tapped the ground with its feelers, tap tap, tap tap, keeping the smell-road fresh for the ones behind.\n\nThe crust trundled along, bigger than any ant, carried by many at once. Ahead of it stood a little round doorway in the garden step, and it looked far too small.\n\nBy the road's edge lay a twig and a leaf. Juno reached toward them.",
+        "s2": "Juno hurried after the crust-boulder, her knees swishing through the giant grass. The line of workers carried it in a slow scramble, all pushing one way, then another, and the round doorway in the step-cliff grew closer. Too small. It was plainly too small.\n\n\"It'll fit,\" Juno said, before she had checked twice. \"Just needs a push.\"\n\nShe set her hands on the crust and shoved. It jammed in the doorway with a crunch, and grains of soil rained down on her knuckles. Behind her the tapping stopped. The smell-road broke where her feet had trampled it, and the ants in line began to wander in wobbly lost loops, bumping feelers, turning, turning.\n\n\"Oh,\" Juno said, very small. The stuck crust sat in the doorway like a cork in a bottle. Her push had done all of it.",
+        "s3": "Juno crouched by the plugged-up door. The loopy ants wandered past her knees, and saying it out loud felt like swallowing a stone. \"I was wrong about the door,\" she said. It stung. Nobody answered. The workers just kept turning their wobbly circles.\n\nShe wrapped her arms around the crust and heaved. It did not move one crumb's width. Too big for one Juno.\n\nThen she stopped and watched. Down the road, six ants were turning a seed twice their size, slow as a roundabout, each one pushing a different side. Together. They did not lift it. They turned it.\n\nJuno pulled her tool from her fist and drew in the dirt: the crust's true shape. Fat end, thin end. A wedge. \"You went in fat end first,\" she said. \"That's the whole mistake.\" The {door_tool} was still tight in her hand.\n\n\"Five minutes, June-bug!\" Mae's voice floated down from the blanket world.",
+        "s4a": "Juno dug her fingers under the crust and rocked it, thin end, fat end, until it popped free. She broke it into pieces, small ones, and posted them through the doorway narrow end first, the way the wedge wanted to go. Behind her, feelers went tap tap, tap tap, and the smell-road knitted itself back together. The loops straightened. The line marched again.\n\nOne piece left. Juno lay flat and rode it down the tunnel, the soil cool and gritty on her elbows. A worker hurried past her the other way, carrying one grain of soil at a time, widening the door bit by tiny bit.\n\nThe tunnel opened into a busy underground room, humming with ants, and the workers took the last piece and carried it deeper, into the colony, where the crumbs go.\n\n\"Time, June-bug!\" Juno popped up, dusty-kneed, and went suddenly shy. She said nothing. She only pointed at the line. Mae came over, crouched down slow, and looked a long while. Then she held out her hand, and Juno took it, and the ants kept marching beside their shoes.",
+        "s4b": "Juno dug her fingers under the crust and rocked it, thin end, fat end, until it popped free. She broke it into pieces and worked beside the line, passing each piece to the doorway, and the ants took them, turning the big ones slowly, many legs pushing together. A worker toiled past her carrying out one grain of soil at a time, widening the door bit by tiny bit.\n\nThe feelers went tap tap, tap tap. The smell-road mended. The line marched again.\n\nBeing first could wait. Juno scrambled up, grass flying, and tugged Mae by the sleeve. \"Quick. Come and see before it ends.\"\n\nMae came, and they crouched together at the garden step, knees touching. Mae showed Juno where to put her knees and fingers so the line could walk around them, and it did, flowing past like water round a stone. The last piece reached the door, and the ants turned it, and it vanished inside.\n\n\"They did the heavy part,\" Juno whispered. Mae's watch beeped softly. The line walked on between their hands, carrying nothing, going home.",
+        "c1": "The door is nearly open, the last piece is ready, and Mum's five minutes are nearly gone. What should Juno do? Say: \"Juno should ride the last piece down.\" or \"Juno should go and get Mum.\"",
+        "m1_prompt": "A twig and a leaf lie beside the ant road, and that crust is already on the move. Juno's hand is reaching out. Which one should she take? Say: \"Juno should take the twig.\" or \"Juno should take the leaf.\"",
+        "m1_r0": "Good pick — a twig can scratch lines in dirt. Juno grabs it and hurries after her crust.",
+        "m1_r1": "A leaf makes a fine little shovel. Juno grabs it and hurries after her crust.",
+        "m2_prompt": "The crust is wedged tight, soil is still pattering down, and the poor ants are walking in loopy circles. Juno's shove did all of it. What should she do? Say: \"Juno should say she was wrong.\" or \"Juno should fix it quietly alone.\"",
+        "m2_r0": "Saying it out loud is the hard part. Juno gulps and tells the line, 'I was wrong about the door.'",
+        "m2_r1": "Fixing it quietly feels safer right now. Juno keeps the words in her pocket and grabs the crust to pull."
+      },
+      "facts": {
+        "fixes": [
+          {
+            "unit": "s4a",
+            "kind": "false",
+            "problem": "The story incorrectly says food crumbs go to one particular underground place in the colony.",
+            "find": "The tunnel opened into a busy underground room, humming with ants, and the workers took the last piece and carried it deeper, into the colony, where the crumbs go.",
+            "replace": "The tunnel opened into a busy underground room, humming with ants, and the workers took the last piece and carried it deeper into the colony.",
+            "applied": true,
+            "paragraph_before": "The tunnel opened into a busy underground room, humming with ants, and the workers took the last piece and carried it deeper, into the colony, where the crumbs go.",
+            "paragraph_after": "The tunnel opened into a busy underground room, humming with ants, and the workers took the last piece and carried it deeper into the colony."
+          }
+        ],
+        "extra": {
+          "notes": []
+        },
+        "applied": 1,
+        "refused": 0
+      },
+      "hard_words": {
+        "fixes": [
+          {
+            "unit": "s1",
+            "kind": "unfamiliar_word",
+            "problem": "A five-year-old may not know that feelers are the parts ants use to touch and smell.",
+            "find": "Each worker tapped the ground with its feelers, tap tap, tap tap, keeping the smell-road fresh for the ones behind.",
+            "replace": "Each worker tapped the ground with its feelers—little smell-and-touch arms—tap tap, tap tap, keeping the smell-road fresh for the ones behind.",
+            "applied": true,
+            "paragraph_before": "\"It's walking,\" Juno said. She dropped to her knees and put her eye right down level with the marchers. The grass rose up around her like a jungle, and the road the ants walked was a road of smell. Each worker tapped the ground with its feelers, tap tap, tap tap, keeping the smell-road fresh for the ones behind.",
+            "paragraph_after": "\"It's walking,\" Juno said. She dropped to her knees and put her eye right down level with the marchers. The grass rose up around her like a jungle, and the road the ants walked was a road of smell. Each worker tapped the ground with its feelers—little smell-and-touch arms—tap tap, tap tap, keeping the smell-road fresh for the ones behind."
+          },
+          {
+            "unit": "s2",
+            "kind": "unfamiliar_word",
+            "problem": "A five-year-old may not understand trampled in this context.",
+            "find": "The smell-road broke where her feet had trampled it, and the ants in line began to wander in wobbly lost loops, bumping feelers, turning, turning.",
+            "replace": "The smell-road broke where her feet had squashed it, and the ants in line began to wander in wobbly lost loops, bumping feelers, turning, turning.",
+            "applied": true,
+            "paragraph_before": "She set her hands on the crust and shoved. It jammed in the doorway with a crunch, and grains of soil rained down on her knuckles. Behind her the tapping stopped. The smell-road broke where her feet had trampled it, and the ants in line began to wander in wobbly lost loops, bumping feelers, turning, turning.",
+            "paragraph_after": "She set her hands on the crust and shoved. It jammed in the doorway with a crunch, and grains of soil rained down on her knuckles. Behind her the tapping stopped. The smell-road broke where her feet had squashed it, and the ants in line began to wander in wobbly lost loops, bumping feelers, turning, turning."
+          }
+        ],
+        "extra": {},
+        "applied": 2,
+        "refused": 0
+      },
+      "sound": {
+        "fixes": [
+          {
+            "unit": "s1",
+            "kind": "sound",
+            "problem": "This sentence sounds like a textbook and contains awkward em-dashes and repeated words that a parent would stumble on.",
+            "find": "Each worker tapped the ground with its feelers—little smell-and-touch arms—tap tap, tap tap, keeping the smell-road fresh for the ones behind.",
+            "replace": "Each worker tapped the ground with its smell-and-touch feelers, keeping the smell-road fresh for the ones behind.",
+            "applied": false,
+            "why_not": "an earlier pass already rewrote this text"
+          },
+          {
+            "unit": "s2",
+            "kind": "sound",
+            "problem": "The phrase wobbly lost loops is a tongue-twister.",
+            "find": "The smell-road broke where her feet had squashed it, and the ants in line began to wander in wobbly lost loops, bumping feelers, turning, turning.",
+            "replace": "The smell-road broke where her feet had squashed it, and the lost ants began to wander in wobbly loops, bumping feelers, turning, turning.",
+            "applied": false,
+            "why_not": "an earlier pass already rewrote this text"
+          },
+          {
+            "unit": "s3",
+            "kind": "sound",
+            "problem": "The phrase swallowing a stone is an unearned physical-emotion cliché for a child making a minor mistake during play.",
+            "find": "The loopy ants wandered past her knees, and saying it out loud felt like swallowing a stone.",
+            "replace": "The loopy ants wandered past her knees, and saying it out loud was hard.",
+            "applied": true,
+            "paragraph_before": "Juno crouched by the plugged-up door. The loopy ants wandered past her knees, and saying it out loud felt like swallowing a stone. \"I was wrong about the door,\" she said. It stung. Nobody answered. The workers just kept turning their wobbly circles.",
+            "paragraph_after": "Juno crouched by the plugged-up door. The loopy ants wandered past her knees, and saying it out loud was hard. \"I was wrong about the door,\" she said. It stung. Nobody answered. The workers just kept turning their wobbly circles."
+          }
+        ],
+        "extra": {},
+        "applied": 1,
+        "refused": 2
+      }
+    },
+    "choice_questions_written": {
+      "c1": "The door is nearly open, the last piece is ready, and Mum's five minutes are nearly gone. What should Juno do? Say: \"Juno should ride the last piece down.\" or \"Juno should go and get Mum.\""
+    },
+    "endings_reask": {
+      "shared_before": 1,
+      "min_shared_trigger": 4,
+      "shared_after": null,
+      "taken": false
+    },
+    "length_reasks": [],
+    "plan_style": "short",
+    "plan_length": {
+      "words": {
+        "summary": 284,
+        "want": 57,
+        "tension": 75
+      },
+      "total_words": 416,
+      "over": [
+        "s1.summary (57 words, cap 32)",
+        "s1.want (13 words, cap 8)",
+        "s1.tension (16 words, cap 10)",
+        "s2.summary (43 words, cap 32)",
+        "s2.tension (14 words, cap 10)",
+        "s3.summary (56 words, cap 32)",
+        "s3.want (11 words, cap 8)",
+        "s3.tension (17 words, cap 10)",
+        "s4a.summary (59 words, cap 32)",
+        "s4a.want (12 words, cap 8)",
+        "s4a.tension (14 words, cap 10)",
+        "s4b.summary (69 words, cap 32)",
+        "s4b.want (13 words, cap 8)",
+        "s4b.tension (14 words, cap 10)"
+      ]
+    },
+    "plan_check": null,
+    "plan_tournament": null,
+    "outline": {
+      "pattern": "problem_and_fix",
+      "pattern_why": "A blocked tunnel doorway, a failed shove, a clue gathered by watching the ants, and an earned hands-on fix give a five-year-old a clean problem-and-fix spine.",
+      "teller": "named_hero",
+      "tone": {
+        "dominant": "curious_wonder",
+        "accent": "cozy"
+      },
+      "title": "Where the Crumbs Go",
+      "opening_premise": "At picnic pack-up time, Mae calls 'Ten minutes, June-bug!' and Juno's dropped sandwich crust is claimed by a marching ant line; when Juno puts her eye level with the marchers, the world rises to ant size around her. Down here the road is a smell kept by tapping antennae, nobody may block the line, and Juno means to follow it to its very end before the timer runs out.",
+      "spine": "Juno follows the ant line to find where the crumbs go, and must mend the road her own shove breaks before she can reach the end.",
+      "protagonist_want": "To follow the ant line to its very end and see where the crumbs go before Mae's ten minutes run out.",
+      "stakes_beat": {
+        "segment": "s2",
+        "cost": "Juno's shove wedges the crust hard in the tunnel doorway, soil grains rain down, and the smell-road breaks, leaving the ant line behind her wandering in wobbly lost loops — and it was her fault.",
+        "undone_in": "s4a and s4b"
+      },
+      "motif": "The line: first a road to follow, then a thing Juno breaks, then a thing she mends and shares.",
+      "accent_carrier": "Mae",
+      "cast": [
+        {
+          "id": "juno",
+          "role_in_story": "The lead; shrinks her viewpoint to ant size, follows the line, blocks the door, and works the fix with her own hands.",
+          "want_here": "To follow the ant line to its very end before Mum's ten minutes are up.",
+          "function": "the_lead",
+          "enters_in": "s1"
+        },
+        {
+          "id": "mae",
+          "role_in_story": "Packing the picnic; her calls mark the ticking clock over the whole adventure, and at the end she stops mid-hurry to crouch and see the line herself.",
+          "want_here": "To get the picnic packed and everyone home on time.",
+          "function": "source_of_friction",
+          "enters_in": "s1"
+        }
+      ],
+      "keepsake": null,
+      "soul": {
+        "theme": "self",
+        "both_true": "Juno got it wrong in front of the whole line when she shoved, and she is still the one who found the way through the door.",
+        "how_it_lives": "In s3 Juno says 'I was wrong about the door' out loud to the broken line and it stings, then she picks up her tool, draws the crumb's true shape in the dirt, and in s4 her own hands make the fix. Being wrong about the door turns out to be part of being the one who sees where the line goes.",
+        "why_none": null
+      },
+      "slots": {
+        "door_tool": {
+          "role": "the tool Juno picks up at the road's edge and uses at the tunnel door",
+          "kind": "playthrough",
+          "ask_child": false,
+          "default": "twig",
+          "allowed_values": [
+            "twig",
+            "leaf"
+          ]
+        }
+      },
+      "selected_materials": [
+        "Ants follow a road made of smell and keep it by tapping the ground with their antennae (moment: s1 — Juno kneels into the line and watches workers tap-tap the road she means to follow).",
+        "One ant can carry a crumb bigger than itself, and the heaviest loads are moved by many ants together, turning them slowly (moment: s2 and s3 — the crust-boulder trundles ahead of her, and later she cannot lift it alone but watches the line rotate a big load).",
+        "Ant nests are tunnels underground, and workers widen tight doorways by carrying out soil grains one at a time (moment: s3 into s4 — a worker totes soil grains past Juno to widen the round door while the fix happens).",
+        "Ant nests have underground chambers where workers carry food deeper into the colony. (moment: s4a — Juno rides the last piece down and sees it disappear into a busy inner chamber.)"
+      ],
+      "segments": [
+        {
+          "id": "s1",
+          "summary": "At picnic pack-up, Mae calls ten minutes and Juno's dropped crust is claimed by a marching ant line; Juno puts her eye level with it and the world rises to ant size, where the road is a smell kept by tapping antennae. By the road's edge lie a twig and a leaf, and Juno reaches toward them.",
+          "character_want": "Follow the ant line to its very end before the timer runs out.",
+          "dramatic_tension": "The crust-boulder is trundling toward a doorway that looks too small, and the clock has started."
+        },
+        {
+          "id": "s2",
+          "summary": "Juno hurries after the crust-boulder to the round doorway in the step-cliff; it clearly will not fit, but she calls it without checking and shoves. The crust wedges hard, soil grains rain down, and the line behind her breaks into wobbly lost loops.",
+          "character_want": "Get the crust through the tunnel door fast.",
+          "dramatic_tension": "The road is broken, the ants are looping lost, and her shove did it."
+        },
+        {
+          "id": "s3",
+          "summary": "Juno says the hard words out loud, tries to lift the crust clear alone and cannot, then watches ants turn a giant load together and stops to draw the crumb's shape in the dirt, seeing it truly: a wedge, fat end first. The {door_tool} is still tight in her fist. Mae's voice floats down: five minutes.",
+          "character_want": "See the problem's true shape and find the real way through.",
+          "dramatic_tension": "She knows the fix now, but the line is still broken and only five minutes are left."
+        },
+        {
+          "id": "s4a",
+          "summary": "Juno breaks the crust into pieces and posts them narrow-end-first until the smell-road mends and the line re-forms. She rides the last piece down to a busy inner chamber, where workers carry it farther into the colony, pops back dusty-kneed as Mae calls time, and, suddenly shy, simply shows Mae the line, and Mae stops to crouch and look.",
+          "character_want": "Reach the end of the line and see where the crumbs go.",
+          "dramatic_tension": "Can she mend the road and still see the pantry before time is called?"
+        },
+        {
+          "id": "s4b",
+          "summary": "Juno breaks the crust into pieces and works alongside the line, passing pieces to the doorway while ants rotate and carry them through and a worker widens the door with soil grains. Being first can wait: she pops back up, tugs Mae over before the timer ends, and crouched together they watch the last piece vanish through the door while Juno whispers that the ants did the heavy part.",
+          "character_want": "Mend the road and share the line with Mae before time runs out.",
+          "dramatic_tension": "Can the road be mended and Mum brought over before the ten minutes end?"
+        }
+      ],
+      "choice_points": [
+        {
+          "id": "c1",
+          "rejoins": false,
+          "asked_by": "juno",
+          "question": "The door is nearly open, the last piece is ready, and Mum's five minutes are nearly gone. What should Juno do? Say: \"Juno should ride the last piece down.\" or \"Juno should go and get Mum.\"",
+          "options": [
+            {
+              "say_word": "Ride down",
+              "spoken_sentence": "Juno should ride the last piece down.",
+              "match_keywords": [
+                "ride",
+                "down"
+              ],
+              "label": "Ride the last piece into the tunnel",
+              "tone_lean": "bold",
+              "curiosity_lean": "what_its_for",
+              "next_segment": "s4a"
+            },
+            {
+              "say_word": "Get Mum",
+              "spoken_sentence": "Juno should go and get Mum.",
+              "match_keywords": [
+                "get",
+                "mum"
+              ],
+              "label": "Pop back up and fetch Mae",
+              "tone_lean": "gentle",
+              "curiosity_lean": "just_experience",
+              "next_segment": "s4b"
+            }
+          ],
+          "question_draft": "The door is open and the last piece is ready, and Mum's time is nearly up. What should Juno do? Say: 'Juno should ride the last piece down.' or 'Juno should go and get Mum.'"
+        }
+      ],
+      "micro_interactions": [
+        {
+          "id": "m1",
+          "after_segment": "s1",
+          "kind": "functional_callback",
+          "prompt": "A twig and a leaf lie beside the ant road, and that crust is already on the move. Juno's hand is reaching out. Which one should she take? Say: \"Juno should take the twig.\" or \"Juno should take the leaf.\"",
+          "options": [
+            {
+              "spoken_sentence": "Juno should take the twig.",
+              "match_keywords": [
+                "twig"
+              ],
+              "label": "Take the twig",
+              "sets_slots": {
+                "door_tool": "twig"
+              },
+              "scout_signal": null,
+              "reaction": "Good pick — a twig can scratch lines in dirt. Juno grabs it and hurries after her crust."
+            },
+            {
+              "spoken_sentence": "Juno should take the leaf.",
+              "match_keywords": [
+                "leaf"
+              ],
+              "label": "Take the leaf",
+              "sets_slots": {
+                "door_tool": "leaf"
+              },
+              "scout_signal": null,
+              "reaction": "A leaf makes a fine little shovel. Juno grabs it and hurries after her crust."
+            }
+          ],
+          "prompt_draft": "A twig and a leaf are lying by the ant road, and the line is already moving. Which should Juno take with her? Say: 'Juno should take the twig.' or 'Juno should take the leaf.'"
+        },
+        {
+          "id": "m2",
+          "after_segment": "s2",
+          "kind": "developmental_probe",
+          "prompt": "The crust is wedged tight, soil is still pattering down, and the poor ants are walking in loopy circles. Juno's shove did all of it. What should she do? Say: \"Juno should say she was wrong.\" or \"Juno should fix it quietly alone.\"",
+          "options": [
+            {
+              "spoken_sentence": "Juno should say she was wrong.",
+              "match_keywords": [
+                "say",
+                "wrong"
+              ],
+              "label": "Say it out loud",
+              "sets_slots": {},
+              "scout_signal": "names the mistake out loud",
+              "reaction": "Saying it out loud is the hard part. Juno gulps and tells the line, 'I was wrong about the door.'"
+            },
+            {
+              "spoken_sentence": "Juno should fix it quietly alone.",
+              "match_keywords": [
+                "fix",
+                "quietly",
+                "alone"
+              ],
+              "label": "Fix it quietly",
+              "sets_slots": {},
+              "scout_signal": "tries to repair quietly by herself",
+              "reaction": "Fixing it quietly feels safer right now. Juno keeps the words in her pocket and grabs the crust to pull."
+            }
+          ],
+          "developmental_domain": "mistake_repair",
+          "erikson_stage": "initiative_vs_guilt",
+          "prompt_draft": "Oh no — the crust is stuck, the ant line is all loopy, and Juno's shove did it. What should she do? Say: 'Juno should say she was wrong.' or 'Juno should fix it quietly alone.'"
+        }
+      ],
+      "safety_beat": "s4: at the real garden step, Mae shows Juno where knees and fingers go so the line can walk around them — calm competence, never a warning.",
+      "cast_dropped": [],
+      "cast_left_out": [
+        {
+          "id": "pickle",
+          "why": "The story stays tight on Juno, Mae, and the ant line; Pickle would have no job in it."
+        }
+      ],
+      "plan_style": "short",
+      "story_mode": "wonder_leap",
+      "stakes_driver": "flaw_driven"
+    },
+    "protagonist_want": "To follow the ant line to its very end and see where the crumbs go before Mae's ten minutes run out.",
+    "stakes_beat": {
+      "segment": "s2",
+      "cost": "Juno's shove wedges the crust hard in the tunnel doorway, soil grains rain down, and the smell-road breaks, leaving the ant line behind her wandering in wobbly lost loops — and it was her fault.",
+      "undone_in": "s4a and s4b"
+    },
+    "resolution": "final",
+    "story_mode": "wonder_leap",
+    "stakes_driver": "flaw_driven",
+    "story_energy": null,
+    "segment_word_ceiling": 220,
+    "pattern_candidates": [
+      "journey",
+      "quiet_hour",
+      "problem_and_fix"
+    ],
+    "premise_first": true,
+    "premise_text": null,
+    "echo_context": {
+      "topic_id": "knowledge_domain.ants",
+      "hops": 2,
+      "has_registry": true,
+      "neighbourhood_story_count": 20,
+      "near_names": [
+        "Pip",
+        "Storyteller",
+        "Grandma",
+        "Grandma June",
+        "Scout",
+        "Elena",
+        "Abuela Rosa",
+        "Monarch Waystation",
+        "Pippin",
+        "Polyp-ella",
+        "Polyp",
+        "Grouper Grumps"
+      ],
+      "near_props": [
+        "what did you find",
+        "jar",
+        "map",
+        "compass",
+        "lantern",
+        "clipboard",
+        "bucket",
+        "notebook",
+        "look closer",
+        "tin",
+        "binoculars",
+        "flashlight"
+      ],
+      "near_titles": [
+        "The Great Puddle Bridge",
+        "Runway Lights for Bees",
+        "The Humming Road to the Hive",
+        "The Great-Grandchild's Map",
+        "The Great Reef Repair & The All-Night Cafe",
+        "Pip and the Too-Tight Shell",
+        "Ravi and the Blue Marble Ride",
+        "The Meadow Behind Grandpa Milo's House",
+        "The Grand Bug Hotel",
+        "The Island That Took Its Time",
+        "The Quiet Splash",
+        "The Door in the Tide Pool"
+      ],
+      "near_openings": [
+        "The rain has stopped.",
+        "The festival tent smelled of grass and warm sugar, and in the middle stood a hive made of glass, so everyone could see the bees.",
+        "When I was nine, my Grandma June kept bees in wooden hives at the edge of a wildflower meadow, and she knew every one of them by name.",
+        "When I was nine, I spent the last week of summer in Abuela Rosa's garden, and that is where this story begins, so that is where we will begin too.",
+        "\"Perfect,\" says Kit, spitting out the snorkel mouthpiece.",
+        "Pip was squeezed."
+      ],
+      "global_names": [
+        "Pip",
+        "Grandpa",
+        "Maya",
+        "Storyteller",
+        "Grandma",
+        "Okafor",
+        "Wren",
+        "Theo",
+        "Grandmother",
+        "Nico",
+        "Dr Okafor",
+        "Sam"
+      ],
+      "global_roles": [
+        "dr (19 stories)",
+        "grandma (18 stories)",
+        "grandpa (18 stories)",
+        "captain (8 stories)",
+        "storyteller (7 stories)",
+        "ranger (6 stories)"
+      ],
+      "global_props": [
+        "what did you find (55 stories)",
+        "map (39 stories)",
+        "notebook (31 stories)",
+        "jar (25 stories)",
+        "lantern (17 stories)",
+        "tin (15 stories)",
+        "magnifying glass (12 stories)",
+        "bucket (11 stories)",
+        "radio (11 stories)",
+        "camera (11 stories)",
+        "photograph (10 stories)",
+        "telescope (9 stories)"
+      ]
+    },
+    "material_sheet": null,
+    "topic_brief": "TOPIC: Ants (knowledge_domain.ants)\nAt this age the topic is: tiny workers in a long line, carrying crumbs bigger than themselves\nWords to use naturally: ant, crumb, line\nAspects worth rotating between: tunnels_underground, carrying_heavy_things, following_trails, the_colony\nNEVER include (own + inherited avoid list): swarm attacks; frightening stings framed as menacing\nWider doors (neighbours a branch could glimpse): Coral Reefs, Volcanic Islands",
+    "trace": [
+      {
+        "kind": "rules",
+        "stage": "topic_brief",
+        "label": "KG · topic brief (from the knowledge graph)",
+        "inputs": {
+          "topic_id": "knowledge_domain.ants",
+          "age": 5,
+          "shape": "single_branch"
+        },
+        "decision": {
+          "brief": "TOPIC: Ants (knowledge_domain.ants)\nAt this age the topic is: tiny workers in a long line, carrying crumbs bigger than themselves\nWords to use naturally: ant, crumb, line\nAspects worth rotating between: tunnels_underground, carrying_heavy_things, following_trails, the_colony\nNEVER include (own + inherited avoid list): swarm attacks; frightening stings framed as menacing\nWider doors (neighbours a branch could glimpse): Coral Reefs, Volcanic Islands"
+        }
+      },
+      {
+        "kind": "rules",
+        "stage": "teller_rule",
+        "label": "3e · tellers this cast allows (rules, no model)",
+        "inputs": {
+          "cast": [
+            "juno",
+            "mae",
+            "pickle"
+          ],
+          "storytellers_in_cast": []
+        },
+        "decision": {
+          "allowed": [
+            "named_hero"
+          ]
+        }
+      },
+      {
+        "kind": "rules",
+        "stage": "echo",
+        "label": "3c · anti-echo: what the 20 nearby stories used (rules, no model)",
+        "inputs": {
+          "hops": 2,
+          "neighbourhood_topics": [
+            "knowledge_domain.animal_homes",
+            "knowledge_domain.ants",
+            "knowledge_domain.bees",
+            "knowledge_domain.beetles",
+            "knowledge_domain.butterflies",
+            "knowledge_domain.camouflage",
+            "knowledge_domain.coral_reefs",
+            "knowledge_domain.crabs",
+            "knowledge_domain.crickets",
+            "knowledge_domain.dragonflies",
+            "knowledge_domain.earth_from_space",
+            "knowledge_domain.fireflies",
+            "knowledge_domain.flowers_and_pollination",
+            "knowledge_domain.insects",
+            "knowledge_domain.islands",
+            "knowledge_domain.ladybugs",
+            "knowledge_domain.ocean_animals",
+            "knowledge_domain.sea_turtles",
+            "knowledge_domain.volcanic_islands",
+            "knowledge_domain.volcanoes"
+          ]
+        },
+        "decision": {
+          "near_names": [
+            "Pip",
+            "Storyteller",
+            "Grandma",
+            "Grandma June",
+            "Scout",
+            "Elena",
+            "Abuela Rosa",
+            "Monarch Waystation",
+            "Pippin",
+            "Polyp-ella",
+            "Polyp",
+            "Grouper Grumps"
+          ],
+          "near_props": [
+            "what did you find",
+            "jar",
+            "map",
+            "compass",
+            "lantern",
+            "clipboard",
+            "bucket",
+            "notebook",
+            "look closer",
+            "tin",
+            "binoculars",
+            "flashlight"
+          ],
+          "near_titles": [
+            "The Great Puddle Bridge",
+            "Runway Lights for Bees",
+            "The Humming Road to the Hive",
+            "The Great-Grandchild's Map",
+            "The Great Reef Repair & The All-Night Cafe",
+            "Pip and the Too-Tight Shell",
+            "Ravi and the Blue Marble Ride",
+            "The Meadow Behind Grandpa Milo's House",
+            "The Grand Bug Hotel",
+            "The Island That Took Its Time",
+            "The Quiet Splash",
+            "The Door in the Tide Pool"
+          ],
+          "near_openings": [
+            "The rain has stopped.",
+            "The festival tent smelled of grass and warm sugar, and in the middle stood a hive made of glass, so everyone could see the bees.",
+            "When I was nine, my Grandma June kept bees in wooden hives at the edge of a wildflower meadow, and she knew every one of them by name.",
+            "When I was nine, I spent the last week of summer in Abuela Rosa's garden, and that is where this story begins, so that is where we will begin too.",
+            "\"Perfect,\" says Kit, spitting out the snorkel mouthpiece.",
+            "Pip was squeezed."
+          ],
+          "global_names": [
+            "Pip",
+            "Grandpa",
+            "Maya",
+            "Storyteller",
+            "Grandma",
+            "Okafor",
+            "Wren",
+            "Theo",
+            "Grandmother",
+            "Nico",
+            "Dr Okafor",
+            "Sam"
+          ],
+          "global_roles": [
+            "dr (19 stories)",
+            "grandma (18 stories)",
+            "grandpa (18 stories)",
+            "captain (8 stories)",
+            "storyteller (7 stories)",
+            "ranger (6 stories)"
+          ],
+          "global_props": [
+            "what did you find (55 stories)",
+            "map (39 stories)",
+            "notebook (31 stories)",
+            "jar (25 stories)",
+            "lantern (17 stories)",
+            "tin (15 stories)",
+            "magnifying glass (12 stories)",
+            "bucket (11 stories)",
+            "radio (11 stories)",
+            "camera (11 stories)",
+            "photograph (10 stories)",
+            "telescope (9 stories)"
+          ]
+        }
+      },
+      {
+        "kind": "model",
+        "stage": "outline",
+        "label": "1–4 · plan REUSED from catalog_250_plans/99_ants_age5__planonce_hybrid_cast_soul_premise_tournament__k3_v9.json (no planning call)",
+        "model": "moonshotai/kimi-k3",
+        "prompt": "You are designing one single-branch children's story, then outlining it. Do not write prose yet.\n\nTOPIC: Ants (knowledge_domain.ants)\nAt this age the topic is: tiny workers in a long line, carrying crumbs bigger than themselves\nWords to use naturally: ant, crumb, line\nAspects worth rotating between: tunnels_underground, carrying_heavy_things, following_trails, the_colony\nNEVER include (own + inherited avoid list): swarm attacks; frightening stings framed as menacing\nWider doors (neighbours a branch could glimpse): Coral Reefs, Volcanic Islands\n\nAge: 5. Choice points: 1.\n\n--- WORLD & IMAGINATION (WONDER LEAP) ---\nThe world around these children is quietly porous. Put the lead physically INSIDE the topic's own world, scale, time, or phenomenon so the real rules of that place directly cause the trouble and wonder — never leave them outside viewing a replica, demo, or ordinary human-scale substitute.\nOPENING PREMISE & ENTRY BRIDGE (essential for audio listeners of 5): NEVER drop a 5-year-old cold into an extraordinary place with zero context. Open s1 with a crisp, playful 2–3 sentence orienting premise (no tedious commute) answering: (1) HOW or WHY the kids entered this place in one imaginative brushstroke, (2) any key world rule that governs what happens here, and (3) the lead's concrete goal — so the listening child immediately thinks 'Oh! That's what's happening!' No superpowers: once they arrive, real physics, real biology, and real human feelings hold, and the child solves the setback with their own wits and hands.\n\n--- 1. PATTERN ---\nPick the pattern this topic's material can best feed for a child of 5:\n  - journey: Being taken somewhere amazing; the movement itself is the plot.\n  - quiet_hour: Almost nothing happens, beautifully. A mood, a small encounter, a warm glow.\n  - problem_and_fix: Something is wrong or blocked; try, fail differently, try again, solve it.\nBeats in order (jobs to accomplish, not a script):\n  journey: who the lead is and where they stand -> the way in -> a marvel that could only be here -> deeper, and stranger -> the place the whole trip was heading for -> warm landing, one discovery carried home\n  quiet_hour: the lead settled somewhere, with one small thing to wait for -> the waiting, made pleasurable -> the first sign -> the small wonder itself -> it passes, gently -> warm landing\n  problem_and_fix: the ordinary thing the lead cares about -> the snag arrives -> a first try that charmingly does not work -> what the failure revealed -> the try that works, earned by that clue -> warm landing\n\n--- 2. TRUE MATERIAL ---\nChoose 3 to 4 distinct, cool, age-right facts covering different aspects of this subject (not the same single fact repeated), clear of any avoid items in the topic brief. Spread them across different segments so a listener discovers several fascinating things naturally through action, sensory noticing, and curiosity — never as a stiff lecture or trivia dump, and never cram extra facts if fewer fit the story more naturally. Tie each fact to a concrete story moment: \"<fact> (moment: <what the lead sees, tries, asks, or is shown, and in which segment>)\". A grown-up may explain a fact when the lead asks, looks confused, or has tried first; facts never arrive as an unasked list.\n\n--- 3. TELLER ---\nTeller: named_hero — Third person about the lead. The narrator never addresses the listening child. A character in the scene asks the choice questions.\n\n--- 3b. WHO IS IN IT (the cast) ---\nThe cast is dealt, not invented. Stage the people below; the lead's want is the protagonist_want.\n--- THE CAST (these people, and no other named humans) ---\n\nJuno, 8 — the lead: MUST appear; the story is about what THEY want\n  who they are to the others: The middle one;\n  temperament: To be the first to notice something real in living things or old places, and to be believed when she says so.\n  flaw: Calls out a discovery before checking twice, then hates having to take it back.\n  but also: When she really is right, she goes unexpectedly shy and quietly hands the credit to a younger kid.\n  personality expressions dealt for THIS story (pick whichever ONE fits this topic's world best; ignore the other):\n    - Sketching a pattern or creature behavior to work out what is really happening\n    - Going unexpectedly shy when she nails a discovery and nudging a younger kid to take the spotlight\n  voice: Fast. Questions come in threes. Stops herself and restarts.\n  at 5-6: Wants to be first; sulks for one paragraph when she isn't.\n  never: recites what a creature is; she draws it, or watches it do something\n\nMae, adult, forties — available: also in the story if it needs them, with a want of their own\n  knows about: The body — what it does, what it can take, what a temperature or a limp means.\n  how they share it: Through the body, fast. Puts the child's hand on the thing (\"Here. What do you feel?\"), has them run to the gate and back and feel again. She catches herself about to finish the child's sentence and stops. She reads a body right and a mood wrong, because she is faster than the people around her.\n  temperament: To get everyone where they're going, in one piece and on time.\n  flaw: Hurries. Decides for people. Finishes a child's sentence with the wrong ending.\n  but also: She is the one who stops the whole outing for one lost mitten, and the one who notices the child nobody else has noticed is quiet.\n  voice: Short commands softened by a joke. When she's wrong she laughs first, then says it plainly.\n  at 5-6: Hurries, and then stops for the small thing.\n  never: is called \"Dr\" in the text; she is Mum, or her name\n  never: gives the answer before the child has had a go; when a guess is wrong she says what was right about it first\n  never: the story is about illness; her ward stays offstage\n\nPickle: Slow, deaf in one ear, follows Bo. Present when a story is at home; never joins an outing unless the story is about him being lost. Available; may appear; never the subject.\n\nCast rules: the lead MUST appear and drives what happens; others are AVAILABLE only if needed. No new named humans (unnamed world people—cook, teacher, pilot—are welcome; animals/creatures may be named while keeping real biology). Never mention anyone from a card's 'who they are' line who has no card above. Grown-ups share knowledge when the child asks or tries first, never taking over or lecturing. Write each person's want_here fresh for THIS scene — every prop, creature, or activity must belong organically to this setting and be clearly introduced for a first-time listener.\n\nRecord in \"cast\" exactly the people from this block you stage, by registry id, each with role_in_story, want_here (one concrete thing they want in THIS story), a function (what the story needs them for) and the segment they first enter. A staged person is never a silent prop: if you cannot name their function, do not stage them. Every person from this block you do NOT stage goes in \"left_out\" with one plain reason.\n\n--- 3c. THE QUESTION UNDER THE STORY ---\nA story worth hearing twice stands between two things that are both true, and does not choose. Below are three such tensions. Choose ONE that this topic's material and this cast can carry, or none if none fits (say why). Write the two truths of THIS story in your own words (not a line from the list), joined by 'and', and how they live here in one moment the lead does or notices. Nobody in the story states the two truths or resolves them. Record it as \"soul\".\nThe soul is a quiet thread, not the plot. The plot is the lead's want and stakes; do not force the want, the setback, or the choices to fit the theme. A theme that lives only in a remark or in the last line does not count; it has to be in something that happens.\n  - id=\"self\" (What I can do): It did not work when I tried, and I am still someone who can do it.\n      the question under it: What can I do by myself, and what does trying tell me about who I am?\n      at this age it tends to live as: The lead tries something they want to do, with their own hands. It works and they feel sure of themselves; or it goes wrong, they look straight at what went wrong, and a grown-up helps only after the lead has had a go.\n      the trap: An adult tells the child who they are or how clever they are; or the grown-up does the hard part for them.\n  - id=\"courage\" (Daring to try): I was a bit scared to try it, and I tried it anyway, in the safe way.\n      the question under it: Do I dare to try the thing I want to do, and can I still try after someone tells me I did it wrong?\n      at this age it tends to live as: The lead wants to do something new (the climbing frame, the cold water, saying hello to a new child) and does it a little way, in a safe place, with someone near.\n      the trap: Ignoring a safety rule is called brave; or the correction is shown as unfair; or going ahead is praised as brave afterwards.\n  - id=\"time\" (Waiting): I wanted it right now, and it was better because I waited.\n      the question under it: Why is waiting so hard, and what happens when I wait?\n      at this age it tends to live as: The lead wants something now (the cake out of the oven, the seed to come up, a turn on the swing) and has to wait. They find something to do with their hands while they wait.\n      the trap: The wait is skipped, or the reward comes early as a surprise, or someone says good things come to those who wait.\n\n--- 4. OUTLINE ---\nCRAFT RULES THAT SHAPE THE OUTLINE:\n- The opening establishes who the story is about, where they are, and the pull that takes them in.\n- A character asks each choice question in their own voice.\n- The two options of a choice differ in kind, not in size of the same thing, and their say-words must not sound alike.\n- Both endings land cleanly and differ in what happens (a setback does not need to be completely undone; a keepsake is optional).\n- Third-person narration about the lead (no 'we/us/our' outside dialogue; inside a storyteller's tale, the storyteller says 'I').\n- Where the story visits a real place a child could stand in, a character shows once, lightly, that they know where to stand. Competence, never warning.\n\n\nTHE WANT, UNITY, AND COST:\n- ONE unifying situation & goal: build the whole story (s1 through s4) around ONE clear occasion/activity and ONE concrete, tangible thing the lead wants to reach, make, find, or experience — never an abstract goal ('understand', 'prove', 'explain'), never a pasted character-card tic, and never a scattered chain of props introduced in s1 and abandoned in s2. Every person, group, prop, and scale detail must be grounded clearly on first appearance for a first-time audio listener.\n- Real cost: one concrete setback, miss, wrong turn, or refusal lands in s2a/s2b/s3 (never the s1 opening) and is felt, never brushed off. Magic never fixes the setback — the child handles or adapts to it with their own wits, patience, and hands. No peril or menace.\n- Grown-ups have a small want of their own and never take over the child's activity.\nTHE SIZE OF THE COST: At this age a cost is active and concrete: missing the first chance (a train stop, a creature hiding, a slippery grab), a wrong turn or guess that yields the next turn, a trade or wait, or a build/rescue that slips. Never shame, never a telling-off, never a loss bigger than the afternoon.\n\nWHERE THE TURN LANDS: in the FINAL segment. The cost is still unrepaired when the segment before it ends; the last segment earns the repair, adaptation, or landing. Do not resolve early. (For this story that means: s4a and s4b.)\n\n--- ALREADY USED NEARBY — AVOID REPEATING ---\n20 nearby stories already exist. Choose a fresh title and fresh props:\nProps already used nearby: jar, map, compass, lantern, clipboard, bucket, notebook, tin, binoculars, flashlight.\nTitles already taken nearby: “The Great Puddle Bridge”; “Runway Lights for Bees”; “The Humming Road to the Hive”; “The Great-Grandchild's Map”; “The Great Reef Repair & The All-Night Cafe”; “Pip and the Too-Tight Shell”; “Ravi and the Blue Marble Ride”; “The Meadow Behind Grandpa Milo's House”; “The Grand Bug Hotel”; “The Island That Took Its Time”; “The Quiet Splash”; “The Door in the Tide Pool”.\nOverused props library-wide: map (39 stories), notebook (31 stories), jar (25 stories), lantern (17 stories), tin (15 stories), magnifying glass (12 stories), bucket (11 stories), radio (11 stories).\n\nThe story uses a SINGLE REAL BRANCH (no mid-story rejoin): s1 -> s2 -> s3 -> c1 (splits) -> s4a or s4b (two genuinely different endings). Segments s1, s2, and s3 form one unbroken rising story (opening hook -> exploration and real setback -> peak tension right before the climax). Then c1 invites the child to choose how the climax unfolds: s4a and s4b must differ in what HAPPENS (two genuinely distinct actions/resolutions — never identical openings that only swap a helper's prop), not only in mood. c1's question must address the child listener directly and model two natural full-sentence replies (`spoken_sentence`).\n\nHOW MUCH THE PLAN SAYS: a crisp blueprint, not a draft. A writer turns this plan into prose, so leave scene craft to them. For each segment write 1–2 tight blueprint sentences (~30–55 words) saying what turns and where things stand when the segment ends — no dialogue lines, no similes, no jokes, and no blow-by-blow choreography. Keep every causal link clear (never compress away why something happens or how the world works). Say each thing once: what is in opening_premise, protagonist_want, stakes_beat, keepsake, or selected_materials does not need to be repeated in segment lines. Everywhere else in the JSON, keep each field to one short plain sentence; selected_materials holds 3 to 4 distinct facts, each a plain statement a grown-up would agree is true. Use everyday words: the plan is read by the writer, and its words end up in a story for a child of 5.\n\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema:\n{\n  \"pattern\": \"<one of: journey, quiet_hour, problem_and_fix>\",\n  \"pattern_why\": \"<one plain sentence>\",\n  \"teller\": \"<one of: named_hero>\",\n  \"title\": \"<2 to 5 vivid, warm, memorable words evoking the heart of this story; avoid putting a character's name in the title unless it truly cannot work without one (most titles should have NO character name), and avoid formulaic 'The X That Y', 'The X of/in/on the Y', or repetitive number-plus-noun patterns>\",\n  \"opening_premise\": \"<1-2 crisp sentences preserving HOW/WHY the lead enters this setting and any key world rule from the brainstorm, so a first-time audio listener immediately pictures what is happening>\",\n  \"spine\": \"<the one thread holding it together, one line>\",\n  \"protagonist_want\": \"<ONE concrete, tangible thing the LEAD is trying to get, make, reach, or do — never 'understand', 'explain', 'prove', 'finish a chart showing why', or a feeling-word>\",\n  \"stakes_beat\": {\"segment\": \"<s2 or s3 — where the cost lands, never the s1 opening snag>\", \"cost\": \"<what is lost, broken, missed, traded, or refused — concrete>\", \"undone_in\": \"<segment id where it is repaired or adapted to, or null if left open>\"},\n  \"motif\": \"<the single image grown through the story>\",\n  \"cast\": [{\"id\": \"<registry id from THE CAST block; the lead always>\", \"role_in_story\": \"<what they do in this story>\", \"want_here\": \"<one concrete thing they want in THIS story>\", \"function\": \"<one of: source_of_friction | keepsake_giver | knows_the_place | asks_the_choice | foil | carer | the_lead>\", \"enters_in\": \"<segment id where they first appear>\"}],\n  \"keepsake\": <null, unless the story itself produces a small thing that goes home; then {\"item\": \"<a thing the lead has already seen or handled earlier>\", \"from\": \"<'found', 'made', or the registry id of who gives it>\", \"why\": \"<one short phrase: what it has to do with what happened>\"}. Prefer a thing the lead finds or makes. Never a reward, a certificate or a token handed over to mark a lesson.>,\n  \"left_out\": [{\"id\": \"<a registry id from THE CAST block you did NOT stage>\", \"why\": \"<one plain sentence>\"}],\n  \"soul\": {\"theme\": \"<one of the dealt theme ids, or null>\", \"both_true\": \"<the two truths of THIS story, in your words, joined by 'and'>\", \"how_it_lives\": \"<two sentences: the moment that carries it (what the lead does or notices) and the segment it happens in; and what it means to the lead there>\", \"why_none\": \"<only if theme is null>\"},\n  \"slots\": {\"<slot_name>\": {\"role\": \"<what the child picked in playful_callback>\", \"kind\": \"playthrough\", \"ask_child\": false, \"default\": \"<option A value>\", \"allowed_values\": [\"<option A value>\", \"<option B value>\"]}},\n  \"selected_materials\": [\"<fact> (moment: <what the lead sees, tries, asks or is shown, and where>)\"],\n  \"segments\": [{\"id\": \"s1\", \"summary\": \"<1-2 crisp blueprint sentences (~30-55 words): what turns and where things stand when this segment ends — never a full prose paragraph>\", \"character_want\": \"<one crisp concrete pursuit>\", \"dramatic_tension\": \"<one crisp line: what is still open>\"}],\n  \"choice_points\": [{\"id\": \"c1\", \"rejoins\": false, \"asked_by\": \"<the person in the scene who asks>\", \"question\": \"<direct-to-child draft modeling both full-sentence options; prose writer writes the final spoken line>\", \"options\": [{\"say_word\": \"<1-2 words>\", \"spoken_sentence\": \"<short natural full sentence the child says back>\", \"match_keywords\": [\"<keyword>\"], \"label\": \"<what the child chooses>\", \"tone_lean\": \"bold|gentle\", \"curiosity_lean\": \"how_it_works|what_its_for|just_experience\", \"next_segment\": \"s4a\"}]}],\n  \"micro_interactions\": [{\"id\": \"m1\", \"after_segment\": \"s1\", \"kind\": \"functional_callback|science_prediction|perspective_read|clue_detective|developmental_probe\", \"developmental_domain\": \"<only for developmental_probe, else null>\", \"erikson_stage\": \"<only for developmental_probe, else null>\", \"prompt\": \"<direct-to-child spoken prompt modeling both full-sentence options>\", \"options\": [{\"spoken_sentence\": \"<full sentence the child says back>\", \"match_keywords\": [\"<keyword>\"], \"label\": \"<short label>\", \"sets_slots\": {\"<slot_name>\": \"<value>\"}, \"scout_signal\": \"<plain signal tag for developmental_probe, else null>\", \"reaction\": \"<1-3 warm spoken sentences flowing right back into the story>\"}]}],\n  \"safety_beat\": \"<where calm competence is shown, or 'not needed: setting is not a real place a child could stand in'>\"\n}\nInclude all five segments (s1, s2, s3, s4a, s4b) and the single climax choice point c1 (with exactly two options leading to s4a and s4b). Include every requested light micro-interaction with strictly two full-sentence A/B options.\n",
+        "response": "{\"pattern\": \"problem_and_fix\", \"pattern_why\": \"A blocked tunnel doorway, a failed shove, a clue gathered by watching the ants, and an earned hands-on fix give a five-year-old a clean problem-and-fix spine.\", \"teller\": \"named_hero\", \"tone\": {\"dominant\": \"curious_wonder\", \"accent\": \"cozy\"}, \"title\": \"Where the Crumbs Go\", \"opening_premise\": \"At picnic pack-up time, Mae calls 'Ten minutes, June-bug!' and Juno's dropped sandwich crust is claimed by a marching ant line; when Juno puts her eye level with the marchers, the world rises to ant size around her. Down here the road is a smell kept by tapping antennae, nobody may block the line, and Juno means to follow it to its very end before the timer runs out.\", \"spine\": \"Juno follows the ant line to find where the crumbs go, and must mend the road her own shove breaks before she can reach the end.\", \"protagonist_want\": \"To follow the ant line to its very end and see where the crumbs go before Mae's ten minutes run out.\", \"stakes_beat\": {\"segment\": \"s2\", \"cost\": \"Juno's shove wedges the crust hard in the tunnel doorway, soil grains rain down, and the smell-road breaks, leaving the ant line behind her wandering in wobbly lost loops — and it was her fault.\", \"undone_in\": \"s4a and s4b\"}, \"motif\": \"The line: first a road to follow, then a thing Juno breaks, then a thing she mends and shares.\", \"accent_carrier\": \"Mae\", \"cast\": [{\"id\": \"juno\", \"role_in_story\": \"The lead; shrinks her viewpoint to ant size, follows the line, blocks the door, and works the fix with her own hands.\", \"want_here\": \"To follow the ant line to its very end before Mum's ten minutes are up.\", \"function\": \"the_lead\", \"enters_in\": \"s1\"}, {\"id\": \"mae\", \"role_in_story\": \"Packing the picnic; her calls mark the ticking clock over the whole adventure, and at the end she stops mid-hurry to crouch and see the line herself.\", \"want_here\": \"To get the picnic packed and everyone home on time.\", \"function\": \"source_of_friction\", \"enters_in\": \"s1\"}], \"keepsake\": null, \"soul\": {\"theme\": \"self\", \"both_true\": \"Juno got it wrong in front of the whole line when she shoved, and she is still the one who found the way through the door.\", \"how_it_lives\": \"In s3 Juno says 'I was wrong about the door' out loud to the broken line and it stings, then she picks up her tool, draws the crumb's true shape in the dirt, and in s4 her own hands make the fix. Being wrong about the door turns out to be part of being the one who sees where the line goes.\", \"why_none\": null}, \"slots\": {\"door_tool\": {\"role\": \"the tool Juno picks up at the road's edge and uses at the tunnel door\", \"kind\": \"playthrough\", \"ask_child\": false, \"default\": \"twig\", \"allowed_values\": [\"twig\", \"leaf\"]}}, \"selected_materials\": [\"Ants follow a road made of smell and keep it by tapping the ground with their antennae (moment: s1 — Juno kneels into the line and watches workers tap-tap the road she means to follow).\", \"One ant can carry a crumb bigger than itself, and the heaviest loads are moved by many ants together, turning them slowly (moment: s2 and s3 — the crust-boulder trundles ahead of her, and later she cannot lift it alone but watches the line rotate a big load).\", \"Ant nests are tunnels underground, and workers widen tight doorways by carrying out soil grains one at a time (moment: s3 into s4 — a worker totes soil grains past Juno to widen the round door while the fix happens).\", \"Ant nests have underground chambers where workers carry food deeper into the colony. (moment: s4a — Juno rides the last piece down and sees it disappear into a busy inner chamber.)\"], \"segments\": [{\"id\": \"s1\", \"summary\": \"At picnic pack-up, Mae calls ten minutes and Juno's dropped crust is claimed by a marching ant line; Juno puts her eye level with it and the world rises to ant size, where the road is a smell kept by tapping antennae. By the road's edge lie a twig and a leaf, and Juno reaches toward them.\", \"character_want\": \"Follow the ant line to its very end before the timer runs out.\", \"dramatic_tension\": \"The crust-boulder is trundling toward a doorway that looks too small, and the clock has started.\"}, {\"id\": \"s2\", \"summary\": \"Juno hurries after the crust-boulder to the round doorway in the step-cliff; it clearly will not fit, but she calls it without checking and shoves. The crust wedges hard, soil grains rain down, and the line behind her breaks into wobbly lost loops.\", \"character_want\": \"Get the crust through the tunnel door fast.\", \"dramatic_tension\": \"The road is broken, the ants are looping lost, and her shove did it.\"}, {\"id\": \"s3\", \"summary\": \"Juno says the hard words out loud, tries to lift the crust clear alone and cannot, then watches ants turn a giant load together and stops to draw the crumb's shape in the dirt, seeing it truly: a wedge, fat end first. The {door_tool} is still tight in her fist. Mae's voice floats down: five minutes.\", \"character_want\": \"See the problem's true shape and find the real way through.\", \"dramatic_tension\": \"She knows the fix now, but the line is still broken and only five minutes are left.\"}, {\"id\": \"s4a\", \"summary\": \"Juno breaks the crust into pieces and posts them narrow-end-first until the smell-road mends and the line re-forms. She rides the last piece down to a busy inner chamber, where workers carry it farther into the colony, pops back dusty-kneed as Mae calls time, and, suddenly shy, simply shows Mae the line, and Mae stops to crouch and look.\", \"character_want\": \"Reach the end of the line and see where the crumbs go.\", \"dramatic_tension\": \"Can she mend the road and still see the pantry before time is called?\"}, {\"id\": \"s4b\", \"summary\": \"Juno breaks the crust into pieces and works alongside the line, passing pieces to the doorway while ants rotate and carry them through and a worker widens the door with soil grains. Being first can wait: she pops back up, tugs Mae over before the timer ends, and crouched together they watch the last piece vanish through the door while Juno whispers that the ants did the heavy part.\", \"character_want\": \"Mend the road and share the line with Mae before time runs out.\", \"dramatic_tension\": \"Can the road be mended and Mum brought over before the ten minutes end?\"}], \"choice_points\": [{\"id\": \"c1\", \"rejoins\": false, \"asked_by\": \"juno\", \"question\": \"The door is open and the last piece is ready, and Mum's time is nearly up. What should Juno do? Say: 'Juno should ride the last piece down.' or 'Juno should go and get Mum.'\", \"options\": [{\"say_word\": \"Ride down\", \"spoken_sentence\": \"Juno should ride the last piece down.\", \"match_keywords\": [\"ride\", \"down\"], \"label\": \"Ride the last piece into the tunnel\", \"tone_lean\": \"bold\", \"curiosity_lean\": \"what_its_for\", \"next_segment\": \"s4a\"}, {\"say_word\": \"Get Mum\", \"spoken_sentence\": \"Juno should go and get Mum.\", \"match_keywords\": [\"get\", \"mum\"], \"label\": \"Pop back up and fetch Mae\", \"tone_lean\": \"gentle\", \"curiosity_lean\": \"just_experience\", \"next_segment\": \"s4b\"}]}], \"micro_interactions\": [{\"id\": \"m1\", \"after_segment\": \"s1\", \"kind\": \"functional_callback\", \"prompt\": \"A twig and a leaf are lying by the ant road, and the line is already moving. Which should Juno take with her? Say: 'Juno should take the twig.' or 'Juno should take the leaf.'\", \"options\": [{\"spoken_sentence\": \"Juno should take the twig.\", \"match_keywords\": [\"twig\"], \"label\": \"Take the twig\", \"sets_slots\": {\"door_tool\": \"twig\"}, \"scout_signal\": null, \"reaction\": \"Good pick — a twig can scratch lines in dirt. Juno grabs it and hurries after her crust.\"}, {\"spoken_sentence\": \"Juno should take the leaf.\", \"match_keywords\": [\"leaf\"], \"label\": \"Take the leaf\", \"sets_slots\": {\"door_tool\": \"leaf\"}, \"scout_signal\": null, \"reaction\": \"A leaf makes a fine little shovel. Juno grabs it and hurries after her crust.\"}]}, {\"id\": \"m2\", \"after_segment\": \"s2\", \"kind\": \"developmental_probe\", \"prompt\": \"Oh no — the crust is stuck, the ant line is all loopy, and Juno's shove did it. What should she do? Say: 'Juno should say she was wrong.' or 'Juno should fix it quietly alone.'\", \"options\": [{\"spoken_sentence\": \"Juno should say she was wrong.\", \"match_keywords\": [\"say\", \"wrong\"], \"label\": \"Say it out loud\", \"sets_slots\": {}, \"scout_signal\": \"names the mistake out loud\", \"reaction\": \"Saying it out loud is the hard part. Juno gulps and tells the line, 'I was wrong about the door.'\"}, {\"spoken_sentence\": \"Juno should fix it quietly alone.\", \"match_keywords\": [\"fix\", \"quietly\", \"alone\"], \"label\": \"Fix it quietly\", \"sets_slots\": {}, \"scout_signal\": \"tries to repair quietly by herself\", \"reaction\": \"Fixing it quietly feels safer right now. Juno keeps the words in her pocket and grabs the crust to pull.\"}], \"developmental_domain\": \"mistake_repair\", \"erikson_stage\": \"initiative_vs_guilt\"}], \"safety_beat\": \"s4: at the real garden step, Mae shows Juno where knees and fingers go so the line can walk around them — calm competence, never a warning.\", \"cast_dropped\": [], \"cast_left_out\": [{\"id\": \"pickle\", \"why\": \"The story stays tight on Juno, Mae, and the ant line; Pickle would have no job in it.\"}], \"plan_style\": \"short\", \"story_mode\": \"wonder_leap\", \"stakes_driver\": \"flaw_driven\"}",
+        "attempts": 0,
+        "elapsed_seconds": 0.0,
+        "error": null,
+        "reused": true
+      },
+      {
+        "kind": "model",
+        "stage": "prose",
+        "label": "5 · prose — all segments",
+        "model": "moonshotai/kimi-k3",
+        "prompt": "Write the complete prose for a children's story that will be HEARD aloud, not read. Write all segments in this one reply so the voice, controlling image, and facts stay consistent from start to finish.\n\n# Segment Writing Guide\n\nWrite a children's story meant to be **heard aloud**, not read silently. Every sentence should make a child of the given age lean in rather than drift.\n\n## Voice, rhythm, and age register\n- Tell the story in the **third person** about the lead. Never use \"we\", \"us\", \"our\", or \"let's\" in the narration. Characters may say \"we\" inside spoken dialogue. (The only exception is a storyteller's tale, where the storyteller says \"I\".)\n- **Vary sentence length and rhythm.** Build a picture with a longer sentence, then land the moment with a short one. Never write a string of flat, same-length sentences (such as four-word sentences stacked in a row).\n- **Match register to the listener's age.** Younger children (3–6) enjoy crisp action, short and medium sentences, and occasional playful repetition. Older children (9–12) need fuller syntax, real ideas, and quieter beats—never talk down to them with primer-level sentences or childish decoration.\n- Use everyday words the listener knows. When a topic word or real name is unfamiliar, show or briefly explain what it means in the same sentence or the next.\n\n## Craft, specificity, and character\n- **Let dialogue and physical action carry the scene.** Avoid flat summary narration (\"he looked at X, he looked at Y, he thought hard\"). Show what people do, notice, and say.\n- **Use concrete, fresh sensory details** drawn from a child's everyday world—what a thing feels like, weighs, sounds like, or looks like. Never repeat the same simile, joke, or character tic across segments; keep each beat fresh and particular to this story.\n- **Make characters sound like themselves.** Use their habits and voice naturally when the moment invites it, not as a mechanical tag repeated in every scene.\n- **Introduce grown-ups briefly** the first time they appear (who they are or what they are doing at their place), so a child starting with this story can follow. Children need no introduction.\n- **Grown-ups speak in complete sentences** a child can follow. They answer when the child asks, help after the child has tried, and share why a thing is interesting—never explaining before the child has looked or tried, never delivering the whole answer in a long speech, and never restating what the child has already worked out.\n- Do not refer to a character's habit or history unless the sentence makes sense on its own to a first-time listener.\n\n## Story tension, facts, and safety\n- The plan fixes only where each segment ends. Invent the small incidents, dialogue, and sensory details along the way.\n- **Let the topic arrive through doing, trying, and noticing.** The child works out the discovery through action rather than having a grown-up hand it over or announce facts out of nowhere.\n- **No morals or takeaways anywhere.** Neither the narrator nor any character may state what the story or a mistake \"teaches\" (in dialogue or narration, at any point in the story—not only in the final paragraph). Do not repeat the same catchphrase or refrain across segments.\n- **Make the cost felt.** When something goes wrong, misses, or is refused, let it land in the character's body and in what they do next—do not brush it off in the next sentence.\n- Keep every physical and topic fact **true and consistent** (the same colours, numbers, times, and objects throughout).\n- Stay completely clear of the topic's avoid list. No injury detail, peril, menace, or scolding. In a real place a child could stand in, show calm, matter-of-fact competence once without fear or warning.\n- Feelings are mostly shown through what people do and say. If the story's underlying theme is about an emotion, name the feeling plainly once or twice beside what the body does.\n- Never use developmental evaluation words: assessment, mastery, milestone, delayed, gifted, grade level.\n\n## Choices and endings\n- When asked to write a choice question, write it as the last spoken line of the scene, by a character present, naming both options in words the child can say back. Do not repeat the question inside the segment.\n- Before the final paragraph of an ending, make clear how the lead's want turned out. End on a plain physical detail or action—never on a lesson, moral, or realisation. If an object goes home, it must have appeared earlier.\n- The two endings must differ in what happens and share no sentences.\n\n## Audio format\n- Break each segment into **several short paragraphs** (one beat or spoken line per paragraph), separated by a blank line. Never return one unbroken block.\n- Use plain spellings for text-to-speech: no markdown, no asterisks, no parentheses or stage directions, no stretched spellings, no word repeated three times, and no invented sound-words.\n\n\n--- THIS STORY ---\nTOPIC: Ants (knowledge_domain.ants)\nAt this age the topic is: tiny workers in a long line, carrying crumbs bigger than themselves\nWords to use naturally: ant, crumb, line\nAspects worth rotating between: tunnels_underground, carrying_heavy_things, following_trails, the_colony\nNEVER include (own + inherited avoid list): swarm attacks; frightening stings framed as menacing\nWider doors (neighbours a branch could glimpse): Coral Reefs, Volcanic Islands\nPattern: problem_and_fix. Teller: named_hero. Tone: curious_wonder + cozy. Age: 5.\nTitle: Where the Crumbs Go\nOpening premise & world entry (ground this cleanly in s1 so a first-time audio listener immediately gets it): At picnic pack-up time, Mae calls 'Ten minutes, June-bug!' and Juno's dropped sandwich crust is claimed by a marching ant line; when Juno puts her eye level with the marchers, the world rises to ant size around her. Down here the road is a smell kept by tapping antennae, nobody may block the line, and Juno means to follow it to its very end before the timer runs out.\nMotif to grow: The line: first a road to follow, then a thing Juno breaks, then a thing she mends and shares.\nWhat the lead wants: To follow the ant line to its very end and see where the crumbs go before Mae's ten minutes run out.\nWhat it costs: lands in s2: Juno's shove wedges the crust hard in the tunnel doorway, soil grains rain down, and the smell-road breaks, leaving the ant line behind her wandering in wobbly lost loops — and it was her fault. (repaired in s4a and s4b)\nWHERE THE TURN LANDS: in the FINAL segment. The cost is still unrepaired when the segment before it ends; the last segment earns the repair, adaptation, or landing. Do not resolve early.\nAccent carried by: Mae\nSlots available (use as {slot_name} placeholders): {\"door_tool\": {\"role\": \"the tool Juno picks up at the road's edge and uses at the tunnel door\", \"kind\": \"playthrough\", \"ask_child\": false, \"default\": \"twig\", \"allowed_values\": [\"twig\", \"leaf\"]}}\nSafety / competence beat (weave lightly in action, never lecture): s4: at the real garden step, Mae shows Juno where knees and fingers go so the line can walk around them — calm competence, never a warning.\nTwo things are true at once in this story, and the story does not choose between them: Juno got it wrong in front of the whole line when she shoved, and she is still the one who found the way through the door.\n  How it lives here: In s3 Juno says 'I was wrong about the door' out loud to the broken line and it stings, then she picks up her tool, draws the crumb's true shape in the dirt, and in s4 her own hands make the fix. Being wrong about the door turns out to be part of being the one who sees where the line goes.\n  Rules: nobody says either truth and nobody resolves them; no grown-up explains; a child may say one half in their own words once, and nobody answers with the other half. It shows in what the lead does and what it costs.\n  The trap to avoid: An adult tells the child who they are or how clever they are; or the grown-up does the hard part for them.\n\n--- PLANNED SUBJECT DISCOVERIES (weave naturally through action, zero lecturing) ---\n- Ants follow a road made of smell and keep it by tapping the ground with their antennae (moment: s1 — Juno kneels into the line and watches workers tap-tap the road she means to follow).\n- One ant can carry a crumb bigger than itself, and the heaviest loads are moved by many ants together, turning them slowly (moment: s2 and s3 — the crust-boulder trundles ahead of her, and later she cannot lift it alone but watches the line rotate a big load).\n- Ant nests are tunnels underground, and workers widen tight doorways by carrying out soil grains one at a time (moment: s3 into s4 — a worker totes soil grains past Juno to widen the round door while the fix happens).\n- Ant nests have underground chambers where workers carry food deeper into the colony. (moment: s4a — Juno rides the last piece down and sees it disappear into a busy inner chamber.)\n\n--- THE CAST (these people, and no other named humans) ---\n\nJuno, 8 — the lead\n  temperament: To be the first to notice something real in living things or old places, and to be believed when she says so.\n  wants in THIS story: To follow the ant line to its very end before Mum's ten minutes are up.\n  flaw: Calls out a discovery before checking twice, then hates having to take it back.\n  but also: When she really is right, she goes unexpectedly shy and quietly hands the credit to a younger kid.\n  voice: Fast. Questions come in threes. Stops herself and restarts.\n  at 5-6: Wants to be first; sulks for one paragraph when she isn't.\n  never: recites what a creature is; she draws it, or watches it do something\n\nMae, adult, forties — companion\n  A doctor on the children's ward at the hospital. Nights, some weeks.\n  knows about: The body — what it does, what it can take, what a temperature or a limp means.\n  how they share it: Through the body, fast. Puts the child's hand on the thing (\"Here. What do you feel?\"), has them run to the gate and back and feel again. She catches herself about to finish the child's sentence and stops. She reads a body right and a mood wrong, because she is faster than the people around her.\n  temperament: To get everyone where they're going, in one piece and on time.\n  wants in THIS story: To get the picnic packed and everyone home on time.\n  flaw: Hurries. Decides for people. Finishes a child's sentence with the wrong ending.\n  but also: She is the one who stops the whole outing for one lost mitten, and the one who notices the child nobody else has noticed is quiet.\n  voice: Short commands softened by a joke. When she's wrong she laughs first, then says it plainly.\n  at 5-6: Hurries, and then stops for the small thing.\n  never: is called \"Dr\" in the text; she is Mum, or her name\n  never: gives the answer before the child has had a go; when a guess is wrong she says what was right about it first\n  never: the story is about illness; her ward stays offstage\n\nCast rules: use only the named humans above (unnamed world people are fine; named animals must keep real biology). Never mention anyone without a card above. Write fresh, natural dialogue true to each person's temperament without repeating mechanical catchphrases or describing looks. Introduce any prop, grown-up, or group naturally on first mention so a first-time audio listener immediately pictures the scene. Use a person's name at most once per paragraph, follow each grown-up's sharing manner, and give the child their own paragraph to act or answer.\n\n--- STRUCTURE ---\nFive segments and one climax choice question: s1 -> s2 -> s3 -> c1 -> ONE of s4a or s4b. s1, s2, and s3 are one unbroken path; c1 splits into two genuinely different endings (s4a and s4b) that share no sentences.\n\n--- THE PLAN ---\nThe plan below fixes only where each segment ends. What happens on the way, what is said, and which objects appear are yours to invent.\ns1: by the end: At picnic pack-up, Mae calls ten minutes and Juno's dropped crust is claimed by a marching ant line; Juno puts her eye level with it and the world rises to ant size, where the road is a smell kept by tapping antennae. By the road's edge lie a twig and a leaf, and Juno reaches toward them.\n  what the lead is after: Follow the ant line to its very end before the timer runs out.\n  what is still open: The crust-boulder is trundling toward a doorway that looks too small, and the clock has started.\nMICRO-INTERACTION PROMPT AFTER s1 (\"m1_prompt\", kind: functional_callback): Write the narrator's lead-in in warm, lively voice anchored in the exact action, expression, sound, or joke you just wrote in s1 — NEVER use stock phrasing like '<name> has gone very quiet. What do you think is going on inside <name>?' Keep it crisp (34 words at most), address the child directly, avoid nested double quotes, and end with the exact verbatim options: Say: \"Juno should take the twig.\" or \"Juno should take the leaf.\". Plan draft for meaning only (revoice warmly from the scene you just wrote): A twig and a leaf are lying by the ant road, and the line is already moving. Which should Juno take with her? Say: 'Juno should take the twig.' or 'Juno should take the leaf.'\nAFTER s1, this light micro-interaction plays to the child: A twig and a leaf are lying by the ant road, and the line is already moving. Which should Juno take with her? Say: 'Juno should take the twig.' or 'Juno should take the leaf.' — end s1 cleanly on the scene action so that moment flows naturally, and do NOT repeat, ask, or paraphrase that prompt sentence inside s1.\ns2: by the end: Juno hurries after the crust-boulder to the round doorway in the step-cliff; it clearly will not fit, but she calls it without checking and shoves. The crust wedges hard, soil grains rain down, and the line behind her breaks into wobbly lost loops.\n  what the lead is after: Get the crust through the tunnel door fast.\n  what is still open: The road is broken, the ants are looping lost, and her shove did it.\nMICRO-INTERACTION PROMPT AFTER s2 (\"m2_prompt\", kind: developmental_probe): Write the narrator's lead-in in warm, lively voice anchored in the exact action, expression, sound, or joke you just wrote in s2 — NEVER use stock phrasing like '<name> has gone very quiet. What do you think is going on inside <name>?' Keep it crisp (34 words at most), address the child directly, avoid nested double quotes, and end with the exact verbatim options: Say: \"Juno should say she was wrong.\" or \"Juno should fix it quietly alone.\". Plan draft for meaning only (revoice warmly from the scene you just wrote): Oh no — the crust is stuck, the ant line is all loopy, and Juno's shove did it. What should she do? Say: 'Juno should say she was wrong.' or 'Juno should fix it quietly alone.'\nCALLBACK CONTINUITY for s2: NEVER hardcode either literal choice ('twig' or 'leaf') in prose — either refer to it neutrally (e.g., 'her signal' or 'the sound they picked') OR use `{door_tool}` in its own standalone sentence so the text never contradicts what the child chose.\nAFTER s2, this light micro-interaction plays to the child: Oh no — the crust is stuck, the ant line is all loopy, and Juno's shove did it. What should she do? Say: 'Juno should say she was wrong.' or 'Juno should fix it quietly alone.' — end s2 cleanly on the scene action so that moment flows naturally, and do NOT repeat, ask, or paraphrase that prompt sentence inside s2.\ns3: by the end: Juno says the hard words out loud, tries to lift the crust clear alone and cannot, then watches ants turn a giant load together and stops to draw the crumb's shape in the dirt, seeing it truly: a wedge, fat end first. The {door_tool} is still tight in her fist. Mae's voice floats down: five minutes.\n  what the lead is after: See the problem's true shape and find the real way through.\n  what is still open: She knows the fix now, but the line is still broken and only five minutes are left.\nTHE CHOICE AFTER THIS UNIT (c1). The child chooses next. Write the question as \"c1_question\": either pure narrator voice addressing the child listener directly, OR a brief in-character line from juno (closed cleanly in quotes, e.g. '\"...,\" says juno.') FOLLOWED OUTSIDE the quotes by the narrator asking the child directly and modeling both full-sentence options (e.g., 'What should <lead> do? Say: \"...\" or \"...\"'). NEVER put 'What should ... do? Say: \"...\"' inside a character's quotation marks, never nest double quotes, and never invent or borrow another character's name. Keep it crisp (38 words at most). The options: spoken_sentence \"Juno should ride the last piece down.\" (label: Ride the last piece into the tunnel); spoken_sentence \"Juno should go and get Mum.\" (label: Pop back up and fetch Mae). The plan's draft, for meaning only: The door is open and the last piece is ready, and Mum's time is nearly up. What should Juno do? Say: 'Juno should ride the last piece down.' or 'Juno should go and get Mum.'. End the segment's prose so this cue comes naturally next; do not repeat the question inside the segment. The question is separate from the segment: it does not make the segment any longer, and the segment keeps to its word target.\nCALLBACK REQUIREMENT for s3: naturally call back the child's earlier pick using the exact placeholder `{door_tool}` (bare spoken values: 'twig' or 'leaf') in ONE standalone sentence that reads smoothly with either value (include 'the' or 'a' before the placeholder when grammar needs an article, since bare slot values omit leading articles) and contains NO other `{slot}` placeholders (so audio pre-renders cleanly as 2 clips). NEVER hardcode either literal option ('twig' or 'leaf') anywhere outside `{door_tool}`.\ns4a: by the end: Juno breaks the crust into pieces and posts them narrow-end-first until the smell-road mends and the line re-forms. She rides the last piece down to a busy inner chamber, where workers carry it farther into the colony, pops back dusty-kneed as Mae calls time, and, suddenly shy, simply shows Mae the line, and Mae stops to crouch and look.\n  what the lead is after: Reach the end of the line and see where the crumbs go.\n  what is still open: Can she mend the road and still see the pantry before time is called?\nCALLBACK CONTINUITY for s4a: NEVER hardcode either literal choice ('twig' or 'leaf') in prose — either refer to it neutrally (e.g., 'her signal' or 'the sound they picked') OR use `{door_tool}` in its own standalone sentence so the text never contradicts what the child chose.\ns4b: by the end: Juno breaks the crust into pieces and works alongside the line, passing pieces to the doorway while ants rotate and carry them through and a worker widens the door with soil grains. Being first can wait: she pops back up, tugs Mae over before the timer ends, and crouched together they watch the last piece vanish through the door while Juno whispers that the ants did the heavy part.\n  what the lead is after: Mend the road and share the line with Mae before time runs out.\n  what is still open: Can the road be mended and Mum brought over before the ten minutes end?\nCALLBACK CONTINUITY for s4b: NEVER hardcode either literal choice ('twig' or 'leaf') in prose — either refer to it neutrally (e.g., 'her signal' or 'the sound they picked') OR use `{door_tool}` in its own standalone sentence so the text never contradicts what the child chose.\n\nTHE LAST BEAT (this unit contains the ending): end the final paragraph on a plain physical detail, sound, or ordinary action—never on what anyone felt, learned, understood, or realised. No sentence in the final paragraph may contain: realised, realized, knew then, understood, learned that, remembered that, after all, meant that, that was enough, didn't matter, didn't need to.\nTHE ENDING MUST BE FOLLOWABLE by a child who has heard only this story: (1) before the last paragraph, show how the lead's want turned out (got, not got, or changed); (2) rest the last paragraph on something the listener has already seen earlier; (3) if something goes home, the listener already knows where it came from and nobody hands it over with a speech.\n\nLength: aim for about 145 words per segment. 220 is a HARD CEILING per segment — a single word past it fails the story, so land near the target with room to spare. If a segment's beat is done in fewer words, stop there; padding is a failure.\nClarity aloud: if you use an unfamiliar term, historical/science noun, or real place name a child of 5 might not know, slip a natural 3–6 word clue right beside it in narration on first mention — NEVER stuff a dictionary gloss inside a professional announcement or urgent character quote.\nAudio-first imageability & opening hook: this story has NO illustrations, and listening alone carries heavy mental load for young children. Open s1 inside a vivid sound, physical movement, or intriguing moment within the first 1–2 sentences (slipping plain grounding context right alongside it — avoid generic \"On a Saturday morning...\" throat-clearing). Make every beat effortlessly imageable with eyes closed: translate visual charts, logs, sketches, or silent noticing into concrete sounds, textures, physical actions, and lively dialogue. When a goal or ticking clock from s1 returns after a full segment, anchor it in 2–4 plain words (\"Mum's wildlife van\" rather than bare \"the van\"). Do not repeat the same incidental setting image three times unless it is the story's motif, and skip tacked-on melodramatic emotion clauses (\"her hand only shook a little\") unless the moment truly earned it.\nEqual-joy endings: when writing sibling endings (s4a and s4b), make BOTH feel equally satisfying, earned, and emotionally vivid — never make one branch feel like a lesser consolation prize — and vary the closing image beyond \"pockets a keepsake and walks home\" whenever a fresher physical or sensory landing fits.\nFormat: break every segment into 2–5 short spoken paragraphs separated by a blank line (two newline characters in the JSON string) — never write a whole segment as one wall of text — and ALWAYS wrap every spoken character line in double quotation marks (\"...\", escaped properly in JSON).\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"s1\": \"<the prose>\", \"s2\": \"<the prose>\", \"s3\": \"<the prose>\", \"c1_question\": \"<the direct-to-child choice prompt (no nested quotes)>\", \"s4a\": \"<the prose>\", \"s4b\": \"<the prose>\", \"m1_prompt\": \"<fresh narrator micro-interaction prompt after s1 (keep Say: options verbatim)>\", \"m2_prompt\": \"<fresh narrator micro-interaction prompt after s2 (keep Say: options verbatim)>\"}\n",
+        "response": "{\"s1\": \"Mae was folding the picnic blanket, snapping crumbs off the corners, when she called, \\\"Ten minutes, June-bug!\\\" Juno's sandwich crust hit the grass with a soft thump. Before she could pick it up, an ant climbed aboard. Then another. Then a whole line of them, hurrying in a row like tiny trains, and the crust began to move.\\n\\n\\\"It's walking,\\\" Juno said. She dropped to her knees and put her eye right down level with the marchers. The grass rose up around her like a jungle, and the road the ants walked was a road of smell. Each worker tapped the ground with its feelers, tap tap, tap tap, keeping the smell-road fresh for the ones behind.\\n\\nThe crust trundled along, bigger than any ant, carried by many at once. Ahead of it stood a little round doorway in the garden step, and it looked far too small.\\n\\nBy the road's edge lay a twig and a leaf. Juno reached toward them.\", \"s2\": \"Juno hurried after the crust-boulder, her knees swishing through the giant grass. The line of workers carried it in a slow scramble, all pushing one way, then another, and the round doorway in the step-cliff grew closer. Too small. It was plainly too small.\\n\\n\\\"It'll fit,\\\" Juno said, before she had checked twice. \\\"Just needs a push.\\\"\\n\\nShe set her hands on the crust and shoved. It jammed in the doorway with a crunch, and grains of soil rained down on her knuckles. Behind her the tapping stopped. The smell-road broke where her feet had trampled it, and the ants in line began to wander in wobbly lost loops, bumping feelers, turning, turning.\\n\\n\\\"Oh,\\\" Juno said, very small. The stuck crust sat in the doorway like a cork in a bottle. Her push had done all of it.\", \"s3\": \"Juno crouched by the plugged-up door. The loopy ants wandered past her knees, and saying it out loud felt like swallowing a stone. \\\"I was wrong about the door,\\\" she said. It stung. Nobody answered. The workers just kept turning their wobbly circles.\\n\\nShe wrapped her arms around the crust and heaved. It did not move one crumb's width. Too big for one Juno.\\n\\nThen she stopped and watched. Down the road, six ants were turning a seed twice their size, slow as a roundabout, each one pushing a different side. Together. They did not lift it. They turned it.\\n\\nJuno pulled her tool from her fist and drew in the dirt: the crust's true shape. Fat end, thin end. A wedge. \\\"You went in fat end first,\\\" she said. \\\"That's the whole mistake.\\\" The {door_tool} was still tight in her hand.\\n\\n\\\"Five minutes, June-bug!\\\" Mae's voice floated down from the blanket world.\", \"c1_question\": \"The door is nearly open, the last piece is ready, and Mum's five minutes are nearly gone. What should Juno do? Say: \\\"Juno should ride the last piece down.\\\" or \\\"Juno should go and get Mum.\\\"\", \"s4a\": \"Juno dug her fingers under the crust and rocked it, thin end, fat end, until it popped free. She broke it into pieces, small ones, and posted them through the doorway narrow end first, the way the wedge wanted to go. Behind her, feelers went tap tap, tap tap, and the smell-road knitted itself back together. The loops straightened. The line marched again.\\n\\nOne piece left. Juno lay flat and rode it down the tunnel, the soil cool and gritty on her elbows. A worker hurried past her the other way, carrying one grain of soil at a time, widening the door bit by tiny bit.\\n\\nThe tunnel opened into a busy underground room, humming with ants, and the workers took the last piece and carried it deeper, into the colony, where the crumbs go.\\n\\n\\\"Time, June-bug!\\\" Juno popped up, dusty-kneed, and went suddenly shy. She said nothing. She only pointed at the line. Mae came over, crouched down slow, and looked a long while. Then she held out her hand, and Juno took it, and the ants kept marching beside their shoes.\", \"s4b\": \"Juno dug her fingers under the crust and rocked it, thin end, fat end, until it popped free. She broke it into pieces and worked beside the line, passing each piece to the doorway, and the ants took them, turning the big ones slowly, many legs pushing together. A worker toiled past her carrying out one grain of soil at a time, widening the door bit by tiny bit.\\n\\nThe feelers went tap tap, tap tap. The smell-road mended. The line marched again.\\n\\nBeing first could wait. Juno scrambled up, grass flying, and tugged Mae by the sleeve. \\\"Quick. Come and see before it ends.\\\"\\n\\nMae came, and they crouched together at the garden step, knees touching. Mae showed Juno where to put her knees and fingers so the line could walk around them, and it did, flowing past like water round a stone. The last piece reached the door, and the ants turned it, and it vanished inside.\\n\\n\\\"They did the heavy part,\\\" Juno whispered. Mae's watch beeped softly. The line walked on between their hands, carrying nothing, going home.\", \"m1_prompt\": \"A twig and a leaf lie beside the ant road, and that crust is already on the move. Juno's hand is reaching out. Which one should she take? Say: \\\"Juno should take the twig.\\\" or \\\"Juno should take the leaf.\\\"\", \"m2_prompt\": \"The crust is wedged tight, soil is still pattering down, and the poor ants are walking in loopy circles. Juno's shove did all of it. What should she do? Say: \\\"Juno should say she was wrong.\\\" or \\\"Juno should fix it quietly alone.\\\"\"}",
+        "attempts": 1,
+        "elapsed_seconds": 14.8,
+        "error": null
+      },
+      {
+        "kind": "model",
+        "stage": "revise_facts",
+        "label": "5c · revise — facts",
+        "model": "openai/gpt-5.6-terra",
+        "prompt": "You are one of several careful readers who check a children's story before it is recorded. It will be HEARD by a child of 5. Your job in this pass, and your only job, is: the facts and prompt alignment. Find every sentence that says something plainly FALSE about the topic or the physical world (including physical similes that get material properties backwards), OR any micro-interaction/choice prompt that contradicts what just happened in the prose, and fix it with the smallest true change.\n\nKinds of fault:\n- false: not true about the real world (a magnet sticking to a wooden wall; a small earthquake far away cracking a floor; OR a physical simile that gets real material properties backwards, such as 'the wood felt soft, like old bread' when old bread goes hard/stale — swap to a true material like 'damp sponge').\n- inconsistent_fact: the story states two incompatible facts. Fix the sentence that is WRONG, and keep the true, specific one (if a story says 'ice floats because it is lighter than water' and later has ice sink, fix the sinking, not the true sentence).\n- prompt_drift: a micro-interaction prompt/reaction (m1_prompt, m2_prompt, m1_r0, ...) or choice question (c1, c2) contradicts what actually happened in the segment right before it (e.g., asking to 'watch Bracken quietly' right after s2 ends with 'Bracken was gone', or blaming 'Felix's big voice' when s2 says his shoulder bumped lunch), OR an ending segment (s4a/s4b) contradicts the option the child just picked in c1 (e.g., c1 promises 'Blink it brighter' for s4a, yet s4a opens by dimming the lamp). Fix ONLY the mismatched choice/prompt line (or the contradicting opening sentence of s4a/s4b) so the choice and its branch agree cleanly while keeping both quoted Say: \"...\" options clear, distinct, and speakable.\nSomething that is only simplified, said with confidence, or still argued about by scientists is NOT a fault for this pass: a children's story may say it plainly. Do not soften it, and never replace a specific true fact with a vaguer one. If you think such a claim is a real problem, list it in \"notes\" and change nothing.\nDo not remove a grown-up's explanation because it is an explanation; only fix what is wrong in it. Keep the science in the story.\n\nWhat is NOT a fault, and must be left alone (2026-11-23: an earlier version of this pass flattened stories):\n- play, pretend and a child's imagination: a three-year-old's stomp that makes the ground boom, a child who says her stomp is too high up to be loud;\n- a child's wrong guess or wrong idea that the story is about (the story may correct it later, or leave it);\n- playful personification ('the marble thinks about it') and models or analogies a character uses, as long as the physical properties in a simile are not backwards and the story does not say the model IS the real thing;\n- small exaggeration in how something feels or sounds.\nFix only a sentence that would leave a child believing something false about the real world, a backwards physical simile, or a prompt/reaction that disagrees with the prose. Make the smallest change that makes it true, in the story's own voice. Never add hedging such as 'not really, but' or 'it would seem to'; if a sentence needs that, rewrite it plainly or leave it.\n\nA fix must leave the story consistent around it (2026-11-24):\n- If correcting a sentence makes the sentences after it wrong (they explain or react to the thing you changed), correct them in the same fix, up to three neighbouring sentences. If more than that would have to change, make no fix and list the problem in \"notes\".\n- When the true answer is that nobody knows, the person who says it says so briefly, in their own voice and the way they talk everywhere else in the story. Never in textbook wording, and never longer than what it replaces.\n- Keep every person, object and event. A fix changes what is claimed, not who is there or what happens.\n\nTOPIC: Ants (knowledge_domain.ants)\nAt this age the topic is: tiny workers in a long line, carrying crumbs bigger than themselves\nWords to use naturally: ant, crumb, line\nAspects worth rotating between: tunnels_underground, carrying_heavy_things, following_trails, the_colony\nNEVER include (own + inherited avoid list): swarm attacks; frightening stings framed as menacing\nWider doors (neighbours a branch could glimpse): Coral Reefs, Volcanic Islands\n\nThe facts the plan meant to use: Ants follow a road made of smell and keep it by tapping the ground with their antennae (moment: s1 — Juno kneels into the line and watches workers tap-tap the road she means to follow).; One ant can carry a crumb bigger than itself, and the heaviest loads are moved by many ants together, turning them slowly (moment: s2 and s3 — the crust-boulder trundles ahead of her, and later she cannot lift it alone but watches the line rotate a big load).; Ant nests are tunnels underground, and workers widen tight doorways by carrying out soil grains one at a time (moment: s3 into s4 — a worker totes soil grains past Juno to widen the round door while the fix happens).; Ant nests have underground chambers where workers carry food deeper into the colony. (moment: s4a — Juno rides the last piece down and sees it disappear into a busy inner chamber.)\nHow the story is heard: s1, s2, s3, then the question c1, then ONE of s4a or s4b.\n\n--- THE STORY ---\n[s1]\nMae was folding the picnic blanket, snapping crumbs off the corners, when she called, \"Ten minutes, June-bug!\" Juno's sandwich crust hit the grass with a soft thump. Before she could pick it up, an ant climbed aboard. Then another. Then a whole line of them, hurrying in a row like tiny trains, and the crust began to move.\n\n\"It's walking,\" Juno said. She dropped to her knees and put her eye right down level with the marchers. The grass rose up around her like a jungle, and the road the ants walked was a road of smell. Each worker tapped the ground with its feelers, tap tap, tap tap, keeping the smell-road fresh for the ones behind.\n\nThe crust trundled along, bigger than any ant, carried by many at once. Ahead of it stood a little round doorway in the garden step, and it looked far too small.\n\nBy the road's edge lay a twig and a leaf. Juno reached toward them.\n\n[m1_prompt] (micro-interaction after s1)\nA twig and a leaf lie beside the ant road, and that crust is already on the move. Juno's hand is reaching out. Which one should she take? Say: \"Juno should take the twig.\" or \"Juno should take the leaf.\"\n\n[m1_r0] (reaction to option 1 of m1)\nGood pick — a twig can scratch lines in dirt. Juno grabs it and hurries after her crust.\n\n[m1_r1] (reaction to option 2 of m1)\nA leaf makes a fine little shovel. Juno grabs it and hurries after her crust.\n\n[s2]\nJuno hurried after the crust-boulder, her knees swishing through the giant grass. The line of workers carried it in a slow scramble, all pushing one way, then another, and the round doorway in the step-cliff grew closer. Too small. It was plainly too small.\n\n\"It'll fit,\" Juno said, before she had checked twice. \"Just needs a push.\"\n\nShe set her hands on the crust and shoved. It jammed in the doorway with a crunch, and grains of soil rained down on her knuckles. Behind her the tapping stopped. The smell-road broke where her feet had trampled it, and the ants in line began to wander in wobbly lost loops, bumping feelers, turning, turning.\n\n\"Oh,\" Juno said, very small. The stuck crust sat in the doorway like a cork in a bottle. Her push had done all of it.\n\n[m2_prompt] (micro-interaction after s2)\nThe crust is wedged tight, soil is still pattering down, and the poor ants are walking in loopy circles. Juno's shove did all of it. What should she do? Say: \"Juno should say she was wrong.\" or \"Juno should fix it quietly alone.\"\n\n[m2_r0] (reaction to option 1 of m2)\nSaying it out loud is the hard part. Juno gulps and tells the line, 'I was wrong about the door.'\n\n[m2_r1] (reaction to option 2 of m2)\nFixing it quietly feels safer right now. Juno keeps the words in her pocket and grabs the crust to pull.\n\n[s3]\nJuno crouched by the plugged-up door. The loopy ants wandered past her knees, and saying it out loud felt like swallowing a stone. \"I was wrong about the door,\" she said. It stung. Nobody answered. The workers just kept turning their wobbly circles.\n\nShe wrapped her arms around the crust and heaved. It did not move one crumb's width. Too big for one Juno.\n\nThen she stopped and watched. Down the road, six ants were turning a seed twice their size, slow as a roundabout, each one pushing a different side. Together. They did not lift it. They turned it.\n\nJuno pulled her tool from her fist and drew in the dirt: the crust's true shape. Fat end, thin end. A wedge. \"You went in fat end first,\" she said. \"That's the whole mistake.\" The {door_tool} was still tight in her hand.\n\n\"Five minutes, June-bug!\" Mae's voice floated down from the blanket world.\n\n[c1] (the choice question after s3)\nThe door is nearly open, the last piece is ready, and Mum's five minutes are nearly gone. What should Juno do? Say: \"Juno should ride the last piece down.\" or \"Juno should go and get Mum.\"\n\n[s4a]\nJuno dug her fingers under the crust and rocked it, thin end, fat end, until it popped free. She broke it into pieces, small ones, and posted them through the doorway narrow end first, the way the wedge wanted to go. Behind her, feelers went tap tap, tap tap, and the smell-road knitted itself back together. The loops straightened. The line marched again.\n\nOne piece left. Juno lay flat and rode it down the tunnel, the soil cool and gritty on her elbows. A worker hurried past her the other way, carrying one grain of soil at a time, widening the door bit by tiny bit.\n\nThe tunnel opened into a busy underground room, humming with ants, and the workers took the last piece and carried it deeper, into the colony, where the crumbs go.\n\n\"Time, June-bug!\" Juno popped up, dusty-kneed, and went suddenly shy. She said nothing. She only pointed at the line. Mae came over, crouched down slow, and looked a long while. Then she held out her hand, and Juno took it, and the ants kept marching beside their shoes.\n\n[s4b]\nJuno dug her fingers under the crust and rocked it, thin end, fat end, until it popped free. She broke it into pieces and worked beside the line, passing each piece to the doorway, and the ants took them, turning the big ones slowly, many legs pushing together. A worker toiled past her carrying out one grain of soil at a time, widening the door bit by tiny bit.\n\nThe feelers went tap tap, tap tap. The smell-road mended. The line marched again.\n\nBeing first could wait. Juno scrambled up, grass flying, and tugged Mae by the sleeve. \"Quick. Come and see before it ends.\"\n\nMae came, and they crouched together at the garden step, knees touching. Mae showed Juno where to put her knees and fingers so the line could walk around them, and it did, flowing past like water round a stone. The last piece reached the door, and the ants turned it, and it vanished inside.\n\n\"They did the heavy part,\" Juno whispered. Mae's watch beeped softly. The line walked on between their hands, carrying nothing, going home.\n\nRules for every fix:\n- \"find\" is copied EXACTLY from the story, character for character: one whole sentence, or two or three neighbouring sentences in the same paragraph. It must appear only once in its unit. A unit is a segment id (s1, s2a, ...), a choice question (c1, c2), or a micro-interaction unit (m1_prompt, m1_r0, m1_r1, ...).\n- \"replace\" is what goes in its place, in the same voice, about the same length, never more than 14 words longer. Do not add events, people or explanations of what the story means.\n- At most 8 fixes. Change only what is wrong for the reason this pass exists. If nothing is wrong, return an empty list: that is the most common and the best answer.\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"fixes\": [{\"unit\": \"<s1|s2a|...|c1|c2|m1_prompt|m1_r0|...>\", \"kind\": \"false|inconsistent_fact|prompt_drift\", \"problem\": \"<one plain sentence>\", \"find\": \"<exact text>\", \"replace\": \"<the corrected text>\"}], \"notes\": [\"<a simplified or contested claim worth a human look, quoted; never edited>\"]}\n",
+        "response": "{\"fixes\":[{\"unit\":\"s4a\",\"kind\":\"false\",\"problem\":\"The story incorrectly says food crumbs go to one particular underground place in the colony.\",\"find\":\"The tunnel opened into a busy underground room, humming with ants, and the workers took the last piece and carried it deeper, into the colony, where the crumbs go.\",\"replace\":\"The tunnel opened into a busy underground room, humming with ants, and the workers took the last piece and carried it deeper into the colony.\"}],\"notes\":[]}",
+        "attempts": 1,
+        "elapsed_seconds": 1.7,
+        "error": null
+      },
+      {
+        "kind": "model",
+        "stage": "revise_hard_words",
+        "label": "5c · revise — hard_words",
+        "model": "openai/gpt-5.6-terra",
+        "prompt": "You are one of several careful readers who check a children's story before it is recorded. It will be HEARD by a child of 5. Your job in this pass, and your only job, is: unfamiliar words, jargon, or place names. Find any difficult noun, scientific/historical term, or real place/group name that a child of {age} listening aloud would not immediately understand, and either swap it for a plainer everyday word or slip in a brief 3–6 word natural clue on its first appearance.\n\nKinds of fault:\n- unfamiliar_word: a rare vocabulary word, technical/science term, or historical noun (such as 'dirham', 'knarr', 'hyphae', 'polyalphabetic', 'fulcrum') that a child of 5 would not know AND that the surrounding sentences neither show nor explain. If it is not important to the topic, swap it for a simpler everyday word. If it is a cool topic or historical word worth keeping, KEEP the word and add a natural 3–6 word spoken clue right beside its first mention (e.g., 'a dirham, an old silver coin', 'a knarr, a wide wooden cargo boat').\n- unfamiliar_place_or_name: an unfamiliar real place name, cultural festival, or historical group/machine (such as 'Bletchley', 'Wren', 'Baghdad', 'Enigma', 'Songkran') that is NOT one of the story's characters and is never briefly explained. KEEP the name and add a natural 3–6 word spoken clue on its first mention (e.g., 'a Wren, one of the young women running the code machines').\n\nWhat is NOT a fault, and must be left alone:\n- any word or name the scene ALREADY explains or paraphrases in the same sentence or an adjacent sentence (for example, 'a narrow arm of sea walled in by steep dark hills — a fjord' ALREADY defines 'fjord' — NEVER tack on a duplicate gloss like '— a fjord, a sea valley between hills');\n- everyday words children of 5 hear at home, vivid sensory verbs/adjectives, and playful sound words;\n- the story's own characters (listed below — never alter or remove a character's name);\n- second or later appearances of a word already clear from its first appearance.\n\nRules for every gloss:\n- Never delete a topic word or historical/place name; clarify it in place.\n- For non-topic everyday modifiers or regional nouns (like 'wellies', 'burly', 'fluted', 'gravel', 'footlights'), simply SWAP cleanly for the plain word ('red rain boots', 'big, strong baker', 'stage lights') instead of stuffing a choppy comma-gloss inside a noun phrase (NEVER write 'a real brass, yellow metal, knob' or 'red wellies, rain boots, all morning').\n- Reserve inline glosses for genuine topic, science, historical, or place words, and place the 3–6 word clue smoothly at the end of a clause ('Geminid night—the shooting-star shower', 'orbiting, going round and round').\n- NEVER stuff a dictionary appositive INSIDE any character's spoken dialogue where that speaker would never stop to define the word (not in a PA announcement like '\"seed tube loose in the hydroponics bay, where plants grow in water\"', not in a historical/trader quote like '\"I traded it for a whetstone, a stone for sharpening blades\"', and not in casual speech). Instead, either place the brief clue in narration right before or after the quote, or swap a non-topic word cleanly ('a sharpening stone').\n- Keep the storyteller's warm spoken voice — never sound like a dictionary or textbook.\n- Keep every person, object, fact, and event unchanged.\n\nStory characters (never alter or remove these names): Juno, Mae, Pickle.\nTopic words (never delete these; clarify with a brief 3-6 word gloss if unfamiliar): antennae, ants, boulder, coral, crumb, crumbs, crust, doorways, frightening, glimpse, heaviest, inherited, juno, kneels, menacing, neighbours, reefs, rotate, rotating, stings, swarm, totes, trundles, volcanic, widen.\nUncommon words nominated for age 5 (most are fine if the scene already makes them clear): juno's, thump, marchers, feelers, trundled, twig, hurried, swishing, trampled, wobbly, loopy, heaved, crumb's, toiled.\nProper nouns / place or historical names in the prose (outside the cast): none.\nHow the story is heard: s1, s2, s3, then the question c1, then ONE of s4a or s4b.\n\n--- THE STORY ---\n[s1]\nMae was folding the picnic blanket, snapping crumbs off the corners, when she called, \"Ten minutes, June-bug!\" Juno's sandwich crust hit the grass with a soft thump. Before she could pick it up, an ant climbed aboard. Then another. Then a whole line of them, hurrying in a row like tiny trains, and the crust began to move.\n\n\"It's walking,\" Juno said. She dropped to her knees and put her eye right down level with the marchers. The grass rose up around her like a jungle, and the road the ants walked was a road of smell. Each worker tapped the ground with its feelers, tap tap, tap tap, keeping the smell-road fresh for the ones behind.\n\nThe crust trundled along, bigger than any ant, carried by many at once. Ahead of it stood a little round doorway in the garden step, and it looked far too small.\n\nBy the road's edge lay a twig and a leaf. Juno reached toward them.\n\n[m1_prompt] (micro-interaction after s1)\nA twig and a leaf lie beside the ant road, and that crust is already on the move. Juno's hand is reaching out. Which one should she take? Say: \"Juno should take the twig.\" or \"Juno should take the leaf.\"\n\n[m1_r0] (reaction to option 1 of m1)\nGood pick — a twig can scratch lines in dirt. Juno grabs it and hurries after her crust.\n\n[m1_r1] (reaction to option 2 of m1)\nA leaf makes a fine little shovel. Juno grabs it and hurries after her crust.\n\n[s2]\nJuno hurried after the crust-boulder, her knees swishing through the giant grass. The line of workers carried it in a slow scramble, all pushing one way, then another, and the round doorway in the step-cliff grew closer. Too small. It was plainly too small.\n\n\"It'll fit,\" Juno said, before she had checked twice. \"Just needs a push.\"\n\nShe set her hands on the crust and shoved. It jammed in the doorway with a crunch, and grains of soil rained down on her knuckles. Behind her the tapping stopped. The smell-road broke where her feet had trampled it, and the ants in line began to wander in wobbly lost loops, bumping feelers, turning, turning.\n\n\"Oh,\" Juno said, very small. The stuck crust sat in the doorway like a cork in a bottle. Her push had done all of it.\n\n[m2_prompt] (micro-interaction after s2)\nThe crust is wedged tight, soil is still pattering down, and the poor ants are walking in loopy circles. Juno's shove did all of it. What should she do? Say: \"Juno should say she was wrong.\" or \"Juno should fix it quietly alone.\"\n\n[m2_r0] (reaction to option 1 of m2)\nSaying it out loud is the hard part. Juno gulps and tells the line, 'I was wrong about the door.'\n\n[m2_r1] (reaction to option 2 of m2)\nFixing it quietly feels safer right now. Juno keeps the words in her pocket and grabs the crust to pull.\n\n[s3]\nJuno crouched by the plugged-up door. The loopy ants wandered past her knees, and saying it out loud felt like swallowing a stone. \"I was wrong about the door,\" she said. It stung. Nobody answered. The workers just kept turning their wobbly circles.\n\nShe wrapped her arms around the crust and heaved. It did not move one crumb's width. Too big for one Juno.\n\nThen she stopped and watched. Down the road, six ants were turning a seed twice their size, slow as a roundabout, each one pushing a different side. Together. They did not lift it. They turned it.\n\nJuno pulled her tool from her fist and drew in the dirt: the crust's true shape. Fat end, thin end. A wedge. \"You went in fat end first,\" she said. \"That's the whole mistake.\" The {door_tool} was still tight in her hand.\n\n\"Five minutes, June-bug!\" Mae's voice floated down from the blanket world.\n\n[c1] (the choice question after s3)\nThe door is nearly open, the last piece is ready, and Mum's five minutes are nearly gone. What should Juno do? Say: \"Juno should ride the last piece down.\" or \"Juno should go and get Mum.\"\n\n[s4a]\nJuno dug her fingers under the crust and rocked it, thin end, fat end, until it popped free. She broke it into pieces, small ones, and posted them through the doorway narrow end first, the way the wedge wanted to go. Behind her, feelers went tap tap, tap tap, and the smell-road knitted itself back together. The loops straightened. The line marched again.\n\nOne piece left. Juno lay flat and rode it down the tunnel, the soil cool and gritty on her elbows. A worker hurried past her the other way, carrying one grain of soil at a time, widening the door bit by tiny bit.\n\nThe tunnel opened into a busy underground room, humming with ants, and the workers took the last piece and carried it deeper into the colony.\n\n\"Time, June-bug!\" Juno popped up, dusty-kneed, and went suddenly shy. She said nothing. She only pointed at the line. Mae came over, crouched down slow, and looked a long while. Then she held out her hand, and Juno took it, and the ants kept marching beside their shoes.\n\n[s4b]\nJuno dug her fingers under the crust and rocked it, thin end, fat end, until it popped free. She broke it into pieces and worked beside the line, passing each piece to the doorway, and the ants took them, turning the big ones slowly, many legs pushing together. A worker toiled past her carrying out one grain of soil at a time, widening the door bit by tiny bit.\n\nThe feelers went tap tap, tap tap. The smell-road mended. The line marched again.\n\nBeing first could wait. Juno scrambled up, grass flying, and tugged Mae by the sleeve. \"Quick. Come and see before it ends.\"\n\nMae came, and they crouched together at the garden step, knees touching. Mae showed Juno where to put her knees and fingers so the line could walk around them, and it did, flowing past like water round a stone. The last piece reached the door, and the ants turned it, and it vanished inside.\n\n\"They did the heavy part,\" Juno whispered. Mae's watch beeped softly. The line walked on between their hands, carrying nothing, going home.\n\nRules for every fix:\n- \"find\" is copied EXACTLY from the story, character for character: one whole sentence, or two or three neighbouring sentences in the same paragraph. It must appear only once in its unit. A unit is a segment id (s1, s2a, ...), a choice question (c1, c2), or a micro-interaction unit (m1_prompt, m1_r0, m1_r1, ...).\n- \"replace\" is what goes in its place, in the same voice, about the same length, never more than 12 words longer. Do not add events, people or explanations of what the story means.\n- At most 5 fixes. Change only what is wrong for the reason this pass exists. If nothing is wrong, return an empty list: that is the most common and the best answer.\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"fixes\": [{\"unit\": \"<s1|s2a|...|c1|c2|m1_prompt|m1_r0|...>\", \"kind\": \"unfamiliar_word|unfamiliar_place_or_name\", \"problem\": \"<one plain sentence>\", \"find\": \"<exact text>\", \"replace\": \"<the corrected text>\"}]}\n",
+        "response": "{\"fixes\":[{\"unit\":\"s1\",\"kind\":\"unfamiliar_word\",\"problem\":\"A five-year-old may not know that feelers are the parts ants use to touch and smell.\",\"find\":\"Each worker tapped the ground with its feelers, tap tap, tap tap, keeping the smell-road fresh for the ones behind.\",\"replace\":\"Each worker tapped the ground with its feelers—little smell-and-touch arms—tap tap, tap tap, keeping the smell-road fresh for the ones behind.\"},{\"unit\":\"s2\",\"kind\":\"unfamiliar_word\",\"problem\":\"A five-year-old may not understand trampled in this context.\",\"find\":\"The smell-road broke where her feet had trampled it, and the ants in line began to wander in wobbly lost loops, bumping feelers, turning, turning.\",\"replace\":\"The smell-road broke where her feet had squashed it, and the ants in line began to wander in wobbly lost loops, bumping feelers, turning, turning.\"}]}",
+        "attempts": 1,
+        "elapsed_seconds": 2.2,
+        "error": null
+      },
+      {
+        "kind": "model",
+        "stage": "revise_sound",
+        "label": "5c · revise — sound",
+        "model": "gemini-3.1-pro-preview",
+        "prompt": "You are one of several careful readers who check a children's story before it is recorded. It will be HEARD by a child of 5. Your job in this pass, and your only job, is: how it sounds read aloud. Find the few sentences that read worst aloud (a tongue-twister, a run-on, a line that sounds like a textbook, a sentence a parent would stumble on, an incidental setting image repeated three times with the same wording, or a tacked-on physical-emotion cliché that the scene did not earn) and rewrite only those.\n\nRules for this pass:\n- A rewrite is the same length or shorter, keeps the same meaning and every fact, and keeps the speaker's voice; a child's speech stays a child's speech.\n- No new similes or metaphors unless one replaces a weaker one. No sound-words. No word repeated three times.\n- Leave a sentence alone if it is merely plain. Plain is good. Change only what a parent reading aloud would trip on, an obviously recycled incidental detail, or an unearned melodramatic tag ('her hand only shook a little').\n\nThe listener is 5. Plain sentences are good; only fix what a parent would trip on.\nHow the story is heard: s1, s2, s3, then the question c1, then ONE of s4a or s4b.\n\n--- THE STORY ---\n[s1]\nMae was folding the picnic blanket, snapping crumbs off the corners, when she called, \"Ten minutes, June-bug!\" Juno's sandwich crust hit the grass with a soft thump. Before she could pick it up, an ant climbed aboard. Then another. Then a whole line of them, hurrying in a row like tiny trains, and the crust began to move.\n\n\"It's walking,\" Juno said. She dropped to her knees and put her eye right down level with the marchers. The grass rose up around her like a jungle, and the road the ants walked was a road of smell. Each worker tapped the ground with its feelers—little smell-and-touch arms—tap tap, tap tap, keeping the smell-road fresh for the ones behind.\n\nThe crust trundled along, bigger than any ant, carried by many at once. Ahead of it stood a little round doorway in the garden step, and it looked far too small.\n\nBy the road's edge lay a twig and a leaf. Juno reached toward them.\n\n[m1_prompt] (micro-interaction after s1)\nA twig and a leaf lie beside the ant road, and that crust is already on the move. Juno's hand is reaching out. Which one should she take? Say: \"Juno should take the twig.\" or \"Juno should take the leaf.\"\n\n[m1_r0] (reaction to option 1 of m1)\nGood pick — a twig can scratch lines in dirt. Juno grabs it and hurries after her crust.\n\n[m1_r1] (reaction to option 2 of m1)\nA leaf makes a fine little shovel. Juno grabs it and hurries after her crust.\n\n[s2]\nJuno hurried after the crust-boulder, her knees swishing through the giant grass. The line of workers carried it in a slow scramble, all pushing one way, then another, and the round doorway in the step-cliff grew closer. Too small. It was plainly too small.\n\n\"It'll fit,\" Juno said, before she had checked twice. \"Just needs a push.\"\n\nShe set her hands on the crust and shoved. It jammed in the doorway with a crunch, and grains of soil rained down on her knuckles. Behind her the tapping stopped. The smell-road broke where her feet had squashed it, and the ants in line began to wander in wobbly lost loops, bumping feelers, turning, turning.\n\n\"Oh,\" Juno said, very small. The stuck crust sat in the doorway like a cork in a bottle. Her push had done all of it.\n\n[m2_prompt] (micro-interaction after s2)\nThe crust is wedged tight, soil is still pattering down, and the poor ants are walking in loopy circles. Juno's shove did all of it. What should she do? Say: \"Juno should say she was wrong.\" or \"Juno should fix it quietly alone.\"\n\n[m2_r0] (reaction to option 1 of m2)\nSaying it out loud is the hard part. Juno gulps and tells the line, 'I was wrong about the door.'\n\n[m2_r1] (reaction to option 2 of m2)\nFixing it quietly feels safer right now. Juno keeps the words in her pocket and grabs the crust to pull.\n\n[s3]\nJuno crouched by the plugged-up door. The loopy ants wandered past her knees, and saying it out loud felt like swallowing a stone. \"I was wrong about the door,\" she said. It stung. Nobody answered. The workers just kept turning their wobbly circles.\n\nShe wrapped her arms around the crust and heaved. It did not move one crumb's width. Too big for one Juno.\n\nThen she stopped and watched. Down the road, six ants were turning a seed twice their size, slow as a roundabout, each one pushing a different side. Together. They did not lift it. They turned it.\n\nJuno pulled her tool from her fist and drew in the dirt: the crust's true shape. Fat end, thin end. A wedge. \"You went in fat end first,\" she said. \"That's the whole mistake.\" The {door_tool} was still tight in her hand.\n\n\"Five minutes, June-bug!\" Mae's voice floated down from the blanket world.\n\n[c1] (the choice question after s3)\nThe door is nearly open, the last piece is ready, and Mum's five minutes are nearly gone. What should Juno do? Say: \"Juno should ride the last piece down.\" or \"Juno should go and get Mum.\"\n\n[s4a]\nJuno dug her fingers under the crust and rocked it, thin end, fat end, until it popped free. She broke it into pieces, small ones, and posted them through the doorway narrow end first, the way the wedge wanted to go. Behind her, feelers went tap tap, tap tap, and the smell-road knitted itself back together. The loops straightened. The line marched again.\n\nOne piece left. Juno lay flat and rode it down the tunnel, the soil cool and gritty on her elbows. A worker hurried past her the other way, carrying one grain of soil at a time, widening the door bit by tiny bit.\n\nThe tunnel opened into a busy underground room, humming with ants, and the workers took the last piece and carried it deeper into the colony.\n\n\"Time, June-bug!\" Juno popped up, dusty-kneed, and went suddenly shy. She said nothing. She only pointed at the line. Mae came over, crouched down slow, and looked a long while. Then she held out her hand, and Juno took it, and the ants kept marching beside their shoes.\n\n[s4b]\nJuno dug her fingers under the crust and rocked it, thin end, fat end, until it popped free. She broke it into pieces and worked beside the line, passing each piece to the doorway, and the ants took them, turning the big ones slowly, many legs pushing together. A worker toiled past her carrying out one grain of soil at a time, widening the door bit by tiny bit.\n\nThe feelers went tap tap, tap tap. The smell-road mended. The line marched again.\n\nBeing first could wait. Juno scrambled up, grass flying, and tugged Mae by the sleeve. \"Quick. Come and see before it ends.\"\n\nMae came, and they crouched together at the garden step, knees touching. Mae showed Juno where to put her knees and fingers so the line could walk around them, and it did, flowing past like water round a stone. The last piece reached the door, and the ants turned it, and it vanished inside.\n\n\"They did the heavy part,\" Juno whispered. Mae's watch beeped softly. The line walked on between their hands, carrying nothing, going home.\n\nRules for every fix:\n- \"find\" is copied EXACTLY from the story, character for character: one whole sentence, or two or three neighbouring sentences in the same paragraph. It must appear only once in its unit. A unit is a segment id (s1, s2a, ...), a choice question (c1, c2), or a micro-interaction unit (m1_prompt, m1_r0, m1_r1, ...).\n- \"replace\" is what goes in its place, in the same voice, about the same length, never longer than the original. Do not add events, people or explanations of what the story means.\n- At most 3 fixes. Change only what is wrong for the reason this pass exists. If nothing is wrong, return an empty list: that is the most common and the best answer.\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"fixes\": [{\"unit\": \"<s1|s2a|...|c1|c2|m1_prompt|m1_r0|...>\", \"kind\": \"sound\", \"problem\": \"<one plain sentence>\", \"find\": \"<exact text>\", \"replace\": \"<the corrected text>\"}]}\n",
+        "response": "{\n  \"fixes\": [\n    {\n      \"unit\": \"s1\",\n      \"kind\": \"sound\",\n      \"problem\": \"This sentence sounds like a textbook and contains awkward em-dashes and repeated words that a parent would stumble on.\",\n      \"find\": \"Each worker tapped the ground with its feelers—little smell-and-touch arms—tap tap, tap tap, keeping the smell-road fresh for the ones behind.\",\n      \"replace\": \"Each worker tapped the ground with its smell-and-touch feelers, keeping the smell-road fresh for the ones behind.\"\n    },\n    {\n      \"unit\": \"s2\",\n      \"kind\": \"sound\",\n      \"problem\": \"The phrase wobbly lost loops is a tongue-twister.\",\n      \"find\": \"The smell-road broke where her feet had squashed it, and the ants in line began to wander in wobbly lost loops, bumping feelers, turning, turning.\",\n      \"replace\": \"The smell-road broke where her feet had squashed it, and the lost ants began to wander in wobbly loops, bumping feelers, turning, turning.\"\n    },\n    {\n      \"unit\": \"s3\",\n      \"kind\": \"sound\",\n      \"problem\": \"The phrase swallowing a stone is an unearned physical-emotion cliché for a child making a minor mistake during play.\",\n      \"find\": \"The loopy ants wandered past her knees, and saying it out loud felt like swallowing a stone.\",\n      \"replace\": \"The loopy ants wandered past her knees, and saying it out loud was hard.\"\n    }\n  ]\n}",
+        "attempts": 1,
+        "elapsed_seconds": 170.2,
+        "error": null
+      }
+    ],
+    "plan_reused_from": "catalog_250_plans/99_ants_age5__planonce_hybrid_cast_soul_premise_tournament__k3_v9.json",
+    "soul": {
+      "id": "self",
+      "theme_question": "What can I do by myself, and what does trying tell me about who I am?",
+      "both_true": "Juno got it wrong in front of the whole line when she shoved, and she is still the one who found the way through the door.",
+      "how_it_lives": "In s3 Juno says 'I was wrong about the door' out loud to the broken line and it stings, then she picks up her tool, draws the crumb's true shape in the dirt, and in s4 her own hands make the fix. Being wrong about the door turns out to be part of being the one who sees where the line goes.",
+      "why_none": "",
+      "candidates": [
+        "self",
+        "courage",
+        "time"
+      ]
+    },
+    "cast_ids": [
+      "juno",
+      "mae"
+    ],
+    "cast_dealt": [
+      "juno",
+      "mae",
+      "pickle"
+    ],
+    "cast_lead": "juno",
+    "cast_rules": {
+      "seed_key": "cast|knowledge_domain.ants|5|98",
+      "band": "5-6",
+      "region": "animals",
+      "topic_labels": [
+        "ants",
+        "insects"
+      ],
+      "field_match": {
+        "arlo": "region",
+        "juno": "topic",
+        "bo": "topic",
+        "suki": "region",
+        "felix": "region",
+        "noor": "region",
+        "dot": "region",
+        "tilly": "topic"
+      },
+      "lead": {
+        "roll_child": 0.912,
+        "p_child": 1.0,
+        "want_child": true,
+        "min_age_offset": -1,
+        "max_age_offset": 3,
+        "max_age_gap": null,
+        "candidates": {
+          "juno": 4.0,
+          "bo": 5.0,
+          "suki": 2.0,
+          "felix": 2.5
+        },
+        "chosen": "juno",
+        "shelf_excluded": []
+      },
+      "second": {
+        "roll": 0.252,
+        "candidates": {
+          "arlo": 6.0,
+          "bo": 15.0,
+          "rafi": 1.2,
+          "suki": 2.0,
+          "felix": 2.5,
+          "noor": 0.5,
+          "mae": 3.0,
+          "hal": 3.0,
+          "dot": 6.0,
+          "lu": 0.6,
+          "vee": 0.27,
+          "hana": 0.144,
+          "tilly": 1.6
+        },
+        "chosen": "mae"
+      },
+      "local": {
+        "roll": 0.015,
+        "region_locals": [
+          "marnie"
+        ],
+        "interest_locals": [],
+        "chosen": "marnie"
+      },
+      "fixture": {
+        "roll": 0.107,
+        "chosen": "pickle"
+      },
+      "local_dropped_for_story_mode": "marnie",
+      "reused_from_saved_plan": true
+    },
+    "cast_dropped": [],
+    "cast_left_out": [
+      {
+        "id": "pickle",
+        "why": "The story stays tight on Juno, Mae, and the ant line; Pickle would have no job in it."
+      }
+    ],
+    "keepsake": null,
+    "fixed_names": true,
+    "gates": [
+      {
+        "gate": "whole-story read of every path",
+        "result": "pass",
+        "notes": "0 blocking, 9 warning. [s1] opening sentence: first sentence is 27 words with 0 'and': it should be short and plain; [s1] read-aloud device: tripled or stretched word, read badly by the synthetic voice: tap tap, tap; [s1] evaluation-ish phrase: 'Ahead of' (usually literal; check it isn't a developmental comparison); [s3] flat rhythm: 4 sentences in a row of near-identical length; [s4a] read-aloud device: tripled or stretched word, read badly by the synthetic voice: tap tap, tap; [s4b] read-aloud device: tripled or stretched word, read badly by the synthetic voice: tap tap, tap; [story] uncommon words: 14 word(s) uncommon for 5-6; check each is shown or explained: juno's, thump, juno, marchers, feelers, trundled, twig, hurried, swishing, wobbly, loopy, heaved, crumb's, toiled; [m1] indirect micro-interaction prompt: prompt may not unmistakably address the child listener directly; [m2] indirect micro-interaction prompt: prompt may not unmistakably address the child listener directly"
+      }
+    ],
+    "writers_notes": [
+      "[c1] question written with the prose",
+      "[m1] prompt voiced with the prose",
+      "[m2] prompt voiced with the prose",
+      "[s1] opening sentence: first sentence is 27 words with 0 'and': it should be short and plain",
+      "[s1] read-aloud device: tripled or stretched word, read badly by the synthetic voice: tap tap, tap",
+      "[s1] evaluation-ish phrase: 'Ahead of' (usually literal; check it isn't a developmental comparison)",
+      "[s3] flat rhythm: 4 sentences in a row of near-identical length",
+      "[s4a] read-aloud device: tripled or stretched word, read badly by the synthetic voice: tap tap, tap",
+      "[s4b] read-aloud device: tripled or stretched word, read badly by the synthetic voice: tap tap, tap",
+      "revise facts: 1 fix(es) applied, 0 refused",
+      "revise hard_words: 2 fix(es) applied, 0 refused",
+      "revise sound: 1 fix(es) applied, 2 refused",
+      "[s1] opening sentence: first sentence is 27 words with 0 'and': it should be short and plain",
+      "[s1] read-aloud device: tripled or stretched word, read badly by the synthetic voice: tap tap, tap",
+      "[s1] evaluation-ish phrase: 'Ahead of' (usually literal; check it isn't a developmental comparison)",
+      "[s3] flat rhythm: 4 sentences in a row of near-identical length",
+      "[s4a] read-aloud device: tripled or stretched word, read badly by the synthetic voice: tap tap, tap",
+      "[s4b] read-aloud device: tripled or stretched word, read badly by the synthetic voice: tap tap, tap",
+      "[story] uncommon words: 14 word(s) uncommon for 5-6; check each is shown or explained: juno's, thump, juno, marchers, feelers, trundled, twig, hurried, swishing, wobbly, loopy, heaved, crumb's, toiled",
+      "[m1] indirect micro-interaction prompt: prompt may not unmistakably address the child listener directly",
+      "[m2] indirect micro-interaction prompt: prompt may not unmistakably address the child listener directly"
+    ],
+    "library_ingest": {
+      "provenance": "pregen_batch",
+      "generator": "kimi-k3",
+      "source_run": "catalog_250_prose",
+      "source_file": "99_ants_age5__planonce_hybrid_cast_soul_premise_tournament__k3_v9.json",
+      "depth": 1,
+      "ingested_at": "2026-12-17T05:52:00Z"
+    }
+  },
+  "depth": 1,
+  "narration": {
+    "zh": {
+      "title": "面包屑去哪儿了",
+      "spine": "朱诺跟着蚂蚁队伍去寻找面包屑的去向，但在到达终点之前，她必须先修好被自己推坏的道路。",
+      "slots": {
+        "door_tool": "根小树枝"
+      },
+      "slot_variants": {
+        "door_tool": {
+          "twig": "根小树枝",
+          "leaf": "片小树叶"
+        }
+      },
+      "segments": {
+        "s1": "梅正在折叠野餐垫，抖落掉四个角上的碎屑。她喊道：“还有十分钟，小朱诺！”朱诺的三明治面包边噗一声掉在草地上。还没等她去捡，一只蚂蚁就爬了上去。接着是第二只。很快，一整队蚂蚁排着队急匆匆地赶来，像一列列微型火车，面包边竟然开始移动了。\n\n“它在走呢。”朱诺说。她跪下来，把眼睛贴得低低的，和这队行军蚂蚁平齐。周围的草丛像丛林一样高高耸立，蚂蚁们走的路，是一条气味之路。每一只工蚁都用触角——它们那既能闻又能摸的小手臂——嗒嗒、嗒嗒地敲击着地面，为身后的同伴保持着气味之路的新鲜。\n\n面包边骨碌碌地向前移动，它比任何一只蚂蚁都要大，是由好些蚂蚁一起抬着的。在它们前方，花园台阶上有一个小小的圆洞口，看起来实在太小了。\n\n路边躺着一根小树枝和一片小树叶。朱诺伸手去够它们。",
+        "s2": "朱诺紧跟在这块“面包边巨石”后面，膝盖蹭过高高的草丛，沙沙作响。工蚁队伍慢吞吞、乱哄哄地推着它，一会儿往这边推，一会儿往那边挤，台阶悬崖上的圆洞口越来越近了。太小了。显而易见，它太小了。\n\n“能塞进去的，”朱诺还没仔细看第二眼就自言自语道，“只要推一把就行。”\n\n她双手按住面包边，用力一推。咔嚓一声，面包边卡在了洞口，一粒粒泥土像小雨点一样落在了她的手指关节上。在她身后，敲击声停了。气味之路在她脚踩过的地方断开了，排队的蚂蚁开始晕头转向地转起圈来，触角互相碰撞，不停地转啊转，迷失了方向。\n\n“噢，”朱诺很小声地“噢”了一声。卡住的面包边像瓶塞一样堵在洞口。全是她那一推惹的祸。",
+        "s3": "朱诺蹲在被堵住的洞口旁。晕头转向的蚂蚁在她的膝盖旁绕着圈，要把那句话大声说出来可真不容易。“关于那个洞口，我弄错了。”她说。心里有点不是滋味。没有人回答。工蚁们只是继续摇摇晃晃地转着圈。\n\n她用双臂抱住面包边，使劲往外拔。可它连一丁点儿面包屑都没挪动。光靠朱诺一个人，它实在太大了。\n\n接着，她停下来仔细观察。顺着那条路往前看，六只蚂蚁正合力搬运一颗比它们大两倍的种子，像推磨一样慢悠悠地转着，每只蚂蚁都推着不同的一侧。大家一起努力。它们没有抬起它，而是旋转着它。\n\n朱诺把手里的工具拿出来，在泥土上画出了面包边的真实形状。胖的一头，瘦的一头。像个楔子。“你们是胖的那头先塞进去的，”她说，“这就是问题所在。”她手里还紧紧攥着那{door_tool}。\n\n“还有五分钟，小朱诺！”梅的声音从野餐垫的世界飘了过来。",
+        "s4a": "朱诺把手指抠进面包边底下，一会儿摇摇瘦的那头，一会儿晃晃胖的那头，直到啵的一声，把它抠了出来。她把面包边掰成一小块一小块，窄头朝前，顺着楔子的方向，一块块塞进洞口。在她身后，触角又开始嗒嗒、嗒嗒地敲起来，气味之路重新连接在了一起。转圈的队伍排直了。行军队伍再次出发。\n\n还剩最后一块。朱诺趴在地上，跟着它滑进了通道，手肘蹭着冰凉又粗糙的泥土。一只工蚁急匆匆地朝相反方向走过，每次只搬运一粒泥土，一点一点地把洞口拓宽。\n\n通道的尽头是一个热闹的地下大厅，到处都是嗡嗡忙碌的蚂蚁。工蚁们接过了最后一块面包屑，把它抬向蚁穴的更深处。\n\n“时间到啦，小朱诺！”朱诺一骨碌爬起来，膝盖上沾满了灰尘，她突然有点不好意思。她什么也没说，只是指了指那支队伍。梅走了过来，慢慢蹲下身，看了好一会儿。然后她伸出手，朱诺牵住她，蚂蚁们就在她们的鞋边继续整齐地行进。",
+        "s4b": "朱诺把手指抠进面包边底下，一会儿摇摇瘦的那头，一会儿晃晃胖的那头，直到啵的一声，把它抠了出来。她把面包边掰成一小块一小块，在蚂蚁队伍旁边忙活起来，把每一块都递到洞口。蚂蚁们接过去，好多条小腿一齐使劲，慢慢地转动着大块的面包屑。一只工蚁吃力地从她身边走过，每次只搬运一粒泥土，一点一点地把洞口拓宽。\n\n触角又开始嗒嗒、嗒嗒地敲起来。气味之路修好了。行军队伍再次出发。\n\n当第一名可以先等等。朱诺一骨碌爬起来，草叶都被带起来了，她拽了拽梅的衣袖。“快来，趁它们还没走完，快来看看。”\n\n梅走了过来，她们一起蹲在花园台阶旁，膝盖碰着膝盖。梅告诉朱诺膝盖和手指该放哪儿，好让蚂蚁队伍绕过去。队伍果然绕开了，像溪水流过石头一样，从她们身边流淌而过。最后一块面包屑送到了洞口，蚂蚁们转动着它，它便消失在洞里了。\n\n“重活都是它们干的。”朱诺小声说。梅的手表轻轻嘀了一声。行军队伍在她们的手掌之间继续前行，它们空着手，正往家走呢。"
+      },
+      "choice_points": {
+        "c1": "洞口就快弄好了，最后一块面包屑也准备就绪，而妈妈给的五分钟马上就要到了。朱诺该怎么办呢？你说：“朱诺应该跟着最后一块滑下去。”或者说：“朱诺应该去把妈妈叫来。”"
+      },
+      "choice_options": {
+        "c1": [
+          {
+            "say_word": "滑下去",
+            "spoken_sentence": "朱诺应该跟着最后一块滑下去。",
+            "match_keywords": [
+              "滑",
+              "下去"
+            ],
+            "label": "跟着最后一块滑进通道"
+          },
+          {
+            "say_word": "叫妈妈",
+            "spoken_sentence": "朱诺应该去把妈妈叫来。",
+            "match_keywords": [
+              "叫",
+              "妈妈"
+            ],
+            "label": "一骨碌爬起来去叫梅"
+          }
+        ]
+      },
+      "micro_interactions": {
+        "m1": {
+          "prompt": "蚂蚁小路旁边躺着一根小树枝和一片小树叶，那块面包边已经开始移动了。朱诺正伸出手去。她应该拿哪一个呢？你说：“朱诺应该拿小树枝。”或者说：“朱诺应该拿小树叶。”",
+          "options": [
+            {
+              "spoken_sentence": "朱诺应该拿小树枝。",
+              "match_keywords": [
+                "树枝"
+              ],
+              "label": "拿小树枝",
+              "reaction": "选得真好——小树枝可以在泥土上画线。朱诺一把抓起它，急忙追她的面包边去了。"
+            },
+            {
+              "spoken_sentence": "朱诺应该拿小树叶。",
+              "match_keywords": [
+                "树叶"
+              ],
+              "label": "拿小树叶",
+              "reaction": "小树叶可以当成一把漂亮的小铲子。朱诺一把抓起它，急忙追她的面包边去了。"
+            }
+          ]
+        },
+        "m2": {
+          "prompt": "面包边卡得死死的，泥土还在啪嗒啪嗒往下落，可怜的蚂蚁们正在晕头转向地转着圈。全是朱诺那一推惹的祸。她该怎么办呢？你说：“朱诺应该承认自己弄错了。”或者说：“朱诺应该自己悄悄把事情解决。”",
+          "options": [
+            {
+              "spoken_sentence": "朱诺应该承认自己弄错了。",
+              "match_keywords": [
+                "承认",
+                "弄错"
+              ],
+              "label": "大声说出来",
+              "reaction": "要把那句话大声说出来可真不容易。朱诺咽了口唾沫，对行军队伍说：‘关于那个洞口，我弄错了。’"
+            },
+            {
+              "spoken_sentence": "朱诺应该自己悄悄把事情解决。",
+              "match_keywords": [
+                "悄悄",
+                "解决",
+                "自己"
+              ],
+              "label": "悄悄解决",
+              "reaction": "现在看来，悄悄把事情解决感觉更安全一些。朱诺把想说的话藏在口袋里，伸手去抓面包边，想把它拔出来。"
+            }
+          ]
+        }
+      },
+      "callback_sentences": [
+        {
+          "segment_id": "s3",
+          "slot": "door_tool",
+          "template": "朱诺把手里的工具拿出来，在泥土上画出了面包边的真实形状。胖的一头，瘦的一头。像个楔子。“你们是胖的那头先塞进去的，”她说，“这就是问题所在。”她手里还紧紧攥着那{door_tool}。",
+          "variants": {
+            "twig": "朱诺把手里的工具拿出来，在泥土上画出了面包边的真实形状。胖的一头，瘦的一头。像个楔子。“你们是胖的那头先塞进去的，”她说，“这就是问题所在。”她手里还紧紧攥着那根小树枝。",
+            "leaf": "朱诺把手里的工具拿出来，在泥土上画出了面包边的真实形状。胖的一头，瘦的一头。像个楔子。“你们是胖的那头先塞进去的，”她说，“这就是问题所在。”她手里还紧紧攥着那片小树叶。"
+          }
+        }
+      ],
+      "translator": "translate=vertex/gemini-3.5-flash, revise=openrouter/deepseek/deepseek-v3.2, date=2026-12-16, fixes=22",
+      "revision_meta": {
+        "date": "2026-12-16",
+        "translate_model": "vertex/gemini-3.5-flash",
+        "revise_model": "openrouter/deepseek/deepseek-v3.2",
+        "issues_fixed": 22
+      }
+    },
+    "hi": {
+      "title": "टुकड़े कहाँ जाते हैं?",
+      "spine": "जूनो चींटियों की कतार के पीछे-पीछे यह देखने जाती है कि टुकड़े कहाँ जाते हैं। लेकिन आगे बढ़ने से पहले, उसे उस रास्ते को ठीक करना होगा जो उसके खुद के धक्के से टूट गया था।",
+      "slots": {
+        "door_tool": "वह टहनी अब भी उसके हाथ में कसकर दबी हुई थी।"
+      },
+      "slot_variants": {
+        "door_tool": {
+          "twig": "वह टहनी अब भी उसके हाथ में कसकर दबी हुई थी।",
+          "leaf": "वह पत्ता अब भी उसके हाथ में कसकर दबा हुआ था।"
+        }
+      },
+      "segments": {
+        "s1": "मे पिकनिक की चटाई समेटते हुए उसके कोनों से टुकड़े झाड़ रही थी। तभी उसने आवाज़ दी, \"बस दस मिनट और, जून-बग!\" जूनो के सैंडविच का एक टुकड़ा 'थप' से घास पर गिर गया। इससे पहले कि वह उसे उठा पाती, एक चींटी उस पर चढ़ गई। फिर दूसरी। और फिर चींटियों की पूरी कतार आ गई! वे छोटी-छोटी रेलगाड़ियों की तरह एक के पीछे एक जल्दी-जल्दी चल रही थीं, और वह टुकड़ा धीरे-धीरे हिलने लगा।\n\n\"यह तो चल रहा है!\" जूनो ने कहा। वह घुटनों के बल बैठ गई और अपनी आँखें बिल्कुल उन नन्ही चींटियों के सामने ले आई। आस-पास की घास किसी बड़े जंगल जैसी लग रही थी, और चींटियों का रास्ता खुशबू का रास्ता था। हर चींटी अपने नन्हे एंटीना — सूंघने और छूने वाले नन्हे हाथों — से ज़मीन को थपथपा रही थी। टप-टप, टप-टप! ताकि पीछे आने वाली चींटियों के लिए खुशबू का रास्ता बना रहे।\n\nवह टुकड़ा आगे बढ़ता गया। वह किसी भी चींटी से बहुत बड़ा था, इसलिए बहुत सारी चींटियाँ मिलकर उसे उठा रही थीं। आगे बगीचे की सीढ़ी में एक छोटा सा गोल दरवाज़ा था। वह तो बहुत ही छोटा लग रहा था!\n\nरास्ते के किनारे एक टहनी और एक पत्ता पड़ा था। जूनो ने उनकी तरफ हाथ बढ़ाया।",
+        "s2": "जूनो सैंडविच के उस बड़े टुकड़े के पीछे-पीछे भागी। लंबी-लंबी घास उसके घुटनों से सरसरा रही थी। चींटियों की कतार उसे धीरे-धीरे, कभी इधर तो कभी उधर धकेलते हुए ले जा रही थी। सीढ़ी का वह गोल दरवाज़ा अब पास आता जा रहा था। बहुत छोटा! वह सचमुच बहुत छोटा था।\n\n\"यह अंदर चला जाएगा!\" जूनो ने बिना सोचे-समझे कहा। \"बस थोड़ा सा धक्का ही तो देना है।\"\n\nउसने टुकड़े पर अपने हाथ रखे और ज़ोर से धक्का दे दिया। वह चरमराकर दरवाज़े में फँस गया, और जूनो की उंगलियों पर सूखी मिट्टी गिरने लगी। उसके पीछे थपथपाहट बंद हो गई। जहाँ जूनो के पैर पड़े थे, वहाँ खुशबू का रास्ता टूट गया था। कतार की चींटियाँ रास्ता भटककर गोल-गोल घूमने लगीं। वे एक-दूसरे से अपने एंटीना टकरातीं और गोल-गोल चक्कर काटने लगतीं।\n\n\"ओह,\" जूनो ने बहुत धीरे से कहा। फँसा हुआ टुकड़ा दरवाज़े में बोतल के ढक्कन की तरह अटक गया था। यह सब उसी के धक्के की वजह से हुआ था।",
+        "s3": "जूनो उस बंद दरवाज़े के पास दुबककर बैठ गई। भटकी हुई चींटियाँ उसके घुटनों के पास चक्कर काट रही थीं। अपनी गलती मानना सचमुच बहुत मुश्किल था। \"दरवाज़े के बारे में मुझसे गलती हो गई,\" उसने कहा। यह कहने में उसे बहुत अजीब लगा। पर किसी ने कोई जवाब नहीं दिया। चींटियाँ बस गोल-गोल चक्कर काटती रहीं।\n\nउसने टुकड़े को अपनी बाहों में जकड़ा और पूरी ताकत से खींचा। पर वह टस से मस नहीं हुआ! वह अकेली जूनो के लिए बहुत भारी था।\n\nफिर वह रुकी और ध्यान से देखने लगी। रास्ते में थोड़ा आगे, छह चींटियाँ अपने से दुगुने बड़े बीज को गोल-झूले की तरह धीरे-धीरे घुमा रही थीं। हर चींटी अलग तरफ से धक्का दे रही थी — सब मिलकर! उन्होंने उसे उठाया नहीं, बस घुमा दिया।\n\nजूनो ने अपनी मुट्ठी से अपना औज़ार निकाला और मिट्टी पर टुकड़े का असली आकार बनाया। एक तरफ से मोटा, दूसरी तरफ से पतला — बिल्कुल एक पच्चर की तरह! \"तुम मोटा वाला हिस्सा पहले लेकर अंदर घुसी थीं,\" उसने कहा। \"यही तो सारी गड़बड़ थी!\" {door_tool}\n\n\"बस पाँच मिनट और, जून-बग!\" चटाई की दुनिया से मे की आवाज़ तैरती हुई आई।",
+        "s4a": "जूनो ने टुकड़े के नीचे अपनी उंगलियाँ डालीं और उसे कभी इधर तो कभी उधर हिलाया, जब तक कि वह बाहर नहीं निकल आया। उसने उसके छोटे-छोटे टुकड़े किए और उन्हें पतले हिस्से की तरफ से दरवाज़े के अंदर डालने लगी, ताकि वे आसानी से अंदर चले जाएँ। उसके पीछे, फिर से टप-टप, टप-टप होने लगा और खुशबू का रास्ता फिर से जुड़ गया। भटकी हुई चींटियाँ सीधी कतार में आ गईं और आगे बढ़ने लगीं।\n\nअब बस एक आखिरी टुकड़ा बचा था। जूनो पेट के बल लेट गई और उस टुकड़े के साथ सुरंग के अंदर चली गई। उसकी कोहनियों पर ठंडी और खुरदरी मिट्टी लग रही थी। एक चींटी दूसरी तरफ से तेज़ी से उसके पास से गुज़री। वह एक बार में मिट्टी का सिर्फ एक कण बाहर ला रही थी और धीरे-धीरे दरवाज़े को बड़ा कर रही थी।\n\nसुरंग नीचे जाकर एक चहल-पहल भरे कमरे में खुली, जहाँ चींटियों की भिनभिनाहट गूँज रही थी। चींटियों ने आखिरी टुकड़ा लिया और उसे अपनी बस्ती के और अंदर ले गईं।\n\n\"समय हो गया, जून-बग!\" जूनो धूल से सने घुटनों के साथ खड़ी हुई। वह अचानक थोड़ी शरमा गई और कुछ नहीं बोली। उसने बस चींटियों की कतार की तरफ इशारा किया। मे उसके पास आई, धीरे से नीचे बैठी और काफी देर तक देखती रही। फिर उसने अपना हाथ आगे बढ़ाया, जूनो ने उसे थाम लिया, और चींटियाँ उनके जूतों के पास से गुज़रती रहीं।",
+        "s4b": "जूनो ने टुकड़े के नीचे अपनी उंगलियाँ डालीं और उसे कभी इधर तो कभी उधर हिलाया, जब तक कि वह बाहर नहीं निकल आया। उसने उसके छोटे-छोटे टुकड़े किए और कतार के साथ मिलकर काम करने लगी। वह हर टुकड़े को दरवाज़े की तरफ बढ़ाती और चींटियाँ उन्हें लेती जातीं। वे बड़े टुकड़ों को धीरे-धीरे घुमातीं और उनके कई सारे पैर मिलकर धक्का देते। एक चींटी मेहनत करती हुई उसके पास से गुज़री। वह एक बार में मिट्टी का सिर्फ एक कण बाहर ला रही थी और धीरे-धीरे दरवाज़े को बड़ा कर रही थी।\n\nफिर से टप-टप, टप-टप होने लगा। खुशबू का रास्ता जुड़ गया और कतार फिर से आगे बढ़ने लगी।\n\nपहला आने की जल्दी अब नहीं थी। जूनो घास झाड़ते हुए फुर्ती से उठी और मे की आस्तीन खींचते हुए बोली, \"जल्दी आओ! इससे पहले कि ये अंदर चली जाएँ, आकर देखो!\"\n\nमे आई, और वे दोनों बगीचे की सीढ़ी के पास घुटने सटाकर बैठ गईं। मे ने जूनो को दिखाया कि अपने घुटने और उंगलियाँ कहाँ रखनी हैं ताकि चींटियाँ उनके आस-पास से निकल सकें। और चींटियों ने वैसा ही किया! वे उनके पास से ऐसे बहती हुई निकल गईं जैसे पत्थर के ऊपर से पानी बहता है। आखिरी टुकड़ा दरवाज़े तक पहुँचा, चींटियों ने उसे घुमाया और वह अंदर गायब हो गया।\n\n\"भारी काम तो उन्होंने ही किया,\" जूनो ने फुसफुसाकर कहा। मे की घड़ी से हल्की-सी बीप सुनाई दी। चींटियों की कतार उनके हाथों के बीच से गुज़रती रही — अब उनके पास कुछ नहीं था, वे बस अपने घर जा रही थीं।"
+      },
+      "choice_points": {
+        "c1": "दरवाज़ा लगभग खुल चुका है, आखिरी टुकड़ा तैयार है, और माँ के दिए पाँच मिनट भी खत्म होने वाले हैं। जूनो को क्या करना चाहिए? कहो: \"जूनो को आखिरी टुकड़े के साथ नीचे जाना चाहिए।\" या \"जूनो को जाकर माँ को बुलाना चाहिए।\""
+      },
+      "choice_options": {
+        "c1": [
+          {
+            "say_word": "नीचे जाना",
+            "spoken_sentence": "जूनो को आखिरी टुकड़े के साथ नीचे जाना चाहिए।",
+            "match_keywords": [
+              "नीचे",
+              "जाना"
+            ],
+            "label": "आखिरी टुकड़े के साथ सुरंग में जाना"
+          },
+          {
+            "say_word": "माँ को बुलाना",
+            "spoken_sentence": "जूनो को जाकर माँ को बुलाना चाहिए।",
+            "match_keywords": [
+              "माँ",
+              "बुलाना"
+            ],
+            "label": "वापस बाहर आकर मे को बुलाना"
+          }
+        ]
+      },
+      "micro_interactions": {
+        "m1": {
+          "prompt": "चींटियों के रास्ते के पास एक टहनी और एक पत्ता पड़ा है, और सैंडविच का टुकड़ा पहले ही आगे बढ़ रहा है। जूनो का हाथ आगे बढ़ रहा है। उसे किसे उठाना चाहिए? कहो: \"जूनो को टहनी उठानी चाहिए।\" या \"जूनो को पत्ता उठाना चाहिए।\"",
+          "options": [
+            {
+              "spoken_sentence": "जूनो को टहनी उठानी चाहिए।",
+              "match_keywords": [
+                "टहनी"
+              ],
+              "label": "टहनी उठाना",
+              "reaction": "बढ़िया चुनाव! टहनी से मिट्टी पर लकीरें खींची जा सकती हैं। जूनो उसे उठाती है और सैंडविच के टुकड़े के पीछे भागती है।"
+            },
+            {
+              "spoken_sentence": "जूनो को पत्ता उठाना चाहिए।",
+              "match_keywords": [
+                "पत्ता"
+              ],
+              "label": "पत्ता उठाना",
+              "reaction": "पत्ता एक बेहतरीन छोटे फावड़े का काम कर सकता है! जूनो उसे उठाती है और सैंडविच के टुकड़े के पीछे भागती है।"
+            }
+          ]
+        },
+        "m2": {
+          "prompt": "सैंडविच का टुकड़ा कसकर फँस गया है, मिट्टी अभी भी नीचे गिर रही है, और बेचारी चींटियाँ गोल-गोल चक्कर काट रही हैं। यह सब जूनो के धक्के की वजह से हुआ है। उसे क्या करना चाहिए? कहो: \"जूनो को अपनी गलती मान लेनी चाहिए।\" या \"जूनो को चुपचाप अकेले ही इसे ठीक करना चाहिए।\"",
+          "options": [
+            {
+              "spoken_sentence": "जूनो को अपनी गलती मान लेनी चाहिए।",
+              "match_keywords": [
+                "गलती",
+                "मान"
+              ],
+              "label": "ज़ोर से अपनी बात कहना",
+              "reaction": "अपनी गलती मानना सबसे मुश्किल काम होता है। जूनो ने हिम्मत जुटाई और चींटियों से कहा, 'दरवाज़े के बारे में मुझसे गलती हो गई।'"
+            },
+            {
+              "spoken_sentence": "जूनो को चुपचाप अकेले ही इसे ठीक करना चाहिए।",
+              "match_keywords": [
+                "चुपचाप",
+                "ठीक"
+              ],
+              "label": "चुपचाप ठीक करना",
+              "reaction": "चुपचाप ठीक करना इस समय ज़्यादा आसान लगता है। जूनो अपनी बात मन में ही रखती है और सैंडविच के टुकड़े को खींचने लगती है।"
+            }
+          ]
+        }
+      },
+      "callback_sentences": [
+        {
+          "segment_id": "s3",
+          "slot": "door_tool",
+          "template": "जूनो ने अपनी मुट्ठी से अपना औज़ार निकाला और मिट्टी पर टुकड़े का असली आकार बनाया। एक तरफ से मोटा, दूसरी तरफ से पतला — बिल्कुल एक पच्चर की तरह! \"तुम मोटा वाला हिस्सा पहले लेकर अंदर घुसी थीं,\" उसने कहा। \"यही तो सारी गड़बड़ थी!\" {door_tool}",
+          "variants": {
+            "twig": "जूनो ने अपनी मुट्ठी से अपना औज़ार निकाला और मिट्टी पर टुकड़े का असली आकार बनाया। एक तरफ से मोटा, दूसरी तरफ से पतला — बिल्कुल एक पच्चर की तरह! \"तुम मोटा वाला हिस्सा पहले लेकर अंदर घुसी थीं,\" उसने कहा। \"यही तो सारी गड़बड़ थी!\" वह टहनी अब भी उसके हाथ में कसकर दबी हुई थी।",
+            "leaf": "जूनो ने अपनी मुट्ठी से अपना औज़ार निकाला और मिट्टी पर टुकड़े का असली आकार बनाया। एक तरफ से मोटा, दूसरी तरफ से पतला — बिल्कुल एक पच्चर की तरह! \"तुम मोटा वाला हिस्सा पहले लेकर अंदर घुसी थीं,\" उसने कहा। \"यही तो सारी गड़बड़ थी!\" वह पत्ता अब भी उसके हाथ में कसकर दबा हुआ था।"
+          }
+        }
+      ],
+      "translator": "translate=vertex/gemini-3.5-flash, revise=vertex/gemini-3.5-flash, date=2026-12-17, fixes=5",
+      "revision_meta": {
+        "date": "2026-12-17",
+        "translate_model": "vertex/gemini-3.5-flash",
+        "revise_model": "vertex/gemini-3.5-flash",
+        "issues_fixed": 5
+      }
+    },
+    "es": {
+      "title": "A dónde van las migas",
+      "spine": "Juno sigue la fila de hormigas para descubrir a dónde van las migas, y debe reparar el camino que ella misma rompió antes de poder llegar al final.",
+      "slots": {
+        "door_tool": "ramita"
+      },
+      "slot_variants": {
+        "door_tool": {
+          "twig": "ramita",
+          "leaf": "hoja"
+        }
+      },
+      "segments": {
+        "s1": "Mae estaba doblando la manta de pícnic, sacudiendo las migas de las esquinas, cuando llamó: —¡Diez minutos, mi bichito! —La orilla del sándwich de Juno cayó sobre el pasto con un golpe suave. Antes de que pudiera recogerla, una hormiga se subió a ella. Luego otra. Y luego toda una hilera, avanzando en fila como trenecitos, y la orilla empezó a moverse.\n\n—Está caminando —dijo Juno. Se puso de rodillas y bajó la mirada hasta quedar al nivel de las marchadoras. El pasto se alzaba a su alrededor como una selva, y el sendero por el que andaban las hormigas era un camino de olores. Cada obrera daba golpecitos en el suelo con sus antenas (como bracitos para oler y tocar): tap, tap, tap, tap, manteniendo fresco el sendero de olor para las que venían detrás.\n\nLa orilla del sándwich avanzaba tambaleándose, más grande que cualquier hormiga, cargada por muchas a la vez. Más adelante, en el escalón del jardín, había una pequeña puerta redonda que parecía demasiado estrecha.\n\nAl borde del camino había una ramita y una hoja. Juno estiró la mano hacia ellas.",
+        "s2": "Juno corrió tras la gran roca de pan, con las rodillas rozando el pasto gigante. La fila de obreras la llevaba en un lento forcejeo, empujando todas hacia un lado y luego hacia el otro, mientras la puerta redonda en el escalón-acantilado se acercaba. Demasiado pequeña. Claramente era demasiado pequeña.\n\n—¡Sí va a caber! —dijo Juno, antes de pensarlo dos veces—. Solo necesita un empujón.\n\nApoyó las manos en la orilla y empujó. Se atoró en la entrada con un crujido, y una lluvia de granos de tierra le cayó sobre los nudillos. Detrás de ella, los golpecitos cesaron. El sendero de olor se rompió donde sus pies lo habían aplastado, y las hormigas de la fila empezaron a dar vueltas perdidas y tambaleantes, chocando sus antenas, dando vueltas y más vueltas.\n\n—Oh —dijo Juno con voz muy bajita. La orilla atascada tapaba la entrada como un corcho en una botella. Su empujón lo había causado todo.",
+        "s3": "Juno se agachó junto a la puerta tapada. Las hormigas desorientadas pasaban junto a sus rodillas, y decirlo en voz alta fue difícil. —Me equivoqué con la puerta —dijo. Le dolió. Nadie respondió. Las obreras solo seguían dando vueltas en círculos tambaleantes.\n\nAbrazó la orilla de pan y tiró con fuerza. No se movió ni el ancho de una miga. Demasiado grande para una sola Juno.\n\nEntonces se detuvo a mirar. Más abajo en el camino, seis hormigas hacían girar una semilla del doble de su tamaño, tan lento como un carrusel, cada una empujando por un lado diferente. Juntas. No la levantaban. La hacían girar.\n\nJuno sacó la herramienta de su puño y dibujó en la tierra la forma real de la orilla. El extremo grueso y el extremo delgado. Una cuña. —Entraste por el extremo grueso primero —dijo—. Ese fue todo el error. La {door_tool} seguía bien apretada en su mano.\n\n—¡Cinco minutos, mi bichito! —La voz de Mae flotó desde el mundo de la manta.",
+        "s4a": "Juno metió los dedos debajo de la orilla y la balanceó, del extremo delgado al grueso, hasta que se soltó. La partió en pedazos pequeños y los fue metiendo por la puerta con el extremo estrecho por delante, tal como debía ir la cuña. Detrás de ella, las antenas hicieron tap, tap, tap, tap, y el sendero de olor volvió a unirse. Las vueltas se enderezaron. La fila marchó otra vez.\n\nQuedaba una sola pieza. Juno se acostó boca abajo y se deslizó con ella por el túnel, con la tierra fresca y arenosa en sus codos. Una obrera pasó apresurada a su lado en dirección contraria, llevando un grano de tierra a la vez, ensanchando la puerta poquito a poco.\n\nEl túnel se abría a una concurrida cámara subterránea, llena del murmullo de las hormigas. Las obreras tomaron el último pedazo y lo llevaron más adentro de la colonia.\n\n—¡Se acabó el tiempo, mi bichito! —Juno se levantó de golpe, con las rodillas llenas de polvo, y de repente se puso tímida. No dijo nada. Solo señaló la fila. Mae se acercó, se agachó despacio y miró durante un buen rato. Luego le tendió la mano, Juno la tomó y las hormigas siguieron marchando junto a sus zapatos.",
+        "s4b": "Juno metió los dedos debajo de la orilla y la balanceó, del extremo delgado al grueso, hasta que se soltó. La partió en pedazos y trabajó al lado de la fila, pasando cada trozo hacia la entrada, y las hormigas los recibían, girando los más grandes despacio, con muchas patitas empujando juntas. Una obrera pasaba con esfuerzo a su lado, sacando un grano de tierra a la vez, ensanchando la puerta poquito a poco.\n\nLas antenas hicieron tap, tap, tap, tap. El sendero de olor se reparó. La fila marchó otra vez.\n\nSer la primera podía esperar. Juno se levantó de un salto, con briznas de pasto volando, y tiró de la manga de Mae. —¡Rápido! Ven a ver antes de que se acabe.\n\nMae se acercó y se agacharon juntas junto al escalón del jardín, rodilla con rodilla. Mae le enseñó a Juno dónde poner las rodillas y los dedos para que la fila pudiera pasar a su alrededor, y la fila pasó, fluyendo como el agua alrededor de una piedra. El último pedazo llegó a la puerta, las hormigas lo giraron y desapareció en el interior.\n\n—Ellas hicieron el trabajo pesado —susurró Juno. El reloj de Mae emitió un suave pitido. La fila siguió caminando entre sus manos, sin llevar nada, de regreso a casa."
+      },
+      "choice_points": {
+        "c1": "La puerta está casi abierta, el último pedazo está listo y los cinco minutos de Mamá casi se acaban. ¿Qué debería hacer Juno? Di: \"Juno debería deslizarse con el último pedazo\" o \"Juno debería ir a buscar a Mamá\"."
+      },
+      "choice_options": {
+        "c1": [
+          {
+            "say_word": "Deslizarse",
+            "spoken_sentence": "Juno debería deslizarse con el último pedazo.",
+            "match_keywords": [
+              "deslizarse",
+              "pedazo",
+              "último"
+            ],
+            "label": "Deslizarse con el último pedazo hacia el túnel"
+          },
+          {
+            "say_word": "Buscar a Mamá",
+            "spoken_sentence": "Juno debería ir a buscar a Mamá.",
+            "match_keywords": [
+              "buscar",
+              "mamá"
+            ],
+            "label": "Salir rápido y buscar a Mamá"
+          }
+        ]
+      },
+      "micro_interactions": {
+        "m1": {
+          "prompt": "Una ramita y una hoja están junto al camino de las hormigas, y esa orilla de pan ya se está moviendo. Juno está estirando la mano. ¿Cuál debería tomar? Di: \"Juno debería tomar la ramita\" o \"Juno debería tomar la hoja\".",
+          "options": [
+            {
+              "spoken_sentence": "Juno debería tomar la ramita.",
+              "match_keywords": [
+                "ramita"
+              ],
+              "label": "Tomar la ramita",
+              "reaction": "Buena elección: una ramita sirve para trazar líneas en la tierra. Juno la toma y corre tras la orilla de pan."
+            },
+            {
+              "spoken_sentence": "Juno debería tomar la hoja.",
+              "match_keywords": [
+                "hoja"
+              ],
+              "label": "Tomar la hoja",
+              "reaction": "Una hoja es una excelente pala pequeña. Juno la toma y corre tras la orilla de pan."
+            }
+          ]
+        },
+        "m2": {
+          "prompt": "La orilla de pan está muy atascada, la tierra sigue cayendo y las pobres hormigas caminan en círculos perdidos. El empujón de Juno lo causó todo. ¿Qué debería hacer? Di: \"Juno debería decir que se equivocó\" o \"Juno debería arreglarlo sola y en silencio\".",
+          "options": [
+            {
+              "spoken_sentence": "Juno debería decir que se equivocó.",
+              "match_keywords": [
+                "decir",
+                "equivocó"
+              ],
+              "label": "Decirlo en voz alta",
+              "reaction": "Decirlo en voz alta es la parte difícil. Juno traga saliva y le dice a la fila: «Me equivoqué con la puerta»."
+            },
+            {
+              "spoken_sentence": "Juno debería arreglarlo sola y en silencio.",
+              "match_keywords": [
+                "arreglarlo",
+                "silencio",
+                "sola"
+              ],
+              "label": "Arreglarlo en silencio",
+              "reaction": "Arreglarlo en silencio se siente más seguro por ahora. Juno se guarda las palabras en el bolsillo y sujeta la orilla de pan para tirar de ella."
+            }
+          ]
+        }
+      },
+      "callback_sentences": [
+        {
+          "segment_id": "s3",
+          "slot": "door_tool",
+          "template": "Juno sacó la herramienta de su puño y dibujó en la tierra la forma real de la orilla. El extremo grueso y el extremo delgado. Una cuña. —Entraste por el extremo grueso primero —dijo—. Ese fue todo el error. La {door_tool} seguía bien apretada en su mano.",
+          "variants": {
+            "twig": "Juno sacó la herramienta de su puño y dibujó en la tierra la forma real de la orilla. El extremo grueso y el extremo delgado. Una cuña. —Entraste por el extremo grueso primero —dijo—. Ese fue todo el error. La ramita seguía bien apretada en su mano.",
+            "leaf": "Juno sacó la herramienta de su puño y dibujó en la tierra la forma real de la orilla. El extremo grueso y el extremo delgado. Una cuña. —Entraste por el extremo grueso primero —dijo—. Ese fue todo el error. La hoja seguía bien apretada en su mano."
+          }
+        }
+      ],
+      "translator": "translate=vertex/gemini-3.5-flash, revise=vertex/gemini-3.5-flash, date=2026-12-17, fixes=7",
+      "revision_meta": {
+        "date": "2026-12-17",
+        "translate_model": "vertex/gemini-3.5-flash",
+        "revise_model": "vertex/gemini-3.5-flash",
+        "issues_fixed": 7
+      }
+    }
+  },
+  "cover_direction": {
+    "scene": "A single, friendly worker ant shown in a clean side-profile, carrying a textured golden-brown breadcrumb that is larger than its own body in its mandibles.",
+    "mood": "Curious, warm, and wonder-filled; cozy and inviting, never scary, dark, or cluttered.",
+    "topic_only": true,
+    "derived_by": "gemini-3.5-flash-plan-topic-first"
+  }
+}

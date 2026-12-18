@@ -1,0 +1,1317 @@
+{
+  "id": "story.boats_and_floating.age3to4.d1.pregen.08daa8",
+  "title": "Behind the White Line",
+  "age_band": "3-4",
+  "topics": {
+    "knowledge_domain": "knowledge_domain.boats_and_floating",
+    "sel_theme": null,
+    "value_lesson": null,
+    "story_element": null,
+    "secondary": []
+  },
+  "pattern": "problem_and_fix",
+  "teller": "named_hero",
+  "tone": {
+    "dominant": "curious_wonder",
+    "accent": "cozy"
+  },
+  "spine": "One small boat, one bossy gust, and the pond's own slow road of moving water that brings things back around.",
+  "shape": "linear",
+  "slots": {
+    "launch_push": {
+      "role": "the kind of push Suki gives the boat at the s2 launch",
+      "kind": "playthrough",
+      "ask_child": false,
+      "default": "big",
+      "allowed_values": [
+        "big",
+        "gentle"
+      ]
+    }
+  },
+  "start_segment": "s1",
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Wind went whishing across the town park pond, shoving yellow leaves over the water and making the middle fountain splash. Suki, who was four, held her little red sailboat tight. Beside her, Bo held up a shiny brown conker, a horse-chestnut seed, from the path.\n\n\"Mine is the shiniest in the world,\" said Bo.\n\nMum sat on the bench and pointed to a painted white line on the ground. \"Feet stay behind this line, please.\"\n\nSuki crouched at the line, boat ready. \"I am sailing it all the way across by myself,\" she said. \"No holding. No helping.\"",
+      "next": {
+        "kind": "segment",
+        "id": "s2"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "Suki gave it a {launch_push} push. Off slid the red boat, sail puffed — then a bossy gust smacked it flat on its side. It drifted toward the splashing fountain, far past her fingertips.\n\nSuki's feet dug in behind the white line. Her hands bunched into tight fists. \"Come back!\" she said.\n\n\"Wind pushes on sails,\" said Mum from the bench. \"A big gust can tip a light boat.\"\n\nThen Suki saw the leaves. They were gliding past her shoes, slow and steady, like little boats on a moving road of water. The fountain was pushing the road around the pond — and her red boat was riding it back to the edge.",
+      "next": {
+        "kind": "segment",
+        "id": "s3"
+      }
+    },
+    {
+      "id": "s3",
+      "text": "The boat nosed into the edge, wet and wobbly. Suki scooped pebbles and heaped them on one side. The boat leaned, gulped water, and sagged.\n\n\"Too tippy,\" she said, and pulled them out.\n\nBo looked at his conker for a moment. Then he held it out. \"It can live in your boat,\" he said. \"It is very good at sitting.\"\n\nSuki tucked the shiny conker low in the middle. The red boat sat down sure and steady.\n\nThat first push had been a {launch_push} one. This time she gave the tiniest push with two fingers. The boat slid out and caught the moving road.",
+      "next": {
+        "kind": "segment",
+        "id": "s4"
+      }
+    },
+    {
+      "id": "s4",
+      "text": "The red boat rode the slow road of water all the way across the pond. Past the splashing fountain. Past the skating leaves. Suki walked along behind the white line, watching, and her feet never once crossed it.\n\nThe boat nosed into the far edge with a soft little bump.\n\n\"It went the whole way!\" said Suki. \"By itself!\"\n\n\"The conker helped,\" said Bo. Then he pressed it into her hand. \"You can keep it. It likes your boat better now.\"\n\nThe boat had needed less than a {launch_push} push.\n\nOn the walk home, the conker sat cool and smooth in Suki's pocket, clicking softly against her two best pebbles.",
+      "next": null
+    }
+  ],
+  "choice_points": [],
+  "micro_interactions": [
+    {
+      "id": "m1",
+      "after_segment": "s1",
+      "kind": "functional_callback",
+      "prompt": "Suki is crouched at the white line, little red boat ready to go. You choose how she sends it off! Say: \"Give it a big push!\" or \"Give it a gentle push!\"",
+      "options": [
+        {
+          "spoken_sentence": "Give it a big push!",
+          "match_keywords": [
+            "big",
+            "push"
+          ],
+          "label": "big push",
+          "sets_slots": {
+            "launch_push": "big"
+          },
+          "scout_signal": null,
+          "reaction": "Suki plants her feet behind the line and gives the boat her biggest shove. Off it skims across the water!"
+        },
+        {
+          "spoken_sentence": "Give it a gentle push!",
+          "match_keywords": [
+            "gentle",
+            "push"
+          ],
+          "label": "gentle push",
+          "sets_slots": {
+            "launch_push": "gentle"
+          },
+          "scout_signal": null,
+          "reaction": "Suki kneels behind the line and gives the boat the softest little shove. Off it slides, smooth and slow."
+        }
+      ],
+      "prompt_draft": "Suki is crouched at the white line, ready to send her boat off. You choose how! Say: \"Give it a big push!\" or \"Give it a gentle push!\""
+    },
+    {
+      "id": "m2",
+      "after_segment": "s2",
+      "kind": "developmental_probe",
+      "prompt": "The boat is floating back, but so slowly, and Suki's hands are in tight fists. What should she do while she waits? Say: \"Let's watch the leaves.\" or \"Let's hold Mum's hand.\"",
+      "options": [
+        {
+          "spoken_sentence": "Let's watch the leaves.",
+          "match_keywords": [
+            "watch",
+            "leaves"
+          ],
+          "label": "watch the leaves",
+          "sets_slots": {},
+          "scout_signal": "curious_peek",
+          "reaction": "Suki crouches low and watches one yellow leaf glide along the water road. And right behind it comes her little red boat."
+        },
+        {
+          "spoken_sentence": "Let's hold Mum's hand.",
+          "match_keywords": [
+            "hold",
+            "mum",
+            "hand"
+          ],
+          "label": "hold Mum's hand",
+          "sets_slots": {},
+          "scout_signal": "cozy_pause_with_grownup",
+          "reaction": "Mum's warm hand is a good place to wait. While they hold on, Suki peeks at one gliding leaf — and here comes her boat, right behind it."
+        }
+      ],
+      "developmental_domain": "frustration_tolerance",
+      "erikson_stage": "autonomy_vs_shame_and_doubt",
+      "prompt_draft": "The boat is floating back, but slowly, and Suki's hands are in tight fists. What should she do while she waits? Say: \"Let's watch the leaves.\" or \"Let's hold Mum's hand.\""
+    }
+  ],
+  "callback_sentences": [
+    {
+      "segment_id": "s2",
+      "slot": "launch_push",
+      "template": "Suki gave it a {launch_push} push.",
+      "variants": {
+        "big": "Suki gave it a big push.",
+        "gentle": "Suki gave it a gentle push."
+      }
+    },
+    {
+      "segment_id": "s3",
+      "slot": "launch_push",
+      "template": "That first push had been a {launch_push} one.",
+      "variants": {
+        "big": "That first push had been a big one.",
+        "gentle": "That first push had been a gentle one."
+      }
+    },
+    {
+      "segment_id": "s4",
+      "slot": "launch_push",
+      "template": "The boat had needed less than a {launch_push} push.",
+      "variants": {
+        "big": "The boat had needed less than a big push.",
+        "gentle": "The boat had needed less than a gentle push."
+      }
+    }
+  ],
+  "status": "draft",
+  "build_record": {
+    "request": {
+      "topic": "knowledge_domain.boats_and_floating",
+      "topic_tier": "curriculum",
+      "parent_topic": null,
+      "age_band": "3-4",
+      "age": 4,
+      "shape": "linear",
+      "include_micro_interactions": true,
+      "family_context": "none — library story for everyone",
+      "seed": 168
+    },
+    "prompt_version": "segment_writing_v3.5+plan_once_v7e",
+    "pattern_choice": {
+      "chosen": "problem_and_fix",
+      "why": "plan-once: A blocked launch, a boat drifting out of reach, and a ballast experiment give the try-fail-learn-fix loop real, world-driven stakes.",
+      "backup": "problem_and_fix",
+      "candidates": []
+    },
+    "tone_choice": {
+      "chosen": {
+        "dominant": "curious_wonder",
+        "accent": "cozy"
+      },
+      "accent_carrier": "Mum's calm bench-side presence",
+      "why": "house world tone (curious_wonder)"
+    },
+    "teller_choice": {
+      "chosen": "named_hero",
+      "why": "chosen by the planner in the plan-once call, from the tellers the cast allows: ['named_hero']"
+    },
+    "value_decision": {
+      "included": false
+    },
+    "cast": [
+      {
+        "id": "suki",
+        "role_in_story": "The lead, who launches her toy sailboat and must get it across the pond from behind the painted white line",
+        "want_here": "Sail her little red boat all the way across the pond entirely by herself",
+        "function": "the_lead",
+        "enters_in": "s1"
+      },
+      {
+        "id": "bo",
+        "role_in_story": "Her five-year-old companion whose treasured conker becomes the weight that steadies the boat",
+        "want_here": "Keep the world's shiniest conker he found on the path, forever",
+        "function": "keepsake_giver",
+        "enters_in": "s1"
+      }
+    ],
+    "materials": {
+      "selected": [
+        "Wind pushes on a sail, and a strong gust can slap a light, empty boat flat onto the water (moment: s2 — Suki's launch meets a gust and she watches the boat smack down; when she asks why it fell, Mum gives one small sentence about wind pushing sails).",
+        "Moving water carries floating things along with it (moment: s2 — stuck behind the line, Suki notices leaf flecks gliding steadily past and works out that the fountain is pushing a slow road of water around the pond, and her boat is riding it back to the edge).",
+        "A boat floats steadiest with a little weight low in the middle, while weight heaped on one side tips it over and lets water in (moment: s3 — pebbles piled on one side make the boat lean and gulp water, so Suki pulls them out and nestles Bo's conker in the middle, where it sits low and the boat sits sure)."
+      ],
+      "gathered_but_unused": []
+    },
+    "safety_beat": "s1: Mum sets the one plain rule — feet behind the painted white line — and Suki keeps it competently all story, even when her boat drifts out of reach.",
+    "motif": "Leaves riding the pond's slow moving road of water",
+    "shelf_at_build_time": [],
+    "authored_by": "generated by plan-once (one planning call) + the pipeline's prose stages (storytelling.generation.plan_once)",
+    "polish_pass": {
+      "applied": false,
+      "reason": "polish disabled in config",
+      "drafts_before_polish": {
+        "s1": "Wind went whishing across the town park pond, shoving yellow leaves over the water and making the middle fountain splash. Suki, who was four, held her little red sailboat tight. Beside her, Bo held up a shiny brown conker from the path.\n\n\"Mine is the shiniest in the world,\" said Bo.\n\nMum sat on the bench and pointed to a painted white line on the ground. \"Feet stay behind this line, please.\"\n\nSuki crouched at the line, boat ready. \"I am sailing it all the way across by myself,\" she said. \"No holding. No helping.\"",
+        "s2": "Suki gave it a {launch_push} push. Off slid the red boat, sail puffed — then a bossy gust smacked it flat on its side. It drifted toward the splashing fountain, far past her fingertips.\n\nSuki's feet dug in behind the white line. Her hands bunched into tight fists. \"Come back!\" she said.\n\n\"Wind pushes on sails,\" said Mum from the bench. \"A big gust can tip a light boat.\"\n\nThen Suki saw the leaves. They were gliding past her shoes, slow and steady, like little boats on a moving road of water. The fountain was pushing the road around the pond — and her red boat was riding it back to the edge.",
+        "s3": "The boat nosed into the edge, wet and wobbly. Suki scooped pebbles and heaped them on one side. The boat leaned, gulped water, and sagged.\n\n\"Too tippy,\" she said, and pulled them out.\n\nBo looked at his conker for one long minute. Then he held it out. \"It can live in your boat,\" he said. \"It is very good at sitting.\"\n\nSuki tucked the shiny conker low in the middle. The red boat sat down sure and steady.\n\nThat first push had been a {launch_push} one. This time she gave the tiniest push with two fingers. The boat slid out and caught the moving road.",
+        "s4": "The red boat rode the slow road of water all the way across the pond. Past the splashing fountain. Past the skating leaves. Suki walked along behind the white line, watching, and her feet never once crossed it.\n\nThe boat nosed into the far edge with a soft little bump.\n\n\"It went the whole way!\" said Suki. \"By itself!\"\n\n\"The conker helped,\" said Bo. Then he pressed it into her hand. \"You can keep it. It likes your boat better now.\"\n\nThe boat had needed more than a {launch_push} push.\n\nOn the walk home, the conker sat cool and smooth in Suki's pocket, clicking softly against her two best pebbles."
+      }
+    },
+    "read_through": null,
+    "revision": {
+      "order": [
+        "facts",
+        "hard_words",
+        "sound"
+      ],
+      "not_in_story_before": [],
+      "uncommon_nominated": [
+        "whishing",
+        "sailboat",
+        "conker",
+        "shiniest",
+        "crouched",
+        "bossy",
+        "gust",
+        "fingertips",
+        "suki's",
+        "gliding",
+        "wobbly",
+        "pebbles",
+        "gulped",
+        "sagged",
+        "tippy",
+        "tiniest"
+      ],
+      "proper_nouns_nominated": [
+        "Then Suki",
+        "Suki's"
+      ],
+      "keep_names": [
+        "Bo",
+        "Suki"
+      ],
+      "topic_words": [
+        "conker",
+        "flecks",
+        "floats",
+        "fountain",
+        "gliding",
+        "gulp",
+        "gust",
+        "heaped",
+        "nestles",
+        "pebbles",
+        "pond",
+        "slap",
+        "smack",
+        "steadiest",
+        "steadily",
+        "suki",
+        "suki's"
+      ],
+      "before": {
+        "s1": "Wind went whishing across the town park pond, shoving yellow leaves over the water and making the middle fountain splash. Suki, who was four, held her little red sailboat tight. Beside her, Bo held up a shiny brown conker from the path.\n\n\"Mine is the shiniest in the world,\" said Bo.\n\nMum sat on the bench and pointed to a painted white line on the ground. \"Feet stay behind this line, please.\"\n\nSuki crouched at the line, boat ready. \"I am sailing it all the way across by myself,\" she said. \"No holding. No helping.\"",
+        "s2": "Suki gave it a {launch_push} push. Off slid the red boat, sail puffed — then a bossy gust smacked it flat on its side. It drifted toward the splashing fountain, far past her fingertips.\n\nSuki's feet dug in behind the white line. Her hands bunched into tight fists. \"Come back!\" she said.\n\n\"Wind pushes on sails,\" said Mum from the bench. \"A big gust can tip a light boat.\"\n\nThen Suki saw the leaves. They were gliding past her shoes, slow and steady, like little boats on a moving road of water. The fountain was pushing the road around the pond — and her red boat was riding it back to the edge.",
+        "s3": "The boat nosed into the edge, wet and wobbly. Suki scooped pebbles and heaped them on one side. The boat leaned, gulped water, and sagged.\n\n\"Too tippy,\" she said, and pulled them out.\n\nBo looked at his conker for one long minute. Then he held it out. \"It can live in your boat,\" he said. \"It is very good at sitting.\"\n\nSuki tucked the shiny conker low in the middle. The red boat sat down sure and steady.\n\nThat first push had been a {launch_push} one. This time she gave the tiniest push with two fingers. The boat slid out and caught the moving road.",
+        "s4": "The red boat rode the slow road of water all the way across the pond. Past the splashing fountain. Past the skating leaves. Suki walked along behind the white line, watching, and her feet never once crossed it.\n\nThe boat nosed into the far edge with a soft little bump.\n\n\"It went the whole way!\" said Suki. \"By itself!\"\n\n\"The conker helped,\" said Bo. Then he pressed it into her hand. \"You can keep it. It likes your boat better now.\"\n\nThe boat had needed more than a {launch_push} push.\n\nOn the walk home, the conker sat cool and smooth in Suki's pocket, clicking softly against her two best pebbles.",
+        "m1_prompt": "Suki is crouched at the white line, little red boat ready to go. You choose how she sends it off! Say: \"Give it a big push!\" or \"Give it a gentle push!\"",
+        "m1_r0": "Suki plants her feet behind the line and gives the boat her biggest shove. Off it skims across the water!",
+        "m1_r1": "Suki kneels behind the line and gives the boat the softest little shove. Off it slides, smooth and slow.",
+        "m2_prompt": "The boat is floating back, but so slowly, and Suki's hands are in tight fists. What should she do while she waits? Say: \"Let's watch the leaves.\" or \"Let's hold Mum's hand.\"",
+        "m2_r0": "Suki crouches low and watches one yellow leaf glide along the water road. And right behind it comes her little red boat.",
+        "m2_r1": "Mum's warm hand is a good place to wait. While they hold on, Suki peeks at one gliding leaf — and here comes her boat, right behind it."
+      },
+      "facts": {
+        "fixes": [
+          {
+            "unit": "s4",
+            "kind": "inconsistent_fact",
+            "problem": "The story says the boat succeeded with a tiny push after the first push was too big, but this sentence says it needed more than that push.",
+            "find": "The boat had needed more than a {launch_push} push.",
+            "replace": "The boat had needed less than a {launch_push} push.",
+            "applied": true,
+            "paragraph_before": "The boat had needed more than a {launch_push} push.",
+            "paragraph_after": "The boat had needed less than a {launch_push} push."
+          }
+        ],
+        "extra": {
+          "notes": []
+        },
+        "applied": 1,
+        "refused": 0
+      },
+      "hard_words": {
+        "fixes": [
+          {
+            "unit": "s1",
+            "kind": "unfamiliar_word",
+            "problem": "A conker is an unfamiliar noun for many four-year-olds.",
+            "find": "Beside her, Bo held up a shiny brown conker from the path.",
+            "replace": "Beside her, Bo held up a shiny brown conker, a horse-chestnut seed, from the path.",
+            "applied": true,
+            "paragraph_before": "Wind went whishing across the town park pond, shoving yellow leaves over the water and making the middle fountain splash. Suki, who was four, held her little red sailboat tight. Beside her, Bo held up a shiny brown conker from the path.",
+            "paragraph_after": "Wind went whishing across the town park pond, shoving yellow leaves over the water and making the middle fountain splash. Suki, who was four, held her little red sailboat tight. Beside her, Bo held up a shiny brown conker, a horse-chestnut seed, from the path."
+          }
+        ],
+        "extra": {},
+        "applied": 1,
+        "refused": 0
+      },
+      "sound": {
+        "fixes": [
+          {
+            "unit": "s1",
+            "kind": "sound",
+            "problem": "The phrase 'town park pond' is a tongue-twister, and 'whishing' is a sound-word.",
+            "find": "Wind went whishing across the town park pond, shoving yellow leaves over the water and making the middle fountain splash.",
+            "replace": "Wind blew across the pond in the town park, shoving yellow leaves over the water and making the middle fountain splash.",
+            "applied": false,
+            "why_not": "this pass may not make text longer"
+          },
+          {
+            "unit": "s1",
+            "kind": "sound",
+            "problem": "The appositive 'a horse-chestnut seed' interrupts the flow between the object and the prepositional phrase, causing a stumble.",
+            "find": "Beside her, Bo held up a shiny brown conker, a horse-chestnut seed, from the path.",
+            "replace": "Beside her on the path, Bo held up a shiny brown conker, a horse-chestnut seed.",
+            "applied": false,
+            "why_not": "an earlier pass already rewrote this text"
+          },
+          {
+            "unit": "s3",
+            "kind": "sound",
+            "problem": "The phrase 'for one long minute' is an unearned melodramatic cliché for a young child's hesitation.",
+            "find": "Bo looked at his conker for one long minute.",
+            "replace": "Bo looked at his conker for a moment.",
+            "applied": true,
+            "paragraph_before": "Bo looked at his conker for one long minute. Then he held it out. \"It can live in your boat,\" he said. \"It is very good at sitting.\"",
+            "paragraph_after": "Bo looked at his conker for a moment. Then he held it out. \"It can live in your boat,\" he said. \"It is very good at sitting.\""
+          }
+        ],
+        "extra": {},
+        "applied": 1,
+        "refused": 2
+      }
+    },
+    "choice_questions_written": {},
+    "endings_reask": null,
+    "length_reasks": [],
+    "plan_style": "short",
+    "plan_length": {
+      "words": {
+        "summary": 219,
+        "want": 38,
+        "tension": 48
+      },
+      "total_words": 305,
+      "over": [
+        "s1.summary (50 words, cap 32)",
+        "s2.summary (60 words, cap 32)",
+        "s2.tension (15 words, cap 10)",
+        "s3.summary (58 words, cap 32)",
+        "s4.summary (51 words, cap 32)"
+      ]
+    },
+    "plan_check": null,
+    "plan_tournament": null,
+    "outline": {
+      "pattern": "problem_and_fix",
+      "pattern_why": "A blocked launch, a boat drifting out of reach, and a ballast experiment give the try-fail-learn-fix loop real, world-driven stakes.",
+      "teller": "named_hero",
+      "tone": {
+        "dominant": "curious_wonder",
+        "accent": "cozy"
+      },
+      "title": "Behind the White Line",
+      "opening_premise": "On a blowy autumn Saturday, Suki brings her little red sailboat to the town park's round boating pond, where the fountain churns and leaves skate across the water. Mum sets one plain rule — feet stay behind the painted white line — and Suki announces she will sail her boat all the way across by herself.",
+      "spine": "One small boat, one bossy gust, and the pond's own slow road of moving water that brings things back around.",
+      "protagonist_want": "Sail her little red boat all the way across the pond with no holding and no helping.",
+      "stakes_beat": {
+        "segment": "s2",
+        "cost": "A gust slaps the light, empty boat flat and it drifts toward the fountain in the middle, out of reach — and the white-line rule means Suki cannot lean in and grab it, so for one wobbly moment she is sure it is gone.",
+        "undone_in": "s2"
+      },
+      "motif": "Leaves riding the pond's slow moving road of water",
+      "accent_carrier": "Mum's calm bench-side presence",
+      "cast": [
+        {
+          "id": "suki",
+          "role_in_story": "The lead, who launches her toy sailboat and must get it across the pond from behind the painted white line",
+          "want_here": "Sail her little red boat all the way across the pond entirely by herself",
+          "function": "the_lead",
+          "enters_in": "s1"
+        },
+        {
+          "id": "bo",
+          "role_in_story": "Her five-year-old companion whose treasured conker becomes the weight that steadies the boat",
+          "want_here": "Keep the world's shiniest conker he found on the path, forever",
+          "function": "keepsake_giver",
+          "enters_in": "s1"
+        }
+      ],
+      "keepsake": {
+        "item": "the shiny conker",
+        "from": "bo",
+        "why": "it sat low in the middle of the boat and steadied it across the pond"
+      },
+      "soul": {
+        "theme": "authority",
+        "both_true": "Suki wanted to reach in and grab her boat back herself, right now, and the white line she did not like was the very thing that kept her safe and still long enough to discover the water's secret.",
+        "how_it_lives": "In s2, stuck behind the line with her boat drifting away, Suki cannot lean in, so she watches instead — and watching is how she spots the leaves riding the fountain's slow current. By s4 the line she chafed against is the spot she wins from: the boat crosses the whole pond and her feet never once leave their side of it.",
+        "why_none": null
+      },
+      "slots": {
+        "launch_push": {
+          "role": "the kind of push Suki gives the boat at the s2 launch",
+          "kind": "playthrough",
+          "ask_child": false,
+          "default": "big",
+          "allowed_values": [
+            "big",
+            "gentle"
+          ]
+        }
+      },
+      "selected_materials": [
+        "Wind pushes on a sail, and a strong gust can slap a light, empty boat flat onto the water (moment: s2 — Suki's launch meets a gust and she watches the boat smack down; when she asks why it fell, Mum gives one small sentence about wind pushing sails).",
+        "Moving water carries floating things along with it (moment: s2 — stuck behind the line, Suki notices leaf flecks gliding steadily past and works out that the fountain is pushing a slow road of water around the pond, and her boat is riding it back to the edge).",
+        "A boat floats steadiest with a little weight low in the middle, while weight heaped on one side tips it over and lets water in (moment: s3 — pebbles piled on one side make the boat lean and gulp water, so Suki pulls them out and nestles Bo's conker in the middle, where it sits low and the boat sits sure)."
+      ],
+      "segments": [
+        {
+          "id": "s1",
+          "summary": "At the blowy park pond, Suki sets her little red sailboat at the water's edge while Bo shows off the world's shiniest conker; Mum's one rule is feet behind the painted white line. Suki declares she will sail across alone, then crouches at the line, boat ready, about to push.",
+          "character_want": "Launch the red boat across the pond all by herself",
+          "dramatic_tension": "A bossy wind is blowing and the boat is very light"
+        },
+        {
+          "id": "s2",
+          "summary": "Suki launches with the child's chosen push, but a gust slaps the light, empty boat flat and it drifts toward the fountain, out of reach — the rule means she cannot lean in. Wobbly, fists balled, she notices leaves gliding steadily past: the fountain pushes a slow road of water around the pond, and her boat is riding it back.",
+          "character_want": "Get the drifting boat back without crossing the white line",
+          "dramatic_tension": "The boat is coming back, but only as fast as the slow water road moves"
+        },
+        {
+          "id": "s3",
+          "summary": "The boat noses into the edge. Bo, after one long look at his treasure, gives Suki the conker; her first try heaps pebbles on one side and the boat leans and gulps water. She pulls them out, nestles the conker low in the middle, gives the gentlest push — and the boat sits sure and catches the road.",
+          "character_want": "Make the boat steady enough to ride the water road",
+          "dramatic_tension": "Will the low, middle conker hold where the one-sided pebbles failed"
+        },
+        {
+          "id": "s4",
+          "summary": "The red boat rides the moving road the whole way across and noses into the far edge — Suki made it happen from behind the line. Bo presses the conker into her hand to keep, and one standalone closing sentence echoes the slot: the boat needed more than a {launch_push} push.",
+          "character_want": "Watch her boat finish the crossing she started",
+          "dramatic_tension": "Only the far edge of the pond is left to reach"
+        }
+      ],
+      "choice_points": [],
+      "micro_interactions": [
+        {
+          "id": "m1",
+          "after_segment": "s1",
+          "kind": "functional_callback",
+          "prompt": "Suki is crouched at the white line, little red boat ready to go. You choose how she sends it off! Say: \"Give it a big push!\" or \"Give it a gentle push!\"",
+          "options": [
+            {
+              "spoken_sentence": "Give it a big push!",
+              "match_keywords": [
+                "big",
+                "push"
+              ],
+              "label": "big push",
+              "sets_slots": {
+                "launch_push": "big"
+              },
+              "scout_signal": null,
+              "reaction": "Suki plants her feet behind the line and gives the boat her biggest shove. Off it skims across the water!"
+            },
+            {
+              "spoken_sentence": "Give it a gentle push!",
+              "match_keywords": [
+                "gentle",
+                "push"
+              ],
+              "label": "gentle push",
+              "sets_slots": {
+                "launch_push": "gentle"
+              },
+              "scout_signal": null,
+              "reaction": "Suki kneels behind the line and gives the boat the softest little shove. Off it slides, smooth and slow."
+            }
+          ],
+          "prompt_draft": "Suki is crouched at the white line, ready to send her boat off. You choose how! Say: \"Give it a big push!\" or \"Give it a gentle push!\""
+        },
+        {
+          "id": "m2",
+          "after_segment": "s2",
+          "kind": "developmental_probe",
+          "prompt": "The boat is floating back, but so slowly, and Suki's hands are in tight fists. What should she do while she waits? Say: \"Let's watch the leaves.\" or \"Let's hold Mum's hand.\"",
+          "options": [
+            {
+              "spoken_sentence": "Let's watch the leaves.",
+              "match_keywords": [
+                "watch",
+                "leaves"
+              ],
+              "label": "watch the leaves",
+              "sets_slots": {},
+              "scout_signal": "curious_peek",
+              "reaction": "Suki crouches low and watches one yellow leaf glide along the water road. And right behind it comes her little red boat."
+            },
+            {
+              "spoken_sentence": "Let's hold Mum's hand.",
+              "match_keywords": [
+                "hold",
+                "mum",
+                "hand"
+              ],
+              "label": "hold Mum's hand",
+              "sets_slots": {},
+              "scout_signal": "cozy_pause_with_grownup",
+              "reaction": "Mum's warm hand is a good place to wait. While they hold on, Suki peeks at one gliding leaf — and here comes her boat, right behind it."
+            }
+          ],
+          "developmental_domain": "frustration_tolerance",
+          "erikson_stage": "autonomy_vs_shame_and_doubt",
+          "prompt_draft": "The boat is floating back, but slowly, and Suki's hands are in tight fists. What should she do while she waits? Say: \"Let's watch the leaves.\" or \"Let's hold Mum's hand.\""
+        }
+      ],
+      "safety_beat": "s1: Mum sets the one plain rule — feet behind the painted white line — and Suki keeps it competently all story, even when her boat drifts out of reach.",
+      "cast_dropped": [],
+      "cast_left_out": [],
+      "plan_style": "short",
+      "story_mode": "grounded",
+      "stakes_driver": "world_driven"
+    },
+    "protagonist_want": "Sail her little red boat all the way across the pond with no holding and no helping.",
+    "stakes_beat": {
+      "segment": "s2",
+      "cost": "A gust slaps the light, empty boat flat and it drifts toward the fountain in the middle, out of reach — and the white-line rule means Suki cannot lean in and grab it, so for one wobbly moment she is sure it is gone.",
+      "undone_in": "s2"
+    },
+    "resolution": "late",
+    "story_mode": "grounded",
+    "stakes_driver": "world_driven",
+    "story_energy": null,
+    "segment_word_ceiling": 130,
+    "pattern_candidates": [
+      "problem_and_fix",
+      "mystery",
+      "make_and_build"
+    ],
+    "premise_first": true,
+    "premise_text": null,
+    "echo_context": {
+      "topic_id": "knowledge_domain.boats_and_floating",
+      "hops": 2,
+      "has_registry": true,
+      "neighbourhood_story_count": 10,
+      "near_names": [
+        "Pip",
+        "Granny",
+        "Wiggly Octopus",
+        "Storyteller",
+        "Big Whale",
+        "Little Silver Fish",
+        "Tiny Pink Crab",
+        "Marina",
+        "Old Bumper",
+        "Grandpa",
+        "Captain Marina",
+        "Dr Salma"
+      ],
+      "near_props": [
+        "what did you find",
+        "bucket",
+        "map",
+        "tell me on the way",
+        "jar",
+        "look closer",
+        "lantern",
+        "radio"
+      ],
+      "near_titles": [
+        "The Moat That Waited for a Wave",
+        "The Quiet Splash",
+        "The Door in the Tide Pool",
+        "The City Beneath the Boat",
+        "The Ocean's Front Door",
+        "The River Inside the Sea",
+        "Pip and the Wobbly Starfish",
+        "Suki Snips the Moon",
+        "The Fox Who Watched the Moon",
+        "The Long Line of Earths"
+      ],
+      "near_openings": [
+        "The sand was warm before we even saw it.",
+        "I remember a morning, little one, when you and I sat on a big warm rock.",
+        "The tide has gone out and left the black rocks shining.",
+        "The water under the boat was making a noise like a thousand tiny crackers snapping at once.",
+        "When I was small, my Grandpa took me to see the biggest water there is.",
+        "The dock smells of salt and tar and fish, and every ship in the harbor is getting ready to go somewhere."
+      ],
+      "global_names": [
+        "Pip",
+        "Grandpa",
+        "Maya",
+        "Storyteller",
+        "Grandma",
+        "Okafor",
+        "Wren",
+        "Theo",
+        "Grandmother",
+        "Nico",
+        "Dr Okafor",
+        "Sam"
+      ],
+      "global_roles": [
+        "dr (19 stories)",
+        "grandma (18 stories)",
+        "grandpa (18 stories)",
+        "captain (8 stories)",
+        "storyteller (7 stories)",
+        "ranger (6 stories)"
+      ],
+      "global_props": [
+        "what did you find (55 stories)",
+        "map (39 stories)",
+        "notebook (31 stories)",
+        "jar (25 stories)",
+        "lantern (17 stories)",
+        "tin (15 stories)",
+        "magnifying glass (12 stories)",
+        "bucket (11 stories)",
+        "radio (11 stories)",
+        "camera (11 stories)",
+        "photograph (10 stories)",
+        "telescope (9 stories)"
+      ]
+    },
+    "material_sheet": null,
+    "topic_brief": "TOPIC: Boats and Floating (knowledge_domain.boats_and_floating)\nAt this age the topic is: ",
+    "trace": [
+      {
+        "kind": "rules",
+        "stage": "topic_brief",
+        "label": "KG · topic brief (from the knowledge graph)",
+        "inputs": {
+          "topic_id": "knowledge_domain.boats_and_floating",
+          "age": 4,
+          "shape": "linear"
+        },
+        "decision": {
+          "brief": "TOPIC: Boats and Floating (knowledge_domain.boats_and_floating)\nAt this age the topic is: "
+        }
+      },
+      {
+        "kind": "rules",
+        "stage": "teller_rule",
+        "label": "3e · tellers this cast allows (rules, no model)",
+        "inputs": {
+          "cast": [
+            "suki",
+            "bo"
+          ],
+          "storytellers_in_cast": []
+        },
+        "decision": {
+          "allowed": [
+            "named_hero"
+          ]
+        }
+      },
+      {
+        "kind": "rules",
+        "stage": "echo",
+        "label": "3c · anti-echo: what the 10 nearby stories used (rules, no model)",
+        "inputs": {
+          "hops": 2,
+          "neighbourhood_topics": [
+            "knowledge_domain.beaches_and_sand",
+            "knowledge_domain.bicycles",
+            "knowledge_domain.boats_and_floating",
+            "knowledge_domain.engines_and_vehicles",
+            "knowledge_domain.flight",
+            "knowledge_domain.ocean_animals",
+            "knowledge_domain.oceans_and_tides",
+            "knowledge_domain.rivers",
+            "knowledge_domain.simple_machines",
+            "knowledge_domain.swimming_and_floating",
+            "knowledge_domain.the_moon",
+            "knowledge_domain.water_cycle"
+          ]
+        },
+        "decision": {
+          "near_names": [
+            "Pip",
+            "Granny",
+            "Wiggly Octopus",
+            "Storyteller",
+            "Big Whale",
+            "Little Silver Fish",
+            "Tiny Pink Crab",
+            "Marina",
+            "Old Bumper",
+            "Grandpa",
+            "Captain Marina",
+            "Dr Salma"
+          ],
+          "near_props": [
+            "what did you find",
+            "bucket",
+            "map",
+            "tell me on the way",
+            "jar",
+            "look closer",
+            "lantern",
+            "radio"
+          ],
+          "near_titles": [
+            "The Moat That Waited for a Wave",
+            "The Quiet Splash",
+            "The Door in the Tide Pool",
+            "The City Beneath the Boat",
+            "The Ocean's Front Door",
+            "The River Inside the Sea",
+            "Pip and the Wobbly Starfish",
+            "Suki Snips the Moon",
+            "The Fox Who Watched the Moon",
+            "The Long Line of Earths"
+          ],
+          "near_openings": [
+            "The sand was warm before we even saw it.",
+            "I remember a morning, little one, when you and I sat on a big warm rock.",
+            "The tide has gone out and left the black rocks shining.",
+            "The water under the boat was making a noise like a thousand tiny crackers snapping at once.",
+            "When I was small, my Grandpa took me to see the biggest water there is.",
+            "The dock smells of salt and tar and fish, and every ship in the harbor is getting ready to go somewhere."
+          ],
+          "global_names": [
+            "Pip",
+            "Grandpa",
+            "Maya",
+            "Storyteller",
+            "Grandma",
+            "Okafor",
+            "Wren",
+            "Theo",
+            "Grandmother",
+            "Nico",
+            "Dr Okafor",
+            "Sam"
+          ],
+          "global_roles": [
+            "dr (19 stories)",
+            "grandma (18 stories)",
+            "grandpa (18 stories)",
+            "captain (8 stories)",
+            "storyteller (7 stories)",
+            "ranger (6 stories)"
+          ],
+          "global_props": [
+            "what did you find (55 stories)",
+            "map (39 stories)",
+            "notebook (31 stories)",
+            "jar (25 stories)",
+            "lantern (17 stories)",
+            "tin (15 stories)",
+            "magnifying glass (12 stories)",
+            "bucket (11 stories)",
+            "radio (11 stories)",
+            "camera (11 stories)",
+            "photograph (10 stories)",
+            "telescope (9 stories)"
+          ]
+        }
+      },
+      {
+        "kind": "model",
+        "stage": "outline",
+        "label": "1–4 · plan REUSED from catalog_250_plans/169_boats_and_floating_age4__planonce_hybrid_cast_soul_premise_tournament__k3_v9.json (no planning call)",
+        "model": "moonshotai/kimi-k3",
+        "prompt": "You are designing one linear children's story, then outlining it. Do not write prose yet.\n\nTOPIC: Boats and Floating (knowledge_domain.boats_and_floating)\nAt this age the topic is: \n\nAge: 4. Choice points: none.\n\n--- WORLD & IMAGINATION (GROUNDED WONDER) ---\nSet this story in the real everyday world (home, garden, shore, park, street, workshop, or out on a real outing). Find genuine surprise, sensory delight, or playful scale-shift inside ordinary life without forcing magical travel. Never reduce an invisible-science topic (like the brain, germs, or electricity) to an unrelated mechanical toy analogy — either test the phenomenon directly in the child's own body and senses, or let the real phenomenon itself drive the action. In s1, give a crisp 1–2 sentence orienting premise so a first-time listener immediately knows where the characters are and what game, project, or outing they are starting.\n\n--- 1. PATTERN ---\nPick the pattern this topic's material can best feed for a child of 4:\n  - problem_and_fix: Something is wrong or blocked; try, fail differently, try again, solve it.\n  - mystery: A gentle question opens; clues accumulate; the answer satisfies.\n  - make_and_build: Wanting to make something, and getting there step by step.\nBeats in order (jobs to accomplish, not a script):\n  problem_and_fix: the ordinary thing the lead cares about -> the snag arrives -> a first try that charmingly does not work -> what the failure revealed -> the try that works, earned by that clue -> warm landing\n  mystery: the odd thing the lead notices -> the question said out loud -> a first clue -> a second clue that changes the first -> the answer, true and satisfying -> warm landing\n  make_and_build: the thing the lead wants to make, and why -> gathering what is needed -> the first part, with a wobble -> what the wobble taught the lead -> the moment it finally works -> warm landing\n\n--- 2. TRUE MATERIAL ---\nChoose 2 to 3 distinct, cool, age-right facts covering different aspects of this subject (not the same single fact repeated), clear of any avoid items in the topic brief. Spread them across different segments so a listener discovers several fascinating things naturally through action, sensory noticing, and curiosity — never as a stiff lecture or trivia dump, and never cram extra facts if fewer fit the story more naturally. Tie each fact to a concrete story moment: \"<fact> (moment: <what the lead sees, tries, asks, or is shown, and in which segment>)\". A grown-up may explain a fact when the lead asks, looks confused, or has tried first; facts never arrive as an unasked list.\n\n--- 3. TELLER ---\nTeller: named_hero — Third person about the lead. The narrator never addresses the listening child. A character in the scene asks the choice questions.\n\n--- 3b. WHO IS IN IT (the cast) ---\nThe cast is dealt, not invented. Stage the people below; the lead's want is the protagonist_want.\n--- THE CAST (these people, and no other named humans) ---\n\nSuki, 4 — the lead: MUST appear; the story is about what THEY want\n  who they are to the others: their family lives in a flat in town.\n  temperament: To be big enough to handle big-kid tasks on her own.\n  but also: The second something is tiny, wobbly, or frightened (a worm on the pavement, a baby bird, a tower someone else built), her fast hands go impossibly slow and gentle.\n  personality expressions dealt for THIS story (pick whichever ONE fits this topic's world best; ignore the other):\n    - Insisting she is big enough to reach, pour, or test something herself without being lifted, then inventing a cleverer way after a spill\n    - Delivering deadpan four-year-old absurd logic when a small attempt tips over, before calmly trying again\n  voice: In her SPEECH only (never in the narration about her): bright, blunt four-year-old sentences — never baby talk. Proud when insisting, deadpan-silly when inventing excuses, suddenly hushed when something surprises her.\n  never: speaks in baby talk (no \"wittle\" or mispronounced letters); she is four, not a caricature\n  never: is played as helpless or purely cute; her physical tests genuinely turn up clues\n\nBo, 5 — available: also in the story if it needs them, with a want of their own\n  who they are to the others: The youngest;\n  temperament: To hold onto a wonderful thing he finds and explore it up close.\n  but also: Gives away the thing he loves most, at once, to whoever is sad or stuck.\n  personality expressions dealt for THIS story (pick whichever ONE fits this topic's world best; ignore the other):\n    - Trying to hold onto one favorite treasure from the scene and discovering it works better when shared or let go\n    - Testing the world through rhythm, tapping, splashing, or poking mud — sometimes with the wooden spoon he brings from home — until he hears or feels a surprise\n  voice: In his SPEECH only (never in the narration about him): natural five-year-old talk — sometimes rambling, sometimes blunt and short. Takes everything literally. Asks the question that stops the grown-ups. Changes his mind out loud.\n  never: is comic relief or the mascot; what he notices is what the planners in the room missed\n\nCast rules: the lead MUST appear and drives what happens; others are AVAILABLE only if needed. No new named humans (unnamed world people—cook, teacher, pilot—are welcome; animals/creatures may be named while keeping real biology). Never mention anyone from a card's 'who they are' line who has no card above. Grown-ups share knowledge when the child asks or tries first, never taking over or lecturing. Write each person's want_here fresh for THIS scene — every prop, creature, or activity must belong organically to this setting and be clearly introduced for a first-time listener.\n\nRecord in \"cast\" exactly the people from this block you stage, by registry id, each with role_in_story, want_here (one concrete thing they want in THIS story), a function (what the story needs them for) and the segment they first enter. A staged person is never a silent prop: if you cannot name their function, do not stage them. Every person from this block you do NOT stage goes in \"left_out\" with one plain reason.\n\n--- 3c. THE QUESTION UNDER THE STORY ---\nA story worth hearing twice stands between two things that are both true, and does not choose. Below are three such tensions. Choose ONE that this topic's material and this cast can carry, or none if none fits (say why). Write the two truths of THIS story in your own words (not a line from the list), joined by 'and', and how they live here in one moment the lead does or notices. Nobody in the story states the two truths or resolves them. Record it as \"soul\".\nThe soul is a quiet thread, not the plot. The plot is the lead's want and stakes; do not force the want, the setback, or the choices to fit the theme. A theme that lives only in a remark or in the last line does not count; it has to be in something that happens.\nIn this world-driven story, let the soul live through awe, noticing, persistence, care, or collaboration in a surprising world — NEVER manufacture an arrogant mistake or embarrassment just to carry the theme.\n  - id=\"authority\" (Rules and grown-ups): I wanted to do it my way, and the rule was there for a reason.\n      the question under it: What do I do when a grown-up's rule is not what I want?\n      at this age it tends to live as: A grown-up gives a plain rule (hold hands at the road, wait your turn, be gentle with the kitten). The lead does not like it, follows it, and later sees in what happens what the rule was for.\n      the trap: The rule turns out to be silly and the child was right all along; or a grown-up lectures about obeying.\n  - id=\"time\" (Waiting): I wanted it right now, and it was better because I waited.\n      the question under it: Why is waiting so hard, and what happens when I wait?\n      at this age it tends to live as: The lead wants something now (the cake out of the oven, the seed to come up, a turn on the swing) and has to wait. They find something to do with their hands while they wait.\n      the trap: The wait is skipped, or the reward comes early as a surprise, or someone says good things come to those who wait.\n  - id=\"wanting\" (Wanting): I got the thing I wanted, and the wanting was the better part.\n      the question under it: Why do I want what I want, and what happens when I get it or do not?\n      at this age it tends to live as: Mine, and then yours; the whole story can be that one turn.\n      the trap: Both things are obtained, or giving feels wonderful at once.\n\n--- 4. OUTLINE ---\nCRAFT RULES THAT SHAPE THE OUTLINE:\n- The opening establishes who the story is about, where they are, and the pull that takes them in.\n- The ending lands cleanly (a setback does not need to be completely undone; a keepsake is optional).\n- Third-person narration about the lead (no 'we/us/our' outside dialogue; inside a storyteller's tale, the storyteller says 'I').\n- Where the story visits a real place a child could stand in, a character shows once, lightly, that they know where to stand. Competence, never warning.\n\n\nTHE WANT, UNITY, AND COST:\n- ONE unifying situation & goal: build the whole story (s1 through s4) around ONE clear occasion/activity and ONE concrete, tangible thing the lead wants to reach, make, find, or experience — never an abstract goal ('understand', 'prove', 'explain'), never a pasted character-card tic, and never a scattered chain of props introduced in s1 and abandoned in s2. Every person, group, prop, and scale detail must be grounded clearly on first appearance for a first-time audio listener.\n- Real cost: one concrete setback, miss, wrong turn, or refusal lands in s2a/s2b/s3 (never the s1 opening) and is felt, never brushed off. Magic never fixes the setback — the child handles or adapts to it with their own wits, patience, and hands. No peril or menace.\n- Grown-ups have a small want of their own and never take over the child's activity.\nTHE SIZE OF THE COST: At this age a cost is small and physical: a loud move that scares a shy creature away, taking the wrong path first, a small game tumbling, putting something down, waiting a turn, or handing something over for one minute. Never shame, never a telling-off, never a thing lost or broken for good.\n\nWHERE THE TURN LANDS: at the very END of the segment before the last. The final segment is the landing — what changed or stayed — not a new problem and not a summary. (For this story that means: end of s3.)\n\n--- ALREADY USED NEARBY — AVOID REPEATING ---\n10 nearby stories already exist. Choose a fresh title and fresh props:\nProps already used nearby: bucket, map, jar, lantern, radio.\nTitles already taken nearby: “The Moat That Waited for a Wave”; “The Quiet Splash”; “The Door in the Tide Pool”; “The City Beneath the Boat”; “The Ocean's Front Door”; “The River Inside the Sea”; “Pip and the Wobbly Starfish”; “Suki Snips the Moon”; “The Fox Who Watched the Moon”; “The Long Line of Earths”.\nOverused props library-wide: map (39 stories), notebook (31 stories), jar (25 stories), lantern (17 stories), tin (15 stories), magnifying glass (12 stories), bucket (11 stories), radio (11 stories).\n\nThe story is LINEAR: four segments, s1 -> s2 -> s3 -> s4, one ending, no choice points. Each segment is one movement of the story. The whole is the same listened length as one path of a branching story, so it must still open, turn, and land inside four segments.\n\nHOW MUCH THE PLAN SAYS: a crisp blueprint, not a draft. A writer turns this plan into prose, so leave scene craft to them. For each segment write 1–2 tight blueprint sentences (~30–55 words) saying what turns and where things stand when the segment ends — no dialogue lines, no similes, no jokes, and no blow-by-blow choreography. Keep every causal link clear (never compress away why something happens or how the world works). Say each thing once: what is in opening_premise, protagonist_want, stakes_beat, keepsake, or selected_materials does not need to be repeated in segment lines. Everywhere else in the JSON, keep each field to one short plain sentence; selected_materials holds 2 to 3 distinct facts, each a plain statement a grown-up would agree is true. Use everyday words: the plan is read by the writer, and its words end up in a story for a child of 4.\n\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema:\n{\n  \"pattern\": \"<one of: problem_and_fix, mystery, make_and_build>\",\n  \"pattern_why\": \"<one plain sentence>\",\n  \"teller\": \"<one of: named_hero>\",\n  \"title\": \"<2 to 5 vivid, warm, memorable words evoking the heart of this story; avoid putting a character's name in the title unless it truly cannot work without one (most titles should have NO character name), and avoid formulaic 'The X That Y', 'The X of/in/on the Y', or repetitive number-plus-noun patterns>\",\n  \"opening_premise\": \"<1-2 crisp sentences preserving HOW/WHY the lead enters this setting and any key world rule from the brainstorm, so a first-time audio listener immediately pictures what is happening>\",\n  \"spine\": \"<the one thread holding it together, one line>\",\n  \"protagonist_want\": \"<ONE concrete, tangible thing the LEAD is trying to get, make, reach, or do — never 'understand', 'explain', 'prove', 'finish a chart showing why', or a feeling-word>\",\n  \"stakes_beat\": {\"segment\": \"<s2 or s3 — where the cost lands, never the s1 opening snag>\", \"cost\": \"<what is lost, broken, missed, traded, or refused — concrete>\", \"undone_in\": \"<segment id where it is repaired or adapted to, or null if left open>\"},\n  \"motif\": \"<the single image grown through the story>\",\n  \"cast\": [{\"id\": \"<registry id from THE CAST block; the lead always>\", \"role_in_story\": \"<what they do in this story>\", \"want_here\": \"<one concrete thing they want in THIS story>\", \"function\": \"<one of: source_of_friction | keepsake_giver | knows_the_place | asks_the_choice | foil | carer | the_lead>\", \"enters_in\": \"<segment id where they first appear>\"}],\n  \"keepsake\": <null, unless the story itself produces a small thing that goes home; then {\"item\": \"<a thing the lead has already seen or handled earlier>\", \"from\": \"<'found', 'made', or the registry id of who gives it>\", \"why\": \"<one short phrase: what it has to do with what happened>\"}. Prefer a thing the lead finds or makes. Never a reward, a certificate or a token handed over to mark a lesson.>,\n  \"left_out\": [{\"id\": \"<a registry id from THE CAST block you did NOT stage>\", \"why\": \"<one plain sentence>\"}],\n  \"soul\": {\"theme\": \"<one of the dealt theme ids, or null>\", \"both_true\": \"<the two truths of THIS story, in your words, joined by 'and'>\", \"how_it_lives\": \"<two sentences: the moment that carries it (what the lead does or notices) and the segment it happens in; and what it means to the lead there>\", \"why_none\": \"<only if theme is null>\"},\n  \"slots\": {\"<slot_name>\": {\"role\": \"<what the child picked in playful_callback>\", \"kind\": \"playthrough\", \"ask_child\": false, \"default\": \"<option A value>\", \"allowed_values\": [\"<option A value>\", \"<option B value>\"]}},\n  \"selected_materials\": [\"<fact> (moment: <what the lead sees, tries, asks or is shown, and where>)\"],\n  \"segments\": [{\"id\": \"s1\", \"summary\": \"<1-2 crisp blueprint sentences (~30-55 words): what turns and where things stand when this segment ends — never a full prose paragraph>\", \"character_want\": \"<one crisp concrete pursuit>\", \"dramatic_tension\": \"<one crisp line: what is still open>\"}],\n  \"choice_points\": [],\n  \"micro_interactions\": [{\"id\": \"m1\", \"after_segment\": \"s1\", \"kind\": \"functional_callback|science_prediction|perspective_read|clue_detective|developmental_probe\", \"developmental_domain\": \"<only for developmental_probe, else null>\", \"erikson_stage\": \"<only for developmental_probe, else null>\", \"prompt\": \"<direct-to-child spoken prompt modeling both full-sentence options>\", \"options\": [{\"spoken_sentence\": \"<full sentence the child says back>\", \"match_keywords\": [\"<keyword>\"], \"label\": \"<short label>\", \"sets_slots\": {\"<slot_name>\": \"<value>\"}, \"scout_signal\": \"<plain signal tag for developmental_probe, else null>\", \"reaction\": \"<1-3 warm spoken sentences flowing right back into the story>\"}]}],\n  \"safety_beat\": \"<where calm competence is shown, or 'not needed: setting is not a real place a child could stand in'>\"\n}\nInclude exactly four segments (s1, s2, s3, s4) and an empty choice_points list. Include every requested light micro-interaction with strictly two full-sentence A/B options.\n",
+        "response": "{\"pattern\": \"problem_and_fix\", \"pattern_why\": \"A blocked launch, a boat drifting out of reach, and a ballast experiment give the try-fail-learn-fix loop real, world-driven stakes.\", \"teller\": \"named_hero\", \"tone\": {\"dominant\": \"curious_wonder\", \"accent\": \"cozy\"}, \"title\": \"Behind the White Line\", \"opening_premise\": \"On a blowy autumn Saturday, Suki brings her little red sailboat to the town park's round boating pond, where the fountain churns and leaves skate across the water. Mum sets one plain rule — feet stay behind the painted white line — and Suki announces she will sail her boat all the way across by herself.\", \"spine\": \"One small boat, one bossy gust, and the pond's own slow road of moving water that brings things back around.\", \"protagonist_want\": \"Sail her little red boat all the way across the pond with no holding and no helping.\", \"stakes_beat\": {\"segment\": \"s2\", \"cost\": \"A gust slaps the light, empty boat flat and it drifts toward the fountain in the middle, out of reach — and the white-line rule means Suki cannot lean in and grab it, so for one wobbly moment she is sure it is gone.\", \"undone_in\": \"s2\"}, \"motif\": \"Leaves riding the pond's slow moving road of water\", \"accent_carrier\": \"Mum's calm bench-side presence\", \"cast\": [{\"id\": \"suki\", \"role_in_story\": \"The lead, who launches her toy sailboat and must get it across the pond from behind the painted white line\", \"want_here\": \"Sail her little red boat all the way across the pond entirely by herself\", \"function\": \"the_lead\", \"enters_in\": \"s1\"}, {\"id\": \"bo\", \"role_in_story\": \"Her five-year-old companion whose treasured conker becomes the weight that steadies the boat\", \"want_here\": \"Keep the world's shiniest conker he found on the path, forever\", \"function\": \"keepsake_giver\", \"enters_in\": \"s1\"}], \"keepsake\": {\"item\": \"the shiny conker\", \"from\": \"bo\", \"why\": \"it sat low in the middle of the boat and steadied it across the pond\"}, \"soul\": {\"theme\": \"authority\", \"both_true\": \"Suki wanted to reach in and grab her boat back herself, right now, and the white line she did not like was the very thing that kept her safe and still long enough to discover the water's secret.\", \"how_it_lives\": \"In s2, stuck behind the line with her boat drifting away, Suki cannot lean in, so she watches instead — and watching is how she spots the leaves riding the fountain's slow current. By s4 the line she chafed against is the spot she wins from: the boat crosses the whole pond and her feet never once leave their side of it.\", \"why_none\": null}, \"slots\": {\"launch_push\": {\"role\": \"the kind of push Suki gives the boat at the s2 launch\", \"kind\": \"playthrough\", \"ask_child\": false, \"default\": \"big\", \"allowed_values\": [\"big\", \"gentle\"]}}, \"selected_materials\": [\"Wind pushes on a sail, and a strong gust can slap a light, empty boat flat onto the water (moment: s2 — Suki's launch meets a gust and she watches the boat smack down; when she asks why it fell, Mum gives one small sentence about wind pushing sails).\", \"Moving water carries floating things along with it (moment: s2 — stuck behind the line, Suki notices leaf flecks gliding steadily past and works out that the fountain is pushing a slow road of water around the pond, and her boat is riding it back to the edge).\", \"A boat floats steadiest with a little weight low in the middle, while weight heaped on one side tips it over and lets water in (moment: s3 — pebbles piled on one side make the boat lean and gulp water, so Suki pulls them out and nestles Bo's conker in the middle, where it sits low and the boat sits sure).\"], \"segments\": [{\"id\": \"s1\", \"summary\": \"At the blowy park pond, Suki sets her little red sailboat at the water's edge while Bo shows off the world's shiniest conker; Mum's one rule is feet behind the painted white line. Suki declares she will sail across alone, then crouches at the line, boat ready, about to push.\", \"character_want\": \"Launch the red boat across the pond all by herself\", \"dramatic_tension\": \"A bossy wind is blowing and the boat is very light\"}, {\"id\": \"s2\", \"summary\": \"Suki launches with the child's chosen push, but a gust slaps the light, empty boat flat and it drifts toward the fountain, out of reach — the rule means she cannot lean in. Wobbly, fists balled, she notices leaves gliding steadily past: the fountain pushes a slow road of water around the pond, and her boat is riding it back.\", \"character_want\": \"Get the drifting boat back without crossing the white line\", \"dramatic_tension\": \"The boat is coming back, but only as fast as the slow water road moves\"}, {\"id\": \"s3\", \"summary\": \"The boat noses into the edge. Bo, after one long look at his treasure, gives Suki the conker; her first try heaps pebbles on one side and the boat leans and gulps water. She pulls them out, nestles the conker low in the middle, gives the gentlest push — and the boat sits sure and catches the road.\", \"character_want\": \"Make the boat steady enough to ride the water road\", \"dramatic_tension\": \"Will the low, middle conker hold where the one-sided pebbles failed\"}, {\"id\": \"s4\", \"summary\": \"The red boat rides the moving road the whole way across and noses into the far edge — Suki made it happen from behind the line. Bo presses the conker into her hand to keep, and one standalone closing sentence echoes the slot: the boat needed more than a {launch_push} push.\", \"character_want\": \"Watch her boat finish the crossing she started\", \"dramatic_tension\": \"Only the far edge of the pond is left to reach\"}], \"choice_points\": [], \"micro_interactions\": [{\"id\": \"m1\", \"after_segment\": \"s1\", \"kind\": \"functional_callback\", \"prompt\": \"Suki is crouched at the white line, ready to send her boat off. You choose how! Say: \\\"Give it a big push!\\\" or \\\"Give it a gentle push!\\\"\", \"options\": [{\"spoken_sentence\": \"Give it a big push!\", \"match_keywords\": [\"big\", \"push\"], \"label\": \"big push\", \"sets_slots\": {\"launch_push\": \"big\"}, \"scout_signal\": null, \"reaction\": \"Suki plants her feet behind the line and gives the boat her biggest shove. Off it skims across the water!\"}, {\"spoken_sentence\": \"Give it a gentle push!\", \"match_keywords\": [\"gentle\", \"push\"], \"label\": \"gentle push\", \"sets_slots\": {\"launch_push\": \"gentle\"}, \"scout_signal\": null, \"reaction\": \"Suki kneels behind the line and gives the boat the softest little shove. Off it slides, smooth and slow.\"}]}, {\"id\": \"m2\", \"after_segment\": \"s2\", \"kind\": \"developmental_probe\", \"prompt\": \"The boat is floating back, but slowly, and Suki's hands are in tight fists. What should she do while she waits? Say: \\\"Let's watch the leaves.\\\" or \\\"Let's hold Mum's hand.\\\"\", \"options\": [{\"spoken_sentence\": \"Let's watch the leaves.\", \"match_keywords\": [\"watch\", \"leaves\"], \"label\": \"watch the leaves\", \"sets_slots\": {}, \"scout_signal\": \"curious_peek\", \"reaction\": \"Suki crouches low and watches one yellow leaf glide along the water road. And right behind it comes her little red boat.\"}, {\"spoken_sentence\": \"Let's hold Mum's hand.\", \"match_keywords\": [\"hold\", \"mum\", \"hand\"], \"label\": \"hold Mum's hand\", \"sets_slots\": {}, \"scout_signal\": \"cozy_pause_with_grownup\", \"reaction\": \"Mum's warm hand is a good place to wait. While they hold on, Suki peeks at one gliding leaf — and here comes her boat, right behind it.\"}], \"developmental_domain\": \"frustration_tolerance\", \"erikson_stage\": \"autonomy_vs_shame_and_doubt\"}], \"safety_beat\": \"s1: Mum sets the one plain rule — feet behind the painted white line — and Suki keeps it competently all story, even when her boat drifts out of reach.\", \"cast_dropped\": [], \"cast_left_out\": [], \"plan_style\": \"short\", \"story_mode\": \"grounded\", \"stakes_driver\": \"world_driven\"}",
+        "attempts": 0,
+        "elapsed_seconds": 0.0,
+        "error": null,
+        "reused": true
+      },
+      {
+        "kind": "model",
+        "stage": "prose",
+        "label": "5 · prose — all segments",
+        "model": "moonshotai/kimi-k3",
+        "prompt": "Write the complete prose for a children's story that will be HEARD aloud, not read. Write all segments in this one reply so the voice, controlling image, and facts stay consistent from start to finish.\n\n# Segment Writing Guide\n\nWrite a children's story meant to be **heard aloud**, not read silently. Every sentence should make a child of the given age lean in rather than drift.\n\n## Voice, rhythm, and age register\n- Tell the story in the **third person** about the lead. Never use \"we\", \"us\", \"our\", or \"let's\" in the narration. Characters may say \"we\" inside spoken dialogue. (The only exception is a storyteller's tale, where the storyteller says \"I\".)\n- **Vary sentence length and rhythm.** Build a picture with a longer sentence, then land the moment with a short one. Never write a string of flat, same-length sentences (such as four-word sentences stacked in a row).\n- **Match register to the listener's age.** Younger children (3–6) enjoy crisp action, short and medium sentences, and occasional playful repetition. Older children (9–12) need fuller syntax, real ideas, and quieter beats—never talk down to them with primer-level sentences or childish decoration.\n- Use everyday words the listener knows. When a topic word or real name is unfamiliar, show or briefly explain what it means in the same sentence or the next.\n\n## Craft, specificity, and character\n- **Let dialogue and physical action carry the scene.** Avoid flat summary narration (\"he looked at X, he looked at Y, he thought hard\"). Show what people do, notice, and say.\n- **Use concrete, fresh sensory details** drawn from a child's everyday world—what a thing feels like, weighs, sounds like, or looks like. Never repeat the same simile, joke, or character tic across segments; keep each beat fresh and particular to this story.\n- **Make characters sound like themselves.** Use their habits and voice naturally when the moment invites it, not as a mechanical tag repeated in every scene.\n- **Introduce grown-ups briefly** the first time they appear (who they are or what they are doing at their place), so a child starting with this story can follow. Children need no introduction.\n- **Grown-ups speak in complete sentences** a child can follow. They answer when the child asks, help after the child has tried, and share why a thing is interesting—never explaining before the child has looked or tried, never delivering the whole answer in a long speech, and never restating what the child has already worked out.\n- Do not refer to a character's habit or history unless the sentence makes sense on its own to a first-time listener.\n\n## Story tension, facts, and safety\n- The plan fixes only where each segment ends. Invent the small incidents, dialogue, and sensory details along the way.\n- **Let the topic arrive through doing, trying, and noticing.** The child works out the discovery through action rather than having a grown-up hand it over or announce facts out of nowhere.\n- **No morals or takeaways anywhere.** Neither the narrator nor any character may state what the story or a mistake \"teaches\" (in dialogue or narration, at any point in the story—not only in the final paragraph). Do not repeat the same catchphrase or refrain across segments.\n- **Make the cost felt.** When something goes wrong, misses, or is refused, let it land in the character's body and in what they do next—do not brush it off in the next sentence.\n- Keep every physical and topic fact **true and consistent** (the same colours, numbers, times, and objects throughout).\n- Stay completely clear of the topic's avoid list. No injury detail, peril, menace, or scolding. In a real place a child could stand in, show calm, matter-of-fact competence once without fear or warning.\n- Feelings are mostly shown through what people do and say. If the story's underlying theme is about an emotion, name the feeling plainly once or twice beside what the body does.\n- Never use developmental evaluation words: assessment, mastery, milestone, delayed, gifted, grade level.\n\n## Choices and endings\n- When asked to write a choice question, write it as the last spoken line of the scene, by a character present, naming both options in words the child can say back. Do not repeat the question inside the segment.\n- Before the final paragraph of an ending, make clear how the lead's want turned out. End on a plain physical detail or action—never on a lesson, moral, or realisation. If an object goes home, it must have appeared earlier.\n- The two endings must differ in what happens and share no sentences.\n\n## Audio format\n- Break each segment into **several short paragraphs** (one beat or spoken line per paragraph), separated by a blank line. Never return one unbroken block.\n- Use plain spellings for text-to-speech: no markdown, no asterisks, no parentheses or stage directions, no stretched spellings, no word repeated three times, and no invented sound-words.\n\n\n--- THIS STORY ---\nTOPIC: Boats and Floating (knowledge_domain.boats_and_floating)\nAt this age the topic is: \nPattern: problem_and_fix. Teller: named_hero. Tone: curious_wonder + cozy. Age: 4.\nTitle: Behind the White Line\nOpening premise & world entry (ground this cleanly in s1 so a first-time audio listener immediately gets it): On a blowy autumn Saturday, Suki brings her little red sailboat to the town park's round boating pond, where the fountain churns and leaves skate across the water. Mum sets one plain rule — feet stay behind the painted white line — and Suki announces she will sail her boat all the way across by herself.\nMotif to grow: Leaves riding the pond's slow moving road of water\nWhat the lead wants: Sail her little red boat all the way across the pond with no holding and no helping.\nWhat it costs: lands in s2: A gust slaps the light, empty boat flat and it drifts toward the fountain in the middle, out of reach — and the white-line rule means Suki cannot lean in and grab it, so for one wobbly moment she is sure it is gone. (repaired in s2)\nWHERE THE TURN LANDS: at the very END of the segment before the last. The final segment is the landing — what changed or stayed — not a new problem and not a summary.\nAccent carried by: Mum's calm bench-side presence\nSlots available (use as {slot_name} placeholders): {\"launch_push\": {\"role\": \"the kind of push Suki gives the boat at the s2 launch\", \"kind\": \"playthrough\", \"ask_child\": false, \"default\": \"big\", \"allowed_values\": [\"big\", \"gentle\"]}}\nOptional keepsake: the shiny conker (given by bo; it sat low in the middle of the boat and steadied it across the pond). Show it earlier in the story if it goes home; no speech about what it means.\nSafety / competence beat (weave lightly in action, never lecture): s1: Mum sets the one plain rule — feet behind the painted white line — and Suki keeps it competently all story, even when her boat drifts out of reach.\nTwo things are true at once in this story, and the story does not choose between them: Suki wanted to reach in and grab her boat back herself, right now, and the white line she did not like was the very thing that kept her safe and still long enough to discover the water's secret.\n  How it lives here: In s2, stuck behind the line with her boat drifting away, Suki cannot lean in, so she watches instead — and watching is how she spots the leaves riding the fountain's slow current. By s4 the line she chafed against is the spot she wins from: the boat crosses the whole pond and her feet never once leave their side of it.\n  Rules: nobody says either truth and nobody resolves them; no grown-up explains; a child may say one half in their own words once, and nobody answers with the other half. It shows in what the lead does and what it costs.\n  The trap to avoid: The rule turns out to be silly and the child was right all along; or a grown-up lectures about obeying.\n\n--- PLANNED SUBJECT DISCOVERIES (weave naturally through action, zero lecturing) ---\n- Wind pushes on a sail, and a strong gust can slap a light, empty boat flat onto the water (moment: s2 — Suki's launch meets a gust and she watches the boat smack down; when she asks why it fell, Mum gives one small sentence about wind pushing sails).\n- Moving water carries floating things along with it (moment: s2 — stuck behind the line, Suki notices leaf flecks gliding steadily past and works out that the fountain is pushing a slow road of water around the pond, and her boat is riding it back to the edge).\n- A boat floats steadiest with a little weight low in the middle, while weight heaped on one side tips it over and lets water in (moment: s3 — pebbles piled on one side make the boat lean and gulp water, so Suki pulls them out and nestles Bo's conker in the middle, where it sits low and the boat sits sure).\n\n--- THE CAST (these people, and no other named humans) ---\n\nSuki, 4 — the lead\n  temperament: To be big enough to handle big-kid tasks on her own.\n  wants in THIS story: Sail her little red boat all the way across the pond entirely by herself\n  flaw: Refuses help until the thing wobbles, spills, or is plainly too high — then insists she meant to do that with deadpan four-year-old logic.\n  but also: The second something is tiny, wobbly, or frightened (a worm on the pavement, a baby bird, a tower someone else built), her fast hands go impossibly slow and gentle.\n  voice: In her SPEECH only (never in the narration about her): bright, blunt four-year-old sentences — never baby talk. Proud when insisting, deadpan-silly when inventing excuses, suddenly hushed when something surprises her.\n  at 3-4: Wants to reach it herself; spills it; invents a deadpan excuse; tries a cleverer way.\n  never: speaks in baby talk (no \"wittle\" or mispronounced letters); she is four, not a caricature\n  never: is played as helpless or purely cute; her physical tests genuinely turn up clues\n\nBo, 5 — companion\n  temperament: To hold onto a wonderful thing he finds and explore it up close.\n  wants in THIS story: Keep the world's shiniest conker he found on the path, forever\n  flaw: Fiercely possessive of exciting finds and acts on five-year-old impulse before thinking twice.\n  but also: Gives away the thing he loves most, at once, to whoever is sad or stuck.\n  voice: In his SPEECH only (never in the narration about him): natural five-year-old talk — sometimes rambling, sometimes blunt and short. Takes everything literally. Asks the question that stops the grown-ups. Changes his mind out loud.\n  at 3-4: Wants the thing. Keeps it. Gives it away.\n  never: is comic relief or the mascot; what he notices is what the planners in the room missed\n\nCast rules: use only the named humans above (unnamed world people are fine; named animals must keep real biology). Never mention anyone without a card above. Write fresh, natural dialogue true to each person's temperament without repeating mechanical catchphrases or describing looks. Introduce any prop, grown-up, or group naturally on first mention so a first-time audio listener immediately pictures the scene. Use a person's name at most once per paragraph, follow each grown-up's sharing manner, and give the child their own paragraph to act or answer.\n\n--- STRUCTURE ---\nFour segments in order: s1 -> s2 -> s3 -> s4, one ending, no choice questions.\n\n--- THE PLAN ---\nThe plan below fixes only where each segment ends. What happens on the way, what is said, and which objects appear are yours to invent.\ns1: by the end: At the blowy park pond, Suki sets her little red sailboat at the water's edge while Bo shows off the world's shiniest conker; Mum's one rule is feet behind the painted white line. Suki declares she will sail across alone, then crouches at the line, boat ready, about to push.\n  what the lead is after: Launch the red boat across the pond all by herself\n  what is still open: A bossy wind is blowing and the boat is very light\nMICRO-INTERACTION PROMPT AFTER s1 (\"m1_prompt\", kind: functional_callback): Write the narrator's lead-in in warm, lively voice anchored in the exact action, expression, sound, or joke you just wrote in s1 — NEVER use stock phrasing like '<name> has gone very quiet. What do you think is going on inside <name>?' Keep it crisp (34 words at most), address the child directly, avoid nested double quotes, and end with the exact verbatim options: Say: \"Give it a big push!\" or \"Give it a gentle push!\". Plan draft for meaning only (revoice warmly from the scene you just wrote): Suki is crouched at the white line, ready to send her boat off. You choose how! Say: \"Give it a big push!\" or \"Give it a gentle push!\"\nAFTER s1, this light micro-interaction plays to the child: Suki is crouched at the white line, ready to send her boat off. You choose how! Say: \"Give it a big push!\" or \"Give it a gentle push!\" — end s1 cleanly on the scene action so that moment flows naturally, and do NOT repeat, ask, or paraphrase that prompt sentence inside s1.\ns2: by the end: Suki launches with the child's chosen push, but a gust slaps the light, empty boat flat and it drifts toward the fountain, out of reach — the rule means she cannot lean in. Wobbly, fists balled, she notices leaves gliding steadily past: the fountain pushes a slow road of water around the pond, and her boat is riding it back.\n  what the lead is after: Get the drifting boat back without crossing the white line\n  what is still open: The boat is coming back, but only as fast as the slow water road moves\nMICRO-INTERACTION PROMPT AFTER s2 (\"m2_prompt\", kind: developmental_probe): Write the narrator's lead-in in warm, lively voice anchored in the exact action, expression, sound, or joke you just wrote in s2 — NEVER use stock phrasing like '<name> has gone very quiet. What do you think is going on inside <name>?' Keep it crisp (34 words at most), address the child directly, avoid nested double quotes, and end with the exact verbatim options: Say: \"Let's watch the leaves.\" or \"Let's hold Mum's hand.\". Plan draft for meaning only (revoice warmly from the scene you just wrote): The boat is floating back, but slowly, and Suki's hands are in tight fists. What should she do while she waits? Say: \"Let's watch the leaves.\" or \"Let's hold Mum's hand.\"\nCALLBACK CONTINUITY for s2: NEVER hardcode either literal choice ('big' or 'gentle') in prose — either refer to it neutrally (e.g., 'her signal' or 'the sound they picked') OR use `{launch_push}` in its own standalone sentence so the text never contradicts what the child chose.\nAFTER s2, this light micro-interaction plays to the child: The boat is floating back, but slowly, and Suki's hands are in tight fists. What should she do while she waits? Say: \"Let's watch the leaves.\" or \"Let's hold Mum's hand.\" — end s2 cleanly on the scene action so that moment flows naturally, and do NOT repeat, ask, or paraphrase that prompt sentence inside s2.\ns3: by the end: The boat noses into the edge. Bo, after one long look at his treasure, gives Suki the conker; her first try heaps pebbles on one side and the boat leans and gulps water. She pulls them out, nestles the conker low in the middle, gives the gentlest push — and the boat sits sure and catches the road.\n  what the lead is after: Make the boat steady enough to ride the water road\n  what is still open: Will the low, middle conker hold where the one-sided pebbles failed\nCALLBACK REQUIREMENT for s3: naturally call back the child's earlier pick using the exact placeholder `{launch_push}` (bare spoken values: 'big' or 'gentle') in ONE standalone sentence that reads smoothly with either value (include 'the' or 'a' before the placeholder when grammar needs an article, since bare slot values omit leading articles) and contains NO other `{slot}` placeholders (so audio pre-renders cleanly as 2 clips). NEVER hardcode either literal option ('big' or 'gentle') anywhere outside `{launch_push}`.\ns4: by the end: The red boat rides the moving road the whole way across and noses into the far edge — Suki made it happen from behind the line. Bo presses the conker into her hand to keep, and one standalone closing sentence echoes the slot: the boat needed more than a {launch_push} push.\n  what the lead is after: Watch her boat finish the crossing she started\n  what is still open: Only the far edge of the pond is left to reach\nCALLBACK REQUIREMENT for s4: naturally call back the child's earlier pick using the exact placeholder `{launch_push}` (bare spoken values: 'big' or 'gentle') in ONE standalone sentence that reads smoothly with either value (include 'the' or 'a' before the placeholder when grammar needs an article, since bare slot values omit leading articles) and contains NO other `{slot}` placeholders (so audio pre-renders cleanly as 2 clips). NEVER hardcode either literal option ('big' or 'gentle') anywhere outside `{launch_push}`.\n\nTHE LAST BEAT (this unit contains the ending): end the final paragraph on a plain physical detail, sound, or ordinary action—never on what anyone felt, learned, understood, or realised. No sentence in the final paragraph may contain: realised, realized, knew then, understood, learned that, remembered that, after all, meant that, that was enough, didn't matter, didn't need to.\nTHE ENDING MUST BE FOLLOWABLE by a child who has heard only this story: (1) before the last paragraph, show how the lead's want turned out (got, not got, or changed); (2) rest the last paragraph on something the listener has already seen earlier; (3) if something goes home, the listener already knows where it came from and nobody hands it over with a speech.\n\nLength: aim for about 85 words per segment. 130 is a HARD CEILING per segment — a single word past it fails the story, so land near the target with room to spare. If a segment's beat is done in fewer words, stop there; padding is a failure.\nClarity aloud: if you use an unfamiliar term, historical/science noun, or real place name a child of 4 might not know, slip a natural 3–6 word clue right beside it in narration on first mention — NEVER stuff a dictionary gloss inside a professional announcement or urgent character quote.\nAudio-first imageability & opening hook: this story has NO illustrations, and listening alone carries heavy mental load for young children. Open s1 inside a vivid sound, physical movement, or intriguing moment within the first 1–2 sentences (slipping plain grounding context right alongside it — avoid generic \"On a Saturday morning...\" throat-clearing). Make every beat effortlessly imageable with eyes closed: translate visual charts, logs, sketches, or silent noticing into concrete sounds, textures, physical actions, and lively dialogue. When a goal or ticking clock from s1 returns after a full segment, anchor it in 2–4 plain words (\"Mum's wildlife van\" rather than bare \"the van\"). Do not repeat the same incidental setting image three times unless it is the story's motif, and skip tacked-on melodramatic emotion clauses (\"her hand only shook a little\") unless the moment truly earned it.\nEqual-joy endings: when writing sibling endings (s4a and s4b), make BOTH feel equally satisfying, earned, and emotionally vivid — never make one branch feel like a lesser consolation prize — and vary the closing image beyond \"pockets a keepsake and walks home\" whenever a fresher physical or sensory landing fits.\nFormat: break every segment into 2–5 short spoken paragraphs separated by a blank line (two newline characters in the JSON string) — never write a whole segment as one wall of text — and ALWAYS wrap every spoken character line in double quotation marks (\"...\", escaped properly in JSON).\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"s1\": \"<the prose>\", \"s2\": \"<the prose>\", \"s3\": \"<the prose>\", \"s4\": \"<the prose>\", \"m1_prompt\": \"<fresh narrator micro-interaction prompt after s1 (keep Say: options verbatim)>\", \"m2_prompt\": \"<fresh narrator micro-interaction prompt after s2 (keep Say: options verbatim)>\"}\n",
+        "response": "{\"s1\": \"Wind went whishing across the town park pond, shoving yellow leaves over the water and making the middle fountain splash. Suki, who was four, held her little red sailboat tight. Beside her, Bo held up a shiny brown conker from the path.\\n\\n\\\"Mine is the shiniest in the world,\\\" said Bo.\\n\\nMum sat on the bench and pointed to a painted white line on the ground. \\\"Feet stay behind this line, please.\\\"\\n\\nSuki crouched at the line, boat ready. \\\"I am sailing it all the way across by myself,\\\" she said. \\\"No holding. No helping.\\\"\", \"s2\": \"Suki gave it a {launch_push} push. Off slid the red boat, sail puffed — then a bossy gust smacked it flat on its side. It drifted toward the splashing fountain, far past her fingertips.\\n\\nSuki's feet dug in behind the white line. Her hands bunched into tight fists. \\\"Come back!\\\" she said.\\n\\n\\\"Wind pushes on sails,\\\" said Mum from the bench. \\\"A big gust can tip a light boat.\\\"\\n\\nThen Suki saw the leaves. They were gliding past her shoes, slow and steady, like little boats on a moving road of water. The fountain was pushing the road around the pond — and her red boat was riding it back to the edge.\", \"s3\": \"The boat nosed into the edge, wet and wobbly. Suki scooped pebbles and heaped them on one side. The boat leaned, gulped water, and sagged.\\n\\n\\\"Too tippy,\\\" she said, and pulled them out.\\n\\nBo looked at his conker for one long minute. Then he held it out. \\\"It can live in your boat,\\\" he said. \\\"It is very good at sitting.\\\"\\n\\nSuki tucked the shiny conker low in the middle. The red boat sat down sure and steady.\\n\\nThat first push had been a {launch_push} one. This time she gave the tiniest push with two fingers. The boat slid out and caught the moving road.\", \"s4\": \"The red boat rode the slow road of water all the way across the pond. Past the splashing fountain. Past the skating leaves. Suki walked along behind the white line, watching, and her feet never once crossed it.\\n\\nThe boat nosed into the far edge with a soft little bump.\\n\\n\\\"It went the whole way!\\\" said Suki. \\\"By itself!\\\"\\n\\n\\\"The conker helped,\\\" said Bo. Then he pressed it into her hand. \\\"You can keep it. It likes your boat better now.\\\"\\n\\nThe boat had needed more than a {launch_push} push.\\n\\nOn the walk home, the conker sat cool and smooth in Suki's pocket, clicking softly against her two best pebbles.\", \"m1_prompt\": \"Suki is crouched at the white line, little red boat ready to go. You choose how she sends it off! Say: \\\"Give it a big push!\\\" or \\\"Give it a gentle push!\\\"\", \"m2_prompt\": \"The boat is floating back, but so slowly, and Suki's hands are in tight fists. What should she do while she waits? Say: \\\"Let's watch the leaves.\\\" or \\\"Let's hold Mum's hand.\\\"\"}",
+        "attempts": 1,
+        "elapsed_seconds": 4.3,
+        "error": null
+      },
+      {
+        "kind": "model",
+        "stage": "revise_facts",
+        "label": "5c · revise — facts",
+        "model": "openai/gpt-5.6-terra",
+        "prompt": "You are one of several careful readers who check a children's story before it is recorded. It will be HEARD by a child of 4. Your job in this pass, and your only job, is: the facts and prompt alignment. Find every sentence that says something plainly FALSE about the topic or the physical world (including physical similes that get material properties backwards), OR any micro-interaction/choice prompt that contradicts what just happened in the prose, and fix it with the smallest true change.\n\nKinds of fault:\n- false: not true about the real world (a magnet sticking to a wooden wall; a small earthquake far away cracking a floor; OR a physical simile that gets real material properties backwards, such as 'the wood felt soft, like old bread' when old bread goes hard/stale — swap to a true material like 'damp sponge').\n- inconsistent_fact: the story states two incompatible facts. Fix the sentence that is WRONG, and keep the true, specific one (if a story says 'ice floats because it is lighter than water' and later has ice sink, fix the sinking, not the true sentence).\n- prompt_drift: a micro-interaction prompt/reaction (m1_prompt, m2_prompt, m1_r0, ...) or choice question (c1, c2) contradicts what actually happened in the segment right before it (e.g., asking to 'watch Bracken quietly' right after s2 ends with 'Bracken was gone', or blaming 'Felix's big voice' when s2 says his shoulder bumped lunch), OR an ending segment (s4a/s4b) contradicts the option the child just picked in c1 (e.g., c1 promises 'Blink it brighter' for s4a, yet s4a opens by dimming the lamp). Fix ONLY the mismatched choice/prompt line (or the contradicting opening sentence of s4a/s4b) so the choice and its branch agree cleanly while keeping both quoted Say: \"...\" options clear, distinct, and speakable.\nSomething that is only simplified, said with confidence, or still argued about by scientists is NOT a fault for this pass: a children's story may say it plainly. Do not soften it, and never replace a specific true fact with a vaguer one. If you think such a claim is a real problem, list it in \"notes\" and change nothing.\nDo not remove a grown-up's explanation because it is an explanation; only fix what is wrong in it. Keep the science in the story.\n\nWhat is NOT a fault, and must be left alone (2026-11-23: an earlier version of this pass flattened stories):\n- play, pretend and a child's imagination: a three-year-old's stomp that makes the ground boom, a child who says her stomp is too high up to be loud;\n- a child's wrong guess or wrong idea that the story is about (the story may correct it later, or leave it);\n- playful personification ('the marble thinks about it') and models or analogies a character uses, as long as the physical properties in a simile are not backwards and the story does not say the model IS the real thing;\n- small exaggeration in how something feels or sounds.\nFix only a sentence that would leave a child believing something false about the real world, a backwards physical simile, or a prompt/reaction that disagrees with the prose. Make the smallest change that makes it true, in the story's own voice. Never add hedging such as 'not really, but' or 'it would seem to'; if a sentence needs that, rewrite it plainly or leave it.\n\nA fix must leave the story consistent around it (2026-11-24):\n- If correcting a sentence makes the sentences after it wrong (they explain or react to the thing you changed), correct them in the same fix, up to three neighbouring sentences. If more than that would have to change, make no fix and list the problem in \"notes\".\n- When the true answer is that nobody knows, the person who says it says so briefly, in their own voice and the way they talk everywhere else in the story. Never in textbook wording, and never longer than what it replaces.\n- Keep every person, object and event. A fix changes what is claimed, not who is there or what happens.\n\nTOPIC: Boats and Floating (knowledge_domain.boats_and_floating)\nAt this age the topic is: \n\nThe facts the plan meant to use: Wind pushes on a sail, and a strong gust can slap a light, empty boat flat onto the water (moment: s2 — Suki's launch meets a gust and she watches the boat smack down; when she asks why it fell, Mum gives one small sentence about wind pushing sails).; Moving water carries floating things along with it (moment: s2 — stuck behind the line, Suki notices leaf flecks gliding steadily past and works out that the fountain is pushing a slow road of water around the pond, and her boat is riding it back to the edge).; A boat floats steadiest with a little weight low in the middle, while weight heaped on one side tips it over and lets water in (moment: s3 — pebbles piled on one side make the boat lean and gulp water, so Suki pulls them out and nestles Bo's conker in the middle, where it sits low and the boat sits sure).\nHow the story is heard: s1, s2, s3, s4, in order.\n\n--- THE STORY ---\n[s1]\nWind went whishing across the town park pond, shoving yellow leaves over the water and making the middle fountain splash. Suki, who was four, held her little red sailboat tight. Beside her, Bo held up a shiny brown conker from the path.\n\n\"Mine is the shiniest in the world,\" said Bo.\n\nMum sat on the bench and pointed to a painted white line on the ground. \"Feet stay behind this line, please.\"\n\nSuki crouched at the line, boat ready. \"I am sailing it all the way across by myself,\" she said. \"No holding. No helping.\"\n\n[m1_prompt] (micro-interaction after s1)\nSuki is crouched at the white line, little red boat ready to go. You choose how she sends it off! Say: \"Give it a big push!\" or \"Give it a gentle push!\"\n\n[m1_r0] (reaction to option 1 of m1)\nSuki plants her feet behind the line and gives the boat her biggest shove. Off it skims across the water!\n\n[m1_r1] (reaction to option 2 of m1)\nSuki kneels behind the line and gives the boat the softest little shove. Off it slides, smooth and slow.\n\n[s2]\nSuki gave it a {launch_push} push. Off slid the red boat, sail puffed — then a bossy gust smacked it flat on its side. It drifted toward the splashing fountain, far past her fingertips.\n\nSuki's feet dug in behind the white line. Her hands bunched into tight fists. \"Come back!\" she said.\n\n\"Wind pushes on sails,\" said Mum from the bench. \"A big gust can tip a light boat.\"\n\nThen Suki saw the leaves. They were gliding past her shoes, slow and steady, like little boats on a moving road of water. The fountain was pushing the road around the pond — and her red boat was riding it back to the edge.\n\n[m2_prompt] (micro-interaction after s2)\nThe boat is floating back, but so slowly, and Suki's hands are in tight fists. What should she do while she waits? Say: \"Let's watch the leaves.\" or \"Let's hold Mum's hand.\"\n\n[m2_r0] (reaction to option 1 of m2)\nSuki crouches low and watches one yellow leaf glide along the water road. And right behind it comes her little red boat.\n\n[m2_r1] (reaction to option 2 of m2)\nMum's warm hand is a good place to wait. While they hold on, Suki peeks at one gliding leaf — and here comes her boat, right behind it.\n\n[s3]\nThe boat nosed into the edge, wet and wobbly. Suki scooped pebbles and heaped them on one side. The boat leaned, gulped water, and sagged.\n\n\"Too tippy,\" she said, and pulled them out.\n\nBo looked at his conker for one long minute. Then he held it out. \"It can live in your boat,\" he said. \"It is very good at sitting.\"\n\nSuki tucked the shiny conker low in the middle. The red boat sat down sure and steady.\n\nThat first push had been a {launch_push} one. This time she gave the tiniest push with two fingers. The boat slid out and caught the moving road.\n\n[s4]\nThe red boat rode the slow road of water all the way across the pond. Past the splashing fountain. Past the skating leaves. Suki walked along behind the white line, watching, and her feet never once crossed it.\n\nThe boat nosed into the far edge with a soft little bump.\n\n\"It went the whole way!\" said Suki. \"By itself!\"\n\n\"The conker helped,\" said Bo. Then he pressed it into her hand. \"You can keep it. It likes your boat better now.\"\n\nThe boat had needed more than a {launch_push} push.\n\nOn the walk home, the conker sat cool and smooth in Suki's pocket, clicking softly against her two best pebbles.\n\nRules for every fix:\n- \"find\" is copied EXACTLY from the story, character for character: one whole sentence, or two or three neighbouring sentences in the same paragraph. It must appear only once in its unit. A unit is a segment id (s1, s2a, ...), a choice question (c1, c2), or a micro-interaction unit (m1_prompt, m1_r0, m1_r1, ...).\n- \"replace\" is what goes in its place, in the same voice, about the same length, never more than 14 words longer. Do not add events, people or explanations of what the story means.\n- At most 8 fixes. Change only what is wrong for the reason this pass exists. If nothing is wrong, return an empty list: that is the most common and the best answer.\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"fixes\": [{\"unit\": \"<s1|s2a|...|c1|c2|m1_prompt|m1_r0|...>\", \"kind\": \"false|inconsistent_fact|prompt_drift\", \"problem\": \"<one plain sentence>\", \"find\": \"<exact text>\", \"replace\": \"<the corrected text>\"}], \"notes\": [\"<a simplified or contested claim worth a human look, quoted; never edited>\"]}\n",
+        "response": "{\"fixes\":[{\"unit\":\"s4\",\"kind\":\"inconsistent_fact\",\"problem\":\"The story says the boat succeeded with a tiny push after the first push was too big, but this sentence says it needed more than that push.\",\"find\":\"The boat had needed more than a {launch_push} push.\",\"replace\":\"The boat had needed less than a {launch_push} push.\"}],\"notes\":[]}",
+        "attempts": 1,
+        "elapsed_seconds": 1.1,
+        "error": null
+      },
+      {
+        "kind": "model",
+        "stage": "revise_hard_words",
+        "label": "5c · revise — hard_words",
+        "model": "openai/gpt-5.6-terra",
+        "prompt": "You are one of several careful readers who check a children's story before it is recorded. It will be HEARD by a child of 4. Your job in this pass, and your only job, is: unfamiliar words, jargon, or place names. Find any difficult noun, scientific/historical term, or real place/group name that a child of {age} listening aloud would not immediately understand, and either swap it for a plainer everyday word or slip in a brief 3–6 word natural clue on its first appearance.\n\nKinds of fault:\n- unfamiliar_word: a rare vocabulary word, technical/science term, or historical noun (such as 'dirham', 'knarr', 'hyphae', 'polyalphabetic', 'fulcrum') that a child of 4 would not know AND that the surrounding sentences neither show nor explain. If it is not important to the topic, swap it for a simpler everyday word. If it is a cool topic or historical word worth keeping, KEEP the word and add a natural 3–6 word spoken clue right beside its first mention (e.g., 'a dirham, an old silver coin', 'a knarr, a wide wooden cargo boat').\n- unfamiliar_place_or_name: an unfamiliar real place name, cultural festival, or historical group/machine (such as 'Bletchley', 'Wren', 'Baghdad', 'Enigma', 'Songkran') that is NOT one of the story's characters and is never briefly explained. KEEP the name and add a natural 3–6 word spoken clue on its first mention (e.g., 'a Wren, one of the young women running the code machines').\n\nWhat is NOT a fault, and must be left alone:\n- any word or name the scene ALREADY explains or paraphrases in the same sentence or an adjacent sentence (for example, 'a narrow arm of sea walled in by steep dark hills — a fjord' ALREADY defines 'fjord' — NEVER tack on a duplicate gloss like '— a fjord, a sea valley between hills');\n- everyday words children of 4 hear at home, vivid sensory verbs/adjectives, and playful sound words;\n- the story's own characters (listed below — never alter or remove a character's name);\n- second or later appearances of a word already clear from its first appearance.\n\nRules for every gloss:\n- Never delete a topic word or historical/place name; clarify it in place.\n- For non-topic everyday modifiers or regional nouns (like 'wellies', 'burly', 'fluted', 'gravel', 'footlights'), simply SWAP cleanly for the plain word ('red rain boots', 'big, strong baker', 'stage lights') instead of stuffing a choppy comma-gloss inside a noun phrase (NEVER write 'a real brass, yellow metal, knob' or 'red wellies, rain boots, all morning').\n- Reserve inline glosses for genuine topic, science, historical, or place words, and place the 3–6 word clue smoothly at the end of a clause ('Geminid night—the shooting-star shower', 'orbiting, going round and round').\n- NEVER stuff a dictionary appositive INSIDE any character's spoken dialogue where that speaker would never stop to define the word (not in a PA announcement like '\"seed tube loose in the hydroponics bay, where plants grow in water\"', not in a historical/trader quote like '\"I traded it for a whetstone, a stone for sharpening blades\"', and not in casual speech). Instead, either place the brief clue in narration right before or after the quote, or swap a non-topic word cleanly ('a sharpening stone').\n- Keep the storyteller's warm spoken voice — never sound like a dictionary or textbook.\n- Keep every person, object, fact, and event unchanged.\n\nStory characters (never alter or remove these names): Bo, Suki.\nTopic words (never delete these; clarify with a brief 3-6 word gloss if unfamiliar): conker, flecks, floats, fountain, gliding, gulp, gust, heaped, nestles, pebbles, pond, slap, smack, steadiest, steadily, suki, suki's.\nUncommon words nominated for age 4 (most are fine if the scene already makes them clear): whishing, sailboat, conker, shiniest, crouched, bossy, gust, fingertips, suki's, gliding, wobbly, pebbles, gulped, sagged, tippy, tiniest.\nProper nouns / place or historical names in the prose (outside the cast): Then Suki, Suki's.\nHow the story is heard: s1, s2, s3, s4, in order.\n\n--- THE STORY ---\n[s1]\nWind went whishing across the town park pond, shoving yellow leaves over the water and making the middle fountain splash. Suki, who was four, held her little red sailboat tight. Beside her, Bo held up a shiny brown conker from the path.\n\n\"Mine is the shiniest in the world,\" said Bo.\n\nMum sat on the bench and pointed to a painted white line on the ground. \"Feet stay behind this line, please.\"\n\nSuki crouched at the line, boat ready. \"I am sailing it all the way across by myself,\" she said. \"No holding. No helping.\"\n\n[m1_prompt] (micro-interaction after s1)\nSuki is crouched at the white line, little red boat ready to go. You choose how she sends it off! Say: \"Give it a big push!\" or \"Give it a gentle push!\"\n\n[m1_r0] (reaction to option 1 of m1)\nSuki plants her feet behind the line and gives the boat her biggest shove. Off it skims across the water!\n\n[m1_r1] (reaction to option 2 of m1)\nSuki kneels behind the line and gives the boat the softest little shove. Off it slides, smooth and slow.\n\n[s2]\nSuki gave it a {launch_push} push. Off slid the red boat, sail puffed — then a bossy gust smacked it flat on its side. It drifted toward the splashing fountain, far past her fingertips.\n\nSuki's feet dug in behind the white line. Her hands bunched into tight fists. \"Come back!\" she said.\n\n\"Wind pushes on sails,\" said Mum from the bench. \"A big gust can tip a light boat.\"\n\nThen Suki saw the leaves. They were gliding past her shoes, slow and steady, like little boats on a moving road of water. The fountain was pushing the road around the pond — and her red boat was riding it back to the edge.\n\n[m2_prompt] (micro-interaction after s2)\nThe boat is floating back, but so slowly, and Suki's hands are in tight fists. What should she do while she waits? Say: \"Let's watch the leaves.\" or \"Let's hold Mum's hand.\"\n\n[m2_r0] (reaction to option 1 of m2)\nSuki crouches low and watches one yellow leaf glide along the water road. And right behind it comes her little red boat.\n\n[m2_r1] (reaction to option 2 of m2)\nMum's warm hand is a good place to wait. While they hold on, Suki peeks at one gliding leaf — and here comes her boat, right behind it.\n\n[s3]\nThe boat nosed into the edge, wet and wobbly. Suki scooped pebbles and heaped them on one side. The boat leaned, gulped water, and sagged.\n\n\"Too tippy,\" she said, and pulled them out.\n\nBo looked at his conker for one long minute. Then he held it out. \"It can live in your boat,\" he said. \"It is very good at sitting.\"\n\nSuki tucked the shiny conker low in the middle. The red boat sat down sure and steady.\n\nThat first push had been a {launch_push} one. This time she gave the tiniest push with two fingers. The boat slid out and caught the moving road.\n\n[s4]\nThe red boat rode the slow road of water all the way across the pond. Past the splashing fountain. Past the skating leaves. Suki walked along behind the white line, watching, and her feet never once crossed it.\n\nThe boat nosed into the far edge with a soft little bump.\n\n\"It went the whole way!\" said Suki. \"By itself!\"\n\n\"The conker helped,\" said Bo. Then he pressed it into her hand. \"You can keep it. It likes your boat better now.\"\n\nThe boat had needed less than a {launch_push} push.\n\nOn the walk home, the conker sat cool and smooth in Suki's pocket, clicking softly against her two best pebbles.\n\nRules for every fix:\n- \"find\" is copied EXACTLY from the story, character for character: one whole sentence, or two or three neighbouring sentences in the same paragraph. It must appear only once in its unit. A unit is a segment id (s1, s2a, ...), a choice question (c1, c2), or a micro-interaction unit (m1_prompt, m1_r0, m1_r1, ...).\n- \"replace\" is what goes in its place, in the same voice, about the same length, never more than 12 words longer. Do not add events, people or explanations of what the story means.\n- At most 5 fixes. Change only what is wrong for the reason this pass exists. If nothing is wrong, return an empty list: that is the most common and the best answer.\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"fixes\": [{\"unit\": \"<s1|s2a|...|c1|c2|m1_prompt|m1_r0|...>\", \"kind\": \"unfamiliar_word|unfamiliar_place_or_name\", \"problem\": \"<one plain sentence>\", \"find\": \"<exact text>\", \"replace\": \"<the corrected text>\"}]}\n",
+        "response": "{\"fixes\":[{\"unit\":\"s1\",\"kind\":\"unfamiliar_word\",\"problem\":\"A conker is an unfamiliar noun for many four-year-olds.\",\"find\":\"Beside her, Bo held up a shiny brown conker from the path.\",\"replace\":\"Beside her, Bo held up a shiny brown conker, a horse-chestnut seed, from the path.\"}]}",
+        "attempts": 1,
+        "elapsed_seconds": 1.5,
+        "error": null
+      },
+      {
+        "kind": "model",
+        "stage": "revise_sound",
+        "label": "5c · revise — sound",
+        "model": "gemini-3.1-pro-preview",
+        "prompt": "You are one of several careful readers who check a children's story before it is recorded. It will be HEARD by a child of 4. Your job in this pass, and your only job, is: how it sounds read aloud. Find the few sentences that read worst aloud (a tongue-twister, a run-on, a line that sounds like a textbook, a sentence a parent would stumble on, an incidental setting image repeated three times with the same wording, or a tacked-on physical-emotion cliché that the scene did not earn) and rewrite only those.\n\nRules for this pass:\n- A rewrite is the same length or shorter, keeps the same meaning and every fact, and keeps the speaker's voice; a child's speech stays a child's speech.\n- No new similes or metaphors unless one replaces a weaker one. No sound-words. No word repeated three times.\n- Leave a sentence alone if it is merely plain. Plain is good. Change only what a parent reading aloud would trip on, an obviously recycled incidental detail, or an unearned melodramatic tag ('her hand only shook a little').\n\nThe listener is 4. Plain sentences are good; only fix what a parent would trip on.\nHow the story is heard: s1, s2, s3, s4, in order.\n\n--- THE STORY ---\n[s1]\nWind went whishing across the town park pond, shoving yellow leaves over the water and making the middle fountain splash. Suki, who was four, held her little red sailboat tight. Beside her, Bo held up a shiny brown conker, a horse-chestnut seed, from the path.\n\n\"Mine is the shiniest in the world,\" said Bo.\n\nMum sat on the bench and pointed to a painted white line on the ground. \"Feet stay behind this line, please.\"\n\nSuki crouched at the line, boat ready. \"I am sailing it all the way across by myself,\" she said. \"No holding. No helping.\"\n\n[m1_prompt] (micro-interaction after s1)\nSuki is crouched at the white line, little red boat ready to go. You choose how she sends it off! Say: \"Give it a big push!\" or \"Give it a gentle push!\"\n\n[m1_r0] (reaction to option 1 of m1)\nSuki plants her feet behind the line and gives the boat her biggest shove. Off it skims across the water!\n\n[m1_r1] (reaction to option 2 of m1)\nSuki kneels behind the line and gives the boat the softest little shove. Off it slides, smooth and slow.\n\n[s2]\nSuki gave it a {launch_push} push. Off slid the red boat, sail puffed — then a bossy gust smacked it flat on its side. It drifted toward the splashing fountain, far past her fingertips.\n\nSuki's feet dug in behind the white line. Her hands bunched into tight fists. \"Come back!\" she said.\n\n\"Wind pushes on sails,\" said Mum from the bench. \"A big gust can tip a light boat.\"\n\nThen Suki saw the leaves. They were gliding past her shoes, slow and steady, like little boats on a moving road of water. The fountain was pushing the road around the pond — and her red boat was riding it back to the edge.\n\n[m2_prompt] (micro-interaction after s2)\nThe boat is floating back, but so slowly, and Suki's hands are in tight fists. What should she do while she waits? Say: \"Let's watch the leaves.\" or \"Let's hold Mum's hand.\"\n\n[m2_r0] (reaction to option 1 of m2)\nSuki crouches low and watches one yellow leaf glide along the water road. And right behind it comes her little red boat.\n\n[m2_r1] (reaction to option 2 of m2)\nMum's warm hand is a good place to wait. While they hold on, Suki peeks at one gliding leaf — and here comes her boat, right behind it.\n\n[s3]\nThe boat nosed into the edge, wet and wobbly. Suki scooped pebbles and heaped them on one side. The boat leaned, gulped water, and sagged.\n\n\"Too tippy,\" she said, and pulled them out.\n\nBo looked at his conker for one long minute. Then he held it out. \"It can live in your boat,\" he said. \"It is very good at sitting.\"\n\nSuki tucked the shiny conker low in the middle. The red boat sat down sure and steady.\n\nThat first push had been a {launch_push} one. This time she gave the tiniest push with two fingers. The boat slid out and caught the moving road.\n\n[s4]\nThe red boat rode the slow road of water all the way across the pond. Past the splashing fountain. Past the skating leaves. Suki walked along behind the white line, watching, and her feet never once crossed it.\n\nThe boat nosed into the far edge with a soft little bump.\n\n\"It went the whole way!\" said Suki. \"By itself!\"\n\n\"The conker helped,\" said Bo. Then he pressed it into her hand. \"You can keep it. It likes your boat better now.\"\n\nThe boat had needed less than a {launch_push} push.\n\nOn the walk home, the conker sat cool and smooth in Suki's pocket, clicking softly against her two best pebbles.\n\nRules for every fix:\n- \"find\" is copied EXACTLY from the story, character for character: one whole sentence, or two or three neighbouring sentences in the same paragraph. It must appear only once in its unit. A unit is a segment id (s1, s2a, ...), a choice question (c1, c2), or a micro-interaction unit (m1_prompt, m1_r0, m1_r1, ...).\n- \"replace\" is what goes in its place, in the same voice, about the same length, never longer than the original. Do not add events, people or explanations of what the story means.\n- At most 3 fixes. Change only what is wrong for the reason this pass exists. If nothing is wrong, return an empty list: that is the most common and the best answer.\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"fixes\": [{\"unit\": \"<s1|s2a|...|c1|c2|m1_prompt|m1_r0|...>\", \"kind\": \"sound\", \"problem\": \"<one plain sentence>\", \"find\": \"<exact text>\", \"replace\": \"<the corrected text>\"}]}\n",
+        "response": "{\n  \"fixes\": [\n    {\n      \"unit\": \"s1\",\n      \"kind\": \"sound\",\n      \"problem\": \"The phrase 'town park pond' is a tongue-twister, and 'whishing' is a sound-word.\",\n      \"find\": \"Wind went whishing across the town park pond, shoving yellow leaves over the water and making the middle fountain splash.\",\n      \"replace\": \"Wind blew across the pond in the town park, shoving yellow leaves over the water and making the middle fountain splash.\"\n    },\n    {\n      \"unit\": \"s1\",\n      \"kind\": \"sound\",\n      \"problem\": \"The appositive 'a horse-chestnut seed' interrupts the flow between the object and the prepositional phrase, causing a stumble.\",\n      \"find\": \"Beside her, Bo held up a shiny brown conker, a horse-chestnut seed, from the path.\",\n      \"replace\": \"Beside her on the path, Bo held up a shiny brown conker, a horse-chestnut seed.\"\n    },\n    {\n      \"unit\": \"s3\",\n      \"kind\": \"sound\",\n      \"problem\": \"The phrase 'for one long minute' is an unearned melodramatic cliché for a young child's hesitation.\",\n      \"find\": \"Bo looked at his conker for one long minute.\",\n      \"replace\": \"Bo looked at his conker for a moment.\"\n    }\n  ]\n}",
+        "attempts": 1,
+        "elapsed_seconds": 96.5,
+        "error": null
+      }
+    ],
+    "plan_reused_from": "catalog_250_plans/169_boats_and_floating_age4__planonce_hybrid_cast_soul_premise_tournament__k3_v9.json",
+    "soul": {
+      "id": "authority",
+      "theme_question": "What do I do when a grown-up's rule is not what I want?",
+      "both_true": "Suki wanted to reach in and grab her boat back herself, right now, and the white line she did not like was the very thing that kept her safe and still long enough to discover the water's secret.",
+      "how_it_lives": "In s2, stuck behind the line with her boat drifting away, Suki cannot lean in, so she watches instead — and watching is how she spots the leaves riding the fountain's slow current. By s4 the line she chafed against is the spot she wins from: the boat crosses the whole pond and her feet never once leave their side of it.",
+      "why_none": "",
+      "candidates": [
+        "authority",
+        "time",
+        "wanting"
+      ]
+    },
+    "cast_ids": [
+      "suki",
+      "bo"
+    ],
+    "cast_dealt": [
+      "suki",
+      "bo"
+    ],
+    "cast_lead": "suki",
+    "cast_rules": {
+      "seed_key": "cast|knowledge_domain.boats_and_floating|4|168",
+      "band": "3-4",
+      "region": "how_things_work",
+      "topic_labels": [
+        "boats_and_floating"
+      ],
+      "field_match": {
+        "arlo": "region",
+        "rafi": "region",
+        "suki": "topic",
+        "noor": "region",
+        "hal": "topic",
+        "lu": "region",
+        "vee": "region",
+        "tilly": "region"
+      },
+      "lead": {
+        "roll_child": 0.166,
+        "p_child": 1.0,
+        "want_child": true,
+        "min_age_offset": -1,
+        "max_age_offset": 3,
+        "max_age_gap": null,
+        "candidates": {
+          "bo": 1.2,
+          "suki": 6.0,
+          "felix": 0.72
+        },
+        "chosen": "suki",
+        "shelf_excluded": []
+      },
+      "second": {
+        "roll": 0.028,
+        "candidates": {
+          "arlo": 1.0,
+          "juno": 1.2,
+          "bo": 2.4,
+          "rafi": 0.8,
+          "felix": 2.16,
+          "noor": 0.2,
+          "mae": 1.0,
+          "hal": 5.0,
+          "dot": 1.2,
+          "lu": 0.75,
+          "vee": 0.525,
+          "hana": 0.144,
+          "tilly": 0.3
+        },
+        "chosen": "bo"
+      },
+      "local": {
+        "roll": 0.363,
+        "region_locals": [
+          "gus"
+        ],
+        "interest_locals": [],
+        "chosen": null
+      },
+      "fixture": {
+        "roll": 0.098,
+        "chosen": null
+      },
+      "reused_from_saved_plan": true
+    },
+    "cast_dropped": [],
+    "cast_left_out": [],
+    "keepsake": {
+      "item": "the shiny conker",
+      "from": "bo",
+      "why": "it sat low in the middle of the boat and steadied it across the pond"
+    },
+    "fixed_names": true,
+    "gates": [
+      {
+        "gate": "whole-story read of every path",
+        "result": "pass",
+        "notes": "0 blocking, 5 warning. [s2] flat rhythm: 4 sentences in a row of near-identical length; [s3] flat rhythm: sentence lengths vary little (spread 1.3); [s3] flat rhythm: 4 sentences in a row of near-identical length; [story] uncommon words: 18 word(s) uncommon for 3-4; check each is shown or explained: whishing, suki, sailboat, conker, chestnut, shiniest, crouched, bossy, gust, fingertips, suki's, gliding, wobbly, pebbles, gulped, sagged, tippy, tiniest; [m2] indirect micro-interaction prompt: prompt may not unmistakably address the child listener directly"
+      }
+    ],
+    "writers_notes": [
+      "[m1] prompt voiced with the prose",
+      "[m2] prompt voiced with the prose",
+      "[s2] flat rhythm: 4 sentences in a row of near-identical length",
+      "[s3] flat rhythm: sentence lengths vary little (spread 1.3)",
+      "[s3] flat rhythm: 4 sentences in a row of near-identical length",
+      "revise facts: 1 fix(es) applied, 0 refused",
+      "revise hard_words: 1 fix(es) applied, 0 refused",
+      "revise sound: 1 fix(es) applied, 2 refused",
+      "[s2] flat rhythm: 4 sentences in a row of near-identical length",
+      "[s3] flat rhythm: sentence lengths vary little (spread 1.3)",
+      "[s3] flat rhythm: 4 sentences in a row of near-identical length",
+      "[story] uncommon words: 18 word(s) uncommon for 3-4; check each is shown or explained: whishing, suki, sailboat, conker, chestnut, shiniest, crouched, bossy, gust, fingertips, suki's, gliding, wobbly, pebbles, gulped, sagged, tippy, tiniest",
+      "[m2] indirect micro-interaction prompt: prompt may not unmistakably address the child listener directly"
+    ],
+    "library_ingest": {
+      "provenance": "pregen_batch",
+      "generator": "kimi-k3",
+      "source_run": "catalog_250_prose",
+      "source_file": "169_boats_and_floating_age4__planonce_hybrid_cast_soul_premise_tournament__k3_v9.json",
+      "depth": 1,
+      "ingested_at": "2026-12-17T05:51:46Z"
+    }
+  },
+  "depth": 1,
+  "narration": {
+    "zh": {
+      "title": "白线后面的小船",
+      "spine": "一只小小的红帆船，一阵霸道的大风，还有池塘里那条慢悠悠、能把大家送回家的水路。",
+      "slots": {
+        "launch_push": "使劲一"
+      },
+      "slot_variants": {
+        "launch_push": {
+          "big": "使劲一",
+          "gentle": "轻轻一"
+        }
+      },
+      "segments": {
+        "s1": "呼——大风吹过公园的池塘，把黄树叶吹得在水面上打转，池塘中间的喷泉也哗啦啦地溅起水花。四岁的苏琪紧紧抱着她的小红帆船。在她身边，小波从地上捡起一颗亮晶晶、棕红色的马栗子（七叶树种子），高高举了起来。\n\n“我这颗是世界上最闪亮的！”小波说。\n\n妈妈坐在长椅上，指了指地上画的一条白线：“小脚丫要待在白线后面哦。”\n\n苏琪蹲在白线旁，小船已经准备好啦。“我要自己让它航行到对岸，”她说，“不准扶，也不准帮忙。”",
+        "s2": "苏琪{launch_push}推了一把。小红船滑了出去，帆儿鼓鼓的——可是一阵霸道的大风吹过来，啪嗒一下，把小船吹翻在了水面上。小船朝着喷水池漂去，越漂越远，小手怎么也够不着了。\n\n苏琪的小脚丫牢牢踩在白线后面。她攥紧了小拳头。“快回来！”她说。\n\n“风会吹动船帆，”妈妈在长椅上说，“大风会把轻飘飘的小船吹翻的。”\n\n这时，苏琪看到了那些树叶。它们正慢悠悠、稳当当地从她的鞋边滑过，就像小路上慢慢走的小船。喷泉正推着这条水路在池塘里打转——她的小红船也正乘着水路，慢悠悠地漂回岸边呢。",
+        "s3": "小船湿漉漉、摇摇晃晃地漂回了岸边。苏琪捡起几颗小石子，堆在小船的一侧。小船一歪，咕嘟咕嘟灌进了水，往下沉了沉。\n\n“太容易翻了。”她说，又把石子拿了出来。\n\n小波看了看自己的马栗子。然后，他把手伸了过去。“它可以住在你的船里，”他说，“它最会乖乖坐着了。”\n\n苏琪把那颗亮晶晶的马栗子塞进小船正中间的底部。小红船这下坐得又稳又当。\n\n刚才第一次，她可是{launch_push}推的。这一回，她只用两根手指，轻轻地碰了一下。小船滑了出去，稳稳地走上了那条会移动的水路。",
+        "s4": "小红船乘着慢悠悠的水路，一路穿过池塘。经过了哗啦啦的喷泉，超过了像在滑冰的树叶。苏琪沿着白线后面走着，眼睛一眨不眨地看着，她的小脚丫一次也没有踩过白线。\n\n小船轻轻地“咚”了一下，靠在了对岸。\n\n“它自己走完了全程！”苏琪说，“全靠它自己！”\n\n“马栗子也帮忙啦。”小波说。接着，他把马栗子塞进苏琪的手心里：“送给你吧。它现在更喜欢你的小船。”\n\n原来，要让小船出发，连{launch_push}推都用不着呢。\n\n在回家的路上，那颗马栗子凉凉的、滑溜溜地待在苏琪的口袋里，和她最喜欢的两颗小石子碰在一起，发出轻轻的嗒嗒声。"
+      },
+      "choice_points": {},
+      "choice_options": {},
+      "micro_interactions": {
+        "m1": {
+          "prompt": "苏琪正蹲在白线旁，小红船已经准备好出发啦。你来决定她怎么让小船出发吧！你可以说：“使劲推一下！”或者“轻轻推一下！”",
+          "options": [
+            {
+              "spoken_sentence": "使劲推一下！",
+              "match_keywords": [
+                "使劲",
+                "用力",
+                "大"
+              ],
+              "label": "big push",
+              "reaction": "苏琪把小脚丫在白线后踩得牢牢的，使出全身力气一推。小船嗖地一下，在水面上冲了出去！"
+            },
+            {
+              "spoken_sentence": "轻轻推一下！",
+              "match_keywords": [
+                "轻轻",
+                "温柔",
+                "小"
+              ],
+              "label": "gentle push",
+              "reaction": "苏琪在白线后面跪下来，极轻极轻地推了小船一下。小船平平稳稳、慢悠悠地滑了出去。"
+            }
+          ]
+        },
+        "m2": {
+          "prompt": "小船正往回漂，可是漂得好慢好慢呀，苏琪正紧张地攥着小拳头呢。在等待的时候，她该做点什么呢？你可以说：“我们来看树叶吧。”或者“我们来牵妈妈的手吧。”",
+          "options": [
+            {
+              "spoken_sentence": "我们来看树叶吧。",
+              "match_keywords": [
+                "看树叶",
+                "树叶",
+                "叶子"
+              ],
+              "label": "watch the leaves",
+              "reaction": "苏琪蹲得低低的，看着一片黄树叶在水路上滑行。瞧，她的小红船紧紧跟在树叶后面，也漂过来啦。"
+            },
+            {
+              "spoken_sentence": "我们来牵妈妈的手吧。",
+              "match_keywords": [
+                "牵手",
+                "妈妈",
+                "手"
+              ],
+              "label": "hold Mum's hand",
+              "reaction": "牵着妈妈暖和的手，等待的时间也变得甜甜的。苏琪拉着妈妈，悄悄瞄了一眼漂浮的树叶——哇，她的小红船就在树叶后面，跟着漂过来啦。"
+            }
+          ]
+        }
+      },
+      "callback_sentences": [
+        {
+          "segment_id": "s2",
+          "slot": "launch_push",
+          "template": "苏琪{launch_push}推了一把。小红船滑了出去，帆儿鼓鼓的——可是一阵霸道的大风吹过来，啪嗒一下，把小船吹翻在了水面上。小船朝着喷水池漂去，越漂越远，小手怎么也够不着了。",
+          "variants": {
+            "big": "苏琪使劲一推了一把。小红船滑了出去，帆儿鼓鼓的——可是一阵霸道的大风吹过来，啪嗒一下，把小船吹翻在了水面上。小船朝着喷水池漂去，越漂越远，小手怎么也够不着了。",
+            "gentle": "苏琪轻轻一推了一把。小红船滑了出去，帆儿鼓鼓的——可是一阵霸道的大风吹过来，啪嗒一下，把小船吹翻在了水面上。小船朝着喷水池漂去，越漂越远，小手怎么也够不着了。"
+          }
+        },
+        {
+          "segment_id": "s3",
+          "slot": "launch_push",
+          "template": "刚才第一次，她可是{launch_push}推的。这一回，她只用两根手指，轻轻地碰了一下。小船滑了出去，稳稳地走上了那条会移动的水路。",
+          "variants": {
+            "big": "刚才第一次，她可是使劲一推的。这一回，她只用两根手指，轻轻地碰了一下。小船滑了出去，稳稳地走上了那条会移动的水路。",
+            "gentle": "刚才第一次，她可是轻轻一推的。这一回，她只用两根手指，轻轻地碰了一下。小船滑了出去，稳稳地走上了那条会移动的水路。"
+          }
+        },
+        {
+          "segment_id": "s4",
+          "slot": "launch_push",
+          "template": "原来，要让小船出发，连{launch_push}推都用不着呢。",
+          "variants": {
+            "big": "原来，要让小船出发，连使劲一推都用不着呢。",
+            "gentle": "原来，要让小船出发，连轻轻一推都用不着呢。"
+          }
+        }
+      ],
+      "translator": "translate=vertex/gemini-3.5-flash, revise=openrouter/deepseek/deepseek-v3.2, date=2026-12-16, fixes=18",
+      "revision_meta": {
+        "date": "2026-12-16",
+        "translate_model": "vertex/gemini-3.5-flash",
+        "revise_model": "openrouter/deepseek/deepseek-v3.2",
+        "issues_fixed": 18
+      }
+    },
+    "hi": {
+      "title": "सफेद रेखा के पीछे",
+      "spine": "एक छोटी नाव, हवा का एक तेज़ झोंका, और तालाब के बहते पानी का वह धीमा रास्ता जो चीज़ों को वापस ले आता है।",
+      "slots": {
+        "launch_push": "ज़ोर का"
+      },
+      "slot_variants": {
+        "launch_push": {
+          "big": "ज़ोर का",
+          "gentle": "हल्का-सा"
+        }
+      },
+      "segments": {
+        "s1": "शहर के पार्क वाले तालाब पर हवा सर-सर चल रही थी। वह पानी पर पीले पत्तों को आगे धकेल रही थी और बीच वाले फव्वारे से पानी उड़ा रही थी। चार साल की सुकी ने अपनी छोटी-सी लाल नाव को कसकर पकड़ा हुआ था। उसके पास ही खड़ा बो रास्ते से मिला एक चमकीला, भूरा कॉनकर दिखा रहा था — जो एक पेड़ का बीज था।\n\n\"मेरा वाला दुनिया में सबसे ज़्यादा चमकीला है!\" बो ने कहा।\n\nमाँ बेंच पर बैठी थीं। उन्होंने ज़मीन पर खिंची सफेद रेखा की तरफ इशारा किया, \"पैर इस रेखा के पीछे ही रखने हैं, ठीक है?\"\n\nसुकी रेखा के पास बैठ गई, उसकी नाव तैयार थी। \"मैं इसे खुद ही उस पार पहुँचाऊँगी,\" उसने कहा। \"न कोई पकड़ेगा, न कोई मदद करेगा।\"",
+        "s2": "सुकी ने उसे {launch_push} धक्का दिया। लाल नाव आगे बढ़ चली, उसका पाल हवा से फूल गया था — तभी हवा के एक तेज़ झोंके ने उसे एक तरफ झुका दिया। वह पानी उड़ाते फव्वारे की तरफ बहने लगी, सुकी की उंगलियों से बहुत दूर।\n\nसुकी के पैर सफेद रेखा के पीछे ही जमे रहे। उसने अपनी मुट्ठियाँ कस लीं। \"वापस आ जाओ!\" उसने कहा।\n\n\"हवा पाल को धक्का देती है,\" माँ ने बेंच से कहा। \"तेज़ झोंका हल्की नाव को झुका सकता है।\"\n\nतभी सुकी ने पत्तों को देखा। वे उसके जूतों के पास से धीरे-धीरे, लगातार बह रहे थे, जैसे पानी की चलती सड़क पर छोटी नावें हों। फव्वारा पानी की उस सड़क को तालाब के चारों तरफ घुमा रहा था — और उसकी लाल नाव उसी पर सवार होकर किनारे की तरफ वापस आ रही थी।",
+        "s3": "नाव डगमगाती और गीली होकर किनारे से आ लगी। सुकी ने कुछ कंकड़ उठाए और उन्हें नाव के एक तरफ रख दिया। नाव एक तरफ झुक गई, उसने पानी पी लिया और वह डूबने लगी।\n\n\"यह तो बहुत डगमगा रही है,\" उसने कहा और कंकड़ बाहर निकाल लिए।\n\nबो ने थोड़ी देर अपने कॉनकर को देखा। फिर उसने उसे आगे बढ़ा दिया। \"यह तुम्हारी नाव में रह सकता है,\" उसने कहा। \"यह चुपचाप बैठने में बहुत अच्छा है।\"\n\nसुकी ने उस चमकीले कॉनकर को नाव के ठीक बीच में नीचे रख दिया। अब लाल नाव पानी पर बिल्कुल सीधी और स्थिर हो गई।\n\nवह पहला धक्का {launch_push} था। इस बार उसने अपनी दो उंगलियों से बिल्कुल हल्का-सा धक्का दिया। नाव आगे बढ़ गई और पानी की चलती सड़क पर तैरने लगी।",
+        "s4": "लाल नाव पानी की उस धीमी सड़क पर तैरती हुई तालाब के उस पार चली गई। पानी उड़ाते फव्वारे के पास से। तैरते हुए पत्तों के बगल से। सुकी सफेद रेखा के पीछे-पीछे चलती हुई उसे देखती रही, और उसके पैर एक बार भी रेखा के पार नहीं गए।\n\nनाव धीरे से, एक हल्के-से झटके के साथ दूसरे किनारे से जा लगी।\n\n\"यह पूरे रास्ते तैर कर गई!\" सुकी ने कहा। \"अपने आप!\"\n\n\"कॉनकर ने मदद की,\" बो ने कहा। फिर उसने उसे सुकी के हाथ में रख दिया। \"तुम इसे रख सकती हो। अब यह तुम्हारी नाव को ज़्यादा पसंद करता है।\"\n\nनाव को तैरने के लिए कोई {launch_push} धक्का भी नहीं चाहिए था।\n\nघर लौटते समय, वह कॉनकर सुकी की जेब में ठंडा और चिकना महसूस हो रहा था, और उसके दो सबसे अच्छे कंकड़ों से टकराकर धीरे-धीरे खट-खट कर रहा था।"
+      },
+      "choice_points": {},
+      "choice_options": {},
+      "micro_interactions": {
+        "m1": {
+          "prompt": "सुकी सफेद रेखा के पास बैठी है, उसकी छोटी लाल नाव जाने के लिए तैयार है। आप चुनिए कि वह इसे कैसे भेजे! कहिए: \"ज़ोर का धक्का दो!\" या \"हल्का-सा धक्का दो!\"",
+          "options": [
+            {
+              "spoken_sentence": "ज़ोर का धक्का दो!",
+              "match_keywords": [
+                "ज़ोर",
+                "धक्का"
+              ],
+              "label": "ज़ोर का धक्का",
+              "reaction": "सुकी ने रेखा के पीछे अपने पैर जमाए और नाव को अपनी पूरी ताकत से धक्का दिया। वह पानी पर तेज़ी से तैरने लगी!"
+            },
+            {
+              "spoken_sentence": "हल्का-सा धक्का दो!",
+              "match_keywords": [
+                "हल्का",
+                "धक्का"
+              ],
+              "label": "हल्का-सा धक्का",
+              "reaction": "सुकी रेखा के पीछे घुटनों के बल बैठ गई और उसने नाव को बिल्कुल हल्का-सा धक्का दिया। वह धीरे-धीरे और प्यार से आगे बढ़ चली।"
+            }
+          ]
+        },
+        "m2": {
+          "prompt": "नाव धीरे-धीरे वापस आ रही है, और सुकी ने अपनी मुट्ठियाँ कस रखी हैं। इंतज़ार करते हुए उसे क्या करना चाहिए? कहिए: \"चलो पत्तों को देखते हैं!\" या \"चलो माँ का हाथ पकड़ते हैं!\"",
+          "options": [
+            {
+              "spoken_sentence": "चलो पत्तों को देखते हैं।",
+              "match_keywords": [
+                "पत्तों",
+                "देखते"
+              ],
+              "label": "पत्तों को देखना",
+              "reaction": "सुकी नीचे बैठ गई और पानी की सड़क पर बहते एक पीले पत्ते को देखने लगी। और ठीक उसके पीछे-पीछे उसकी छोटी लाल नाव भी आ रही थी।"
+            },
+            {
+              "spoken_sentence": "चलो माँ का हाथ पकड़ते हैं।",
+              "match_keywords": [
+                "माँ",
+                "हाथ",
+                "पकड़ते"
+              ],
+              "label": "माँ का हाथ पकड़ना",
+              "reaction": "इंतज़ार करने के लिए माँ का गर्म हाथ सबसे अच्छी जगह है। हाथ पकड़े हुए सुकी ने एक बहते पत्ते को देखा — और देखिए, ठीक उसके पीछे उसकी नाव भी आ रही थी!"
+            }
+          ]
+        }
+      },
+      "callback_sentences": [
+        {
+          "segment_id": "s2",
+          "slot": "launch_push",
+          "template": "सुकी ने उसे {launch_push} धक्का दिया। लाल नाव आगे बढ़ चली, उसका पाल हवा से फूल गया था — तभी हवा के एक तेज़ झोंके ने उसे एक तरफ झुका दिया। वह पानी उड़ाते फव्वारे की तरफ बहने लगी, सुकी की उंगलियों से बहुत दूर।",
+          "variants": {
+            "big": "सुकी ने उसे ज़ोर का धक्का दिया। लाल नाव आगे बढ़ चली, उसका पाल हवा से फूल गया था — तभी हवा के एक तेज़ झोंके ने उसे एक तरफ झुका दिया। वह पानी उड़ाते फव्वारे की तरफ बहने लगी, सुकी की उंगलियों से बहुत दूर।",
+            "gentle": "सुकी ने उसे हल्का-सा धक्का दिया। लाल नाव आगे बढ़ चली, उसका पाल हवा से फूल गया था — तभी हवा के एक तेज़ झोंके ने उसे एक तरफ झुका दिया। वह पानी उड़ाते फव्वारे की तरफ बहने लगी, सुकी की उंगलियों से बहुत दूर।"
+          }
+        },
+        {
+          "segment_id": "s3",
+          "slot": "launch_push",
+          "template": "वह पहला धक्का {launch_push} था। इस बार उसने अपनी दो उंगलियों से बिल्कुल हल्का-सा धक्का दिया। नाव आगे बढ़ गई और पानी की चलती सड़क पर तैरने लगी।",
+          "variants": {
+            "big": "वह पहला धक्का ज़ोर का था। इस बार उसने अपनी दो उंगलियों से बिल्कुल हल्का-सा धक्का दिया। नाव आगे बढ़ गई और पानी की चलती सड़क पर तैरने लगी।",
+            "gentle": "वह पहला धक्का हल्का-सा था। इस बार उसने अपनी दो उंगलियों से बिल्कुल हल्का-सा धक्का दिया। नाव आगे बढ़ गई और पानी की चलती सड़क पर तैरने लगी।"
+          }
+        },
+        {
+          "segment_id": "s4",
+          "slot": "launch_push",
+          "template": "नाव को तैरने के लिए कोई {launch_push} धक्का भी नहीं चाहिए था।",
+          "variants": {
+            "big": "नाव को तैरने के लिए कोई ज़ोर का धक्का भी नहीं चाहिए था।",
+            "gentle": "नाव को तैरने के लिए कोई हल्का-सा धक्का भी नहीं चाहिए था।"
+          }
+        }
+      ],
+      "translator": "translate=vertex/gemini-3.5-flash, revise=vertex/gemini-3.5-flash, date=2026-12-17, fixes=8",
+      "revision_meta": {
+        "date": "2026-12-17",
+        "translate_model": "vertex/gemini-3.5-flash",
+        "revise_model": "vertex/gemini-3.5-flash",
+        "issues_fixed": 8
+      }
+    },
+    "es": {
+      "title": "Detrás de la línea blanca",
+      "spine": "Un barquito, un viento soplón y el camino lento del agua del estanque que trae las cosas de vuelta.",
+      "slots": {
+        "launch_push": "fuerte"
+      },
+      "slot_variants": {
+        "launch_push": {
+          "big": "fuerte",
+          "gentle": "suave"
+        }
+      },
+      "segments": {
+        "s1": "El viento soplaba con un ¡fiuuu! por el estanque del parque, empujando las hojas amarillas sobre el agua y haciendo salpicar la fuente del centro. Suki, que tenía cuatro años, sostenía con fuerza su pequeño velero rojo. A su lado, Bo levantó del camino una castaña marrón y brillante.\n\n—La mía es la más brillante de todo el mundo —dijo Bo.\n\nMamá se sentó en el banco y señaló una línea blanca pintada en el suelo. —Los pies se quedan detrás de esta línea, por favor.\n\nSuki se agachó junto a la línea, con su barco listo. —Lo voy a hacer navegar hasta el otro lado yo solita —dijo—. Sin sostenerlo. Sin ayuda.",
+        "s2": "Suki le dio un empujón {launch_push}. El barquito rojo se deslizó con la vela inflada, pero entonces una ráfaga mandona lo golpeó y lo inclinó de lado. Se fue flotando hacia la fuente que salpicaba, lejos del alcance de sus manos.\n\nSuki afirmó bien los pies detrás de la línea blanca. Apretó sus manitas haciendo puños. —¡Regresa! —dijo.\n\n—El viento empuja las velas —dijo Mamá desde el banco—. Una ráfaga fuerte puede inclinar un barco ligero.\n\nEntonces Suki vio las hojas. Se deslizaban frente a sus zapatos, despacito y sin detenerse, como barquitos en un camino de agua en movimiento. La fuente empujaba ese camino de agua por todo el estanque, y su barquito rojo venía sobre él de regreso a la orilla.",
+        "s3": "El barquito llegó a la orilla de punta, mojadito y tambaleándose. Suki juntó unas piedritas y las amontonó en un lado. El barco se inclinó, le entró agua y se fue de lado.\n\n—Se inclina demasiado —dijo, y las sacó.\n\nBo miró su castaña por un momento. Luego se la extendió. —Puede vivir en tu barco —dijo—. Es muy buena para quedarse sentadita.\n\nSuki acomodó la castaña brillante bien abajo, en el centro. El barquito rojo se enderezó, firme y seguro.\n\nEse primer empujón había sido {launch_push}. Esta vez, le dio un empujoncito diminuto con dos dedos. El barquito se deslizó y se subió al camino de agua en movimiento.",
+        "s4": "El barquito rojo navegó por el lento camino de agua todo el trayecto hasta el otro lado del estanque. Pasó la fuente que salpicaba. Pasó las hojas que patinaban sobre el agua. Suki caminó a lo largo de la línea blanca, observándolo, y sus pies nunca la cruzaron ni una sola vez.\n\nEl barquito llegó al otro extremo con un suave golpecito.\n\n—¡Llegó hasta el otro lado! —dijo Suki—. ¡Solito!\n\n—La castaña ayudó —dijo Bo. Luego se la puso en la mano—. Quédatela. Ahora le gusta más tu barco.\n\nEl barquito había necesitado menos que un empujón {launch_push}.\n\nDe camino a casa, la castaña se sentía fresca y lisa en el bolsillo de Suki, chocando despacito contra sus dos mejores piedritas."
+      },
+      "choice_points": {},
+      "choice_options": {},
+      "micro_interactions": {
+        "m1": {
+          "prompt": "Suki está agachadita junto a la línea blanca, con su barquito rojo listo para zarpar. ¡Tú decides cómo lo lanza! Di: \"¡Dale un empujón fuerte!\" o \"¡Dale un empujón suave!\"",
+          "options": [
+            {
+              "spoken_sentence": "¡Dale un empujón fuerte!",
+              "match_keywords": [
+                "fuerte",
+                "empujón"
+              ],
+              "label": "empujón fuerte",
+              "reaction": "Suki afirma bien los pies detrás de la línea y le da al barco su empujón más fuerte. ¡Mira cómo se desliza por el agua!"
+            },
+            {
+              "spoken_sentence": "¡Dale un empujón suave!",
+              "match_keywords": [
+                "suave",
+                "empujón"
+              ],
+              "label": "empujón suave",
+              "reaction": "Suki se arrodilla detrás de la línea y le da al barco el empujoncito más suave. ¡Allá va, deslizándose suave y despacito!"
+            }
+          ]
+        },
+        "m2": {
+          "prompt": "El barquito viene de regreso, pero va muy despacio, y Suki tiene sus manitas apretadas en puños. ¿Qué debería hacer mientras espera? Di: \"Miremos las hojas\" o \"Tomemos la mano de mamá\".",
+          "options": [
+            {
+              "spoken_sentence": "Miremos las hojas.",
+              "match_keywords": [
+                "miremos",
+                "hojas"
+              ],
+              "label": "mirar las hojas",
+              "reaction": "Suki se agacha bien bajo y mira una hoja amarilla deslizarse por el camino de agua. ¡Y justo detrás viene su barquito rojo!"
+            },
+            {
+              "spoken_sentence": "Tomemos la mano de mamá.",
+              "match_keywords": [
+                "mano",
+                "mamá"
+              ],
+              "label": "tomar la mano de mamá",
+              "reaction": "La mano calientita de Mamá es el mejor lugar para esperar. Mientras se toman de la mano, Suki espía una hoja que se desliza... ¡y ahí viene su barquito, justo detrás!"
+            }
+          ]
+        }
+      },
+      "callback_sentences": [
+        {
+          "segment_id": "s2",
+          "slot": "launch_push",
+          "template": "Suki le dio un empujón {launch_push}. El barquito rojo se deslizó con la vela inflada, pero entonces una ráfaga mandona lo golpeó y lo inclinó de lado. Se fue flotando hacia la fuente que salpicaba, lejos del alcance de sus manos.",
+          "variants": {
+            "big": "Suki le dio un empujón fuerte. El barquito rojo se deslizó con la vela inflada, pero entonces una ráfaga mandona lo golpeó y lo inclinó de lado. Se fue flotando hacia la fuente que salpicaba, lejos del alcance de sus manos.",
+            "gentle": "Suki le dio un empujón suave. El barquito rojo se deslizó con la vela inflada, pero entonces una ráfaga mandona lo golpeó y lo inclinó de lado. Se fue flotando hacia la fuente que salpicaba, lejos del alcance de sus manos."
+          }
+        },
+        {
+          "segment_id": "s3",
+          "slot": "launch_push",
+          "template": "Ese primer empujón había sido {launch_push}. Esta vez, le dio un empujoncito diminuto con dos dedos. El barquito se deslizó y se subió al camino de agua en movimiento.",
+          "variants": {
+            "big": "Ese primer empujón había sido fuerte. Esta vez, le dio un empujoncito diminuto con dos dedos. El barquito se deslizó y se subió al camino de agua en movimiento.",
+            "gentle": "Ese primer empujón había sido suave. Esta vez, le dio un empujoncito diminuto con dos dedos. El barquito se deslizó y se subió al camino de agua en movimiento."
+          }
+        },
+        {
+          "segment_id": "s4",
+          "slot": "launch_push",
+          "template": "El barquito había necesitado menos que un empujón {launch_push}.",
+          "variants": {
+            "big": "El barquito había necesitado menos que un empujón fuerte.",
+            "gentle": "El barquito había necesitado menos que un empujón suave."
+          }
+        }
+      ],
+      "translator": "translate=vertex/gemini-3.5-flash, revise=vertex/gemini-3.5-flash, date=2026-12-17, fixes=15",
+      "revision_meta": {
+        "date": "2026-12-17",
+        "translate_model": "vertex/gemini-3.5-flash",
+        "revise_model": "vertex/gemini-3.5-flash",
+        "issues_fixed": 15
+      }
+    }
+  },
+  "cover_direction": {
+    "scene": "A cheerful toy sailboat with a bright red hull and a single crisp white sail, carrying a single shiny brown conker nestled snugly in its center, resting on a simple stylized blue water ripple.",
+    "mood": "Cozy, bright, and full of wonder; warm and playful, never dark, scary, or cluttered.",
+    "topic_only": true,
+    "derived_by": "gemini-3.5-flash-plan-topic-first"
+  }
+}

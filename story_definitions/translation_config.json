@@ -8,7 +8,7 @@
     "max_output_tokens": 16384,
     "openrouter_reasoning_effort": "low",
     "max_repair_attempts": 2,
-    "request_timeout_seconds": 180
+    "request_timeout_seconds": 300
   },
   "languages": {
     "zh": {
@@ -73,8 +73,8 @@
         "model": "gemini-3.5-flash",
         "fallbacks": [
           {
-            "provider": "vertex",
-            "model": "gemini-3.1-pro"
+            "provider": "openrouter",
+            "model": "deepseek/deepseek-v3.2"
           },
           {
             "provider": "openrouter",
@@ -87,8 +87,8 @@
         "model": "gemini-3.5-flash",
         "fallbacks": [
           {
-            "provider": "vertex",
-            "model": "gemini-3.1-pro"
+            "provider": "openrouter",
+            "model": "deepseek/deepseek-v3.2"
           },
           {
             "provider": "openrouter",
@@ -109,6 +109,19 @@
         "Bracken": "ब्रैकन",
         "Mae": "मे",
         "Vee": "वी",
+        "Hal": "हैल",
+        "Lu": "लू",
+        "Hana": "हाना",
+        "Marnie": "मार्नी",
+        "Bel": "बेल",
+        "Oz": "ऑज़",
+        "Gus": "गस",
+        "Zia": "ज़िया",
+        "Kip": "किप",
+        "Fen": "फ़ेन",
+        "Perdie": "पर्डी",
+        "Ash": "ऐश",
+        "Omi": "ओमी",
         "Chroma": "क्रोमा",
         "Mum": "माँ",
         "Papa": "पापा"
@@ -129,8 +142,8 @@
         "model": "gemini-3.5-flash",
         "fallbacks": [
           {
-            "provider": "vertex",
-            "model": "gemini-3.1-pro"
+            "provider": "openrouter",
+            "model": "deepseek/deepseek-v3.2"
           },
           {
             "provider": "openrouter",
@@ -143,8 +156,8 @@
         "model": "gemini-3.5-flash",
         "fallbacks": [
           {
-            "provider": "vertex",
-            "model": "gemini-3.1-pro"
+            "provider": "openrouter",
+            "model": "deepseek/deepseek-v3.2"
           },
           {
             "provider": "openrouter",
@@ -165,6 +178,19 @@
         "Bracken": "Bracken",
         "Mae": "Mae",
         "Vee": "Vee",
+        "Hal": "Hal",
+        "Lu": "Lu",
+        "Hana": "Hana",
+        "Marnie": "Marnie",
+        "Bel": "Bel",
+        "Oz": "Oz",
+        "Gus": "Gus",
+        "Zia": "Zia",
+        "Kip": "Kip",
+        "Fen": "Fen",
+        "Perdie": "Perdie",
+        "Ash": "Ash",
+        "Omi": "Omi",
         "Chroma": "Croma",
         "Mum": "Mamá",
         "Papa": "Papá"

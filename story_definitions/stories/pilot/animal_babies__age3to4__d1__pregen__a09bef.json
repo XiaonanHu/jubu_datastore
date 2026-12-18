@@ -1,0 +1,1287 @@
+{
+  "id": "story.animal_babies.age3to4.d1.pregen.a09bef",
+  "title": "Suki at the Back of the Line",
+  "age_band": "3-4",
+  "topics": {
+    "knowledge_domain": "knowledge_domain.animal_babies",
+    "sel_theme": null,
+    "value_lesson": null,
+    "story_element": null,
+    "secondary": []
+  },
+  "pattern": "journey",
+  "teller": "named_hero",
+  "tone": {
+    "dominant": "curious_wonder",
+    "accent": null
+  },
+  "spine": "Suki wants to walk the very back of the duckling line all the way to the water by herself, and when the steep bank beats her, she finds the duckling way up with her own ears and hands.",
+  "shape": "linear",
+  "slots": {
+    "line_sound": {
+      "role": "The sound Suki makes to join the duckling line and call to Mama Duck",
+      "kind": "playthrough",
+      "ask_child": false,
+      "default": "peep",
+      "allowed_values": [
+        "peep",
+        "soft quack"
+      ]
+    }
+  },
+  "start_segment": "s1",
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Rain tapped the garden gate, and Suki's boot went stomp in the big puddle. Up flew the splash, tall as silver grass. When it fell, the world had grown enormous, and Suki had shrunk small as a duckling beside a pond, where the reeds stood rustling like a forest.\n\nOn the shore, Mama Duck was gathering her babies for their very first walk to the water. Five fluffy ducklings shuffled into a wobbly line, one two three four five.\n\n\"I can take the back,\" said Suki. \"Back of the line is a big job. I can do it.\"\n\nMama Duck turned her warm brown eye to Suki. She waited. The line was waiting too. Suki opened her mouth to make her sound.",
+      "next": {
+        "kind": "segment",
+        "id": "s2"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "The sound they picked rang out bright, and Mama Duck answered with one call from the front. Off waddled the line, over the pebble shore where stones went click-click under small feet.\n\nFrom the very back, Suki kept her ears wide. A peep rose up from the duckling in front of her, and another, travelling all the way up the line, and Mama's answer came floating back. Peep, then answer. Call, then answer.\n\nMama Duck led them along the safe flat edge of the shore, where small feet stay dry and the water only licks the stones. Suki called her signal. The answer came back.\n\nThen the long grass opened. Ahead of the line stood a steep muddy bank.",
+      "next": {
+        "kind": "segment",
+        "id": "s3"
+      }
+    },
+    {
+      "id": "s3",
+      "text": "The ducklings turned onto a little path that zigzagged up the mud, small side-to-side steps.\n\n\"I don't need the wiggly way,\" said Suki. \"Straight up is faster. I meant to do it this way.\"\n\nShe marched up the steep mud. Her boots slipped. Down she slid, bump, all the way to the bottom, and one boot got sucked deep in the mud with a slow glurp. The line waddled on without her. Suki gave the {line_sound}, but the wind pushed it thin.\n\nShe pressed her ear flat against the ground. Her fingers found tiny tracks, three little toes each, zigzagging up the bank in small switchbacks.",
+      "next": {
+        "kind": "segment",
+        "id": "s4"
+      }
+    },
+    {
+      "id": "s4",
+      "text": "Suki tugged her boot. It popped free with a loud squelch. She set her feet inside the tiny three-toed prints and climbed the duckling way, zig, zag, zig, all the way to the top.\n\nThe line was just reaching the water. Suki gave a {line_sound} from the back, and the sound she picked came back to her from Mama.\n\nOne by one, the five babies wobbled into the shallow edge, Mama right beside them. Their fluffy down, soft baby feathers, held them up like little boats. Feet paddled under the water. Splashes sparkled. It was their very first swim, and they could already do it.\n\nThen the garden puddle splashed up around Suki like silver grass and set her down, tall again, by the gate. Her boots were muddy. Rain dotted her hood. She stomped the puddle once more, just to hear it.",
+      "next": null
+    }
+  ],
+  "choice_points": [],
+  "micro_interactions": [
+    {
+      "id": "m1",
+      "after_segment": "s1",
+      "kind": "functional_callback",
+      "prompt": "Mama Duck is waiting, and the whole wobbly line is waiting too! Suki needs her very own sound to join them. What should she say? Say: \"Peep, peep, little peep!\" or \"A soft little quack!\"",
+      "options": [
+        {
+          "spoken_sentence": "Peep, peep, little peep!",
+          "match_keywords": [
+            "peep"
+          ],
+          "label": "Peep like a duckling",
+          "sets_slots": {
+            "line_sound": "peep"
+          },
+          "scout_signal": null,
+          "reaction": "Suki peeps her smallest peep, and Mama Duck answers with a soft quack. The back of the line is Suki's!"
+        },
+        {
+          "spoken_sentence": "A soft little quack!",
+          "match_keywords": [
+            "quack"
+          ],
+          "label": "Quack like Mama",
+          "sets_slots": {
+            "line_sound": "soft quack"
+          },
+          "scout_signal": null,
+          "reaction": "Suki tries a soft little quack, just like Mama's. Mama Duck quacks back, and the back of the line is Suki's!"
+        }
+      ],
+      "prompt_draft": "Mama Duck is waiting for Suki's sound! What should Suki say to join the line? Say: \"Peep, peep, little peep!\" or \"A soft little quack!\""
+    },
+    {
+      "id": "m2",
+      "after_segment": "s3",
+      "kind": "developmental_probe",
+      "prompt": "Suki slid all the way down, and her boot is stuck fast in that squelchy mud! The little tracks zigzag up ahead of her. What should she do? Say: \"Try again, the duckling way!\" or \"Take a breath first!\"",
+      "options": [
+        {
+          "spoken_sentence": "Try again, the duckling way!",
+          "match_keywords": [
+            "try",
+            "again",
+            "duckling"
+          ],
+          "label": "Try the duckling way",
+          "sets_slots": {},
+          "scout_signal": "eager_retry",
+          "reaction": "Yes! Suki wiggles her boot free and puts her feet right inside those tiny tracks. Up she climbs, step by little step."
+        },
+        {
+          "spoken_sentence": "Take a breath first!",
+          "match_keywords": [
+            "breath"
+          ],
+          "label": "Pause and breathe",
+          "sets_slots": {},
+          "scout_signal": "pause_then_peek",
+          "reaction": "That is a good idea. Suki sits in the mud, takes one big breath, and peeks at the tiny tracks. Now she is ready to climb."
+        }
+      ],
+      "developmental_domain": "frustration_tolerance",
+      "erikson_stage": "autonomy_vs_shame_and_doubt",
+      "prompt_draft": "Oh no, Suki slid down and her boot is stuck in the mud! What should she do? Say: \"Try again, the duckling way!\" or \"Take a breath first!\""
+    }
+  ],
+  "callback_sentences": [
+    {
+      "segment_id": "s3",
+      "slot": "line_sound",
+      "template": "Suki gave the {line_sound}, but the wind pushed it thin.",
+      "variants": {
+        "peep": "Suki gave the peep, but the wind pushed it thin.",
+        "soft quack": "Suki gave the soft quack, but the wind pushed it thin."
+      }
+    },
+    {
+      "segment_id": "s4",
+      "slot": "line_sound",
+      "template": "Suki gave a {line_sound} from the back, and the sound she picked came back to her from Mama.",
+      "variants": {
+        "peep": "Suki gave a peep from the back, and the sound she picked came back to her from Mama.",
+        "soft quack": "Suki gave a soft quack from the back, and the sound she picked came back to her from Mama."
+      }
+    }
+  ],
+  "status": "draft",
+  "build_record": {
+    "request": {
+      "topic": "knowledge_domain.animal_babies",
+      "topic_tier": "curriculum",
+      "parent_topic": null,
+      "age_band": "3-4",
+      "age": 3,
+      "shape": "linear",
+      "include_micro_interactions": true,
+      "family_context": "none — library story for everyone",
+      "seed": 202
+    },
+    "prompt_version": "segment_writing_v3.5+plan_once_v7e",
+    "pattern_choice": {
+      "chosen": "journey",
+      "why": "plan-once: The ducklings' first walk to the water is a literal journey: pebble shore, long grass, muddy bank, and each step forward is the plot.",
+      "backup": "journey",
+      "candidates": []
+    },
+    "tone_choice": {
+      "chosen": {
+        "dominant": "curious_wonder",
+        "accent": null
+      },
+      "accent_carrier": "",
+      "why": "house world tone (curious_wonder)"
+    },
+    "teller_choice": {
+      "chosen": "named_hero",
+      "why": "chosen by the planner in the plan-once call, from the tellers the cast allows: ['named_hero']"
+    },
+    "value_decision": {
+      "included": false
+    },
+    "cast": [
+      {
+        "id": "suki",
+        "role_in_story": "The lead: shrunk to duckling size, she takes the back-of-the-line job on the ducklings' first walk to the water.",
+        "want_here": "To walk the back of the line the whole way to the water all by herself.",
+        "function": "the_lead",
+        "enters_in": "s1"
+      }
+    ],
+    "materials": {
+      "selected": [
+        "Ducklings follow their mother in a line and keep peeping, and the mother answers each peep with a soft quack, which is how the family stays together (moment: in s2 Suki hears the peep-peep-peep travel down the line and Mama's answering quack come back, and joins in with her own sound).",
+        "Duckling feet leave tiny three-toed tracks, and ducklings climb steep banks in small zigzag switchbacks (moment: in s3, stuck at the bottom of the bank, Suki's fingers find the little three-toed prints zigzagging up the mud).",
+        "Newly hatched ducklings can swim on their very first trip to the water, paddling with their feet while their fluffy down keeps them afloat (moment: in s4 Suki watches the five ducklings wobble in, fluff, splash, and paddle their first swim)."
+      ],
+      "gathered_but_unused": []
+    },
+    "safety_beat": "In s2 Mama Duck leads the line along the shore's safe edge, showing where small feet walk near water; the ducklings only enter the water at the shallow edge in s4 with Mama right beside them.",
+    "motif": "Peep and answer: every small peep from the back of the line answered by Mama's soft quack at the front.",
+    "shelf_at_build_time": [
+      {
+        "story_id": "story.animal_babies.age3to4.d1.pregen.43bb48",
+        "title": "Peep Peep, Follow Mama",
+        "pattern": "journey",
+        "teller": "we_adventure",
+        "tone_dominant": "big_adventure",
+        "tone_accent": "curious_wonder",
+        "cast": [],
+        "soul": null
+      }
+    ],
+    "authored_by": "generated by plan-once (one planning call) + the pipeline's prose stages (storytelling.generation.plan_once)",
+    "polish_pass": {
+      "applied": false,
+      "reason": "polish disabled in config",
+      "drafts_before_polish": {
+        "s1": "Rain tapped the garden gate, and Suki's boot went stomp in the big puddle. Up flew the splash, tall as silver grass. When it fell, the world had grown enormous, and Suki had shrunk small as a duckling beside a pond, where the reeds stood rustling like a forest.\n\nOn the shore, Mama Duck was gathering her babies for their very first walk to the water. Five fluffy ducklings shuffled into a wobbly line, one two three four five.\n\n\"I can take the back,\" said Suki. \"Back of the line is a big job. I can do it.\"\n\nMama Duck turned her warm brown eye to Suki. She waited. The line was waiting too. Suki opened her mouth to make her sound.",
+        "s2": "The sound they picked rang out bright, and Mama Duck answered with one call from the front. Off waddled the line, over the pebble shore where stones went click-click under small feet.\n\nFrom the very back, Suki kept her ears wide. A peep rose up from the duckling in front of her, and another, travelling all the way up the line, and Mama's answer came floating back like an answer. Peep, then answer. Call, then answer.\n\nMama Duck led them along the safe flat edge of the shore, where small feet stay dry and the water only licks the stones. Suki called her signal. The answer came back.\n\nThen the long grass opened. Ahead of the line stood a steep muddy bank.",
+        "s3": "The ducklings turned onto a little path that zigzagged up the mud, small side-to-side steps.\n\n\"I don't need the wiggly way,\" said Suki. \"Straight up is faster. I meant to do it this way.\"\n\nShe marched up the steep mud. Her boots slipped. Down she slid, bump, all the way to the bottom, and one boot got sucked deep in the mud with a slow glurp. The line waddled on without her. Suki gave the {line_sound}, but the wind pushed it thin.\n\nShe pressed her ear flat against the ground. The peeps hummed right through the mud, buzzing on her cheek. Her fingers found tiny tracks, three little toes each, zigzagging up the bank in small switchbacks.",
+        "s4": "Suki tugged her boot. It popped free with a loud squelch. She set her feet inside the tiny three-toed prints and climbed the duckling way, zig, zag, zig, all the way to the top.\n\nThe line was just reaching the water. Suki gave a {line_sound} from the back, and the sound she picked came back to her from Mama.\n\nOne by one, the five babies wobbled into the shallow edge, Mama right beside them. Their fluffy down held them up like little boats. Feet paddled under the water. Splashes sparkled. It was their very first swim, and they could already do it.\n\nThen the garden puddle splashed up around Suki like silver grass and set her down, tall again, by the gate. Her boots were muddy. Rain dotted her hood. She stomped the puddle once more, just to hear it."
+      }
+    },
+    "read_through": null,
+    "revision": {
+      "order": [
+        "facts",
+        "hard_words",
+        "sound"
+      ],
+      "not_in_story_before": [],
+      "uncommon_nominated": [
+        "stomp",
+        "puddle",
+        "shrunk",
+        "duckling",
+        "rustling",
+        "ducklings",
+        "shuffled",
+        "wobbly",
+        "waddled",
+        "pebble",
+        "peep",
+        "zigzagged",
+        "wiggly",
+        "glurp",
+        "peeps",
+        "zigzagging",
+        "switchbacks",
+        "squelch",
+        "toed",
+        "zig",
+        "zag",
+        "wobbled",
+        "paddled",
+        "sparkled",
+        "stomped"
+      ],
+      "proper_nouns_nominated": [
+        "Suki's",
+        "Mama Duck",
+        "Mama's"
+      ],
+      "keep_names": [
+        "Bo",
+        "Suki"
+      ],
+      "topic_words": [
+        "afloat",
+        "duckling",
+        "ducklings",
+        "fluff",
+        "fluffy",
+        "glimpse",
+        "hatched",
+        "inherited",
+        "neighbours",
+        "paddle",
+        "paddling",
+        "peep",
+        "peeping",
+        "predators",
+        "quack",
+        "splash",
+        "steep",
+        "suki",
+        "suki's",
+        "switchbacks",
+        "toed",
+        "wobble",
+        "wobbly",
+        "zigzag",
+        "zigzagging"
+      ],
+      "before": {
+        "s1": "Rain tapped the garden gate, and Suki's boot went stomp in the big puddle. Up flew the splash, tall as silver grass. When it fell, the world had grown enormous, and Suki had shrunk small as a duckling beside a pond, where the reeds stood rustling like a forest.\n\nOn the shore, Mama Duck was gathering her babies for their very first walk to the water. Five fluffy ducklings shuffled into a wobbly line, one two three four five.\n\n\"I can take the back,\" said Suki. \"Back of the line is a big job. I can do it.\"\n\nMama Duck turned her warm brown eye to Suki. She waited. The line was waiting too. Suki opened her mouth to make her sound.",
+        "s2": "The sound they picked rang out bright, and Mama Duck answered with one call from the front. Off waddled the line, over the pebble shore where stones went click-click under small feet.\n\nFrom the very back, Suki kept her ears wide. A peep rose up from the duckling in front of her, and another, travelling all the way up the line, and Mama's answer came floating back like an answer. Peep, then answer. Call, then answer.\n\nMama Duck led them along the safe flat edge of the shore, where small feet stay dry and the water only licks the stones. Suki called her signal. The answer came back.\n\nThen the long grass opened. Ahead of the line stood a steep muddy bank.",
+        "s3": "The ducklings turned onto a little path that zigzagged up the mud, small side-to-side steps.\n\n\"I don't need the wiggly way,\" said Suki. \"Straight up is faster. I meant to do it this way.\"\n\nShe marched up the steep mud. Her boots slipped. Down she slid, bump, all the way to the bottom, and one boot got sucked deep in the mud with a slow glurp. The line waddled on without her. Suki gave the {line_sound}, but the wind pushed it thin.\n\nShe pressed her ear flat against the ground. The peeps hummed right through the mud, buzzing on her cheek. Her fingers found tiny tracks, three little toes each, zigzagging up the bank in small switchbacks.",
+        "s4": "Suki tugged her boot. It popped free with a loud squelch. She set her feet inside the tiny three-toed prints and climbed the duckling way, zig, zag, zig, all the way to the top.\n\nThe line was just reaching the water. Suki gave a {line_sound} from the back, and the sound she picked came back to her from Mama.\n\nOne by one, the five babies wobbled into the shallow edge, Mama right beside them. Their fluffy down held them up like little boats. Feet paddled under the water. Splashes sparkled. It was their very first swim, and they could already do it.\n\nThen the garden puddle splashed up around Suki like silver grass and set her down, tall again, by the gate. Her boots were muddy. Rain dotted her hood. She stomped the puddle once more, just to hear it.",
+        "m1_prompt": "Mama Duck is waiting, and the whole wobbly line is waiting too! Suki needs her very own sound to join them. What should she say? Say: \"Peep, peep, little peep!\" or \"A soft little quack!\"",
+        "m1_r0": "Suki peeps her smallest peep, and Mama Duck answers with a soft quack. The back of the line is Suki's!",
+        "m1_r1": "Suki tries a soft little quack, just like Mama's. Mama Duck quacks back, and the back of the line is Suki's!",
+        "m2_prompt": "Suki slid all the way down, and her boot is stuck fast in that squelchy mud! The little tracks zigzag up ahead of her. What should she do? Say: \"Try again, the duckling way!\" or \"Take a breath first!\"",
+        "m2_r0": "Yes! Suki wiggles her boot free and puts her feet right inside those tiny tracks. Up she climbs, step by little step.",
+        "m2_r1": "That is a good idea. Suki sits in the mud, takes one big breath, and peeks at the tiny tracks. Now she is ready to climb."
+      },
+      "facts": {
+        "fixes": [
+          {
+            "unit": "s3",
+            "kind": "false",
+            "problem": "Duckling peeps do not travel through mud strongly enough to hum on someone's cheek.",
+            "find": "She pressed her ear flat against the ground. The peeps hummed right through the mud, buzzing on her cheek. Her fingers found tiny tracks, three little toes each, zigzagging up the bank in small switchbacks.",
+            "replace": "She pressed her ear flat against the ground. Her fingers found tiny tracks, three little toes each, zigzagging up the bank in small switchbacks.",
+            "applied": true,
+            "paragraph_before": "She pressed her ear flat against the ground. The peeps hummed right through the mud, buzzing on her cheek. Her fingers found tiny tracks, three little toes each, zigzagging up the bank in small switchbacks.",
+            "paragraph_after": "She pressed her ear flat against the ground. Her fingers found tiny tracks, three little toes each, zigzagging up the bank in small switchbacks."
+          }
+        ],
+        "extra": {
+          "notes": []
+        },
+        "applied": 1,
+        "refused": 0
+      },
+      "hard_words": {
+        "fixes": [
+          {
+            "unit": "s4",
+            "kind": "unfamiliar_word",
+            "problem": "Young children may not know that duck down is soft baby feathers.",
+            "find": "Their fluffy down held them up like little boats.",
+            "replace": "Their fluffy down, soft baby feathers, held them up like little boats.",
+            "applied": true,
+            "paragraph_before": "One by one, the five babies wobbled into the shallow edge, Mama right beside them. Their fluffy down held them up like little boats. Feet paddled under the water. Splashes sparkled. It was their very first swim, and they could already do it.",
+            "paragraph_after": "One by one, the five babies wobbled into the shallow edge, Mama right beside them. Their fluffy down, soft baby feathers, held them up like little boats. Feet paddled under the water. Splashes sparkled. It was their very first swim, and they could already do it."
+          }
+        ],
+        "extra": {},
+        "applied": 1,
+        "refused": 0
+      },
+      "sound": {
+        "fixes": [
+          {
+            "unit": "s2",
+            "kind": "sound",
+            "problem": "The phrase 'answer came floating back like an answer' is a redundant tautology that sounds awkward read aloud.",
+            "find": "A peep rose up from the duckling in front of her, and another, travelling all the way up the line, and Mama's answer came floating back like an answer.",
+            "replace": "A peep rose up from the duckling in front of her, and another, travelling all the way up the line, and Mama's answer came floating back.",
+            "applied": true,
+            "paragraph_before": "From the very back, Suki kept her ears wide. A peep rose up from the duckling in front of her, and another, travelling all the way up the line, and Mama's answer came floating back like an answer. Peep, then answer. Call, then answer.",
+            "paragraph_after": "From the very back, Suki kept her ears wide. A peep rose up from the duckling in front of her, and another, travelling all the way up the line, and Mama's answer came floating back. Peep, then answer. Call, then answer."
+          },
+          {
+            "unit": "s3",
+            "kind": "sound",
+            "problem": "The word 'switchbacks' is a textbook term for a 3-year-old and redundant with 'zigzagging'.",
+            "find": "Her fingers found tiny tracks, three little toes each, zigzagging up the bank in small switchbacks.",
+            "replace": "Her fingers found tiny tracks, three little toes each, zigzagging up the bank.",
+            "applied": false,
+            "why_not": "an earlier pass already rewrote this text"
+          },
+          {
+            "unit": "s4",
+            "kind": "sound",
+            "problem": "The appositive 'fluffy down, soft baby feathers' reads like a textbook definition and disrupts the read-aloud rhythm.",
+            "find": "Their fluffy down, soft baby feathers, held them up like little boats.",
+            "replace": "Their soft baby feathers held them up like little boats.",
+            "applied": false,
+            "why_not": "an earlier pass already rewrote this text"
+          }
+        ],
+        "extra": {},
+        "applied": 1,
+        "refused": 2
+      }
+    },
+    "choice_questions_written": {},
+    "endings_reask": null,
+    "length_reasks": [],
+    "plan_style": "short",
+    "plan_length": {
+      "words": {
+        "summary": 228,
+        "want": 43,
+        "tension": 49
+      },
+      "total_words": 320,
+      "over": [
+        "s1.summary (57 words, cap 32)",
+        "s1.tension (13 words, cap 10)",
+        "s2.summary (53 words, cap 32)",
+        "s3.summary (63 words, cap 32)",
+        "s4.summary (55 words, cap 32)",
+        "s4.want (15 words, cap 8)",
+        "s4.tension (13 words, cap 10)"
+      ]
+    },
+    "plan_check": null,
+    "plan_tournament": null,
+    "outline": {
+      "pattern": "journey",
+      "pattern_why": "The ducklings' first walk to the water is a literal journey: pebble shore, long grass, muddy bank, and each step forward is the plot.",
+      "teller": "named_hero",
+      "title": "Suki at the Back of the Line",
+      "opening_premise": "One rainy morning Suki stamps into the big puddle by the garden gate, the splash rises around her like silver grass, and when it falls she is exactly duckling-sized beside a pond where the reeds stand like a rustling forest. Right away she sees Mama Duck gathering five ducklings for their very first walk to the water.",
+      "spine": "Suki wants to walk the very back of the duckling line all the way to the water by herself, and when the steep bank beats her, she finds the duckling way up with her own ears and hands.",
+      "protagonist_want": "To walk the back of the duckling line the whole way to the water, all by herself, like a proper big-kid job.",
+      "stakes_beat": {
+        "segment": "s3",
+        "cost": "Suki refuses the easy path, marches up the steep mud, slides down, and one boot is sucked deep in the mud while the line waddles on without her.",
+        "undone_in": "s4"
+      },
+      "motif": "Peep and answer: every small peep from the back of the line answered by Mama's soft quack at the front.",
+      "cast": [
+        {
+          "id": "suki",
+          "role_in_story": "The lead: shrunk to duckling size, she takes the back-of-the-line job on the ducklings' first walk to the water.",
+          "want_here": "To walk the back of the line the whole way to the water all by herself.",
+          "function": "the_lead",
+          "enters_in": "s1"
+        }
+      ],
+      "keepsake": null,
+      "soul": {
+        "theme": "self",
+        "both_true": "Suki's own steep way did not work, and she is still someone who can do the job.",
+        "how_it_lives": "In s3 Suki slides down the bank with her boot stuck, and instead of giving up or being rescued she presses her ear flat to the mud, hears the peeps humming through the ground, and finds the tiny tracks she can climb in s4. Nobody tells her she is clever; her own ears and hands show her she can still do it.",
+        "why_none": ""
+      },
+      "slots": {
+        "line_sound": {
+          "role": "The sound Suki makes to join the duckling line and call to Mama Duck",
+          "kind": "playthrough",
+          "ask_child": false,
+          "default": "peep",
+          "allowed_values": [
+            "peep",
+            "soft quack"
+          ]
+        }
+      },
+      "selected_materials": [
+        "Ducklings follow their mother in a line and keep peeping, and the mother answers each peep with a soft quack, which is how the family stays together (moment: in s2 Suki hears the peep-peep-peep travel down the line and Mama's answering quack come back, and joins in with her own sound).",
+        "Duckling feet leave tiny three-toed tracks, and ducklings climb steep banks in small zigzag switchbacks (moment: in s3, stuck at the bottom of the bank, Suki's fingers find the little three-toed prints zigzagging up the mud).",
+        "Newly hatched ducklings can swim on their very first trip to the water, paddling with their feet while their fluffy down keeps them afloat (moment: in s4 Suki watches the five ducklings wobble in, fluff, splash, and paddle their first swim)."
+      ],
+      "segments": [
+        {
+          "id": "s1",
+          "summary": "Suki stamps into the gate puddle, the splash rises and falls, and she is duckling-sized at a huge pond where Mama Duck is lining up five ducklings for their first walk to the water. Suki asks for the back of the line, Mama Duck waits for her sound, and the segment ends just before Suki makes it.",
+          "character_want": "Get the back-of-the-line job on the first walk.",
+          "dramatic_tension": "Will Suki find the right sound so Mama lets her join the line?"
+        },
+        {
+          "id": "s2",
+          "summary": "The line sets off over the pebble shore and through the long grass, and Suki learns the family's rule by ear: every peep from the back travels up the line and Mama's soft quack answers it. Suki does her job well, calling and listening, until the grass opens onto a steep muddy bank.",
+          "character_want": "Keep the line together from the back with her sound.",
+          "dramatic_tension": "A steep muddy bank stands between the line and the water."
+        },
+        {
+          "id": "s3",
+          "summary": "Suki waves off the little zigzag path the ducklings take, insists she can do it, and marches straight up the steep way; she slides down and one boot is sucked deep in the mud while the line waddles on. Ear flat to the ground, she hears the peeps humming through the mud, and her fingers find tiny three-toed tracks zigzagging up in switchbacks.",
+          "character_want": "Get up the bank by herself, the steep straight way.",
+          "dramatic_tension": "Boot stuck, line leaving: can Suki catch up before the first swim?"
+        },
+        {
+          "id": "s4",
+          "summary": "Suki tugs her boot free, steps inside the little prints, and climbs the duckling way to the top just as the ducklings reach the water; she calls her {line_sound}, Mama answers, and she watches the babies' first wobbly swim, fluff and splash and paddling feet. Then the puddle splashes her home, muddy, tall, and pleased.",
+          "character_want": "Reach the water in time to finish her job at the back of the line.",
+          "dramatic_tension": "The job is done, the swim is seen: what does Suki carry home?"
+        }
+      ],
+      "choice_points": [],
+      "micro_interactions": [
+        {
+          "id": "m1",
+          "after_segment": "s1",
+          "kind": "functional_callback",
+          "prompt": "Mama Duck is waiting, and the whole wobbly line is waiting too! Suki needs her very own sound to join them. What should she say? Say: \"Peep, peep, little peep!\" or \"A soft little quack!\"",
+          "options": [
+            {
+              "spoken_sentence": "Peep, peep, little peep!",
+              "match_keywords": [
+                "peep"
+              ],
+              "label": "Peep like a duckling",
+              "sets_slots": {
+                "line_sound": "peep"
+              },
+              "scout_signal": null,
+              "reaction": "Suki peeps her smallest peep, and Mama Duck answers with a soft quack. The back of the line is Suki's!"
+            },
+            {
+              "spoken_sentence": "A soft little quack!",
+              "match_keywords": [
+                "quack"
+              ],
+              "label": "Quack like Mama",
+              "sets_slots": {
+                "line_sound": "soft quack"
+              },
+              "scout_signal": null,
+              "reaction": "Suki tries a soft little quack, just like Mama's. Mama Duck quacks back, and the back of the line is Suki's!"
+            }
+          ],
+          "prompt_draft": "Mama Duck is waiting for Suki's sound! What should Suki say to join the line? Say: \"Peep, peep, little peep!\" or \"A soft little quack!\""
+        },
+        {
+          "id": "m2",
+          "after_segment": "s3",
+          "kind": "developmental_probe",
+          "prompt": "Suki slid all the way down, and her boot is stuck fast in that squelchy mud! The little tracks zigzag up ahead of her. What should she do? Say: \"Try again, the duckling way!\" or \"Take a breath first!\"",
+          "options": [
+            {
+              "spoken_sentence": "Try again, the duckling way!",
+              "match_keywords": [
+                "try",
+                "again",
+                "duckling"
+              ],
+              "label": "Try the duckling way",
+              "sets_slots": {},
+              "scout_signal": "eager_retry",
+              "reaction": "Yes! Suki wiggles her boot free and puts her feet right inside those tiny tracks. Up she climbs, step by little step."
+            },
+            {
+              "spoken_sentence": "Take a breath first!",
+              "match_keywords": [
+                "breath"
+              ],
+              "label": "Pause and breathe",
+              "sets_slots": {},
+              "scout_signal": "pause_then_peek",
+              "reaction": "That is a good idea. Suki sits in the mud, takes one big breath, and peeks at the tiny tracks. Now she is ready to climb."
+            }
+          ],
+          "developmental_domain": "frustration_tolerance",
+          "erikson_stage": "autonomy_vs_shame_and_doubt",
+          "prompt_draft": "Oh no, Suki slid down and her boot is stuck in the mud! What should she do? Say: \"Try again, the duckling way!\" or \"Take a breath first!\""
+        }
+      ],
+      "safety_beat": "In s2 Mama Duck leads the line along the shore's safe edge, showing where small feet walk near water; the ducklings only enter the water at the shallow edge in s4 with Mama right beside them.",
+      "tone": {
+        "dominant": "curious_wonder",
+        "accent": null
+      },
+      "accent_carrier": "",
+      "cast_dropped": [],
+      "cast_left_out": [
+        {
+          "id": "bo",
+          "why": "The journey belongs to Suki's solo big-kid job; a second child grabbing at finds would crowd the quiet line-walking story."
+        }
+      ],
+      "plan_style": "short",
+      "story_mode": "wonder_leap",
+      "stakes_driver": "flaw_driven",
+      "story_energy": "discovery_quest"
+    },
+    "protagonist_want": "To walk the back of the duckling line the whole way to the water, all by herself, like a proper big-kid job.",
+    "stakes_beat": {
+      "segment": "s3",
+      "cost": "Suki refuses the easy path, marches up the steep mud, slides down, and one boot is sucked deep in the mud while the line waddles on without her.",
+      "undone_in": "s4"
+    },
+    "resolution": "final",
+    "story_mode": "wonder_leap",
+    "stakes_driver": "flaw_driven",
+    "story_energy": "discovery_quest",
+    "segment_word_ceiling": 147,
+    "pattern_candidates": [
+      "romp",
+      "journey",
+      "mystery"
+    ],
+    "premise_first": true,
+    "premise_text": null,
+    "echo_context": {
+      "topic_id": "knowledge_domain.animal_babies",
+      "hops": 2,
+      "has_registry": true,
+      "neighbourhood_story_count": 7,
+      "near_names": [
+        "Mama Duck",
+        "Mama",
+        "Mama Hen",
+        "Grandma Nell",
+        "Brachiosaurus",
+        "Triceratops"
+      ],
+      "near_props": [
+        "what did you find",
+        "jar",
+        "notebook",
+        "magnifying glass",
+        "backpack",
+        "compass"
+      ],
+      "near_titles": [
+        "Peep Peep, Follow Mama",
+        "The Great Birdie Copycat",
+        "Grandma Nell and the Dawn Chorus",
+        "Felix and the Tallest Hello",
+        "The Mystery of the Enormous Footprint",
+        "The Compass That Points to Wonder",
+        "The Grand Bug Hotel"
+      ],
+      "near_openings": [
+        "You wake up in a soft grass nest.",
+        "We are snuggled on the couch by {window_spot}.",
+        "Grandma Nell turns off the lamp beside her chair.",
+        "High above the old bookshop, where books had been read before, Felix folded a paper crown, tall and pointy.",
+        "{hero_name} walked into the Green Valley with a yellow backpack, a magnifying glass, and a notebook that was only for mysteries.",
+        "The compass ticks in my pocket before we even see the scientist."
+      ],
+      "global_names": [
+        "Pip",
+        "Grandpa",
+        "Maya",
+        "Storyteller",
+        "Grandma",
+        "Okafor",
+        "Wren",
+        "Theo",
+        "Grandmother",
+        "Nico",
+        "Dr Okafor",
+        "Sam"
+      ],
+      "global_roles": [
+        "dr (19 stories)",
+        "grandma (18 stories)",
+        "grandpa (18 stories)",
+        "captain (8 stories)",
+        "storyteller (7 stories)",
+        "ranger (6 stories)"
+      ],
+      "global_props": [
+        "what did you find (55 stories)",
+        "map (39 stories)",
+        "notebook (31 stories)",
+        "jar (25 stories)",
+        "lantern (17 stories)",
+        "tin (15 stories)",
+        "magnifying glass (12 stories)",
+        "bucket (11 stories)",
+        "radio (11 stories)",
+        "camera (11 stories)",
+        "photograph (10 stories)",
+        "telescope (9 stories)"
+      ]
+    },
+    "material_sheet": null,
+    "topic_brief": "TOPIC: Animal Babies (knowledge_domain.animal_babies)\nAt this age the topic is: baby animals and their mamas — a wobbly little duckling following along, peep peep peep\nWords to use naturally: baby, duckling, peep\nNEVER include (own + inherited avoid list): babies separated from parents; predators near babies\nWider doors (neighbours a branch could glimpse): Animal Homes, Birds",
+    "trace": [
+      {
+        "kind": "rules",
+        "stage": "topic_brief",
+        "label": "KG · topic brief (from the knowledge graph)",
+        "inputs": {
+          "topic_id": "knowledge_domain.animal_babies",
+          "age": 3,
+          "shape": "linear"
+        },
+        "decision": {
+          "brief": "TOPIC: Animal Babies (knowledge_domain.animal_babies)\nAt this age the topic is: baby animals and their mamas — a wobbly little duckling following along, peep peep peep\nWords to use naturally: baby, duckling, peep\nNEVER include (own + inherited avoid list): babies separated from parents; predators near babies\nWider doors (neighbours a branch could glimpse): Animal Homes, Birds"
+        }
+      },
+      {
+        "kind": "rules",
+        "stage": "teller_rule",
+        "label": "3e · tellers this cast allows (rules, no model)",
+        "inputs": {
+          "cast": [
+            "suki",
+            "bo"
+          ],
+          "storytellers_in_cast": []
+        },
+        "decision": {
+          "allowed": [
+            "named_hero"
+          ]
+        }
+      },
+      {
+        "kind": "rules",
+        "stage": "echo",
+        "label": "3c · anti-echo: what the 7 nearby stories used (rules, no model)",
+        "inputs": {
+          "hops": 2,
+          "neighbourhood_topics": [
+            "knowledge_domain.animal_babies",
+            "knowledge_domain.animal_homes",
+            "knowledge_domain.birds",
+            "knowledge_domain.dinosaurs",
+            "knowledge_domain.insects",
+            "knowledge_domain.life_cycles",
+            "knowledge_domain.migration",
+            "knowledge_domain.seeds_and_plants"
+          ]
+        },
+        "decision": {
+          "near_names": [
+            "Mama Duck",
+            "Mama",
+            "Mama Hen",
+            "Grandma Nell",
+            "Brachiosaurus",
+            "Triceratops"
+          ],
+          "near_props": [
+            "what did you find",
+            "jar",
+            "notebook",
+            "magnifying glass",
+            "backpack",
+            "compass"
+          ],
+          "near_titles": [
+            "Peep Peep, Follow Mama",
+            "The Great Birdie Copycat",
+            "Grandma Nell and the Dawn Chorus",
+            "Felix and the Tallest Hello",
+            "The Mystery of the Enormous Footprint",
+            "The Compass That Points to Wonder",
+            "The Grand Bug Hotel"
+          ],
+          "near_openings": [
+            "You wake up in a soft grass nest.",
+            "We are snuggled on the couch by {window_spot}.",
+            "Grandma Nell turns off the lamp beside her chair.",
+            "High above the old bookshop, where books had been read before, Felix folded a paper crown, tall and pointy.",
+            "{hero_name} walked into the Green Valley with a yellow backpack, a magnifying glass, and a notebook that was only for mysteries.",
+            "The compass ticks in my pocket before we even see the scientist."
+          ],
+          "global_names": [
+            "Pip",
+            "Grandpa",
+            "Maya",
+            "Storyteller",
+            "Grandma",
+            "Okafor",
+            "Wren",
+            "Theo",
+            "Grandmother",
+            "Nico",
+            "Dr Okafor",
+            "Sam"
+          ],
+          "global_roles": [
+            "dr (19 stories)",
+            "grandma (18 stories)",
+            "grandpa (18 stories)",
+            "captain (8 stories)",
+            "storyteller (7 stories)",
+            "ranger (6 stories)"
+          ],
+          "global_props": [
+            "what did you find (55 stories)",
+            "map (39 stories)",
+            "notebook (31 stories)",
+            "jar (25 stories)",
+            "lantern (17 stories)",
+            "tin (15 stories)",
+            "magnifying glass (12 stories)",
+            "bucket (11 stories)",
+            "radio (11 stories)",
+            "camera (11 stories)",
+            "photograph (10 stories)",
+            "telescope (9 stories)"
+          ]
+        }
+      },
+      {
+        "kind": "model",
+        "stage": "outline",
+        "label": "1–4 · plan REUSED from catalog_250_plans/01_animal_babies_age3__planonce_hybrid_cast_soul_premise_tournament__k3_v9.json (no planning call)",
+        "model": "moonshotai/kimi-k3",
+        "prompt": "You are designing one linear children's story, then outlining it. Do not write prose yet.\n\nTOPIC: Animal Babies (knowledge_domain.animal_babies)\nAt this age the topic is: baby animals and their mamas — a wobbly little duckling following along, peep peep peep\nWords to use naturally: baby, duckling, peep\nNEVER include (own + inherited avoid list): babies separated from parents; predators near babies\nWider doors (neighbours a branch could glimpse): Animal Homes, Birds\n\nAge: 3. Choice points: none.\n\n--- WORLD & IMAGINATION (WONDER LEAP) ---\nThe world around these children is quietly porous. Take the lead into a playful, joyful experience worthy of this topic — a cozy magical ride, stepping down to a tiny creature's scale, visiting a faraway street or meadow, or meeting a deadpan talking animal (who still keeps real animal biology).\nOPENING ENTRY BRIDGE (essential for audio listeners of 3): NEVER drop a 3-year-old cold into an unexplained scene. Open s1 with a warm, simple 1–2 sentence entry transition showing HOW the lead steps into the wonder world (a backyard puddle lifting their boots into the clouds, a windowsill tipping onto the moon, a garden gate opening onto giant ferns) plus one clear immediate goal, so the child immediately thinks 'Oh! That's what's happening!' Keep the leap easy to picture — no complicated magic rules, no character superpowers. Once they arrive, real nature and real feelings hold, and the child handles the snag with their own hands and wits.\n\n--- 1. PATTERN ---\nPick the pattern this topic's material can best feed for a child of 3:\n  - romp: Escalating play and silly logic, each step sillier or grander.\n  - journey: Being taken somewhere amazing; the movement itself is the plot.\n  - mystery: A gentle question opens; clues accumulate; the answer satisfies.\nBeats in order (jobs to accomplish, not a script):\n  romp: the game begins -> it escalates -> it escalates again, with a consequence -> a playful snag -> the child's choice resolves it their way -> triumphant, giggly landing\n  journey: who the lead is and where they stand -> the way in -> a marvel that could only be here -> deeper, and stranger -> the place the whole trip was heading for -> warm landing, one discovery carried home\n  mystery: the odd thing the lead notices -> the question said out loud -> a first clue -> a second clue that changes the first -> the answer, true and satisfying -> warm landing\n\n--- 2. TRUE MATERIAL ---\nChoose 2 to 3 distinct, cool, age-right facts covering different aspects of this subject (not the same single fact repeated), clear of any avoid items in the topic brief. Spread them across different segments so a listener discovers several fascinating things naturally through action, sensory noticing, and curiosity — never as a stiff lecture or trivia dump, and never cram extra facts if fewer fit the story more naturally. Tie each fact to a concrete story moment: \"<fact> (moment: <what the lead sees, tries, asks, or is shown, and in which segment>)\". A grown-up may explain a fact when the lead asks, looks confused, or has tried first; facts never arrive as an unasked list.\n\n--- 3. TELLER ---\nTeller: named_hero — Third person about the lead. The narrator never addresses the listening child. A character in the scene asks the choice questions.\n\n--- 3b. WHO IS IN IT (the cast) ---\nThe cast is dealt, not invented. Stage the people below; the lead's want is the protagonist_want.\n--- THE CAST (these people, and no other named humans) ---\n\nSuki, 4 — the lead: MUST appear; the story is about what THEY want\n  who they are to the others: their family lives in a flat in town.\n  temperament: To be big enough to handle big-kid tasks on her own.\n  flaw: Refuses help until the thing wobbles, spills, or is plainly too high — then insists she meant to do that with deadpan four-year-old logic.\n  but also: The second something is tiny, wobbly, or frightened (a worm on the pavement, a baby bird, a tower someone else built), her fast hands go impossibly slow and gentle.\n  personality expressions dealt for THIS story (pick whichever ONE fits this topic's world best; ignore the other):\n    - Testing the world directly with her ears and hands — pressing her ear flat against surfaces, tapping, and comparing sizes to her own height\n    - Delivering deadpan four-year-old absurd logic when a small attempt tips over, before calmly trying again\n  voice: In her SPEECH only (never in the narration about her): bright, blunt four-year-old sentences — never baby talk. Proud when insisting, deadpan-silly when inventing excuses, suddenly hushed when something surprises her.\n  at 3-4: Wants to reach it herself; spills it; invents a deadpan excuse; tries a cleverer way.\n  never: speaks in baby talk (no \"wittle\" or mispronounced letters); she is four, not a caricature\n  never: is played as helpless or purely cute; her physical tests genuinely turn up clues\n\nBo, 5 — available: also in the story if it needs them, with a want of their own\n  who they are to the others: The youngest;\n  temperament: To hold onto a wonderful thing he finds and explore it up close.\n  flaw: Fiercely possessive of exciting finds and acts on five-year-old impulse before thinking twice.\n  but also: Gives away the thing he loves most, at once, to whoever is sad or stuck.\n  personality expressions dealt for THIS story (pick whichever ONE fits this topic's world best; ignore the other):\n    - Treating an object, animal, or natural thing with hilarious five-year-old literalness and asking the question that stops everyone\n    - Testing the world through rhythm, tapping, splashing, or poking mud — sometimes with the wooden spoon he brings from home — until he hears or feels a surprise\n  voice: In his SPEECH only (never in the narration about him): natural five-year-old talk — sometimes rambling, sometimes blunt and short. Takes everything literally. Asks the question that stops the grown-ups. Changes his mind out loud.\n  at 3-4: Wants the thing. Keeps it. Gives it away.\n  never: is comic relief or the mascot; what he notices is what the planners in the room missed\n\nCast rules: the lead MUST appear and drives what happens; others are AVAILABLE only if needed. No new named humans (unnamed world people—cook, teacher, pilot—are welcome; animals/creatures may be named while keeping real biology). Never mention anyone from a card's 'who they are' line who has no card above. Grown-ups share knowledge when the child asks or tries first, never taking over or lecturing. Write each person's want_here fresh for THIS scene — every prop, creature, or activity must belong organically to this setting and be clearly introduced for a first-time listener.\n\nRecord in \"cast\" exactly the people from this block you stage, by registry id, each with role_in_story, want_here (one concrete thing they want in THIS story), a function (what the story needs them for) and the segment they first enter. A staged person is never a silent prop: if you cannot name their function, do not stage them. Every person from this block you do NOT stage goes in \"left_out\" with one plain reason.\n\n--- 3c. THE QUESTION UNDER THE STORY ---\nA story worth hearing twice stands between two things that are both true, and does not choose. Below are three such tensions. Choose ONE that this topic's material and this cast can carry, or none if none fits (say why). Write the two truths of THIS story in your own words (not a line from the list), joined by 'and', and how they live here in one moment the lead does or notices. Nobody in the story states the two truths or resolves them. Record it as \"soul\".\nThe soul is a quiet thread, not the plot. The plot is the lead's want and stakes; do not force the want, the setback, or the choices to fit the theme. A theme that lives only in a remark or in the last line does not count; it has to be in something that happens.\n  - id=\"self\" (What I can do): It did not work when I tried, and I am still someone who can do it.\n      the question under it: What can I do by myself, and what does trying tell me about who I am?\n      at this age it tends to live as: The lead tries something they want to do, with their own hands. It works and they feel sure of themselves; or it goes wrong, they look straight at what went wrong, and a grown-up helps only after the lead has had a go.\n      the trap: An adult tells the child who they are or how clever they are; or the grown-up does the hard part for them.\n  - id=\"time\" (Waiting): I wanted it right now, and it was better because I waited.\n      the question under it: Why is waiting so hard, and what happens when I wait?\n      at this age it tends to live as: The lead wants something now (the cake out of the oven, the seed to come up, a turn on the swing) and has to wait. They find something to do with their hands while they wait.\n      the trap: The wait is skipped, or the reward comes early as a surprise, or someone says good things come to those who wait.\n  - id=\"emotions\" (Emotions): I was angry, and under the angry I was sad that nobody waited for me.\n      the question under it: What am I feeling and why, and what is the other person feeling?\n      at this age it tends to live as: A strong feeling (anger, jealousy, sadness) comes over the lead, in the body. It is allowed. Then the lead, or a grown-up beside them, finds the small reason under it.\n      the trap: A lesson listing feeling words, or a breathing exercise; the feeling is told off or fixed at once; or the narrator states the lesson.\n\n--- 4. OUTLINE ---\nCRAFT RULES THAT SHAPE THE OUTLINE:\n- The opening establishes who the story is about, where they are, and the pull that takes them in.\n- The ending lands cleanly (a setback does not need to be completely undone; a keepsake is optional).\n- Third-person narration about the lead (no 'we/us/our' outside dialogue; inside a storyteller's tale, the storyteller says 'I').\n- Where the story visits a real place a child could stand in, a character shows once, lightly, that they know where to stand. Competence, never warning.\n\n\nTHE WANT, UNITY, AND COST:\n- ONE unifying situation & goal: build the whole story (s1 through s4) around ONE clear occasion/activity and ONE concrete, tangible thing the lead wants to reach, make, find, or experience — never an abstract goal ('understand', 'prove', 'explain'), never a pasted character-card tic, and never a scattered chain of props introduced in s1 and abandoned in s2. Every person, group, prop, and scale detail must be grounded clearly on first appearance for a first-time audio listener.\n- Real cost: one concrete setback, miss, wrong turn, or refusal lands in s2a/s2b/s3 (never the s1 opening) and is felt, never brushed off. Magic never fixes the setback — the child handles or adapts to it with their own wits, patience, and hands. No peril or menace.\n- Grown-ups have a small want of their own and never take over the child's activity.\nTHE SIZE OF THE COST: At this age a cost is small and physical: a loud move that scares a shy creature away, taking the wrong path first, a small game tumbling, putting something down, waiting a turn, or handing something over for one minute. Never shame, never a telling-off, never a thing lost or broken for good.\n\nWHERE THE TURN LANDS: in the FINAL segment. The cost is still unrepaired when the segment before it ends; the last segment earns the repair, adaptation, or landing. Do not resolve early. (For this story that means: s4.)\n\n--- ALREADY USED NEARBY — AVOID REPEATING ---\n7 nearby stories already exist. Choose a fresh title and fresh props:\nProps already used nearby: jar, notebook, magnifying glass, backpack, compass.\nTitles already taken nearby: “Peep Peep, Follow Mama”; “The Great Birdie Copycat”; “Grandma Nell and the Dawn Chorus”; “Felix and the Tallest Hello”; “The Mystery of the Enormous Footprint”; “The Compass That Points to Wonder”; “The Grand Bug Hotel”.\nOverused props library-wide: map (39 stories), notebook (31 stories), jar (25 stories), lantern (17 stories), tin (15 stories), magnifying glass (12 stories), bucket (11 stories), radio (11 stories).\n\nThe story is LINEAR: four segments, s1 -> s2 -> s3 -> s4, one ending, no choice points. Each segment is one movement of the story. The whole is the same listened length as one path of a branching story, so it must still open, turn, and land inside four segments.\n\nHOW MUCH THE PLAN SAYS: a crisp blueprint, not a draft. A writer turns this plan into prose, so leave scene craft to them. For each segment write 1–2 tight blueprint sentences (~30–55 words) saying what turns and where things stand when the segment ends — no dialogue lines, no similes, no jokes, and no blow-by-blow choreography. Keep every causal link clear (never compress away why something happens or how the world works). Say each thing once: what is in opening_premise, protagonist_want, stakes_beat, keepsake, or selected_materials does not need to be repeated in segment lines. Everywhere else in the JSON, keep each field to one short plain sentence; selected_materials holds 2 to 3 distinct facts, each a plain statement a grown-up would agree is true. Use everyday words: the plan is read by the writer, and its words end up in a story for a child of 3.\n\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema:\n{\n  \"pattern\": \"<one of: romp, journey, mystery>\",\n  \"pattern_why\": \"<one plain sentence>\",\n  \"teller\": \"<one of: named_hero>\",\n  \"title\": \"<2 to 5 vivid, warm, memorable words evoking the heart of this story; avoid putting a character's name in the title unless it truly cannot work without one (most titles should have NO character name), and avoid formulaic 'The X That Y', 'The X of/in/on the Y', or repetitive number-plus-noun patterns>\",\n  \"opening_premise\": \"<1-2 crisp sentences preserving HOW/WHY the lead enters this setting and any key world rule from the brainstorm, so a first-time audio listener immediately pictures what is happening>\",\n  \"spine\": \"<the one thread holding it together, one line>\",\n  \"protagonist_want\": \"<ONE concrete, tangible thing the LEAD is trying to get, make, reach, or do — never 'understand', 'explain', 'prove', 'finish a chart showing why', or a feeling-word>\",\n  \"stakes_beat\": {\"segment\": \"<s2 or s3 — where the cost lands, never the s1 opening snag>\", \"cost\": \"<what is lost, broken, missed, traded, or refused — concrete>\", \"undone_in\": \"<segment id where it is repaired or adapted to, or null if left open>\"},\n  \"motif\": \"<the single image grown through the story>\",\n  \"cast\": [{\"id\": \"<registry id from THE CAST block; the lead always>\", \"role_in_story\": \"<what they do in this story>\", \"want_here\": \"<one concrete thing they want in THIS story>\", \"function\": \"<one of: source_of_friction | keepsake_giver | knows_the_place | asks_the_choice | foil | carer | the_lead>\", \"enters_in\": \"<segment id where they first appear>\"}],\n  \"keepsake\": <null, unless the story itself produces a small thing that goes home; then {\"item\": \"<a thing the lead has already seen or handled earlier>\", \"from\": \"<'found', 'made', or the registry id of who gives it>\", \"why\": \"<one short phrase: what it has to do with what happened>\"}. Prefer a thing the lead finds or makes. Never a reward, a certificate or a token handed over to mark a lesson.>,\n  \"left_out\": [{\"id\": \"<a registry id from THE CAST block you did NOT stage>\", \"why\": \"<one plain sentence>\"}],\n  \"soul\": {\"theme\": \"<one of the dealt theme ids, or null>\", \"both_true\": \"<the two truths of THIS story, in your words, joined by 'and'>\", \"how_it_lives\": \"<two sentences: the moment that carries it (what the lead does or notices) and the segment it happens in; and what it means to the lead there>\", \"why_none\": \"<only if theme is null>\"},\n  \"slots\": {\"<slot_name>\": {\"role\": \"<what the child picked in playful_callback>\", \"kind\": \"playthrough\", \"ask_child\": false, \"default\": \"<option A value>\", \"allowed_values\": [\"<option A value>\", \"<option B value>\"]}},\n  \"selected_materials\": [\"<fact> (moment: <what the lead sees, tries, asks or is shown, and where>)\"],\n  \"segments\": [{\"id\": \"s1\", \"summary\": \"<1-2 crisp blueprint sentences (~30-55 words): what turns and where things stand when this segment ends — never a full prose paragraph>\", \"character_want\": \"<one crisp concrete pursuit>\", \"dramatic_tension\": \"<one crisp line: what is still open>\"}],\n  \"choice_points\": [],\n  \"micro_interactions\": [{\"id\": \"m1\", \"after_segment\": \"s1\", \"kind\": \"functional_callback|science_prediction|perspective_read|clue_detective|developmental_probe\", \"developmental_domain\": \"<only for developmental_probe, else null>\", \"erikson_stage\": \"<only for developmental_probe, else null>\", \"prompt\": \"<direct-to-child spoken prompt modeling both full-sentence options>\", \"options\": [{\"spoken_sentence\": \"<full sentence the child says back>\", \"match_keywords\": [\"<keyword>\"], \"label\": \"<short label>\", \"sets_slots\": {\"<slot_name>\": \"<value>\"}, \"scout_signal\": \"<plain signal tag for developmental_probe, else null>\", \"reaction\": \"<1-3 warm spoken sentences flowing right back into the story>\"}]}],\n  \"safety_beat\": \"<where calm competence is shown, or 'not needed: setting is not a real place a child could stand in'>\"\n}\nInclude exactly four segments (s1, s2, s3, s4) and an empty choice_points list. Include every requested light micro-interaction with strictly two full-sentence A/B options.\n",
+        "response": "{\"pattern\": \"journey\", \"pattern_why\": \"The ducklings' first walk to the water is a literal journey: pebble shore, long grass, muddy bank, and each step forward is the plot.\", \"teller\": \"named_hero\", \"title\": \"Suki at the Back of the Line\", \"opening_premise\": \"One rainy morning Suki stamps into the big puddle by the garden gate, the splash rises around her like silver grass, and when it falls she is exactly duckling-sized beside a pond where the reeds stand like a rustling forest. Right away she sees Mama Duck gathering five ducklings for their very first walk to the water.\", \"spine\": \"Suki wants to walk the very back of the duckling line all the way to the water by herself, and when the steep bank beats her, she finds the duckling way up with her own ears and hands.\", \"protagonist_want\": \"To walk the back of the duckling line the whole way to the water, all by herself, like a proper big-kid job.\", \"stakes_beat\": {\"segment\": \"s3\", \"cost\": \"Suki refuses the easy path, marches up the steep mud, slides down, and one boot is sucked deep in the mud while the line waddles on without her.\", \"undone_in\": \"s4\"}, \"motif\": \"Peep and answer: every small peep from the back of the line answered by Mama's soft quack at the front.\", \"cast\": [{\"id\": \"suki\", \"role_in_story\": \"The lead: shrunk to duckling size, she takes the back-of-the-line job on the ducklings' first walk to the water.\", \"want_here\": \"To walk the back of the line the whole way to the water all by herself.\", \"function\": \"the_lead\", \"enters_in\": \"s1\"}], \"keepsake\": null, \"soul\": {\"theme\": \"self\", \"both_true\": \"Suki's own steep way did not work, and she is still someone who can do the job.\", \"how_it_lives\": \"In s3 Suki slides down the bank with her boot stuck, and instead of giving up or being rescued she presses her ear flat to the mud, hears the peeps humming through the ground, and finds the tiny tracks she can climb in s4. Nobody tells her she is clever; her own ears and hands show her she can still do it.\", \"why_none\": \"\"}, \"slots\": {\"line_sound\": {\"role\": \"The sound Suki makes to join the duckling line and call to Mama Duck\", \"kind\": \"playthrough\", \"ask_child\": false, \"default\": \"peep\", \"allowed_values\": [\"peep\", \"soft quack\"]}}, \"selected_materials\": [\"Ducklings follow their mother in a line and keep peeping, and the mother answers each peep with a soft quack, which is how the family stays together (moment: in s2 Suki hears the peep-peep-peep travel down the line and Mama's answering quack come back, and joins in with her own sound).\", \"Duckling feet leave tiny three-toed tracks, and ducklings climb steep banks in small zigzag switchbacks (moment: in s3, stuck at the bottom of the bank, Suki's fingers find the little three-toed prints zigzagging up the mud).\", \"Newly hatched ducklings can swim on their very first trip to the water, paddling with their feet while their fluffy down keeps them afloat (moment: in s4 Suki watches the five ducklings wobble in, fluff, splash, and paddle their first swim).\"], \"segments\": [{\"id\": \"s1\", \"summary\": \"Suki stamps into the gate puddle, the splash rises and falls, and she is duckling-sized at a huge pond where Mama Duck is lining up five ducklings for their first walk to the water. Suki asks for the back of the line, Mama Duck waits for her sound, and the segment ends just before Suki makes it.\", \"character_want\": \"Get the back-of-the-line job on the first walk.\", \"dramatic_tension\": \"Will Suki find the right sound so Mama lets her join the line?\"}, {\"id\": \"s2\", \"summary\": \"The line sets off over the pebble shore and through the long grass, and Suki learns the family's rule by ear: every peep from the back travels up the line and Mama's soft quack answers it. Suki does her job well, calling and listening, until the grass opens onto a steep muddy bank.\", \"character_want\": \"Keep the line together from the back with her sound.\", \"dramatic_tension\": \"A steep muddy bank stands between the line and the water.\"}, {\"id\": \"s3\", \"summary\": \"Suki waves off the little zigzag path the ducklings take, insists she can do it, and marches straight up the steep way; she slides down and one boot is sucked deep in the mud while the line waddles on. Ear flat to the ground, she hears the peeps humming through the mud, and her fingers find tiny three-toed tracks zigzagging up in switchbacks.\", \"character_want\": \"Get up the bank by herself, the steep straight way.\", \"dramatic_tension\": \"Boot stuck, line leaving: can Suki catch up before the first swim?\"}, {\"id\": \"s4\", \"summary\": \"Suki tugs her boot free, steps inside the little prints, and climbs the duckling way to the top just as the ducklings reach the water; she calls her {line_sound}, Mama answers, and she watches the babies' first wobbly swim, fluff and splash and paddling feet. Then the puddle splashes her home, muddy, tall, and pleased.\", \"character_want\": \"Reach the water in time to finish her job at the back of the line.\", \"dramatic_tension\": \"The job is done, the swim is seen: what does Suki carry home?\"}], \"choice_points\": [], \"micro_interactions\": [{\"id\": \"m1\", \"after_segment\": \"s1\", \"kind\": \"functional_callback\", \"prompt\": \"Mama Duck is waiting for Suki's sound! What should Suki say to join the line? Say: \\\"Peep, peep, little peep!\\\" or \\\"A soft little quack!\\\"\", \"options\": [{\"spoken_sentence\": \"Peep, peep, little peep!\", \"match_keywords\": [\"peep\"], \"label\": \"Peep like a duckling\", \"sets_slots\": {\"line_sound\": \"peep\"}, \"scout_signal\": null, \"reaction\": \"Suki peeps her smallest peep, and Mama Duck answers with a soft quack. The back of the line is Suki's!\"}, {\"spoken_sentence\": \"A soft little quack!\", \"match_keywords\": [\"quack\"], \"label\": \"Quack like Mama\", \"sets_slots\": {\"line_sound\": \"soft quack\"}, \"scout_signal\": null, \"reaction\": \"Suki tries a soft little quack, just like Mama's. Mama Duck quacks back, and the back of the line is Suki's!\"}]}, {\"id\": \"m2\", \"after_segment\": \"s3\", \"kind\": \"developmental_probe\", \"prompt\": \"Oh no, Suki slid down and her boot is stuck in the mud! What should she do? Say: \\\"Try again, the duckling way!\\\" or \\\"Take a breath first!\\\"\", \"options\": [{\"spoken_sentence\": \"Try again, the duckling way!\", \"match_keywords\": [\"try\", \"again\", \"duckling\"], \"label\": \"Try the duckling way\", \"sets_slots\": {}, \"scout_signal\": \"eager_retry\", \"reaction\": \"Yes! Suki wiggles her boot free and puts her feet right inside those tiny tracks. Up she climbs, step by little step.\"}, {\"spoken_sentence\": \"Take a breath first!\", \"match_keywords\": [\"breath\"], \"label\": \"Pause and breathe\", \"sets_slots\": {}, \"scout_signal\": \"pause_then_peek\", \"reaction\": \"That is a good idea. Suki sits in the mud, takes one big breath, and peeks at the tiny tracks. Now she is ready to climb.\"}], \"developmental_domain\": \"frustration_tolerance\", \"erikson_stage\": \"autonomy_vs_shame_and_doubt\"}], \"safety_beat\": \"In s2 Mama Duck leads the line along the shore's safe edge, showing where small feet walk near water; the ducklings only enter the water at the shallow edge in s4 with Mama right beside them.\", \"tone\": {\"dominant\": \"curious_wonder\", \"accent\": null}, \"accent_carrier\": \"\", \"cast_dropped\": [], \"cast_left_out\": [{\"id\": \"bo\", \"why\": \"The journey belongs to Suki's solo big-kid job; a second child grabbing at finds would crowd the quiet line-walking story.\"}], \"plan_style\": \"short\", \"story_mode\": \"wonder_leap\", \"stakes_driver\": \"flaw_driven\", \"story_energy\": \"discovery_quest\"}",
+        "attempts": 0,
+        "elapsed_seconds": 0.0,
+        "error": null,
+        "reused": true
+      },
+      {
+        "kind": "model",
+        "stage": "prose",
+        "label": "5 · prose — all segments",
+        "model": "moonshotai/kimi-k3",
+        "prompt": "Write the complete prose for a children's story that will be HEARD aloud, not read. Write all segments in this one reply so the voice, controlling image, and facts stay consistent from start to finish.\n\n# Segment Writing Guide\n\nWrite a children's story meant to be **heard aloud**, not read silently. Every sentence should make a child of the given age lean in rather than drift.\n\n## Voice, rhythm, and age register\n- Tell the story in the **third person** about the lead. Never use \"we\", \"us\", \"our\", or \"let's\" in the narration. Characters may say \"we\" inside spoken dialogue. (The only exception is a storyteller's tale, where the storyteller says \"I\".)\n- **Vary sentence length and rhythm.** Build a picture with a longer sentence, then land the moment with a short one. Never write a string of flat, same-length sentences (such as four-word sentences stacked in a row).\n- **Match register to the listener's age.** Younger children (3–6) enjoy crisp action, short and medium sentences, and occasional playful repetition. Older children (9–12) need fuller syntax, real ideas, and quieter beats—never talk down to them with primer-level sentences or childish decoration.\n- Use everyday words the listener knows. When a topic word or real name is unfamiliar, show or briefly explain what it means in the same sentence or the next.\n\n## Craft, specificity, and character\n- **Let dialogue and physical action carry the scene.** Avoid flat summary narration (\"he looked at X, he looked at Y, he thought hard\"). Show what people do, notice, and say.\n- **Use concrete, fresh sensory details** drawn from a child's everyday world—what a thing feels like, weighs, sounds like, or looks like. Never repeat the same simile, joke, or character tic across segments; keep each beat fresh and particular to this story.\n- **Make characters sound like themselves.** Use their habits and voice naturally when the moment invites it, not as a mechanical tag repeated in every scene.\n- **Introduce grown-ups briefly** the first time they appear (who they are or what they are doing at their place), so a child starting with this story can follow. Children need no introduction.\n- **Grown-ups speak in complete sentences** a child can follow. They answer when the child asks, help after the child has tried, and share why a thing is interesting—never explaining before the child has looked or tried, never delivering the whole answer in a long speech, and never restating what the child has already worked out.\n- Do not refer to a character's habit or history unless the sentence makes sense on its own to a first-time listener.\n\n## Story tension, facts, and safety\n- The plan fixes only where each segment ends. Invent the small incidents, dialogue, and sensory details along the way.\n- **Let the topic arrive through doing, trying, and noticing.** The child works out the discovery through action rather than having a grown-up hand it over or announce facts out of nowhere.\n- **No morals or takeaways anywhere.** Neither the narrator nor any character may state what the story or a mistake \"teaches\" (in dialogue or narration, at any point in the story—not only in the final paragraph). Do not repeat the same catchphrase or refrain across segments.\n- **Make the cost felt.** When something goes wrong, misses, or is refused, let it land in the character's body and in what they do next—do not brush it off in the next sentence.\n- Keep every physical and topic fact **true and consistent** (the same colours, numbers, times, and objects throughout).\n- Stay completely clear of the topic's avoid list. No injury detail, peril, menace, or scolding. In a real place a child could stand in, show calm, matter-of-fact competence once without fear or warning.\n- Feelings are mostly shown through what people do and say. If the story's underlying theme is about an emotion, name the feeling plainly once or twice beside what the body does.\n- Never use developmental evaluation words: assessment, mastery, milestone, delayed, gifted, grade level.\n\n## Choices and endings\n- When asked to write a choice question, write it as the last spoken line of the scene, by a character present, naming both options in words the child can say back. Do not repeat the question inside the segment.\n- Before the final paragraph of an ending, make clear how the lead's want turned out. End on a plain physical detail or action—never on a lesson, moral, or realisation. If an object goes home, it must have appeared earlier.\n- The two endings must differ in what happens and share no sentences.\n\n## Audio format\n- Break each segment into **several short paragraphs** (one beat or spoken line per paragraph), separated by a blank line. Never return one unbroken block.\n- Use plain spellings for text-to-speech: no markdown, no asterisks, no parentheses or stage directions, no stretched spellings, no word repeated three times, and no invented sound-words.\n\n\n--- THIS STORY ---\nTOPIC: Animal Babies (knowledge_domain.animal_babies)\nAt this age the topic is: baby animals and their mamas — a wobbly little duckling following along, peep peep peep\nWords to use naturally: baby, duckling, peep\nNEVER include (own + inherited avoid list): babies separated from parents; predators near babies\nWider doors (neighbours a branch could glimpse): Animal Homes, Birds\nPattern: journey. Teller: named_hero. Tone: curious_wonder. Age: 3.\nTitle: Suki at the Back of the Line\nOpening premise & world entry (ground this cleanly in s1 so a first-time audio listener immediately gets it): One rainy morning Suki stamps into the big puddle by the garden gate, the splash rises around her like silver grass, and when it falls she is exactly duckling-sized beside a pond where the reeds stand like a rustling forest. Right away she sees Mama Duck gathering five ducklings for their very first walk to the water.\nMotif to grow: Peep and answer: every small peep from the back of the line answered by Mama's soft quack at the front.\nWhat the lead wants: To walk the back of the duckling line the whole way to the water, all by herself, like a proper big-kid job.\nWhat it costs: lands in s3: Suki refuses the easy path, marches up the steep mud, slides down, and one boot is sucked deep in the mud while the line waddles on without her. (repaired in s4)\nWHERE THE TURN LANDS: in the FINAL segment. The cost is still unrepaired when the segment before it ends; the last segment earns the repair, adaptation, or landing. Do not resolve early.\nStory energy (discovery_quest): crisp curiosity, vivid hands-on noticing, and momentum toward discovery.\nSlots available (use as {slot_name} placeholders): {\"line_sound\": {\"role\": \"The sound Suki makes to join the duckling line and call to Mama Duck\", \"kind\": \"playthrough\", \"ask_child\": false, \"default\": \"peep\", \"allowed_values\": [\"peep\", \"soft quack\"]}}\nSafety / competence beat (weave lightly in action, never lecture): In s2 Mama Duck leads the line along the shore's safe edge, showing where small feet walk near water; the ducklings only enter the water at the shallow edge in s4 with Mama right beside them.\nTwo things are true at once in this story, and the story does not choose between them: Suki's own steep way did not work, and she is still someone who can do the job.\n  How it lives here: In s3 Suki slides down the bank with her boot stuck, and instead of giving up or being rescued she presses her ear flat to the mud, hears the peeps humming through the ground, and finds the tiny tracks she can climb in s4. Nobody tells her she is clever; her own ears and hands show her she can still do it.\n  Rules: nobody says either truth and nobody resolves them; no grown-up explains; a child may say one half in their own words once, and nobody answers with the other half. It shows in what the lead does and what it costs.\n  The trap to avoid: An adult tells the child who they are or how clever they are; or the grown-up does the hard part for them.\n\n--- PLANNED SUBJECT DISCOVERIES (weave naturally through action, zero lecturing) ---\n- Ducklings follow their mother in a line and keep peeping, and the mother answers each peep with a soft quack, which is how the family stays together (moment: in s2 Suki hears the peep-peep-peep travel down the line and Mama's answering quack come back, and joins in with her own sound).\n- Duckling feet leave tiny three-toed tracks, and ducklings climb steep banks in small zigzag switchbacks (moment: in s3, stuck at the bottom of the bank, Suki's fingers find the little three-toed prints zigzagging up the mud).\n- Newly hatched ducklings can swim on their very first trip to the water, paddling with their feet while their fluffy down keeps them afloat (moment: in s4 Suki watches the five ducklings wobble in, fluff, splash, and paddle their first swim).\n\n--- THE CAST (these people, and no other named humans) ---\n\nSuki, 4 — the lead\n  temperament: To be big enough to handle big-kid tasks on her own.\n  wants in THIS story: To walk the back of the line the whole way to the water all by herself.\n  flaw: Refuses help until the thing wobbles, spills, or is plainly too high — then insists she meant to do that with deadpan four-year-old logic.\n  but also: The second something is tiny, wobbly, or frightened (a worm on the pavement, a baby bird, a tower someone else built), her fast hands go impossibly slow and gentle.\n  voice: In her SPEECH only (never in the narration about her): bright, blunt four-year-old sentences — never baby talk. Proud when insisting, deadpan-silly when inventing excuses, suddenly hushed when something surprises her.\n  at 3-4: Wants to reach it herself; spills it; invents a deadpan excuse; tries a cleverer way.\n  never: speaks in baby talk (no \"wittle\" or mispronounced letters); she is four, not a caricature\n  never: is played as helpless or purely cute; her physical tests genuinely turn up clues\n\nCast rules: use only the named humans above (unnamed world people are fine; named animals must keep real biology). Never mention anyone without a card above. Write fresh, natural dialogue true to each person's temperament without repeating mechanical catchphrases or describing looks. Introduce any prop, grown-up, or group naturally on first mention so a first-time audio listener immediately pictures the scene. Use a person's name at most once per paragraph, follow each grown-up's sharing manner, and give the child their own paragraph to act or answer.\n\n--- STRUCTURE ---\nFour segments in order: s1 -> s2 -> s3 -> s4, one ending, no choice questions.\n\n--- THE PLAN ---\nThe plan below fixes only where each segment ends. What happens on the way, what is said, and which objects appear are yours to invent.\ns1: by the end: Suki stamps into the gate puddle, the splash rises and falls, and she is duckling-sized at a huge pond where Mama Duck is lining up five ducklings for their first walk to the water. Suki asks for the back of the line, Mama Duck waits for her sound, and the segment ends just before Suki makes it.\n  what the lead is after: Get the back-of-the-line job on the first walk.\n  what is still open: Will Suki find the right sound so Mama lets her join the line?\nMICRO-INTERACTION PROMPT AFTER s1 (\"m1_prompt\", kind: functional_callback): Write the narrator's lead-in in warm, lively voice anchored in the exact action, expression, sound, or joke you just wrote in s1 — NEVER use stock phrasing like '<name> has gone very quiet. What do you think is going on inside <name>?' Keep it crisp (34 words at most), address the child directly, avoid nested double quotes, and end with the exact verbatim options: Say: \"Peep, peep, little peep!\" or \"A soft little quack!\". Plan draft for meaning only (revoice warmly from the scene you just wrote): Mama Duck is waiting for Suki's sound! What should Suki say to join the line? Say: \"Peep, peep, little peep!\" or \"A soft little quack!\"\nAFTER s1, this light micro-interaction plays to the child: Mama Duck is waiting for Suki's sound! What should Suki say to join the line? Say: \"Peep, peep, little peep!\" or \"A soft little quack!\" — end s1 cleanly on the scene action so that moment flows naturally, and do NOT repeat, ask, or paraphrase that prompt sentence inside s1.\ns2: by the end: The line sets off over the pebble shore and through the long grass, and Suki learns the family's rule by ear: every peep from the back travels up the line and Mama's soft quack answers it. Suki does her job well, calling and listening, until the grass opens onto a steep muddy bank.\n  what the lead is after: Keep the line together from the back with her sound.\n  what is still open: A steep muddy bank stands between the line and the water.\nCALLBACK CONTINUITY for s2: NEVER hardcode either literal choice ('peep' or 'soft quack') in prose — either refer to it neutrally (e.g., 'her signal' or 'the sound they picked') OR use `{line_sound}` in its own standalone sentence so the text never contradicts what the child chose.\ns3: by the end: Suki waves off the little zigzag path the ducklings take, insists she can do it, and marches straight up the steep way; she slides down and one boot is sucked deep in the mud while the line waddles on. Ear flat to the ground, she hears the peeps humming through the mud, and her fingers find tiny three-toed tracks zigzagging up in switchbacks.\n  what the lead is after: Get up the bank by herself, the steep straight way.\n  what is still open: Boot stuck, line leaving: can Suki catch up before the first swim?\nMICRO-INTERACTION PROMPT AFTER s3 (\"m2_prompt\", kind: developmental_probe): Write the narrator's lead-in in warm, lively voice anchored in the exact action, expression, sound, or joke you just wrote in s3 — NEVER use stock phrasing like '<name> has gone very quiet. What do you think is going on inside <name>?' Keep it crisp (34 words at most), address the child directly, avoid nested double quotes, and end with the exact verbatim options: Say: \"Try again, the duckling way!\" or \"Take a breath first!\". Plan draft for meaning only (revoice warmly from the scene you just wrote): Oh no, Suki slid down and her boot is stuck in the mud! What should she do? Say: \"Try again, the duckling way!\" or \"Take a breath first!\"\nCALLBACK REQUIREMENT for s3: naturally call back the child's earlier pick using the exact placeholder `{line_sound}` (bare spoken values: 'peep' or 'soft quack') in ONE standalone sentence that reads smoothly with either value (include 'the' or 'a' before the placeholder when grammar needs an article, since bare slot values omit leading articles) and contains NO other `{slot}` placeholders (so audio pre-renders cleanly as 2 clips). NEVER hardcode either literal option ('peep' or 'soft quack') anywhere outside `{line_sound}`.\nAFTER s3, this light micro-interaction plays to the child: Oh no, Suki slid down and her boot is stuck in the mud! What should she do? Say: \"Try again, the duckling way!\" or \"Take a breath first!\" — end s3 cleanly on the scene action so that moment flows naturally, and do NOT repeat, ask, or paraphrase that prompt sentence inside s3.\ns4: by the end: Suki tugs her boot free, steps inside the little prints, and climbs the duckling way to the top just as the ducklings reach the water; she calls her {line_sound}, Mama answers, and she watches the babies' first wobbly swim, fluff and splash and paddling feet. Then the puddle splashes her home, muddy, tall, and pleased.\n  what the lead is after: Reach the water in time to finish her job at the back of the line.\n  what is still open: The job is done, the swim is seen: what does Suki carry home?\nCALLBACK REQUIREMENT for s4: naturally call back the child's earlier pick using the exact placeholder `{line_sound}` (bare spoken values: 'peep' or 'soft quack') in ONE standalone sentence that reads smoothly with either value (include 'the' or 'a' before the placeholder when grammar needs an article, since bare slot values omit leading articles) and contains NO other `{slot}` placeholders (so audio pre-renders cleanly as 2 clips). NEVER hardcode either literal option ('peep' or 'soft quack') anywhere outside `{line_sound}`.\n\nTHE LAST BEAT (this unit contains the ending): end the final paragraph on a plain physical detail, sound, or ordinary action—never on what anyone felt, learned, understood, or realised. No sentence in the final paragraph may contain: realised, realized, knew then, understood, learned that, remembered that, after all, meant that, that was enough, didn't matter, didn't need to.\nTHE ENDING MUST BE FOLLOWABLE by a child who has heard only this story: (1) before the last paragraph, show how the lead's want turned out (got, not got, or changed); (2) rest the last paragraph on something the listener has already seen earlier; (3) if something goes home, the listener already knows where it came from and nobody hands it over with a speech.\n\nLength: aim for about 97 words per segment. 147 is a HARD CEILING per segment — a single word past it fails the story, so land near the target with room to spare. If a segment's beat is done in fewer words, stop there; padding is a failure.\nClarity aloud: if you use an unfamiliar term, historical/science noun, or real place name a child of 3 might not know, slip a natural 3–6 word clue right beside it in narration on first mention — NEVER stuff a dictionary gloss inside a professional announcement or urgent character quote.\nAudio-first imageability & opening hook: this story has NO illustrations, and listening alone carries heavy mental load for young children. Open s1 inside a vivid sound, physical movement, or intriguing moment within the first 1–2 sentences (slipping plain grounding context right alongside it — avoid generic \"On a Saturday morning...\" throat-clearing). Make every beat effortlessly imageable with eyes closed: translate visual charts, logs, sketches, or silent noticing into concrete sounds, textures, physical actions, and lively dialogue. When a goal or ticking clock from s1 returns after a full segment, anchor it in 2–4 plain words (\"Mum's wildlife van\" rather than bare \"the van\"). Do not repeat the same incidental setting image three times unless it is the story's motif, and skip tacked-on melodramatic emotion clauses (\"her hand only shook a little\") unless the moment truly earned it.\nEqual-joy endings: when writing sibling endings (s4a and s4b), make BOTH feel equally satisfying, earned, and emotionally vivid — never make one branch feel like a lesser consolation prize — and vary the closing image beyond \"pockets a keepsake and walks home\" whenever a fresher physical or sensory landing fits.\nFormat: break every segment into 2–5 short spoken paragraphs separated by a blank line (two newline characters in the JSON string) — never write a whole segment as one wall of text — and ALWAYS wrap every spoken character line in double quotation marks (\"...\", escaped properly in JSON).\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"s1\": \"<the prose>\", \"s2\": \"<the prose>\", \"s3\": \"<the prose>\", \"s4\": \"<the prose>\", \"m1_prompt\": \"<fresh narrator micro-interaction prompt after s1 (keep Say: options verbatim)>\", \"m2_prompt\": \"<fresh narrator micro-interaction prompt after s3 (keep Say: options verbatim)>\"}\n",
+        "response": "{\"s1\": \"Rain tapped the garden gate, and Suki's boot went stomp in the big puddle. Up flew the splash, tall as silver grass. When it fell, the world had grown enormous, and Suki had shrunk small as a duckling beside a pond, where the reeds stood rustling like a forest.\\n\\nOn the shore, Mama Duck was gathering her babies for their very first walk to the water. Five fluffy ducklings shuffled into a wobbly line, one two three four five.\\n\\n\\\"I can take the back,\\\" said Suki. \\\"Back of the line is a big job. I can do it.\\\"\\n\\nMama Duck turned her warm brown eye to Suki. She waited. The line was waiting too. Suki opened her mouth to make her sound.\", \"s2\": \"The sound they picked rang out bright, and Mama Duck answered with one soft quack from the front. Off waddled the line, over the pebble shore where stones went click-click under small feet.\\n\\nFrom the very back, Suki kept her ears wide. A peep rose up from the duckling in front of her, and another, travelling all the way up the line, and Mama's soft quack came floating back like an answer. Peep, then quack. Call, then answer.\\n\\nMama Duck led them along the safe flat edge of the shore, where small feet stay dry and the water only licks the stones. Suki called her signal. The quack came back.\\n\\nThen the long grass opened. Ahead of the line stood a steep muddy bank.\", \"s3\": \"The ducklings turned onto a little path that zigzagged up the mud, small side-to-side steps.\\n\\n\\\"I don't need the wiggly way,\\\" said Suki. \\\"Straight up is faster. I meant to do it this way.\\\"\\n\\nShe marched up the steep mud. Her boots slipped. Down she slid, bump, all the way to the bottom, and one boot got sucked deep in the mud with a slow glurp. The line waddled on without her. Suki gave the {line_sound}, but the wind pushed it thin.\\n\\nShe pressed her ear flat against the ground. The peeps hummed right through the mud, buzzing on her cheek. Her fingers found tiny tracks, three little toes each, zigzagging up the bank in small switchbacks.\", \"s4\": \"Suki tugged her boot. It popped free with a loud squelch. She set her feet inside the tiny three-toed prints and climbed the duckling way, zig, zag, zig, all the way to the top.\\n\\nThe line was just reaching the water. Suki gave a {line_sound} from the back, and Mama's soft quack came back to her.\\n\\nOne by one, the five babies wobbled into the shallow edge, Mama right beside them. Their fluffy down held them up like little boats. Feet paddled under the water. Splashes sparkled. It was their very first swim, and they could already do it.\\n\\nThen the garden puddle splashed up around Suki like silver grass and set her down, tall again, by the gate. Her boots were muddy. Rain dotted her hood. She stomped the puddle once more, just to hear it.\", \"m1_prompt\": \"Mama Duck is waiting, and the whole wobbly line is waiting too! Suki needs her very own sound to join them. What should she say? Say: \\\"Peep, peep, little peep!\\\" or \\\"A soft little quack!\\\"\", \"m2_prompt\": \"Suki slid all the way down, and her boot is stuck fast in that squelchy mud! The little tracks zigzag up ahead of her. What should she do? Say: \\\"Try again, the duckling way!\\\" or \\\"Take a breath first!\\\"\"}",
+        "attempts": 1,
+        "elapsed_seconds": 4.6,
+        "error": null
+      },
+      {
+        "kind": "model",
+        "stage": "prose",
+        "label": "5 · prose — s2 (re-ask: callback leak)",
+        "model": "moonshotai/kimi-k3",
+        "prompt": "Revise ONLY segment s2 to remove hardcoded choice phrase(s) that could contradict what the child chose earlier.\n\nPhrases to remove: 'soft quack' (slot {line_sound}).\nReplace each with either neutral phrasing (e.g., 'the spot they chose', 'what he picked') OR the exact placeholder {line_sound} in its own standalone sentence (at most one placeholder per sentence). Keep every other event, character, voice, paragraph break, and word count (strictly under 147 words) the same. No markdown or asterisks.\n\n--- CURRENT SEGMENT (s2) ---\nThe sound they picked rang out bright, and Mama Duck answered with one soft quack from the front. Off waddled the line, over the pebble shore where stones went click-click under small feet.\n\nFrom the very back, Suki kept her ears wide. A peep rose up from the duckling in front of her, and another, travelling all the way up the line, and Mama's soft quack came floating back like an answer. Peep, then quack. Call, then answer.\n\nMama Duck led them along the safe flat edge of the shore, where small feet stay dry and the water only licks the stones. Suki called her signal. The quack came back.\n\nThen the long grass opened. Ahead of the line stood a steep muddy bank.\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"s2\": \"<the revised prose>\"}",
+        "response": "{\"s2\": \"The sound they picked rang out bright, and Mama Duck answered with one call from the front. Off waddled the line, over the pebble shore where stones went click-click under small feet.\\n\\nFrom the very back, Suki kept her ears wide. A peep rose up from the duckling in front of her, and another, travelling all the way up the line, and Mama's answer came floating back like an answer. Peep, then answer. Call, then answer.\\n\\nMama Duck led them along the safe flat edge of the shore, where small feet stay dry and the water only licks the stones. Suki called her signal. The answer came back.\\n\\nThen the long grass opened. Ahead of the line stood a steep muddy bank.\"}",
+        "attempts": 1,
+        "elapsed_seconds": 1.0,
+        "error": null
+      },
+      {
+        "kind": "model",
+        "stage": "prose",
+        "label": "5 · prose — s4 (re-ask: callback leak)",
+        "model": "moonshotai/kimi-k3",
+        "prompt": "Revise ONLY segment s4 to remove hardcoded choice phrase(s) that could contradict what the child chose earlier.\n\nPhrases to remove: 'soft quack' (slot {line_sound}).\nReplace each with either neutral phrasing (e.g., 'the spot they chose', 'what he picked') OR the exact placeholder {line_sound} in its own standalone sentence (at most one placeholder per sentence). Keep every other event, character, voice, paragraph break, and word count (strictly under 147 words) the same. No markdown or asterisks.\n\n--- CURRENT SEGMENT (s4) ---\nSuki tugged her boot. It popped free with a loud squelch. She set her feet inside the tiny three-toed prints and climbed the duckling way, zig, zag, zig, all the way to the top.\n\nThe line was just reaching the water. Suki gave a {line_sound} from the back, and Mama's soft quack came back to her.\n\nOne by one, the five babies wobbled into the shallow edge, Mama right beside them. Their fluffy down held them up like little boats. Feet paddled under the water. Splashes sparkled. It was their very first swim, and they could already do it.\n\nThen the garden puddle splashed up around Suki like silver grass and set her down, tall again, by the gate. Her boots were muddy. Rain dotted her hood. She stomped the puddle once more, just to hear it.\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"s4\": \"<the revised prose>\"}",
+        "response": "{\"s4\": \"Suki tugged her boot. It popped free with a loud squelch. She set her feet inside the tiny three-toed prints and climbed the duckling way, zig, zag, zig, all the way to the top.\\n\\nThe line was just reaching the water. Suki gave a {line_sound} from the back, and the sound she picked came back to her from Mama.\\n\\nOne by one, the five babies wobbled into the shallow edge, Mama right beside them. Their fluffy down held them up like little boats. Feet paddled under the water. Splashes sparkled. It was their very first swim, and they could already do it.\\n\\nThen the garden puddle splashed up around Suki like silver grass and set her down, tall again, by the gate. Her boots were muddy. Rain dotted her hood. She stomped the puddle once more, just to hear it.\"}",
+        "attempts": 1,
+        "elapsed_seconds": 1.0,
+        "error": null
+      },
+      {
+        "kind": "model",
+        "stage": "revise_facts",
+        "label": "5c · revise — facts",
+        "model": "openai/gpt-5.6-terra",
+        "prompt": "You are one of several careful readers who check a children's story before it is recorded. It will be HEARD by a child of 3. Your job in this pass, and your only job, is: the facts and prompt alignment. Find every sentence that says something plainly FALSE about the topic or the physical world (including physical similes that get material properties backwards), OR any micro-interaction/choice prompt that contradicts what just happened in the prose, and fix it with the smallest true change.\n\nKinds of fault:\n- false: not true about the real world (a magnet sticking to a wooden wall; a small earthquake far away cracking a floor; OR a physical simile that gets real material properties backwards, such as 'the wood felt soft, like old bread' when old bread goes hard/stale — swap to a true material like 'damp sponge').\n- inconsistent_fact: the story states two incompatible facts. Fix the sentence that is WRONG, and keep the true, specific one (if a story says 'ice floats because it is lighter than water' and later has ice sink, fix the sinking, not the true sentence).\n- prompt_drift: a micro-interaction prompt/reaction (m1_prompt, m2_prompt, m1_r0, ...) or choice question (c1, c2) contradicts what actually happened in the segment right before it (e.g., asking to 'watch Bracken quietly' right after s2 ends with 'Bracken was gone', or blaming 'Felix's big voice' when s2 says his shoulder bumped lunch), OR an ending segment (s4a/s4b) contradicts the option the child just picked in c1 (e.g., c1 promises 'Blink it brighter' for s4a, yet s4a opens by dimming the lamp). Fix ONLY the mismatched choice/prompt line (or the contradicting opening sentence of s4a/s4b) so the choice and its branch agree cleanly while keeping both quoted Say: \"...\" options clear, distinct, and speakable.\nSomething that is only simplified, said with confidence, or still argued about by scientists is NOT a fault for this pass: a children's story may say it plainly. Do not soften it, and never replace a specific true fact with a vaguer one. If you think such a claim is a real problem, list it in \"notes\" and change nothing.\nDo not remove a grown-up's explanation because it is an explanation; only fix what is wrong in it. Keep the science in the story.\n\nWhat is NOT a fault, and must be left alone (2026-11-23: an earlier version of this pass flattened stories):\n- play, pretend and a child's imagination: a three-year-old's stomp that makes the ground boom, a child who says her stomp is too high up to be loud;\n- a child's wrong guess or wrong idea that the story is about (the story may correct it later, or leave it);\n- playful personification ('the marble thinks about it') and models or analogies a character uses, as long as the physical properties in a simile are not backwards and the story does not say the model IS the real thing;\n- small exaggeration in how something feels or sounds.\nFix only a sentence that would leave a child believing something false about the real world, a backwards physical simile, or a prompt/reaction that disagrees with the prose. Make the smallest change that makes it true, in the story's own voice. Never add hedging such as 'not really, but' or 'it would seem to'; if a sentence needs that, rewrite it plainly or leave it.\n\nA fix must leave the story consistent around it (2026-11-24):\n- If correcting a sentence makes the sentences after it wrong (they explain or react to the thing you changed), correct them in the same fix, up to three neighbouring sentences. If more than that would have to change, make no fix and list the problem in \"notes\".\n- When the true answer is that nobody knows, the person who says it says so briefly, in their own voice and the way they talk everywhere else in the story. Never in textbook wording, and never longer than what it replaces.\n- Keep every person, object and event. A fix changes what is claimed, not who is there or what happens.\n\nTOPIC: Animal Babies (knowledge_domain.animal_babies)\nAt this age the topic is: baby animals and their mamas — a wobbly little duckling following along, peep peep peep\nWords to use naturally: baby, duckling, peep\nNEVER include (own + inherited avoid list): babies separated from parents; predators near babies\nWider doors (neighbours a branch could glimpse): Animal Homes, Birds\n\nThe facts the plan meant to use: Ducklings follow their mother in a line and keep peeping, and the mother answers each peep with a soft quack, which is how the family stays together (moment: in s2 Suki hears the peep-peep-peep travel down the line and Mama's answering quack come back, and joins in with her own sound).; Duckling feet leave tiny three-toed tracks, and ducklings climb steep banks in small zigzag switchbacks (moment: in s3, stuck at the bottom of the bank, Suki's fingers find the little three-toed prints zigzagging up the mud).; Newly hatched ducklings can swim on their very first trip to the water, paddling with their feet while their fluffy down keeps them afloat (moment: in s4 Suki watches the five ducklings wobble in, fluff, splash, and paddle their first swim).\nHow the story is heard: s1, s2, s3, s4, in order.\n\n--- THE STORY ---\n[s1]\nRain tapped the garden gate, and Suki's boot went stomp in the big puddle. Up flew the splash, tall as silver grass. When it fell, the world had grown enormous, and Suki had shrunk small as a duckling beside a pond, where the reeds stood rustling like a forest.\n\nOn the shore, Mama Duck was gathering her babies for their very first walk to the water. Five fluffy ducklings shuffled into a wobbly line, one two three four five.\n\n\"I can take the back,\" said Suki. \"Back of the line is a big job. I can do it.\"\n\nMama Duck turned her warm brown eye to Suki. She waited. The line was waiting too. Suki opened her mouth to make her sound.\n\n[m1_prompt] (micro-interaction after s1)\nMama Duck is waiting, and the whole wobbly line is waiting too! Suki needs her very own sound to join them. What should she say? Say: \"Peep, peep, little peep!\" or \"A soft little quack!\"\n\n[m1_r0] (reaction to option 1 of m1)\nSuki peeps her smallest peep, and Mama Duck answers with a soft quack. The back of the line is Suki's!\n\n[m1_r1] (reaction to option 2 of m1)\nSuki tries a soft little quack, just like Mama's. Mama Duck quacks back, and the back of the line is Suki's!\n\n[s2]\nThe sound they picked rang out bright, and Mama Duck answered with one call from the front. Off waddled the line, over the pebble shore where stones went click-click under small feet.\n\nFrom the very back, Suki kept her ears wide. A peep rose up from the duckling in front of her, and another, travelling all the way up the line, and Mama's answer came floating back like an answer. Peep, then answer. Call, then answer.\n\nMama Duck led them along the safe flat edge of the shore, where small feet stay dry and the water only licks the stones. Suki called her signal. The answer came back.\n\nThen the long grass opened. Ahead of the line stood a steep muddy bank.\n\n[s3]\nThe ducklings turned onto a little path that zigzagged up the mud, small side-to-side steps.\n\n\"I don't need the wiggly way,\" said Suki. \"Straight up is faster. I meant to do it this way.\"\n\nShe marched up the steep mud. Her boots slipped. Down she slid, bump, all the way to the bottom, and one boot got sucked deep in the mud with a slow glurp. The line waddled on without her. Suki gave the {line_sound}, but the wind pushed it thin.\n\nShe pressed her ear flat against the ground. The peeps hummed right through the mud, buzzing on her cheek. Her fingers found tiny tracks, three little toes each, zigzagging up the bank in small switchbacks.\n\n[m2_prompt] (micro-interaction after s3)\nSuki slid all the way down, and her boot is stuck fast in that squelchy mud! The little tracks zigzag up ahead of her. What should she do? Say: \"Try again, the duckling way!\" or \"Take a breath first!\"\n\n[m2_r0] (reaction to option 1 of m2)\nYes! Suki wiggles her boot free and puts her feet right inside those tiny tracks. Up she climbs, step by little step.\n\n[m2_r1] (reaction to option 2 of m2)\nThat is a good idea. Suki sits in the mud, takes one big breath, and peeks at the tiny tracks. Now she is ready to climb.\n\n[s4]\nSuki tugged her boot. It popped free with a loud squelch. She set her feet inside the tiny three-toed prints and climbed the duckling way, zig, zag, zig, all the way to the top.\n\nThe line was just reaching the water. Suki gave a {line_sound} from the back, and the sound she picked came back to her from Mama.\n\nOne by one, the five babies wobbled into the shallow edge, Mama right beside them. Their fluffy down held them up like little boats. Feet paddled under the water. Splashes sparkled. It was their very first swim, and they could already do it.\n\nThen the garden puddle splashed up around Suki like silver grass and set her down, tall again, by the gate. Her boots were muddy. Rain dotted her hood. She stomped the puddle once more, just to hear it.\n\nRules for every fix:\n- \"find\" is copied EXACTLY from the story, character for character: one whole sentence, or two or three neighbouring sentences in the same paragraph. It must appear only once in its unit. A unit is a segment id (s1, s2a, ...), a choice question (c1, c2), or a micro-interaction unit (m1_prompt, m1_r0, m1_r1, ...).\n- \"replace\" is what goes in its place, in the same voice, about the same length, never more than 14 words longer. Do not add events, people or explanations of what the story means.\n- At most 8 fixes. Change only what is wrong for the reason this pass exists. If nothing is wrong, return an empty list: that is the most common and the best answer.\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"fixes\": [{\"unit\": \"<s1|s2a|...|c1|c2|m1_prompt|m1_r0|...>\", \"kind\": \"false|inconsistent_fact|prompt_drift\", \"problem\": \"<one plain sentence>\", \"find\": \"<exact text>\", \"replace\": \"<the corrected text>\"}], \"notes\": [\"<a simplified or contested claim worth a human look, quoted; never edited>\"]}\n",
+        "response": "{\"fixes\":[{\"unit\":\"s3\",\"kind\":\"false\",\"problem\":\"Duckling peeps do not travel through mud strongly enough to hum on someone's cheek.\",\"find\":\"She pressed her ear flat against the ground. The peeps hummed right through the mud, buzzing on her cheek. Her fingers found tiny tracks, three little toes each, zigzagging up the bank in small switchbacks.\",\"replace\":\"She pressed her ear flat against the ground. Her fingers found tiny tracks, three little toes each, zigzagging up the bank in small switchbacks.\"}],\"notes\":[]}",
+        "attempts": 1,
+        "elapsed_seconds": 2.1,
+        "error": null
+      },
+      {
+        "kind": "model",
+        "stage": "revise_hard_words",
+        "label": "5c · revise — hard_words",
+        "model": "openai/gpt-5.6-terra",
+        "prompt": "You are one of several careful readers who check a children's story before it is recorded. It will be HEARD by a child of 3. Your job in this pass, and your only job, is: unfamiliar words, jargon, or place names. Find any difficult noun, scientific/historical term, or real place/group name that a child of {age} listening aloud would not immediately understand, and either swap it for a plainer everyday word or slip in a brief 3–6 word natural clue on its first appearance.\n\nKinds of fault:\n- unfamiliar_word: a rare vocabulary word, technical/science term, or historical noun (such as 'dirham', 'knarr', 'hyphae', 'polyalphabetic', 'fulcrum') that a child of 3 would not know AND that the surrounding sentences neither show nor explain. If it is not important to the topic, swap it for a simpler everyday word. If it is a cool topic or historical word worth keeping, KEEP the word and add a natural 3–6 word spoken clue right beside its first mention (e.g., 'a dirham, an old silver coin', 'a knarr, a wide wooden cargo boat').\n- unfamiliar_place_or_name: an unfamiliar real place name, cultural festival, or historical group/machine (such as 'Bletchley', 'Wren', 'Baghdad', 'Enigma', 'Songkran') that is NOT one of the story's characters and is never briefly explained. KEEP the name and add a natural 3–6 word spoken clue on its first mention (e.g., 'a Wren, one of the young women running the code machines').\n\nWhat is NOT a fault, and must be left alone:\n- any word or name the scene ALREADY explains or paraphrases in the same sentence or an adjacent sentence (for example, 'a narrow arm of sea walled in by steep dark hills — a fjord' ALREADY defines 'fjord' — NEVER tack on a duplicate gloss like '— a fjord, a sea valley between hills');\n- everyday words children of 3 hear at home, vivid sensory verbs/adjectives, and playful sound words;\n- the story's own characters (listed below — never alter or remove a character's name);\n- second or later appearances of a word already clear from its first appearance.\n\nRules for every gloss:\n- Never delete a topic word or historical/place name; clarify it in place.\n- For non-topic everyday modifiers or regional nouns (like 'wellies', 'burly', 'fluted', 'gravel', 'footlights'), simply SWAP cleanly for the plain word ('red rain boots', 'big, strong baker', 'stage lights') instead of stuffing a choppy comma-gloss inside a noun phrase (NEVER write 'a real brass, yellow metal, knob' or 'red wellies, rain boots, all morning').\n- Reserve inline glosses for genuine topic, science, historical, or place words, and place the 3–6 word clue smoothly at the end of a clause ('Geminid night—the shooting-star shower', 'orbiting, going round and round').\n- NEVER stuff a dictionary appositive INSIDE any character's spoken dialogue where that speaker would never stop to define the word (not in a PA announcement like '\"seed tube loose in the hydroponics bay, where plants grow in water\"', not in a historical/trader quote like '\"I traded it for a whetstone, a stone for sharpening blades\"', and not in casual speech). Instead, either place the brief clue in narration right before or after the quote, or swap a non-topic word cleanly ('a sharpening stone').\n- Keep the storyteller's warm spoken voice — never sound like a dictionary or textbook.\n- Keep every person, object, fact, and event unchanged.\n\nStory characters (never alter or remove these names): Bo, Suki.\nTopic words (never delete these; clarify with a brief 3-6 word gloss if unfamiliar): afloat, duckling, ducklings, fluff, fluffy, glimpse, hatched, inherited, neighbours, paddle, paddling, peep, peeping, predators, quack, splash, steep, suki, suki's, switchbacks, toed, wobble, wobbly, zigzag, zigzagging.\nUncommon words nominated for age 3 (most are fine if the scene already makes them clear): stomp, puddle, shrunk, duckling, rustling, ducklings, shuffled, wobbly, waddled, pebble, peep, zigzagged, wiggly, glurp, peeps, zigzagging, switchbacks, squelch, toed, zig, zag, wobbled, paddled, sparkled, stomped.\nProper nouns / place or historical names in the prose (outside the cast): Suki's, Mama Duck, Mama's.\nHow the story is heard: s1, s2, s3, s4, in order.\n\n--- THE STORY ---\n[s1]\nRain tapped the garden gate, and Suki's boot went stomp in the big puddle. Up flew the splash, tall as silver grass. When it fell, the world had grown enormous, and Suki had shrunk small as a duckling beside a pond, where the reeds stood rustling like a forest.\n\nOn the shore, Mama Duck was gathering her babies for their very first walk to the water. Five fluffy ducklings shuffled into a wobbly line, one two three four five.\n\n\"I can take the back,\" said Suki. \"Back of the line is a big job. I can do it.\"\n\nMama Duck turned her warm brown eye to Suki. She waited. The line was waiting too. Suki opened her mouth to make her sound.\n\n[m1_prompt] (micro-interaction after s1)\nMama Duck is waiting, and the whole wobbly line is waiting too! Suki needs her very own sound to join them. What should she say? Say: \"Peep, peep, little peep!\" or \"A soft little quack!\"\n\n[m1_r0] (reaction to option 1 of m1)\nSuki peeps her smallest peep, and Mama Duck answers with a soft quack. The back of the line is Suki's!\n\n[m1_r1] (reaction to option 2 of m1)\nSuki tries a soft little quack, just like Mama's. Mama Duck quacks back, and the back of the line is Suki's!\n\n[s2]\nThe sound they picked rang out bright, and Mama Duck answered with one call from the front. Off waddled the line, over the pebble shore where stones went click-click under small feet.\n\nFrom the very back, Suki kept her ears wide. A peep rose up from the duckling in front of her, and another, travelling all the way up the line, and Mama's answer came floating back like an answer. Peep, then answer. Call, then answer.\n\nMama Duck led them along the safe flat edge of the shore, where small feet stay dry and the water only licks the stones. Suki called her signal. The answer came back.\n\nThen the long grass opened. Ahead of the line stood a steep muddy bank.\n\n[s3]\nThe ducklings turned onto a little path that zigzagged up the mud, small side-to-side steps.\n\n\"I don't need the wiggly way,\" said Suki. \"Straight up is faster. I meant to do it this way.\"\n\nShe marched up the steep mud. Her boots slipped. Down she slid, bump, all the way to the bottom, and one boot got sucked deep in the mud with a slow glurp. The line waddled on without her. Suki gave the {line_sound}, but the wind pushed it thin.\n\nShe pressed her ear flat against the ground. Her fingers found tiny tracks, three little toes each, zigzagging up the bank in small switchbacks.\n\n[m2_prompt] (micro-interaction after s3)\nSuki slid all the way down, and her boot is stuck fast in that squelchy mud! The little tracks zigzag up ahead of her. What should she do? Say: \"Try again, the duckling way!\" or \"Take a breath first!\"\n\n[m2_r0] (reaction to option 1 of m2)\nYes! Suki wiggles her boot free and puts her feet right inside those tiny tracks. Up she climbs, step by little step.\n\n[m2_r1] (reaction to option 2 of m2)\nThat is a good idea. Suki sits in the mud, takes one big breath, and peeks at the tiny tracks. Now she is ready to climb.\n\n[s4]\nSuki tugged her boot. It popped free with a loud squelch. She set her feet inside the tiny three-toed prints and climbed the duckling way, zig, zag, zig, all the way to the top.\n\nThe line was just reaching the water. Suki gave a {line_sound} from the back, and the sound she picked came back to her from Mama.\n\nOne by one, the five babies wobbled into the shallow edge, Mama right beside them. Their fluffy down held them up like little boats. Feet paddled under the water. Splashes sparkled. It was their very first swim, and they could already do it.\n\nThen the garden puddle splashed up around Suki like silver grass and set her down, tall again, by the gate. Her boots were muddy. Rain dotted her hood. She stomped the puddle once more, just to hear it.\n\nRules for every fix:\n- \"find\" is copied EXACTLY from the story, character for character: one whole sentence, or two or three neighbouring sentences in the same paragraph. It must appear only once in its unit. A unit is a segment id (s1, s2a, ...), a choice question (c1, c2), or a micro-interaction unit (m1_prompt, m1_r0, m1_r1, ...).\n- \"replace\" is what goes in its place, in the same voice, about the same length, never more than 12 words longer. Do not add events, people or explanations of what the story means.\n- At most 5 fixes. Change only what is wrong for the reason this pass exists. If nothing is wrong, return an empty list: that is the most common and the best answer.\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"fixes\": [{\"unit\": \"<s1|s2a|...|c1|c2|m1_prompt|m1_r0|...>\", \"kind\": \"unfamiliar_word|unfamiliar_place_or_name\", \"problem\": \"<one plain sentence>\", \"find\": \"<exact text>\", \"replace\": \"<the corrected text>\"}]}\n",
+        "response": "{\"fixes\":[{\"unit\":\"s4\",\"kind\":\"unfamiliar_word\",\"problem\":\"Young children may not know that duck down is soft baby feathers.\",\"find\":\"Their fluffy down held them up like little boats.\",\"replace\":\"Their fluffy down, soft baby feathers, held them up like little boats.\"}]}",
+        "attempts": 1,
+        "elapsed_seconds": 1.6,
+        "error": null
+      },
+      {
+        "kind": "model",
+        "stage": "revise_sound",
+        "label": "5c · revise — sound",
+        "model": "gemini-3.1-pro-preview",
+        "prompt": "You are one of several careful readers who check a children's story before it is recorded. It will be HEARD by a child of 3. Your job in this pass, and your only job, is: how it sounds read aloud. Find the few sentences that read worst aloud (a tongue-twister, a run-on, a line that sounds like a textbook, a sentence a parent would stumble on, an incidental setting image repeated three times with the same wording, or a tacked-on physical-emotion cliché that the scene did not earn) and rewrite only those.\n\nRules for this pass:\n- A rewrite is the same length or shorter, keeps the same meaning and every fact, and keeps the speaker's voice; a child's speech stays a child's speech.\n- No new similes or metaphors unless one replaces a weaker one. No sound-words. No word repeated three times.\n- Leave a sentence alone if it is merely plain. Plain is good. Change only what a parent reading aloud would trip on, an obviously recycled incidental detail, or an unearned melodramatic tag ('her hand only shook a little').\n\nThe listener is 3. Plain sentences are good; only fix what a parent would trip on.\nHow the story is heard: s1, s2, s3, s4, in order.\n\n--- THE STORY ---\n[s1]\nRain tapped the garden gate, and Suki's boot went stomp in the big puddle. Up flew the splash, tall as silver grass. When it fell, the world had grown enormous, and Suki had shrunk small as a duckling beside a pond, where the reeds stood rustling like a forest.\n\nOn the shore, Mama Duck was gathering her babies for their very first walk to the water. Five fluffy ducklings shuffled into a wobbly line, one two three four five.\n\n\"I can take the back,\" said Suki. \"Back of the line is a big job. I can do it.\"\n\nMama Duck turned her warm brown eye to Suki. She waited. The line was waiting too. Suki opened her mouth to make her sound.\n\n[m1_prompt] (micro-interaction after s1)\nMama Duck is waiting, and the whole wobbly line is waiting too! Suki needs her very own sound to join them. What should she say? Say: \"Peep, peep, little peep!\" or \"A soft little quack!\"\n\n[m1_r0] (reaction to option 1 of m1)\nSuki peeps her smallest peep, and Mama Duck answers with a soft quack. The back of the line is Suki's!\n\n[m1_r1] (reaction to option 2 of m1)\nSuki tries a soft little quack, just like Mama's. Mama Duck quacks back, and the back of the line is Suki's!\n\n[s2]\nThe sound they picked rang out bright, and Mama Duck answered with one call from the front. Off waddled the line, over the pebble shore where stones went click-click under small feet.\n\nFrom the very back, Suki kept her ears wide. A peep rose up from the duckling in front of her, and another, travelling all the way up the line, and Mama's answer came floating back like an answer. Peep, then answer. Call, then answer.\n\nMama Duck led them along the safe flat edge of the shore, where small feet stay dry and the water only licks the stones. Suki called her signal. The answer came back.\n\nThen the long grass opened. Ahead of the line stood a steep muddy bank.\n\n[s3]\nThe ducklings turned onto a little path that zigzagged up the mud, small side-to-side steps.\n\n\"I don't need the wiggly way,\" said Suki. \"Straight up is faster. I meant to do it this way.\"\n\nShe marched up the steep mud. Her boots slipped. Down she slid, bump, all the way to the bottom, and one boot got sucked deep in the mud with a slow glurp. The line waddled on without her. Suki gave the {line_sound}, but the wind pushed it thin.\n\nShe pressed her ear flat against the ground. Her fingers found tiny tracks, three little toes each, zigzagging up the bank in small switchbacks.\n\n[m2_prompt] (micro-interaction after s3)\nSuki slid all the way down, and her boot is stuck fast in that squelchy mud! The little tracks zigzag up ahead of her. What should she do? Say: \"Try again, the duckling way!\" or \"Take a breath first!\"\n\n[m2_r0] (reaction to option 1 of m2)\nYes! Suki wiggles her boot free and puts her feet right inside those tiny tracks. Up she climbs, step by little step.\n\n[m2_r1] (reaction to option 2 of m2)\nThat is a good idea. Suki sits in the mud, takes one big breath, and peeks at the tiny tracks. Now she is ready to climb.\n\n[s4]\nSuki tugged her boot. It popped free with a loud squelch. She set her feet inside the tiny three-toed prints and climbed the duckling way, zig, zag, zig, all the way to the top.\n\nThe line was just reaching the water. Suki gave a {line_sound} from the back, and the sound she picked came back to her from Mama.\n\nOne by one, the five babies wobbled into the shallow edge, Mama right beside them. Their fluffy down, soft baby feathers, held them up like little boats. Feet paddled under the water. Splashes sparkled. It was their very first swim, and they could already do it.\n\nThen the garden puddle splashed up around Suki like silver grass and set her down, tall again, by the gate. Her boots were muddy. Rain dotted her hood. She stomped the puddle once more, just to hear it.\n\nRules for every fix:\n- \"find\" is copied EXACTLY from the story, character for character: one whole sentence, or two or three neighbouring sentences in the same paragraph. It must appear only once in its unit. A unit is a segment id (s1, s2a, ...), a choice question (c1, c2), or a micro-interaction unit (m1_prompt, m1_r0, m1_r1, ...).\n- \"replace\" is what goes in its place, in the same voice, about the same length, never longer than the original. Do not add events, people or explanations of what the story means.\n- At most 3 fixes. Change only what is wrong for the reason this pass exists. If nothing is wrong, return an empty list: that is the most common and the best answer.\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"fixes\": [{\"unit\": \"<s1|s2a|...|c1|c2|m1_prompt|m1_r0|...>\", \"kind\": \"sound\", \"problem\": \"<one plain sentence>\", \"find\": \"<exact text>\", \"replace\": \"<the corrected text>\"}]}\n",
+        "response": "{\n  \"fixes\": [\n    {\n      \"unit\": \"s2\",\n      \"kind\": \"sound\",\n      \"problem\": \"The phrase 'answer came floating back like an answer' is a redundant tautology that sounds awkward read aloud.\",\n      \"find\": \"A peep rose up from the duckling in front of her, and another, travelling all the way up the line, and Mama's answer came floating back like an answer.\",\n      \"replace\": \"A peep rose up from the duckling in front of her, and another, travelling all the way up the line, and Mama's answer came floating back.\"\n    },\n    {\n      \"unit\": \"s3\",\n      \"kind\": \"sound\",\n      \"problem\": \"The word 'switchbacks' is a textbook term for a 3-year-old and redundant with 'zigzagging'.\",\n      \"find\": \"Her fingers found tiny tracks, three little toes each, zigzagging up the bank in small switchbacks.\",\n      \"replace\": \"Her fingers found tiny tracks, three little toes each, zigzagging up the bank.\"\n    },\n    {\n      \"unit\": \"s4\",\n      \"kind\": \"sound\",\n      \"problem\": \"The appositive 'fluffy down, soft baby feathers' reads like a textbook definition and disrupts the read-aloud rhythm.\",\n      \"find\": \"Their fluffy down, soft baby feathers, held them up like little boats.\",\n      \"replace\": \"Their soft baby feathers held them up like little boats.\"\n    }\n  ]\n}",
+        "attempts": 1,
+        "elapsed_seconds": 25.3,
+        "error": null
+      }
+    ],
+    "plan_reused_from": "catalog_250_plans/01_animal_babies_age3__planonce_hybrid_cast_soul_premise_tournament__k3_v9.json",
+    "soul": {
+      "id": "self",
+      "theme_question": "What can I do by myself, and what does trying tell me about who I am?",
+      "both_true": "Suki's own steep way did not work, and she is still someone who can do the job.",
+      "how_it_lives": "In s3 Suki slides down the bank with her boot stuck, and instead of giving up or being rescued she presses her ear flat to the mud, hears the peeps humming through the ground, and finds the tiny tracks she can climb in s4. Nobody tells her she is clever; her own ears and hands show her she can still do it.",
+      "why_none": "",
+      "candidates": [
+        "self",
+        "time",
+        "emotions"
+      ]
+    },
+    "cast_ids": [
+      "suki"
+    ],
+    "cast_dealt": [
+      "suki",
+      "bo"
+    ],
+    "cast_lead": "suki",
+    "cast_rules": {
+      "seed_key": "cast|knowledge_domain.animal_babies|3|202",
+      "band": "3-4",
+      "region": "animals",
+      "topic_labels": [
+        "animal_babies"
+      ],
+      "field_match": {
+        "arlo": "region",
+        "juno": "region",
+        "bo": "topic",
+        "suki": "topic",
+        "felix": "topic",
+        "noor": "region",
+        "dot": "region",
+        "tilly": "region"
+      },
+      "lead": {
+        "roll_child": 0.368,
+        "p_child": 1.0,
+        "want_child": true,
+        "min_age_offset": -1,
+        "max_age_offset": 3,
+        "max_age_gap": null,
+        "candidates": {
+          "bo": 6.0,
+          "suki": 6.0,
+          "felix": 3.6
+        },
+        "chosen": "suki",
+        "shelf_excluded": []
+      },
+      "second": {
+        "roll": 0.872,
+        "chosen": null
+      },
+      "local": {
+        "roll": 0.794,
+        "region_locals": [
+          "marnie"
+        ],
+        "interest_locals": [],
+        "chosen": null
+      },
+      "fixture": {
+        "roll": 0.172,
+        "chosen": null
+      },
+      "lone_lead_companion": {
+        "candidates": {
+          "juno": 1.5,
+          "bo": 6.0,
+          "felix": 7.2
+        },
+        "chosen": "bo"
+      },
+      "reused_from_saved_plan": true
+    },
+    "cast_dropped": [],
+    "cast_left_out": [
+      {
+        "id": "bo",
+        "why": "The journey belongs to Suki's solo big-kid job; a second child grabbing at finds would crowd the quiet line-walking story."
+      }
+    ],
+    "keepsake": null,
+    "fixed_names": true,
+    "gates": [
+      {
+        "gate": "whole-story read of every path",
+        "result": "pass",
+        "notes": "0 blocking, 8 warning. [s2] evaluation-ish phrase: 'Ahead of' (usually literal; check it isn't a developmental comparison); [s2] no voices: segment carries no spoken line; [s2] narration heavy: only 9% of sentences carry speech or action; [s4] no voices: segment carries no spoken line; [s4] narration heavy: only 21% of sentences carry speech or action; [story] uncommon words: 25 word(s) uncommon for 3-4; check each is shown or explained: stomp, puddle, shrunk, duckling, rustling, ducklings, shuffled, wobbly, suki, waddled, pebble, peep, zigzagged, wiggly, glurp, zigzagging, switchbacks, squelch, toed, zig; [m1] indirect micro-interaction prompt: prompt may not unmistakably address the child listener directly; [m2] indirect micro-interaction prompt: prompt may not unmistakably address the child listener directly"
+      }
+    ],
+    "writers_notes": [
+      "[m1] prompt voiced with the prose",
+      "[m2] prompt voiced with the prose",
+      "[s2] callback leak re-asked once; hardcoded phrase(s) 1 -> 0",
+      "[s4] callback leak re-asked once; hardcoded phrase(s) 1 -> 0",
+      "[s2] evaluation-ish phrase: 'Ahead of' (usually literal; check it isn't a developmental comparison)",
+      "[s2] no voices: segment carries no spoken line",
+      "[s2] narration heavy: only 9% of sentences carry speech or action",
+      "[s4] no voices: segment carries no spoken line",
+      "[s4] narration heavy: only 21% of sentences carry speech or action",
+      "revise facts: 1 fix(es) applied, 0 refused",
+      "revise hard_words: 1 fix(es) applied, 0 refused",
+      "revise sound: 1 fix(es) applied, 2 refused",
+      "[s2] evaluation-ish phrase: 'Ahead of' (usually literal; check it isn't a developmental comparison)",
+      "[s2] no voices: segment carries no spoken line",
+      "[s2] narration heavy: only 9% of sentences carry speech or action",
+      "[s4] no voices: segment carries no spoken line",
+      "[s4] narration heavy: only 21% of sentences carry speech or action",
+      "[story] uncommon words: 25 word(s) uncommon for 3-4; check each is shown or explained: stomp, puddle, shrunk, duckling, rustling, ducklings, shuffled, wobbly, suki, waddled, pebble, peep, zigzagged, wiggly, glurp, zigzagging, switchbacks, squelch, toed, zig",
+      "[m1] indirect micro-interaction prompt: prompt may not unmistakably address the child listener directly",
+      "[m2] indirect micro-interaction prompt: prompt may not unmistakably address the child listener directly"
+    ],
+    "library_ingest": {
+      "provenance": "pregen_batch",
+      "generator": "kimi-k3",
+      "source_run": "catalog_250_prose",
+      "source_file": "01_animal_babies_age3__planonce_hybrid_cast_soul_premise_tournament__k3_v9.json",
+      "depth": 1,
+      "ingested_at": "2026-12-17T05:51:42Z"
+    }
+  },
+  "depth": 1,
+  "narration": {
+    "zh": {
+      "title": "排在最后的苏琪",
+      "spine": "苏琪想自己一路排在小鸭子队伍的最末尾，走到水边。当陡峭的泥坡难住她时，她用自己的耳朵和双手，找到了小鸭子爬坡的秘诀。",
+      "slots": {
+        "line_sound": "叽叽的叫声"
+      },
+      "slot_variants": {
+        "line_sound": {
+          "peep": "叽叽的叫声",
+          "soft quack": "轻柔的嘎嘎声"
+        }
+      },
+      "segments": {
+        "s1": "雨点敲打着花园的大门。苏琪抬起小雨靴，“咚”的一声，用力踩进大水洼里！亮晶晶的水花高高飞起，像一片银色的草地。等水花落下来，哇，世界突然变得好大好大！苏琪变得像池塘边的小鸭子一样小，身旁的芦苇沙沙作响，像一片茂密的森林。\n\n岸边，鸭妈妈正带着小宝宝们，准备第一次走向水边。五只毛茸茸的鸭宝宝摇摇晃晃地排好队，一、二、三、四、五，排得歪歪扭扭。\n\n“我来排在最后吧！”苏琪说，“排在最后可神气啦，我能做好！”\n\n鸭妈妈转过温和的棕色眼睛，看着苏琪。它在等，小鸭子队伍也在等。苏琪张开嘴巴，准备发出她的声音。",
+        "s2": "她们选好的声音清脆地响起，鸭妈妈在最前面叫了一声，当作回应。队伍摇摇摆摆地出发啦！它们走过鹅卵石岸边，小脚丫踩在石头上，发出“咔哒咔哒”的响声。\n\n苏琪排在最末尾，竖起小耳朵仔细听。前面的一只小鸭子叫了一声“叽”，接着又是一声，声音沿着队伍一直传到最前面。很快，鸭妈妈的回应便飘了过来。叽一声，嘎一声。你叫我，我应你。\n\n鸭妈妈领着它们沿着平坦安全的岸边走。小脚丫踩在这里不会湿，湖水只是轻轻拍打着石头。苏琪发出了她的暗号，鸭妈妈的回应立刻传了回来。\n\n接着，高高的草丛向两边分开。队伍的前方出现了一个陡陡的泥巴坡。",
+        "s3": "小鸭子们拐上了一条弯弯曲曲的泥巴小路，一步一步，左一步、右一步地往上爬。\n\n“我才不需要走弯弯曲曲的路呢，”苏琪说，“直接往上爬更快。我就要这么走！”\n\n她大步向陡峭的泥坡上爬去。哎呀，小雨靴一滑！她“咚”的一声，一路滑到了最底下，一只小雨靴还“吧唧”一下，被深深地陷在了泥巴里。队伍摇摇摆摆地继续往前走，把她落在了后面。苏琪学着发出{line_sound}，可风一吹，就把声音吹得又细又远。\n\n她把耳朵贴在地面上。手指摸到了小小的脚印，每个脚印都有三个小脚趾，弯弯曲曲地沿着泥坡一路向上。",
+        "s4": "苏琪用力拔了拔小雨靴。“啵”的一声响，小雨靴拔出来啦！她把脚踩进那一个个有三个小脚趾的脚印里，学着小鸭子的样子，左一步、右一步、左一步，一路爬到了坡顶。\n\n队伍刚好走到水边。苏琪在队伍最后发出{line_sound}，她选好的声音立刻得到了鸭妈妈的回应。\n\n五只小鸭子一只接一只，摇摇晃晃地走进了浅水里，鸭妈妈紧紧守在它们身边。它们身上毛茸茸的、软乎乎的羽毛，像小船一样把它们托了起来。小脚丫在水面下划呀划，溅起亮闪闪的水花。这是它们第一次游泳，可它们已经会游啦！\n\n接着，花园里的水洼像银色的小草一样，在苏琪身边溅起水花。她又变回了原来的高高个子，站在大门旁。她的小雨靴上沾满了泥巴，雨水落在她的雨帽上。她又用力踩了一下水洼，就为了听听那好听的声音。"
+      },
+      "choice_points": {},
+      "choice_options": {},
+      "micro_interactions": {
+        "m1": {
+          "prompt": "鸭妈妈在等，整队摇摇晃晃的小鸭子也在等呢！苏琪需要一个属于自己的声音才能加入它们。她应该怎么叫呢？快说：“叽叽，叽叽，小鸭叽叽！”或者“轻轻地嘎嘎叫！”",
+          "options": [
+            {
+              "spoken_sentence": "叽叽，叽叽，小鸭叽叽！",
+              "match_keywords": [
+                "叽叽"
+              ],
+              "label": "像小鸭子一样叽叽叫",
+              "reaction": "苏琪发出了最轻最细的叽叽声，鸭妈妈温柔地嘎嘎叫着回应她。苏琪成功排在队伍最后啦！"
+            },
+            {
+              "spoken_sentence": "轻轻地嘎嘎叫！",
+              "match_keywords": [
+                "嘎嘎"
+              ],
+              "label": "像鸭妈妈一样嘎嘎叫",
+              "reaction": "苏琪试着学鸭妈妈，发出轻柔的嘎嘎声。鸭妈妈也嘎嘎叫着回应她，苏琪成功排在队伍最后啦！"
+            }
+          ]
+        },
+        "m2": {
+          "prompt": "苏琪一路滑到了最底下，她的小雨靴被粘在黏糊糊的泥巴里，动弹不得啦！小小的脚印在前面弯弯曲曲地向上延伸。她该怎么办呢？快说：“学小鸭子那样走！”或者“先歇一会儿！”",
+          "options": [
+            {
+              "spoken_sentence": "学小鸭子那样走！",
+              "match_keywords": [
+                "小鸭子",
+                "那样走"
+              ],
+              "label": "学小鸭子的办法",
+              "reaction": "对啦！苏琪扭了扭脚，把小雨靴拔了出来，然后把脚踩进那些小小的脚印里。她一步一步，慢慢往上爬。"
+            },
+            {
+              "spoken_sentence": "先歇一会儿！",
+              "match_keywords": [
+                "歇一会儿",
+                "喘口气"
+              ],
+              "label": "停下来，深呼吸",
+              "reaction": "真是个好主意。苏琪坐在泥巴里，深深地吸了一大口气，看着那些小小的脚印。现在，她准备好往上爬啦！"
+            }
+          ]
+        }
+      },
+      "callback_sentences": [
+        {
+          "segment_id": "s3",
+          "slot": "line_sound",
+          "template": "她大步向陡峭的泥坡上爬去。哎呀，小雨靴一滑！她“咚”的一声，一路滑到了最底下，一只小雨靴还“吧唧”一下，被深深地陷在了泥巴里。队伍摇摇摆摆地继续往前走，把她落在了后面。苏琪学着发出{line_sound}，可风一吹，就把声音吹得又细又远。",
+          "variants": {
+            "peep": "她大步向陡峭的泥坡上爬去。哎呀，小雨靴一滑！她“咚”的一声，一路滑到了最底下，一只小雨靴还“吧唧”一下，被深深地陷在了泥巴里。队伍摇摇摆摆地继续往前走，把她落在了后面。苏琪学着发出叽叽的叫声，可风一吹，就把声音吹得又细又远。",
+            "soft quack": "她大步向陡峭的泥坡上爬去。哎呀，小雨靴一滑！她“咚”的一声，一路滑到了最底下，一只小雨靴还“吧唧”一下，被深深地陷在了泥巴里。队伍摇摇摆摆地继续往前走，把她落在了后面。苏琪学着发出轻柔的嘎嘎声，可风一吹，就把声音吹得又细又远。"
+          }
+        },
+        {
+          "segment_id": "s4",
+          "slot": "line_sound",
+          "template": "队伍刚好走到水边。苏琪在队伍最后发出{line_sound}，她选好的声音立刻得到了鸭妈妈的回应。",
+          "variants": {
+            "peep": "队伍刚好走到水边。苏琪在队伍最后发出叽叽的叫声，她选好的声音立刻得到了鸭妈妈的回应。",
+            "soft quack": "队伍刚好走到水边。苏琪在队伍最后发出轻柔的嘎嘎声，她选好的声音立刻得到了鸭妈妈的回应。"
+          }
+        }
+      ],
+      "translator": "translate=vertex/gemini-3.5-flash, revise=openrouter/deepseek/deepseek-v3.2, date=2026-12-16, fixes=26",
+      "revision_meta": {
+        "date": "2026-12-16",
+        "translate_model": "vertex/gemini-3.5-flash",
+        "revise_model": "openrouter/deepseek/deepseek-v3.2",
+        "issues_fixed": 26
+      }
+    },
+    "hi": {
+      "title": "कतार में सबसे पीछे सुकी",
+      "spine": "सुकी बत्तख के बच्चों की कतार में सबसे पीछे रहकर अकेले तालाब तक जाना चाहती है, और जब कीचड़ की खड़ी चढ़ाई उसे रोक देती है, तो वह अपने कानों और हाथों की मदद से बत्तखों का रास्ता ढूँढ लेती है।",
+      "slots": {
+        "line_sound": "पीप"
+      },
+      "slot_variants": {
+        "line_sound": {
+          "peep": "पीप",
+          "soft quack": "धीमी-सी क्वैक"
+        }
+      },
+      "segments": {
+        "s1": "बगीचे के फाटक पर टप-टप बारिश हो रही थी, और सुकी ने अपने बूट से पानी के बड़े से गड्ढे में छपाक से पैर मारा! पानी की बौछार इतनी ऊँची उठी, जैसे चाँदी की चमकीली घास हो। जब पानी नीचे गिरा, तो दुनिया बहुत बड़ी हो गई थी, और सुकी तालाब के किनारे एक नन्ही बत्तख जितनी छोटी-सी हो गई थी, जहाँ सरकंडे किसी जंगल की तरह सरसरा रहे थे।\n\nकिनारे पर, बत्तख माँ अपने बच्चों को पानी की तरफ़ उनकी पहली सैर पर ले जाने के लिए इकट्ठा कर रही थीं। पाँच रोएँदार, नन्हे बत्तख के बच्चे डगमगाते हुए एक कतार में खड़े हो गए—एक, दो, तीन, चार, पाँच।\n\n\"मैं सबसे पीछे चलूँगी,\" सुकी ने कहा। \"कतार में सबसे पीछे रहना बहुत बड़ा काम है। मैं यह कर सकती हूँ!\"\n\nबत्तख माँ ने अपनी प्यारी भूरी आँख सुकी की तरफ़ घुमाई। वह रुक गईं। पूरी कतार भी इंतज़ार करने लगी। सुकी ने अपनी आवाज़ निकालने के लिए मुँह खोला।",
+        "s2": "जो आवाज़ उन्होंने चुनी थी, वह चारों तरफ़ गूँज उठी, और बत्तख माँ ने आगे से पुकारकर उसका जवाब दिया। डगमगाती हुई कतार आगे चल पड़ी, कंकड़-पत्थरों वाले किनारे पर जहाँ छोटे-छोटे पैरों के नीचे कंकड़ खट-खट बज रहे थे।\n\nसबसे पीछे से, सुकी कान लगाकर सुन रही थी। उसके ठीक आगे वाले बच्चे ने पीप किया, फिर उसके आगे वाले ने... और इस तरह आवाज़ पूरी कतार से होती हुई आगे तक गई। फिर माँ का जवाब तैरता हुआ वापस आया। पीप, और फिर जवाब। पुकार, और फिर जवाब।\n\nबत्तख माँ उन्हें किनारे के सुरक्षित और समतल रास्ते से ले जा रही थीं, जहाँ छोटे पैर सूखे रहते हैं और पानी सिर्फ़ पत्थरों को छूकर निकल जाता है। सुकी ने अपनी आवाज़ लगाई। जवाब वापस आया।\n\nतभी लंबी घास के बीच से रास्ता खुला। कतार के ठीक सामने कीचड़ की एक खड़ी चढ़ाई थी।",
+        "s3": "बत्तख के बच्चे एक छोटे से रास्ते पर मुड़ गए जो कीचड़ में टेढ़ा-मेढ़ा ऊपर जा रहा था, छोटे-छोटे कदम इधर-उधर रखते हुए।\n\n\"मुझे इस टेढ़े-मेढ़े रास्ते की ज़रूरत नहीं है,\" सुकी ने कहा। \"सीधे ऊपर जाना ज़्यादा तेज़ है। मैं तो इसी रास्ते से जाऊँगी!\"\n\nवह कीचड़ की उस खड़ी चढ़ाई पर सीधे ऊपर चढ़ने लगी। उसके बूट फिसल गए। वह धड़ाम से नीचे फिसलती चली गई, बिल्कुल नीचे तक, और उसका एक बूट धीरे से 'गड़प' की आवाज़ के साथ कीचड़ में गहरा धँस गया। कतार उसके बिना ही आगे बढ़ती गई। सुकी ने {line_sound} की आवाज़ निकाली, लेकिन हवा के झोंके में वह खो गई।\n\nउसने अपना कान ज़मीन से सटा दिया। उसकी उँगलियों को छोटे-छोटे पैरों के निशान मिले—तीन-तीन नन्हीं उँगलियों वाले निशान, जो टेढ़े-मेढ़े रास्तों से होते हुए चढ़ाई पर ऊपर जा रहे थे।",
+        "s4": "सुकी ने अपने बूट को ज़ोर से खींचा। वह 'चप' की आवाज़ के साथ बाहर निकल आया! उसने अपने पैर उन तीन उँगलियों वाले छोटे निशानों पर रखे और बत्तखों की तरह टेढ़े-मेढ़े कदम बढ़ाते हुए, बिल्कुल ऊपर तक चढ़ गई।\n\nकतार बस पानी तक पहुँच ही रही थी। सुकी ने पीछे से {line_sound} की आवाज़ लगाई, और माँ की तरफ़ से उसे वही आवाज़ वापस सुनाई दी।\n\nएक-एक करके, पाँचों बच्चे डगमगाते हुए उथले पानी में उतर गए, और माँ बिल्कुल उनके पास थीं। उनके रोएँदार, मुलायम पंख उन्हें छोटी नावों की तरह पानी के ऊपर संभाले हुए थे। पानी के नीचे उनके नन्हे पैर चलने लगे। पानी की बूँदें चमक उठीं। यह उनकी सबसे पहली तैराकी थी, और वे इसे अभी से कर पा रहे थे!\n\nतभी बगीचे के गड्ढे का पानी सुकी के चारों तरफ़ चाँदी की घास की तरह उछला और उसे वापस बड़ा बनाकर फाटक के पास खड़ा कर दिया। उसके बूट कीचड़ से सने थे। उसकी हुड पर बारिश की बूँदें टपक रही थीं। उसने गड्ढे में एक बार फिर पैर मारा, बस उसकी आवाज़ सुनने के लिए।"
+      },
+      "choice_points": {},
+      "choice_options": {},
+      "micro_interactions": {
+        "m1": {
+          "prompt": "बत्तख माँ इंतज़ार कर रही हैं, और पूरी डगमगाती कतार भी इंतज़ार कर रही है! सुकी को उनके साथ शामिल होने के लिए अपनी खुद की एक आवाज़ चाहिए। उसे क्या कहना चाहिए? कहो: \"पीप, पीप, नन्ही पीप!\" या \"एक प्यारी-सी धीमी क्वैक!\"",
+          "options": [
+            {
+              "spoken_sentence": "पीप, पीप, नन्ही पीप!",
+              "match_keywords": [
+                "पीप",
+                "peep"
+              ],
+              "label": "बत्तख के बच्चे की तरह पीप करो",
+              "reaction": "सुकी ने अपनी सबसे छोटी पीप की आवाज़ निकाली, और बत्तख माँ ने एक प्यारी-सी क्वैक के साथ जवाब दिया। कतार में सबसे पीछे की जगह सुकी को मिल गई!"
+            },
+            {
+              "spoken_sentence": "एक प्यारी-सी धीमी क्वैक!",
+              "match_keywords": [
+                "क्वैक",
+                "quack"
+              ],
+              "label": "माँ की तरह क्वैक करो",
+              "reaction": "सुकी ने माँ की तरह ही एक प्यारी-सी धीमी क्वैक करने की कोशिश की। बत्तख माँ ने भी वापस क्वैक किया, और कतार में सबसे पीछे की जगह सुकी को मिल गई!"
+            }
+          ]
+        },
+        "m2": {
+          "prompt": "सुकी फिसलकर बिल्कुल नीचे आ गई, और उसका बूट उस दलदली कीचड़ में फँस गया है! छोटे-छोटे पैरों के निशान उसके आगे टेढ़े-मेढ़े ऊपर जा रहे हैं। उसे क्या करना चाहिए? कहो: \"बत्तखों की तरह फिर से कोशिश करो!\" या \"पहले एक गहरी साँस लो!\"",
+          "options": [
+            {
+              "spoken_sentence": "बत्तखों की तरह फिर से कोशिश करो!",
+              "match_keywords": [
+                "कोशिश",
+                "बत्तख",
+                "try",
+                "again"
+              ],
+              "label": "बत्तखों की तरह कोशिश करो",
+              "reaction": "हाँ! सुकी ने हिला-डुलाकर अपना बूट बाहर निकाला और अपने पैर ठीक उन छोटे निशानों पर रख दिए। वह छोटे-छोटे कदम बढ़ाते हुए ऊपर चढ़ने लगी।"
+            },
+            {
+              "spoken_sentence": "पहले एक गहरी साँस लो!",
+              "match_keywords": [
+                "साँस",
+                "breath"
+              ],
+              "label": "रुककर साँस लो",
+              "reaction": "यह बहुत अच्छा विचार है। सुकी कीचड़ में बैठ गई, एक गहरी साँस ली, और उन छोटे-छोटे निशानों को देखा। अब वह चढ़ने के लिए तैयार है।"
+            }
+          ]
+        }
+      },
+      "callback_sentences": [
+        {
+          "segment_id": "s3",
+          "slot": "line_sound",
+          "template": "वह कीचड़ की उस खड़ी चढ़ाई पर सीधे ऊपर चढ़ने लगी। उसके बूट फिसल गए। वह धड़ाम से नीचे फिसलती चली गई, बिल्कुल नीचे तक, और उसका एक बूट धीरे से 'गड़प' की आवाज़ के साथ कीचड़ में गहरा धँस गया। कतार उसके बिना ही आगे बढ़ती गई। सुकी ने {line_sound} की आवाज़ निकाली, लेकिन हवा के झोंके में वह खो गई।",
+          "variants": {
+            "peep": "वह कीचड़ की उस खड़ी चढ़ाई पर सीधे ऊपर चढ़ने लगी। उसके बूट फिसल गए। वह धड़ाम से नीचे फिसलती चली गई, बिल्कुल नीचे तक, और उसका एक बूट धीरे से 'गड़प' की आवाज़ के साथ कीचड़ में गहरा धँस गया। कतार उसके बिना ही आगे बढ़ती गई। सुकी ने पीप की आवाज़ निकाली, लेकिन हवा के झोंके में वह खो गई।",
+            "soft quack": "वह कीचड़ की उस खड़ी चढ़ाई पर सीधे ऊपर चढ़ने लगी। उसके बूट फिसल गए। वह धड़ाम से नीचे फिसलती चली गई, बिल्कुल नीचे तक, और उसका एक बूट धीरे से 'गड़प' की आवाज़ के साथ कीचड़ में गहरा धँस गया। कतार उसके बिना ही आगे बढ़ती गई। सुकी ने धीमी-सी क्वैक की आवाज़ निकाली, लेकिन हवा के झोंके में वह खो गई।"
+          }
+        },
+        {
+          "segment_id": "s4",
+          "slot": "line_sound",
+          "template": "कतार बस पानी तक पहुँच ही रही थी। सुकी ने पीछे से {line_sound} की आवाज़ लगाई, और माँ की तरफ़ से उसे वही आवाज़ वापस सुनाई दी।",
+          "variants": {
+            "peep": "कतार बस पानी तक पहुँच ही रही थी। सुकी ने पीछे से पीप की आवाज़ लगाई, और माँ की तरफ़ से उसे वही आवाज़ वापस सुनाई दी।",
+            "soft quack": "कतार बस पानी तक पहुँच ही रही थी। सुकी ने पीछे से धीमी-सी क्वैक की आवाज़ लगाई, और माँ की तरफ़ से उसे वही आवाज़ वापस सुनाई दी।"
+          }
+        }
+      ],
+      "translator": "translate=vertex/gemini-3.5-flash, revise=vertex/gemini-3.5-flash, date=2026-12-17, fixes=7",
+      "revision_meta": {
+        "date": "2026-12-17",
+        "translate_model": "vertex/gemini-3.5-flash",
+        "revise_model": "vertex/gemini-3.5-flash",
+        "issues_fixed": 7
+      }
+    },
+    "es": {
+      "title": "Suki al final de la fila",
+      "spine": "Suki quiere caminar al final de la fila de patitos hasta llegar al agua ella sola. Cuando la empinada orilla llena de lodo la hace resbalar, encuentra el camino de los patitos usando sus propios oídos y manos.",
+      "slots": {
+        "line_sound": "pío"
+      },
+      "slot_variants": {
+        "line_sound": {
+          "peep": "pío",
+          "soft quack": "cuac suave"
+        }
+      },
+      "segments": {
+        "s1": "La lluvia caía sobre la reja del jardín y la bota de Suki pisó el gran charco con un fuerte ¡pum! El agua saltó tan alto como el pasto plateado. Al caer las gotas, el mundo se volvió enorme. ¡Suki se había encogido! Ahora era tan pequeña como un patito al lado de un estanque, donde los juncos susurraban como un bosque.\n\nEn la orilla, Mamá Pata reunía a sus bebés para su primer paseo hacia el agua. Cinco patitos esponjosos se acomodaron en una fila tambaleante: uno, dos, tres, cuatro y cinco.\n\n—Yo puedo ir al final —dijo Suki—. Cuidar el final de la fila es un trabajo muy importante. ¡Yo puedo hacerlo!\n\nMamá Pata miró a Suki con su tierno ojo marrón. Esperó. La fila también esperaba. Suki abrió la boca para hacer su sonido.",
+        "s2": "El sonido que eligieron resonó alegre y fuerte, y Mamá Pata respondió con un llamado desde adelante. La fila se puso en marcha, contoneándose sobre la orilla de piedras que hacían clic, clic bajo sus patitas.\n\nDesde el final de la fila, Suki escuchó con mucha atención. Un pío subió desde el patito de adelante, y luego otro, viajando por toda la fila. Y la respuesta de Mamá llegó flotando de regreso. Pío, y luego la respuesta. Llamado, y luego la respuesta.\n\nMamá Pata los guio por la orilla plana y segura, donde las patitas se quedaban secas y el agua solo acariciaba las piedras. Suki hizo su señal. Y la respuesta llegó de vuelta.\n\nDe pronto, el pasto alto se abrió. Frente a ellos apareció una subida empinada y llena de lodo.",
+        "s3": "Los patitos tomaron un senderito que subía por el lodo en zigzag, dando pasitos de lado a lado.\n\n—No necesito el camino con curvas —dijo Suki—. Ir directo hacia arriba es más rápido. ¡Yo lo haré por aquí!\n\nSubió marchando por el lodo empinado. Pero sus botas resbalaron. ¡Pum! Se deslizó hasta abajo, y una de sus botas quedó atrapada en el lodo con un lento... ¡gluup! La fila siguió avanzando sin ella. Suki hizo su {line_sound}, pero el viento se lo llevó.\n\nApoyó la oreja contra el suelo. Con sus dedos, encontró unas huellas diminutas de tres deditos cada una, que subían por la ladera en zigzag.",
+        "s4": "Suki tiró con fuerza de su bota. ¡Y salió libre con un fuerte chof! Colocó sus pies dentro de las huellas diminutas de tres deditos y subió al estilo de los patitos: zig, zag, zig, ¡hasta llegar a la cima!\n\nLa fila apenas estaba llegando al agua. Suki hizo un {line_sound} desde atrás, y la respuesta de Mamá llegó flotando de regreso.\n\nUno a uno, los cinco bebés se metieron al agua en la orilla poco profunda, con Mamá justo a su lado. Su plumón esponjoso, esas suaves plumas de bebé, los hacía flotar como barquitos. Sus patitas pataleaban bajo el agua y las salpicaduras brillaban. ¡Era su primer chapuzón, y ya sabían nadar muy bien!\n\nEntonces, el charco del jardín salpicó alrededor de Suki como pasto plateado y la dejó allí, grande otra vez, junto a la reja. Tenía las botas llenas de lodo y la lluvia caía sobre su capucha. Pisó el charco con fuerza una vez más, solo para escuchar el ¡pum! de nuevo."
+      },
+      "choice_points": {},
+      "choice_options": {},
+      "micro_interactions": {
+        "m1": {
+          "prompt": "¡Mamá Pata está esperando, y toda la fila de patitos también! Suki necesita su propio sonido para unirse a ellos. ¿Qué debería decir? Di: «¡Pío, pío, pequeño pío!» o «¡Un cuac muy suave!»",
+          "options": [
+            {
+              "spoken_sentence": "¡Pío, pío, pequeño pío!",
+              "match_keywords": [
+                "pío",
+                "pio"
+              ],
+              "label": "Piar como un patito",
+              "reaction": "¡Suki hace su pío más pequeñito y Mamá Pata le responde con un cuac suave! ¡El final de la fila ya es de Suki!"
+            },
+            {
+              "spoken_sentence": "¡Un cuac muy suave!",
+              "match_keywords": [
+                "cuac"
+              ],
+              "label": "Graznar como Mamá",
+              "reaction": "Suki intenta hacer un cuac muy suave, justo como el de Mamá. ¡Mamá Pata le responde con otro cuac y el final de la fila ya es de Suki!"
+            }
+          ]
+        },
+        "m2": {
+          "prompt": "¡Suki se deslizó hasta abajo y su bota se quedó atrapada en el lodo! Las huellitas suben en zigzag delante de ella. ¿Qué debería hacer? Di: «¡Inténtalo otra vez, al estilo de los patitos!» o «¡Respira hondo primero!»",
+          "options": [
+            {
+              "spoken_sentence": "¡Inténtalo otra vez, al estilo de los patitos!",
+              "match_keywords": [
+                "intenta",
+                "otra",
+                "patito",
+                "patitos"
+              ],
+              "label": "Intentarlo al estilo de los patitos",
+              "reaction": "¡Eso es! Suki saca su bota con fuerza y pone sus pies justo dentro de esas huellas diminutas. ¡Y así sube, pasito a pasito!"
+            },
+            {
+              "spoken_sentence": "¡Respira hondo primero!",
+              "match_keywords": [
+                "respira",
+                "aire",
+                "hondo"
+              ],
+              "label": "Pausar y respirar",
+              "reaction": "¡Qué buena idea! Suki se sienta en el lodo, respira hondo y mira las huellas diminutas. ¡Ahora sí está lista para subir!"
+            }
+          ]
+        }
+      },
+      "callback_sentences": [
+        {
+          "segment_id": "s3",
+          "slot": "line_sound",
+          "template": "Subió marchando por el lodo empinado. Pero sus botas resbalaron. ¡Pum! Se deslizó hasta abajo, y una de sus botas quedó atrapada en el lodo con un lento... ¡gluup! La fila siguió avanzando sin ella. Suki hizo su {line_sound}, pero el viento se lo llevó.",
+          "variants": {
+            "peep": "Subió marchando por el lodo empinado. Pero sus botas resbalaron. ¡Pum! Se deslizó hasta abajo, y una de sus botas quedó atrapada en el lodo con un lento... ¡gluup! La fila siguió avanzando sin ella. Suki hizo su pío, pero el viento se lo llevó.",
+            "soft quack": "Subió marchando por el lodo empinado. Pero sus botas resbalaron. ¡Pum! Se deslizó hasta abajo, y una de sus botas quedó atrapada en el lodo con un lento... ¡gluup! La fila siguió avanzando sin ella. Suki hizo su cuac suave, pero el viento se lo llevó."
+          }
+        },
+        {
+          "segment_id": "s4",
+          "slot": "line_sound",
+          "template": "La fila apenas estaba llegando al agua. Suki hizo un {line_sound} desde atrás, y la respuesta de Mamá llegó flotando de regreso.",
+          "variants": {
+            "peep": "La fila apenas estaba llegando al agua. Suki hizo un pío desde atrás, y la respuesta de Mamá llegó flotando de regreso.",
+            "soft quack": "La fila apenas estaba llegando al agua. Suki hizo un cuac suave desde atrás, y la respuesta de Mamá llegó flotando de regreso."
+          }
+        }
+      ],
+      "translator": "translate=vertex/gemini-3.5-flash, revise=vertex/gemini-3.5-flash, date=2026-12-17, fixes=16",
+      "revision_meta": {
+        "date": "2026-12-17",
+        "translate_model": "vertex/gemini-3.5-flash",
+        "revise_model": "vertex/gemini-3.5-flash",
+        "issues_fixed": 16
+      }
+    }
+  },
+  "cover_direction": {
+    "scene": "A fluffy, bright yellow duckling in side profile, its tiny bill slightly open as if peeping, with a single soft green leaf resting near its webbed foot.",
+    "mood": "Warm, gentle, and full of curious wonder; soft gouache textures, bright and inviting, never dark, scary, or cluttered.",
+    "topic_only": true,
+    "derived_by": "gemini-3.5-flash-plan-topic-first"
+  }
+}

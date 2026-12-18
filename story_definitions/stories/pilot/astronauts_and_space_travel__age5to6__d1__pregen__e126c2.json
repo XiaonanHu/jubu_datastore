@@ -1,0 +1,1476 @@
+{
+  "id": "story.astronauts_and_space_travel.age5to6.d1.pregen.e126c2",
+  "title": "The Wobbliest Star",
+  "age_band": "5-6",
+  "topics": {
+    "knowledge_domain": "knowledge_domain.astronauts_and_space_travel",
+    "sel_theme": null,
+    "value_lesson": null,
+    "story_element": null,
+    "secondary": []
+  },
+  "pattern": "journey",
+  "teller": "named_hero",
+  "tone": {
+    "dominant": "curious_wonder",
+    "accent": "big_adventure"
+  },
+  "spine": "A hand-folded paper star must travel from a bookshop counter to the station's outside porch rail, surviving launch, first float, and getting lost in a world where nothing falls down.",
+  "shape": "single_branch",
+  "slots": {
+    "fishing_tool": {
+      "role": "the pocket tool the child picked for Felix to carry on the flight",
+      "kind": "playthrough",
+      "ask_child": false,
+      "default": "tether cord loop",
+      "allowed_values": [
+        "tether cord loop",
+        "repair tape tab"
+      ]
+    }
+  },
+  "start_segment": "s1",
+  "segments": [
+    {
+      "id": "s1",
+      "text": "The gold envelope landed on the mat by the door with a fat, important thwack, right between a stack of old atlases and Bo's left slipper. Felix pounced on it before it even finished sliding. \"Pocket Astronauts,\" he read, doing his deepest announcer voice. \"Two spare seats. One rocket. Us.\"\n\nRule one was printed on the front in bouncy letters: up there, nothing stays where you put it — everything floats unless you clip it, strap it, or stick it. So at the counter Felix folded his star, creased it flat with his thumb, and taped one leg that came out stubbornly short. \"The wobbliest star,\" Bo said, patting it. \"It's my favourite one.\"\n\nThe launch squeezed them deep into their seats like a giant giving a hug, then — click — the engines cut, and every strap in the cabin floated up like slow seaweed. Bo's slipper sailed past his ear.\n\nA crew member drifted over, holding out two pocket tools. \"One for your thigh pocket, space cadet. Pick well.\" Felix hovered in front of the two tools, eyes bright.",
+      "next": {
+        "kind": "segment",
+        "id": "s2"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "Somersaults were the first order of business. Bo tucked his knees and spun like a slow barrel, and Felix pushed off the wall and bonked his head softly on the ceiling, which made them both laugh so hard they hiccupped.\n\nLunch was tortillas — flat, foldy tortillas — because bread crumbs float and get everywhere, so bread stays home. Felix chased his tortilla across the cabin as it tried to sail away like a delicious little kite. Bo squeezed applesauce from a pouch straight into his mouth, but one silver blob escaped and wobbled in the air between them. \"Don't eat my blob,\" Bo said. Then he ate it.\n\nWhen the space station grew big in the window, Felix unzipped his pouch to check on the star. His fingers found nothing. He patted the pouch. He turned it inside out. The star was gone — slipped out somewhere in a cabin where lost things never, ever fall to the floor.\n\nHis tummy went tight as a drum. \"Bo,\" he whispered.",
+      "next": {
+        "kind": "segment",
+        "id": "s3"
+      }
+    },
+    {
+      "id": "s3",
+      "text": "\"Lost things don't land,\" Bo said, very seriously, turning a full slow circle. \"They go... visiting.\"\n\nAnd then Bo pointed. On the wall, the air-return vent was wearing a fluttering beard of lost threads, a hair ribbon, and one very wobbly paper star, pressed flat and trembling. \"My star!\" Felix breathed. He stretched, but his arm was too short and the air kept teasing it sideways. Out came the {fishing_tool}. Carefully, carefully, he fished the star free, and Bo clamped it between both hands like a firefly.\n\nThen came the spacesuits, puffy and white, with gloves stiff as balloons. Felix clipped his tether to the porch rail before the hatch even opened — that was the rule — and Bo double-clicked the locks on Felix's backpack, because nobody can reach their own. Felix double-clicked Bo's right back. \"You're locked,\" they said together.\n\nThe hatch swung open on black with no floor and no ceiling. Bo went very small and very quiet. Felix's stiff glove opened, and there on his palm lay the clip.",
+      "next": {
+        "kind": "choice",
+        "id": "c1"
+      }
+    },
+    {
+      "id": "s4a",
+      "text": "Felix pulled himself out along the rail, hand over hand, knees wobbly inside the stiff suit. The black went on forever in every direction, and for a second his own tummy did a small flip. Then he found the porch rail, pressed the clip open with two stiff fingers, and snapped the wobbliest star onto it. Click. His star, hanging in space, one leg short, held on by a clip and a dream.\n\n\"You do it like this,\" Felix said over the radio, slow and clear. \"Clip your tether first. Then hand over hand. I've got you.\"\n\nBo watched every single move from the hatch. Then one mittened hand came out. Then the other. Hand over hand, Bo came along the rail, and Felix planted both boots wide and steadied him the whole way.\n\nBelow them, Earth slid from black to blue-gold, glowing like a night light the size of forever, with the far gray Moon beyond. The wobbliest star stayed clipped to the rail for their whole stay, the station's smallest rail-star — and when they flew home, it rode back in Felix's pouch with the clip's dent pressed into its short leg.",
+      "next": null
+    },
+    {
+      "id": "s4b",
+      "text": "Felix looked at the clip on his palm. He looked at Bo, small and quiet at the open hatch, with the whole floorless black behind him. Then Felix reached over and pressed the clip into Bo's stiff glove. \"You do it,\" he said. \"I'll hold your boots.\"\n\nBo's eyes went enormous. \"Me? The real one?\"\n\n\"Clip your tether first,\" Felix said, and he wrapped both arms around Bo's boots and held on like an anchor.\n\nHand over hand, Bo crept out along the porch rail. He pressed the stiff fingers closed around the clip, once, twice — and click, the wobbliest star snapped onto the rail, one leg short, hanging in space where nothing stays unless you clip it.\n\nBelow them, Earth slid from black to blue-gold, and the far gray Moon hung beyond it. Felix smiled, feeling warm all the way through. The wobbliest star stayed clipped to the rail for their whole stay, the station's smallest rail-star — and when they flew home, it rode back in Bo's pouch with the clip's dent pressed into its short leg.",
+      "next": null
+    }
+  ],
+  "choice_points": [
+    {
+      "id": "c1",
+      "rejoins": false,
+      "question": "Bo's helmet bumps gently against Felix's, and his voice comes small over the radio: \"You dreamed about it the whole way up, Felix. Is it your turn or mine?\" What do you think? Say: \"Felix should clip it first and show Bo how.\" or \"Bo should clip it and Felix should help.\"",
+      "options": [
+        {
+          "say_word": "Felix first",
+          "spoken_sentence": "Felix should clip it first and show Bo how.",
+          "match_keywords": [
+            "felix",
+            "first",
+            "show"
+          ],
+          "label": "Felix clips the star first so Bo can watch how it is done",
+          "tone_lean": "bold",
+          "curiosity_lean": "how_it_works",
+          "next_segment": "s4a",
+          "sets_slots": {}
+        },
+        {
+          "say_word": "Bo's turn",
+          "spoken_sentence": "Bo should clip it and Felix should help.",
+          "match_keywords": [
+            "bo",
+            "clip",
+            "help"
+          ],
+          "label": "Felix gives Bo the clip and the first place, and holds his boots",
+          "tone_lean": "gentle",
+          "curiosity_lean": "just_experience",
+          "next_segment": "s4b",
+          "sets_slots": {}
+        }
+      ]
+    }
+  ],
+  "micro_interactions": [
+    {
+      "id": "m1",
+      "after_segment": "s1",
+      "kind": "functional_callback",
+      "prompt": "Two pocket tools are floating right in front of Felix, and you get to choose which one rides in his thigh pocket all the way to the station. Say: \"Felix should take the tether cord loop.\" or \"Felix should take the repair tape tab.\"",
+      "options": [
+        {
+          "spoken_sentence": "Felix should take the tether cord loop.",
+          "match_keywords": [
+            "tether",
+            "cord",
+            "loop"
+          ],
+          "label": "tether cord loop",
+          "sets_slots": {
+            "fishing_tool": "tether cord loop"
+          },
+          "scout_signal": null,
+          "reaction": "Zip — the tether cord loop slides into Felix's thigh pocket, snug and ready. If anything tries to float away up there, he has a catcher now."
+        },
+        {
+          "spoken_sentence": "Felix should take the repair tape tab.",
+          "match_keywords": [
+            "repair",
+            "tape",
+            "tab"
+          ],
+          "label": "repair tape tab",
+          "sets_slots": {
+            "fishing_tool": "repair tape tab"
+          },
+          "scout_signal": null,
+          "reaction": "Zip — the shiny repair tape tab slides into Felix's thigh pocket, sticky side covered and ready. If anything needs grabbing or mending up there, he is set."
+        }
+      ],
+      "prompt_draft": "The crew member is holding out two pocket tools for the flight, and you get to pick for Felix. Say: 'Felix should take the tether cord loop.' or 'Felix should take the repair tape tab.'"
+    },
+    {
+      "id": "m2",
+      "after_segment": "s2",
+      "kind": "developmental_probe",
+      "prompt": "Felix's pouch is empty, the star is somewhere in the floating cabin, and his whisper just came out wobbly. What should he do? Say: \"I think Felix should tell Bo right away.\" or \"I think Felix should look alone a little first.\"",
+      "options": [
+        {
+          "spoken_sentence": "I think Felix should tell Bo right away.",
+          "match_keywords": [
+            "tell",
+            "bo",
+            "away"
+          ],
+          "label": "tell Bo and ask for help",
+          "sets_slots": {},
+          "scout_signal": "speaks_up_and_shares_the_problem",
+          "reaction": "Felix gulps and says it out loud — and Bo's eyes go round and start scanning the cabin at once. Two lookers are faster than one."
+        },
+        {
+          "spoken_sentence": "I think Felix should look alone a little first.",
+          "match_keywords": [
+            "look",
+            "alone",
+            "first"
+          ],
+          "label": "search quietly by himself first",
+          "sets_slots": {},
+          "scout_signal": "tries_quietly_on_his_own_first",
+          "reaction": "Felix peeks under straps and behind his seat, quiet as he can — but the cabin is big and the star is small, and Bo soon notices his friend's worried face and joins the hunt."
+        }
+      ],
+      "developmental_domain": "mistake_repair",
+      "erikson_stage": "initiative_vs_guilt",
+      "prompt_draft": "Oh no — the star is gone and Felix's tummy feels tight. What should he do? Say: 'I think Felix should tell Bo right away.' or 'I think Felix should look alone a little first.'"
+    }
+  ],
+  "callback_sentences": [
+    {
+      "segment_id": "s3",
+      "slot": "fishing_tool",
+      "template": "Out came the {fishing_tool}.",
+      "variants": {
+        "tether cord loop": "Out came the tether cord loop.",
+        "repair tape tab": "Out came the repair tape tab."
+      }
+    }
+  ],
+  "status": "draft",
+  "build_record": {
+    "request": {
+      "topic": "knowledge_domain.astronauts_and_space_travel",
+      "topic_tier": "curriculum",
+      "parent_topic": null,
+      "age_band": "5-6",
+      "age": 6,
+      "shape": "single_branch",
+      "include_micro_interactions": true,
+      "family_context": "none — library story for everyone",
+      "seed": 22
+    },
+    "prompt_version": "segment_writing_v3.5+plan_once_v7e",
+    "pattern_choice": {
+      "chosen": "journey",
+      "why": "plan-once: The trip itself — launch, first float, floating lunch, suiting up, the porch rail — is the plot, and each stage brings the next marvel and the next real rule of the world.",
+      "backup": "journey",
+      "candidates": []
+    },
+    "tone_choice": {
+      "chosen": {
+        "dominant": "curious_wonder",
+        "accent": "big_adventure"
+      },
+      "accent_carrier": "the launch",
+      "why": "house world tone (curious_wonder)"
+    },
+    "teller_choice": {
+      "chosen": "named_hero",
+      "why": "chosen by the planner in the plan-once call, from the tellers the cast allows: ['named_hero']"
+    },
+    "value_decision": {
+      "included": false
+    },
+    "cast": [
+      {
+        "id": "felix",
+        "role_in_story": "Pocket Astronaut who folds the wobbly paper star and carries it all the way to the open hatch",
+        "want_here": "Clip his paper star to the station's porch rail with his own hand on the junior spacewalk",
+        "function": "the_lead",
+        "enters_in": "s1"
+      },
+      {
+        "id": "bo",
+        "role_in_story": "Fellow Pocket Astronaut who spots the filter grille's fluttering secret, then goes small and quiet at the open hatch",
+        "want_here": "See Earth from outside with his own eyes",
+        "function": "asks_the_choice",
+        "enters_in": "s1"
+      }
+    ],
+    "materials": {
+      "selected": [
+        "On a spaceship everything floats unless it is clipped, strapped, or stuck down (moment: s1-s2, rule one from the envelope comes true as straps, pouches, and lunch drift loose around Felix).",
+        "Astronauts eat tortillas and squeeze-pouch applesauce because floating bread crumbs would get everywhere (moment: s2 lunch, Felix chases a folding tortilla that tries to sail away).",
+        "Lost things in a space station ride the moving cabin air and end up stuck on the air-return filter grille (moment: s3, Bo spots the grille wearing a fluttering beard of lost threads and Felix fishes his star free).",
+        "Spacesuit gloves are stiff like balloons, and astronauts buddy-check each other because nobody can reach their own backpack (moment: s3 suiting up, the double-click check before the hatch opens)."
+      ],
+      "gathered_but_unused": []
+    },
+    "safety_beat": "In s3 the buddy check shows calm competence: tethers are clipped to the rail before the hatch opens, and each spacesuit is double-click checked by a friend because nobody can reach their own backpack.",
+    "motif": "a paper star with one short leg",
+    "shelf_at_build_time": [
+      {
+        "story_id": "story.astronauts_and_space_travel.age7to8.d1.pregen.75c294",
+        "title": "The Runaway Juice Bubble",
+        "pattern": "problem_and_fix",
+        "teller": "named_hero",
+        "tone_dominant": "curious_wonder",
+        "tone_accent": "silly",
+        "cast": [
+          "rafi",
+          "juno"
+        ],
+        "soul": "courage"
+      }
+    ],
+    "authored_by": "generated by plan-once (one planning call) + the pipeline's prose stages (storytelling.generation.plan_once)",
+    "polish_pass": {
+      "applied": false,
+      "reason": "polish disabled in config",
+      "drafts_before_polish": {
+        "s1": "The gold envelope landed on the doormat with a fat, important thwack, right between a stack of old atlases and Bo's left slipper. Felix pounced on it before it even finished sliding. \"Pocket Astronauts,\" he read, doing his deepest announcer voice. \"Two spare seats. One rocket. Us.\"\n\nRule one was printed on the front in bouncy letters: up there, nothing stays where you put it — everything floats unless you clip it, strap it, or stick it. So at the counter Felix folded his star, creased it flat with his thumb, and taped one leg that came out stubbornly short. \"The wobbliest star,\" Bo said, patting it. \"It's my favourite one.\"\n\nThe launch squeezed them deep into their seats like a giant giving a hug, then — click — the engines cut, and every strap in the cabin floated up like slow seaweed. Bo's slipper sailed past his ear.\n\nA crew member drifted over, holding out two pocket tools. \"One for your thigh pocket, space cadet. Pick well.\" Felix reached for the {fishing_tool}.",
+        "s2": "Somersaults were the first order of business. Bo tucked his knees and spun like a slow barrel, and Felix pushed off the wall and bonked his head softly on the ceiling, which made them both laugh so hard they hiccupped.\n\nLunch was tortillas — flat, foldy tortillas — because bread crumbs float and get everywhere, so bread stays home. Felix chased his tortilla across the cabin as it tried to sail away like a delicious little kite, and Bo squeezed applesauce from a pouch straight into his mouth, and one silver blob escaped and wobbled in the air between them. \"Don't eat my blob,\" Bo said. Then he ate it.\n\nWhen the space station grew big in the window, Felix unzipped his pouch to check on the star. His fingers found nothing. He patted the pouch. He turned it inside out. The star was gone — slipped out somewhere in a cabin where lost things never, ever fall to the floor.\n\nHis tummy went tight as a drum. \"Bo,\" he whispered.",
+        "s3": "\"Lost things don't land,\" Bo said, very seriously, turning a full slow circle. \"They go... visiting.\"\n\nAnd then Bo pointed. On the wall, the air-return grille — the vent where the cabin's moving air gets sucked in and cleaned — was wearing a fluttering beard of lost threads, a hair ribbon, and one very wobbly paper star, pressed flat and trembling. \"My star!\" Felix breathed. He stretched, but his arm was too short and the air kept teasing it sideways. Out came the {fishing_tool}. Carefully, carefully, he fished the star free, and Bo clamped it between both hands like a firefly.\n\nThen came the spacesuits, puffy and white, with gloves stiff as balloons. Felix clipped his tether to the porch rail before the hatch even opened — that was the rule — and Bo double-clicked the locks on Felix's backpack, because nobody can reach their own. Felix double-clicked Bo's right back. \"You're locked,\" they said together.\n\nThe hatch swung open on black with no floor and no ceiling. Bo went very small and very quiet. Felix's stiff glove opened, and there on his palm lay the clip.",
+        "s4a": "Felix pulled himself out along the rail, hand over hand, knees wobbly inside the stiff suit. The black went on forever in every direction, and for a second his own tummy did a small flip. Then he found the porch rail, pressed the clip open with two stiff fingers, and snapped the wobbliest star onto it. Click. His star, hanging in space, one leg short, held on by a clip and a dream.\n\n\"You do it like this,\" Felix said over the radio, slow and clear. \"Clip your tether first. Then hand over hand. I've got you.\"\n\nBo watched every single move from the hatch. Then one mittened hand came out. Then the other. Hand over hand, Bo came along the rail, and Felix planted both boots wide and steadied him the whole way.\n\nBelow them, Earth slid from black to blue-gold, glowing like a night light the size of forever, with the far gray Moon beyond. The wobbliest star stayed clipped to the rail for their whole stay, the station's smallest rail-star — and when they flew home, it rode back in Felix's pouch with the clip's dent pressed into its short leg.",
+        "s4b": "Felix looked at the clip on his palm. He looked at Bo, small and quiet at the open hatch, with the whole floorless black behind him. Then Felix reached over and pressed the clip into Bo's stiff glove. \"You do it,\" he said. \"I'll hold your boots.\"\n\nBo's eyes went enormous. \"Me? The real one?\"\n\n\"Clip your tether first,\" Felix said, and he wrapped both arms around Bo's boots and held on like an anchor.\n\nHand over hand, Bo crept out along the porch rail. He pressed the stiff fingers closed around the clip, once, twice — and click, the wobbliest star snapped onto the rail, one leg short, hanging in space where nothing stays unless you clip it.\n\nBelow them, Earth slid from black to blue-gold, and the far gray Moon hung beyond it. Felix's chest gave one small squeeze, and then something warmer, like soup on the inside. The wobbliest star stayed clipped to the rail for their whole stay, the station's smallest rail-star — and when they flew home, it rode back in Bo's pouch with the clip's dent pressed into its short leg."
+      }
+    },
+    "read_through": null,
+    "revision": {
+      "order": [
+        "facts",
+        "hard_words",
+        "sound"
+      ],
+      "not_in_story_before": [],
+      "uncommon_nominated": [
+        "doormat",
+        "thwack",
+        "slipper",
+        "pounced",
+        "bouncy",
+        "wobbliest",
+        "bonked",
+        "hiccupped",
+        "tortillas",
+        "foldy",
+        "tortilla",
+        "applesauce",
+        "blob",
+        "wobbled",
+        "unzipped",
+        "grille",
+        "fluttering",
+        "wobbly",
+        "firefly",
+        "spacesuits",
+        "puffy",
+        "tether",
+        "mittened",
+        "steadied",
+        "floorless",
+        "crept"
+      ],
+      "proper_nouns_nominated": [
+        "Bo's",
+        "Pocket Astronauts",
+        "Somersaults",
+        "Felix's",
+        "Then Felix"
+      ],
+      "keep_names": [
+        "Bo",
+        "Felix"
+      ],
+      "topic_words": [
+        "applesauce",
+        "astronaut",
+        "astronauts",
+        "backpack",
+        "balloons",
+        "crumbs",
+        "drift",
+        "envelope",
+        "felix",
+        "floats",
+        "fluttering",
+        "glimpse",
+        "grille",
+        "hatch",
+        "inherited",
+        "mortal",
+        "neighbours",
+        "pouch",
+        "pouches",
+        "spacecraft",
+        "spaceship",
+        "spacesuit",
+        "spacewalk",
+        "squeeze",
+        "stiff",
+        "stranded",
+        "strapped",
+        "straps",
+        "tortilla",
+        "tortillas"
+      ],
+      "before": {
+        "s1": "The gold envelope landed on the doormat with a fat, important thwack, right between a stack of old atlases and Bo's left slipper. Felix pounced on it before it even finished sliding. \"Pocket Astronauts,\" he read, doing his deepest announcer voice. \"Two spare seats. One rocket. Us.\"\n\nRule one was printed on the front in bouncy letters: up there, nothing stays where you put it — everything floats unless you clip it, strap it, or stick it. So at the counter Felix folded his star, creased it flat with his thumb, and taped one leg that came out stubbornly short. \"The wobbliest star,\" Bo said, patting it. \"It's my favourite one.\"\n\nThe launch squeezed them deep into their seats like a giant giving a hug, then — click — the engines cut, and every strap in the cabin floated up like slow seaweed. Bo's slipper sailed past his ear.\n\nA crew member drifted over, holding out two pocket tools. \"One for your thigh pocket, space cadet. Pick well.\" Felix reached for the {fishing_tool}.",
+        "s2": "Somersaults were the first order of business. Bo tucked his knees and spun like a slow barrel, and Felix pushed off the wall and bonked his head softly on the ceiling, which made them both laugh so hard they hiccupped.\n\nLunch was tortillas — flat, foldy tortillas — because bread crumbs float and get everywhere, so bread stays home. Felix chased his tortilla across the cabin as it tried to sail away like a delicious little kite, and Bo squeezed applesauce from a pouch straight into his mouth, and one silver blob escaped and wobbled in the air between them. \"Don't eat my blob,\" Bo said. Then he ate it.\n\nWhen the space station grew big in the window, Felix unzipped his pouch to check on the star. His fingers found nothing. He patted the pouch. He turned it inside out. The star was gone — slipped out somewhere in a cabin where lost things never, ever fall to the floor.\n\nHis tummy went tight as a drum. \"Bo,\" he whispered.",
+        "s3": "\"Lost things don't land,\" Bo said, very seriously, turning a full slow circle. \"They go... visiting.\"\n\nAnd then Bo pointed. On the wall, the air-return grille — the vent where the cabin's moving air gets sucked in and cleaned — was wearing a fluttering beard of lost threads, a hair ribbon, and one very wobbly paper star, pressed flat and trembling. \"My star!\" Felix breathed. He stretched, but his arm was too short and the air kept teasing it sideways. Out came the {fishing_tool}. Carefully, carefully, he fished the star free, and Bo clamped it between both hands like a firefly.\n\nThen came the spacesuits, puffy and white, with gloves stiff as balloons. Felix clipped his tether to the porch rail before the hatch even opened — that was the rule — and Bo double-clicked the locks on Felix's backpack, because nobody can reach their own. Felix double-clicked Bo's right back. \"You're locked,\" they said together.\n\nThe hatch swung open on black with no floor and no ceiling. Bo went very small and very quiet. Felix's stiff glove opened, and there on his palm lay the clip.",
+        "s4a": "Felix pulled himself out along the rail, hand over hand, knees wobbly inside the stiff suit. The black went on forever in every direction, and for a second his own tummy did a small flip. Then he found the porch rail, pressed the clip open with two stiff fingers, and snapped the wobbliest star onto it. Click. His star, hanging in space, one leg short, held on by a clip and a dream.\n\n\"You do it like this,\" Felix said over the radio, slow and clear. \"Clip your tether first. Then hand over hand. I've got you.\"\n\nBo watched every single move from the hatch. Then one mittened hand came out. Then the other. Hand over hand, Bo came along the rail, and Felix planted both boots wide and steadied him the whole way.\n\nBelow them, Earth slid from black to blue-gold, glowing like a night light the size of forever, with the far gray Moon beyond. The wobbliest star stayed clipped to the rail for their whole stay, the station's smallest rail-star — and when they flew home, it rode back in Felix's pouch with the clip's dent pressed into its short leg.",
+        "s4b": "Felix looked at the clip on his palm. He looked at Bo, small and quiet at the open hatch, with the whole floorless black behind him. Then Felix reached over and pressed the clip into Bo's stiff glove. \"You do it,\" he said. \"I'll hold your boots.\"\n\nBo's eyes went enormous. \"Me? The real one?\"\n\n\"Clip your tether first,\" Felix said, and he wrapped both arms around Bo's boots and held on like an anchor.\n\nHand over hand, Bo crept out along the porch rail. He pressed the stiff fingers closed around the clip, once, twice — and click, the wobbliest star snapped onto the rail, one leg short, hanging in space where nothing stays unless you clip it.\n\nBelow them, Earth slid from black to blue-gold, and the far gray Moon hung beyond it. Felix's chest gave one small squeeze, and then something warmer, like soup on the inside. The wobbliest star stayed clipped to the rail for their whole stay, the station's smallest rail-star — and when they flew home, it rode back in Bo's pouch with the clip's dent pressed into its short leg.",
+        "c1": "Bo's helmet bumps gently against Felix's, and his voice comes small over the radio: \"You dreamed about it the whole way up, Felix. Is it your turn or mine?\" What do you think? Say: \"Felix should clip it first and show Bo how.\" or \"Bo should clip it and Felix should help.\"",
+        "m1_prompt": "Two pocket tools are floating right in front of Felix, and you get to choose which one rides in his thigh pocket all the way to the station. Say: \"Felix should take the tether cord loop.\" or \"Felix should take the repair tape tab.\"",
+        "m1_r0": "Zip — the tether cord loop slides into Felix's thigh pocket, snug and ready. If anything tries to float away up there, he has a catcher now.",
+        "m1_r1": "Zip — the shiny repair tape tab slides into Felix's thigh pocket, sticky side covered and ready. If anything needs grabbing or mending up there, he is set.",
+        "m2_prompt": "Felix's pouch is empty, the star is somewhere in the floating cabin, and his whisper just came out wobbly. What should he do? Say: \"I think Felix should tell Bo right away.\" or \"I think Felix should look alone a little first.\"",
+        "m2_r0": "Felix gulps and says it out loud — and Bo's eyes go round and start scanning the cabin at once. Two lookers are faster than one.",
+        "m2_r1": "Felix peeks under straps and behind his seat, quiet as he can — but the cabin is big and the star is small, and Bo soon notices his friend's worried face and joins the hunt."
+      },
+      "facts": {
+        "fixes": [],
+        "extra": {
+          "notes": []
+        },
+        "applied": 0,
+        "refused": 0
+      },
+      "hard_words": {
+        "fixes": [
+          {
+            "unit": "s1",
+            "kind": "unfamiliar_word",
+            "problem": "A six-year-old may not know what a doormat is.",
+            "find": "The gold envelope landed on the doormat with a fat, important thwack, right between a stack of old atlases and Bo's left slipper.",
+            "replace": "The gold envelope landed on the mat by the door with a fat, important thwack, right between a stack of old atlases and Bo's left slipper.",
+            "applied": true,
+            "paragraph_before": "The gold envelope landed on the doormat with a fat, important thwack, right between a stack of old atlases and Bo's left slipper. Felix pounced on it before it even finished sliding. \"Pocket Astronauts,\" he read, doing his deepest announcer voice. \"Two spare seats. One rocket. Us.\"",
+            "paragraph_after": "The gold envelope landed on the mat by the door with a fat, important thwack, right between a stack of old atlases and Bo's left slipper. Felix pounced on it before it even finished sliding. \"Pocket Astronauts,\" he read, doing his deepest announcer voice. \"Two spare seats. One rocket. Us.\""
+          }
+        ],
+        "extra": {},
+        "applied": 1,
+        "refused": 0
+      },
+      "sound": {
+        "fixes": [
+          {
+            "unit": "s2",
+            "kind": "sound",
+            "problem": "A run-on sentence with too many conjunctions that leaves a reader breathless.",
+            "find": "Felix chased his tortilla across the cabin as it tried to sail away like a delicious little kite, and Bo squeezed applesauce from a pouch straight into his mouth, and one silver blob escaped and wobbled in the air between them.",
+            "replace": "Felix chased his tortilla across the cabin as it tried to sail away like a delicious little kite. Bo squeezed applesauce from a pouch straight into his mouth, but one silver blob escaped and wobbled in the air between them.",
+            "applied": true,
+            "paragraph_before": "Lunch was tortillas — flat, foldy tortillas — because bread crumbs float and get everywhere, so bread stays home. Felix chased his tortilla across the cabin as it tried to sail away like a delicious little kite, and Bo squeezed applesauce from a pouch straight into his mouth, and one silver blob escaped and wobbled in the air between them. \"Don't eat my blob,\" Bo said. Then he ate it.",
+            "paragraph_after": "Lunch was tortillas — flat, foldy tortillas — because bread crumbs float and get everywhere, so bread stays home. Felix chased his tortilla across the cabin as it tried to sail away like a delicious little kite. Bo squeezed applesauce from a pouch straight into his mouth, but one silver blob escaped and wobbled in the air between them. \"Don't eat my blob,\" Bo said. Then he ate it."
+          },
+          {
+            "unit": "s3",
+            "kind": "sound",
+            "problem": "The parenthetical definition sounds like a textbook and interrupts the flow for reading aloud.",
+            "find": "On the wall, the air-return grille — the vent where the cabin's moving air gets sucked in and cleaned — was wearing a fluttering beard of lost threads, a hair ribbon, and one very wobbly paper star, pressed flat and trembling.",
+            "replace": "On the wall, the air-return vent was wearing a fluttering beard of lost threads, a hair ribbon, and one very wobbly paper star, pressed flat and trembling.",
+            "applied": true,
+            "paragraph_before": "And then Bo pointed. On the wall, the air-return grille — the vent where the cabin's moving air gets sucked in and cleaned — was wearing a fluttering beard of lost threads, a hair ribbon, and one very wobbly paper star, pressed flat and trembling. \"My star!\" Felix breathed. He stretched, but his arm was too short and the air kept teasing it sideways. Out came the {fishing_tool}. Carefully, carefully, he fished the star free, and Bo clamped it between both hands like a firefly.",
+            "paragraph_after": "And then Bo pointed. On the wall, the air-return vent was wearing a fluttering beard of lost threads, a hair ribbon, and one very wobbly paper star, pressed flat and trembling. \"My star!\" Felix breathed. He stretched, but his arm was too short and the air kept teasing it sideways. Out came the {fishing_tool}. Carefully, carefully, he fished the star free, and Bo clamped it between both hands like a firefly."
+          },
+          {
+            "unit": "s4b",
+            "kind": "sound",
+            "problem": "A tacked-on physical-emotion cliché with an awkward simile.",
+            "find": "Felix's chest gave one small squeeze, and then something warmer, like soup on the inside.",
+            "replace": "Felix smiled, feeling warm all the way through.",
+            "applied": true,
+            "paragraph_before": "Below them, Earth slid from black to blue-gold, and the far gray Moon hung beyond it. Felix's chest gave one small squeeze, and then something warmer, like soup on the inside. The wobbliest star stayed clipped to the rail for their whole stay, the station's smallest rail-star — and when they flew home, it rode back in Bo's pouch with the clip's dent pressed into its short leg.",
+            "paragraph_after": "Below them, Earth slid from black to blue-gold, and the far gray Moon hung beyond it. Felix smiled, feeling warm all the way through. The wobbliest star stayed clipped to the rail for their whole stay, the station's smallest rail-star — and when they flew home, it rode back in Bo's pouch with the clip's dent pressed into its short leg."
+          }
+        ],
+        "extra": {},
+        "applied": 3,
+        "refused": 0
+      }
+    },
+    "choice_questions_written": {
+      "c1": "Bo's helmet bumps gently against Felix's, and his voice comes small over the radio: \"You dreamed about it the whole way up, Felix. Is it your turn or mine?\" What do you think? Say: \"Felix should clip it first and show Bo how.\" or \"Bo should clip it and Felix should help.\""
+    },
+    "endings_reask": {
+      "shared_before": 0,
+      "min_shared_trigger": 4,
+      "shared_after": null,
+      "taken": false
+    },
+    "length_reasks": [],
+    "plan_style": "short",
+    "plan_length": {
+      "words": {
+        "summary": 314,
+        "want": 64,
+        "tension": 66
+      },
+      "total_words": 444,
+      "over": [
+        "s1.summary (71 words, cap 32)",
+        "s1.want (15 words, cap 8)",
+        "s2.summary (49 words, cap 32)",
+        "s2.tension (14 words, cap 10)",
+        "s3.summary (66 words, cap 32)",
+        "s3.want (13 words, cap 8)",
+        "s3.tension (16 words, cap 10)",
+        "s4a.summary (67 words, cap 32)",
+        "s4a.want (17 words, cap 8)",
+        "s4b.summary (61 words, cap 32)",
+        "s4b.want (11 words, cap 8)",
+        "s4b.tension (14 words, cap 10)"
+      ]
+    },
+    "plan_check": null,
+    "plan_tournament": null,
+    "outline": {
+      "pattern": "journey",
+      "pattern_why": "The trip itself — launch, first float, floating lunch, suiting up, the porch rail — is the plot, and each stage brings the next marvel and the next real rule of the world.",
+      "teller": "named_hero",
+      "tone": {
+        "dominant": "curious_wonder",
+        "accent": "big_adventure"
+      },
+      "title": "The Wobbliest Star",
+      "opening_premise": "Once a year the orbiting station saves two spare seats on a crew rocket for the 'Pocket Astronauts,' and this summer the gold envelope drops through the letterbox of the secondhand bookshop where Felix and Bo live — rule one printed right on it: up there, nothing stays where you put it, everything floats unless you clip it, strap it, or stick it. Felix already knows his one pouch item: a paper star he folds and tapes at the counter, one leg stubbornly short, which he means to clip to the station's outside porch rail himself on the junior spacewalk.",
+      "spine": "A hand-folded paper star must travel from a bookshop counter to the station's outside porch rail, surviving launch, first float, and getting lost in a world where nothing falls down.",
+      "protagonist_want": "Clip his own folded paper star to the station's outside porch rail with his own hand during the junior spacewalk.",
+      "stakes_beat": {
+        "segment": "s2",
+        "cost": "The star slips out of Felix's pouch mid-flight and vanishes somewhere in the floating cabin — his made thing, gone, in a place where lost things never land on the floor.",
+        "undone_in": "s3"
+      },
+      "motif": "a paper star with one short leg",
+      "accent_carrier": "the launch",
+      "cast": [
+        {
+          "id": "felix",
+          "role_in_story": "Pocket Astronaut who folds the wobbly paper star and carries it all the way to the open hatch",
+          "want_here": "Clip his paper star to the station's porch rail with his own hand on the junior spacewalk",
+          "function": "the_lead",
+          "enters_in": "s1"
+        },
+        {
+          "id": "bo",
+          "role_in_story": "Fellow Pocket Astronaut who spots the filter grille's fluttering secret, then goes small and quiet at the open hatch",
+          "want_here": "See Earth from outside with his own eyes",
+          "function": "asks_the_choice",
+          "enters_in": "s1"
+        }
+      ],
+      "keepsake": {
+        "item": "the paper star",
+        "from": "made",
+        "why": "it hung on the porch rail for the whole stay and comes home with the clip's dent in one leg"
+      },
+      "soul": {
+        "theme": "wanting",
+        "both_true": "Felix wants the clipping moment with his whole heart, and that wanting can open his hand without disappearing.",
+        "how_it_lives": "Through s1 to s3 the wanting is the engine — folding the star, guarding it, fishing it back — and at the end of s3, at the open hatch, Felix sees Bo gone small and quiet while his own stiff glove opens with the clip on his palm. For Felix the want is fully felt at the exact moment it could become a gift, and whichever branch follows, the wanting was never wasted."
+      },
+      "slots": {
+        "fishing_tool": {
+          "role": "the pocket tool the child picked for Felix to carry on the flight",
+          "kind": "playthrough",
+          "ask_child": false,
+          "default": "tether cord loop",
+          "allowed_values": [
+            "tether cord loop",
+            "repair tape tab"
+          ]
+        }
+      },
+      "selected_materials": [
+        "On a spaceship everything floats unless it is clipped, strapped, or stuck down (moment: s1-s2, rule one from the envelope comes true as straps, pouches, and lunch drift loose around Felix).",
+        "Astronauts eat tortillas and squeeze-pouch applesauce because floating bread crumbs would get everywhere (moment: s2 lunch, Felix chases a folding tortilla that tries to sail away).",
+        "Lost things in a space station ride the moving cabin air and end up stuck on the air-return filter grille (moment: s3, Bo spots the grille wearing a fluttering beard of lost threads and Felix fishes his star free).",
+        "Spacesuit gloves are stiff like balloons, and astronauts buddy-check each other because nobody can reach their own backpack (moment: s3 suiting up, the double-click check before the hatch opens)."
+      ],
+      "segments": [
+        {
+          "id": "s1",
+          "summary": "The gold envelope makes Felix and Bo Pocket Astronauts, and rule one — everything floats unless you clip it, strap it, or stick it — is already coming true as launch squeezes them deep into their seats, the engines cut, and straps drift up around them. Felix's folded star rides in his pouch as a crew member offers each child one pocket tool for the flight, and Felix reaches to pick.",
+          "character_want": "Fold his star, ride the launch, and keep the star safe for the porch rail.",
+          "dramatic_tension": "Which one pocket tool should go in Felix's thigh pocket?"
+        },
+        {
+          "id": "s2",
+          "summary": "First-float somersaults and a lunch of tortillas and squeeze-applesauce — bread crumbs float, so bread stays home — carry them toward the station. When Felix unzips his pouch to check the star, it is gone: slipped out and adrift somewhere in a cabin where nothing falls to the floor.",
+          "character_want": "Find the star before they reach the station.",
+          "dramatic_tension": "His made thing is lost in a place where lost things never land anywhere."
+        },
+        {
+          "id": "s3",
+          "summary": "Bo spots the air-return grille wearing a fluttering beard of lost threads — lost things ride the cabin's moving air to the filter — and Felix fishes his star free with {fishing_tool}. Suiting up brings stiff balloon gloves and a double-click buddy check, then the hatch opens on floorless black, Bo goes very small and quiet, and Felix's glove opens with the clip on his palm.",
+          "character_want": "Get the star back, pass the buddy check, and reach the porch rail.",
+          "dramatic_tension": "Bo is frozen at the open hatch while Felix's whole dream sits in his open hand."
+        },
+        {
+          "id": "s4a",
+          "summary": "Felix tethers out and clips the star to the porch rail himself, knees wobbly in the stiff suit, while Bo watches every move from the hatch. Seeing it done safely, Bo comes hand-over-hand along the rail, Felix steadies his boots, and they watch Earth slide from black to blue-gold with the far gray Moon beyond — the wobbliest star now the station's smallest rail-star for their stay.",
+          "character_want": "Do the clipping so Bo can see exactly how it is done and dare to come out.",
+          "dramatic_tension": "Can watching Felix turn Bo's fear into one hand over the other?"
+        },
+        {
+          "id": "s4b",
+          "summary": "Felix puts the clip in Bo's glove and takes the dull helper job, holding Bo's boots steady while Bo presses the stiff fingers closed and clips the star to the rail. Earth slides from black to blue-gold below them, Felix's chest gives one small squeeze and then something warmer, and the wobbliest star becomes the station's smallest rail-star for their stay.",
+          "character_want": "Give Bo the first place and hold him steady through it.",
+          "dramatic_tension": "Can Felix let go of the moment he dreamed about the whole way up?"
+        }
+      ],
+      "choice_points": [
+        {
+          "id": "c1",
+          "rejoins": false,
+          "asked_by": "bo",
+          "question": "Bo's helmet bumps gently against Felix's, and his voice comes small over the radio: \"You dreamed about it the whole way up, Felix. Is it your turn or mine?\" What do you think? Say: \"Felix should clip it first and show Bo how.\" or \"Bo should clip it and Felix should help.\"",
+          "options": [
+            {
+              "say_word": "Felix first",
+              "spoken_sentence": "Felix should clip it first and show Bo how.",
+              "match_keywords": [
+                "felix",
+                "first",
+                "show"
+              ],
+              "label": "Felix clips the star first so Bo can watch how it is done",
+              "tone_lean": "bold",
+              "curiosity_lean": "how_it_works",
+              "next_segment": "s4a"
+            },
+            {
+              "say_word": "Bo's turn",
+              "spoken_sentence": "Bo should clip it and Felix should help.",
+              "match_keywords": [
+                "bo",
+                "clip",
+                "help"
+              ],
+              "label": "Felix gives Bo the clip and the first place, and holds his boots",
+              "tone_lean": "gentle",
+              "curiosity_lean": "just_experience",
+              "next_segment": "s4b"
+            }
+          ],
+          "question_draft": "Bo's helmet bumps Felix's and his voice comes small over the radio: 'You dreamed it the whole way up, Felix. Is it your turn or mine?' What do you think? Say: 'Felix should clip it first and show Bo how.' or 'Bo should clip it and Felix should help.'"
+        }
+      ],
+      "micro_interactions": [
+        {
+          "id": "m1",
+          "after_segment": "s1",
+          "kind": "functional_callback",
+          "prompt": "Two pocket tools are floating right in front of Felix, and you get to choose which one rides in his thigh pocket all the way to the station. Say: \"Felix should take the tether cord loop.\" or \"Felix should take the repair tape tab.\"",
+          "options": [
+            {
+              "spoken_sentence": "Felix should take the tether cord loop.",
+              "match_keywords": [
+                "tether",
+                "cord",
+                "loop"
+              ],
+              "label": "tether cord loop",
+              "sets_slots": {
+                "fishing_tool": "tether cord loop"
+              },
+              "scout_signal": null,
+              "reaction": "Zip — the tether cord loop slides into Felix's thigh pocket, snug and ready. If anything tries to float away up there, he has a catcher now."
+            },
+            {
+              "spoken_sentence": "Felix should take the repair tape tab.",
+              "match_keywords": [
+                "repair",
+                "tape",
+                "tab"
+              ],
+              "label": "repair tape tab",
+              "sets_slots": {
+                "fishing_tool": "repair tape tab"
+              },
+              "scout_signal": null,
+              "reaction": "Zip — the shiny repair tape tab slides into Felix's thigh pocket, sticky side covered and ready. If anything needs grabbing or mending up there, he is set."
+            }
+          ],
+          "prompt_draft": "The crew member is holding out two pocket tools for the flight, and you get to pick for Felix. Say: 'Felix should take the tether cord loop.' or 'Felix should take the repair tape tab.'"
+        },
+        {
+          "id": "m2",
+          "after_segment": "s2",
+          "kind": "developmental_probe",
+          "prompt": "Felix's pouch is empty, the star is somewhere in the floating cabin, and his whisper just came out wobbly. What should he do? Say: \"I think Felix should tell Bo right away.\" or \"I think Felix should look alone a little first.\"",
+          "options": [
+            {
+              "spoken_sentence": "I think Felix should tell Bo right away.",
+              "match_keywords": [
+                "tell",
+                "bo",
+                "away"
+              ],
+              "label": "tell Bo and ask for help",
+              "sets_slots": {},
+              "scout_signal": "speaks_up_and_shares_the_problem",
+              "reaction": "Felix gulps and says it out loud — and Bo's eyes go round and start scanning the cabin at once. Two lookers are faster than one."
+            },
+            {
+              "spoken_sentence": "I think Felix should look alone a little first.",
+              "match_keywords": [
+                "look",
+                "alone",
+                "first"
+              ],
+              "label": "search quietly by himself first",
+              "sets_slots": {},
+              "scout_signal": "tries_quietly_on_his_own_first",
+              "reaction": "Felix peeks under straps and behind his seat, quiet as he can — but the cabin is big and the star is small, and Bo soon notices his friend's worried face and joins the hunt."
+            }
+          ],
+          "developmental_domain": "mistake_repair",
+          "erikson_stage": "initiative_vs_guilt",
+          "prompt_draft": "Oh no — the star is gone and Felix's tummy feels tight. What should he do? Say: 'I think Felix should tell Bo right away.' or 'I think Felix should look alone a little first.'"
+        }
+      ],
+      "safety_beat": "In s3 the buddy check shows calm competence: tethers are clipped to the rail before the hatch opens, and each spacesuit is double-click checked by a friend because nobody can reach their own backpack.",
+      "cast_dropped": [],
+      "cast_left_out": [],
+      "plan_style": "short",
+      "story_mode": "wonder_leap",
+      "stakes_driver": "world_driven"
+    },
+    "protagonist_want": "Clip his own folded paper star to the station's outside porch rail with his own hand during the junior spacewalk.",
+    "stakes_beat": {
+      "segment": "s2",
+      "cost": "The star slips out of Felix's pouch mid-flight and vanishes somewhere in the floating cabin — his made thing, gone, in a place where lost things never land on the floor.",
+      "undone_in": "s3"
+    },
+    "resolution": "late",
+    "story_mode": "wonder_leap",
+    "stakes_driver": "world_driven",
+    "story_energy": null,
+    "segment_word_ceiling": 238,
+    "pattern_candidates": [
+      "journey",
+      "romp",
+      "mystery"
+    ],
+    "premise_first": true,
+    "premise_text": null,
+    "echo_context": {
+      "topic_id": "knowledge_domain.astronauts_and_space_travel",
+      "hops": 2,
+      "has_registry": true,
+      "neighbourhood_story_count": 19,
+      "near_names": [
+        "Pip",
+        "The Moon",
+        "Grandpa",
+        "Dr Okafor",
+        "Zorp",
+        "Ada",
+        "Grandma Nell",
+        "Horizon",
+        "Frozen Explorer",
+        "Dr Aris Thorne",
+        "Yuki",
+        "Sam"
+      ],
+      "near_props": [
+        "what did you find",
+        "notebook",
+        "radio",
+        "map",
+        "camera",
+        "telescope",
+        "tin",
+        "binoculars",
+        "photograph",
+        "magnifying glass",
+        "lantern",
+        "jar"
+      ],
+      "near_titles": [
+        "The Runaway Juice Bubble",
+        "The Great Birdie Copycat",
+        "Grandma Nell and the Dawn Chorus",
+        "The Wave at the Edge of Forever",
+        "The Clock That Drank the Light",
+        "The Star That Danced with Nothing",
+        "The Moon That Kept Missing",
+        "The Moon That Never Quite Falls",
+        "The Pull That Carried Us",
+        "The Ocean's Front Door",
+        "The River Inside the Sea",
+        "Suki Snips the Moon"
+      ],
+      "near_openings": [
+        "Rafi stepped off the lift and froze.",
+        "We are snuggled on the couch by {window_spot}.",
+        "Grandma Nell turns off the lamp beside her chair.",
+        "The first thing Sam ever did on The Long Fall was wave.",
+        "\"Look at that,\" says Maya, pressing her nose to the observation glass.",
+        "Up on the roof of the observatory, the night smells like cold dust and rain that hasn't happened yet."
+      ],
+      "global_names": [
+        "Pip",
+        "Grandpa",
+        "Maya",
+        "Storyteller",
+        "Grandma",
+        "Okafor",
+        "Wren",
+        "Theo",
+        "Grandmother",
+        "Nico",
+        "Dr Okafor",
+        "Sam"
+      ],
+      "global_roles": [
+        "dr (19 stories)",
+        "grandma (18 stories)",
+        "grandpa (18 stories)",
+        "captain (8 stories)",
+        "storyteller (7 stories)",
+        "ranger (6 stories)"
+      ],
+      "global_props": [
+        "what did you find (55 stories)",
+        "map (39 stories)",
+        "notebook (31 stories)",
+        "jar (25 stories)",
+        "lantern (17 stories)",
+        "tin (15 stories)",
+        "magnifying glass (12 stories)",
+        "bucket (11 stories)",
+        "radio (11 stories)",
+        "camera (11 stories)",
+        "photograph (10 stories)",
+        "telescope (9 stories)"
+      ]
+    },
+    "material_sheet": null,
+    "topic_brief": "TOPIC: Astronauts and Space Travel (knowledge_domain.astronauts_and_space_travel)\nAt this age the topic is: suiting up for a spacewalk; what an astronaut packs for a trip to space\nWords to use naturally: spacesuit, launch, spacewalk\nNEVER include (own + inherited avoid list): astronauts lost or stranded in space; spacecraft in mortal danger\nWider doors (neighbours a branch could glimpse): The Moon, Flight",
+    "trace": [
+      {
+        "kind": "rules",
+        "stage": "topic_brief",
+        "label": "KG · topic brief (from the knowledge graph)",
+        "inputs": {
+          "topic_id": "knowledge_domain.astronauts_and_space_travel",
+          "age": 6,
+          "shape": "single_branch"
+        },
+        "decision": {
+          "brief": "TOPIC: Astronauts and Space Travel (knowledge_domain.astronauts_and_space_travel)\nAt this age the topic is: suiting up for a spacewalk; what an astronaut packs for a trip to space\nWords to use naturally: spacesuit, launch, spacewalk\nNEVER include (own + inherited avoid list): astronauts lost or stranded in space; spacecraft in mortal danger\nWider doors (neighbours a branch could glimpse): The Moon, Flight"
+        }
+      },
+      {
+        "kind": "rules",
+        "stage": "teller_rule",
+        "label": "3e · tellers this cast allows (rules, no model)",
+        "inputs": {
+          "cast": [
+            "felix",
+            "bo"
+          ],
+          "storytellers_in_cast": []
+        },
+        "decision": {
+          "allowed": [
+            "named_hero"
+          ]
+        }
+      },
+      {
+        "kind": "rules",
+        "stage": "echo",
+        "label": "3c · anti-echo: what the 19 nearby stories used (rules, no model)",
+        "inputs": {
+          "hops": 2,
+          "neighbourhood_topics": [
+            "knowledge_domain.astronauts_and_space_travel",
+            "knowledge_domain.birds",
+            "knowledge_domain.black_holes",
+            "knowledge_domain.engines_and_vehicles",
+            "knowledge_domain.flight",
+            "knowledge_domain.gravity",
+            "knowledge_domain.oceans_and_tides",
+            "knowledge_domain.the_moon",
+            "knowledge_domain.the_solar_system",
+            "knowledge_domain.the_sun"
+          ]
+        },
+        "decision": {
+          "near_names": [
+            "Pip",
+            "The Moon",
+            "Grandpa",
+            "Dr Okafor",
+            "Zorp",
+            "Ada",
+            "Grandma Nell",
+            "Horizon",
+            "Frozen Explorer",
+            "Dr Aris Thorne",
+            "Yuki",
+            "Sam"
+          ],
+          "near_props": [
+            "what did you find",
+            "notebook",
+            "radio",
+            "map",
+            "camera",
+            "telescope",
+            "tin",
+            "binoculars",
+            "photograph",
+            "magnifying glass",
+            "lantern",
+            "jar"
+          ],
+          "near_titles": [
+            "The Runaway Juice Bubble",
+            "The Great Birdie Copycat",
+            "Grandma Nell and the Dawn Chorus",
+            "The Wave at the Edge of Forever",
+            "The Clock That Drank the Light",
+            "The Star That Danced with Nothing",
+            "The Moon That Kept Missing",
+            "The Moon That Never Quite Falls",
+            "The Pull That Carried Us",
+            "The Ocean's Front Door",
+            "The River Inside the Sea",
+            "Suki Snips the Moon"
+          ],
+          "near_openings": [
+            "Rafi stepped off the lift and froze.",
+            "We are snuggled on the couch by {window_spot}.",
+            "Grandma Nell turns off the lamp beside her chair.",
+            "The first thing Sam ever did on The Long Fall was wave.",
+            "\"Look at that,\" says Maya, pressing her nose to the observation glass.",
+            "Up on the roof of the observatory, the night smells like cold dust and rain that hasn't happened yet."
+          ],
+          "global_names": [
+            "Pip",
+            "Grandpa",
+            "Maya",
+            "Storyteller",
+            "Grandma",
+            "Okafor",
+            "Wren",
+            "Theo",
+            "Grandmother",
+            "Nico",
+            "Dr Okafor",
+            "Sam"
+          ],
+          "global_roles": [
+            "dr (19 stories)",
+            "grandma (18 stories)",
+            "grandpa (18 stories)",
+            "captain (8 stories)",
+            "storyteller (7 stories)",
+            "ranger (6 stories)"
+          ],
+          "global_props": [
+            "what did you find (55 stories)",
+            "map (39 stories)",
+            "notebook (31 stories)",
+            "jar (25 stories)",
+            "lantern (17 stories)",
+            "tin (15 stories)",
+            "magnifying glass (12 stories)",
+            "bucket (11 stories)",
+            "radio (11 stories)",
+            "camera (11 stories)",
+            "photograph (10 stories)",
+            "telescope (9 stories)"
+          ]
+        }
+      },
+      {
+        "kind": "model",
+        "stage": "outline",
+        "label": "1–4 · plan REUSED from catalog_250_plans/23_astronauts_and_space_travel_age6__planonce_hybrid_cast_soul_premise_tournament__k3_v9.json (no planning call)",
+        "model": "moonshotai/kimi-k3",
+        "prompt": "You are designing one single-branch children's story, then outlining it. Do not write prose yet.\n\nTOPIC: Astronauts and Space Travel (knowledge_domain.astronauts_and_space_travel)\nAt this age the topic is: suiting up for a spacewalk; what an astronaut packs for a trip to space\nWords to use naturally: spacesuit, launch, spacewalk\nNEVER include (own + inherited avoid list): astronauts lost or stranded in space; spacecraft in mortal danger\nWider doors (neighbours a branch could glimpse): The Moon, Flight\n\nAge: 6. Choice points: 1.\n\n--- WORLD & IMAGINATION (WONDER LEAP) ---\nThe world around these children is quietly porous. Put the lead physically INSIDE the topic's own world, scale, time, or phenomenon so the real rules of that place directly cause the trouble and wonder — never leave them outside viewing a replica, demo, or ordinary human-scale substitute.\nOPENING PREMISE & ENTRY BRIDGE (essential for audio listeners of 6): NEVER drop a 6-year-old cold into an extraordinary place with zero context. Open s1 with a crisp, playful 2–3 sentence orienting premise (no tedious commute) answering: (1) HOW or WHY the kids entered this place in one imaginative brushstroke, (2) any key world rule that governs what happens here, and (3) the lead's concrete goal — so the listening child immediately thinks 'Oh! That's what's happening!' No superpowers: once they arrive, real physics, real biology, and real human feelings hold, and the child solves the setback with their own wits and hands.\n\n--- 1. PATTERN ---\nPick the pattern this topic's material can best feed for a child of 6:\n  - journey: Being taken somewhere amazing; the movement itself is the plot.\n  - romp: Escalating play and silly logic, each step sillier or grander.\n  - mystery: A gentle question opens; clues accumulate; the answer satisfies.\nBeats in order (jobs to accomplish, not a script):\n  journey: who the lead is and where they stand -> the way in -> a marvel that could only be here -> deeper, and stranger -> the place the whole trip was heading for -> warm landing, one discovery carried home\n  romp: the game begins -> it escalates -> it escalates again, with a consequence -> a playful snag -> the child's choice resolves it their way -> triumphant, giggly landing\n  mystery: the odd thing the lead notices -> the question said out loud -> a first clue -> a second clue that changes the first -> the answer, true and satisfying -> warm landing\n\n--- 2. TRUE MATERIAL ---\nChoose 3 to 4 distinct, cool, age-right facts covering different aspects of this subject (not the same single fact repeated), clear of any avoid items in the topic brief. Spread them across different segments so a listener discovers several fascinating things naturally through action, sensory noticing, and curiosity — never as a stiff lecture or trivia dump, and never cram extra facts if fewer fit the story more naturally. Tie each fact to a concrete story moment: \"<fact> (moment: <what the lead sees, tries, asks, or is shown, and in which segment>)\". A grown-up may explain a fact when the lead asks, looks confused, or has tried first; facts never arrive as an unasked list.\n\n--- 3. TELLER ---\nTeller: named_hero — Third person about the lead. The narrator never addresses the listening child. A character in the scene asks the choice questions.\n\n--- 3b. WHO IS IN IT (the cast) ---\nThe cast is dealt, not invented. Stage the people below; the lead's want is the protagonist_want.\n--- THE CAST (these people, and no other named humans) ---\n\nFelix, 6 — the lead: MUST appear; the story is about what THEY want\n  who they are to the others: their family lives in a flat above a little bookshop in town.\n  temperament: To pull everyone into the excitement of an idea, game, or discovery — and share the moment when people light up.\n  but also: The moment another child is shy, stuck, or left out, he quietly steps back so they get the best turn while he takes the quiet helper job.\n  personality expressions dealt for THIS story (pick whichever ONE fits this topic's world best; ignore the other):\n    - Spotting a shy or stuck friend and quietly handing them the starring role while he takes the dull helper part\n    - Rigging up a quick cardboard, paper, or sound-effect prop to test an idea hands-on\n  voice: Enthusiastic, playful, expressive; jumps two steps ahead, tries big solemn or silly voices to spark a smile, and bargains fast when caught bending a game's rules — vary his phrasing fresh each story.\n  never: solves a real-world problem with pretend magic; his games open the door, then real wits and hands carry the day\n  never: lectures about art or culture; he tries the rhythm, draws the picture, or acts the scene out\n\nBo, 5 — available: also in the story if it needs them, with a want of their own\n  who they are to the others: The youngest;\n  temperament: To hold onto a wonderful thing he finds and explore it up close.\n  but also: Gives away the thing he loves most, at once, to whoever is sad or stuck.\n  personality expressions dealt for THIS story (pick whichever ONE fits this topic's world best; ignore the other):\n    - Spotting someone sad or stuck and immediately handing over the exact treasure he was guarding a minute ago\n    - Treating an object, animal, or natural thing with hilarious five-year-old literalness and asking the question that stops everyone\n  voice: In his SPEECH only (never in the narration about him): natural five-year-old talk — sometimes rambling, sometimes blunt and short. Takes everything literally. Asks the question that stops the grown-ups. Changes his mind out loud.\n  never: is comic relief or the mascot; what he notices is what the planners in the room missed\n\nCast rules: the lead MUST appear and drives what happens; others are AVAILABLE only if needed. No new named humans (unnamed world people—cook, teacher, pilot—are welcome; animals/creatures may be named while keeping real biology). Never mention anyone from a card's 'who they are' line who has no card above. Grown-ups share knowledge when the child asks or tries first, never taking over or lecturing. Write each person's want_here fresh for THIS scene — every prop, creature, or activity must belong organically to this setting and be clearly introduced for a first-time listener.\n\nRecord in \"cast\" exactly the people from this block you stage, by registry id, each with role_in_story, want_here (one concrete thing they want in THIS story), a function (what the story needs them for) and the segment they first enter. A staged person is never a silent prop: if you cannot name their function, do not stage them. Every person from this block you do NOT stage goes in \"left_out\" with one plain reason.\n\n--- 3c. THE QUESTION UNDER THE STORY ---\nA story worth hearing twice stands between two things that are both true, and does not choose. Below are three such tensions. Choose ONE that this topic's material and this cast can carry, or none if none fits (say why). Write the two truths of THIS story in your own words (not a line from the list), joined by 'and', and how they live here in one moment the lead does or notices. Nobody in the story states the two truths or resolves them. Record it as \"soul\".\nThe soul is a quiet thread, not the plot. The plot is the lead's want and stakes; do not force the want, the setback, or the choices to fit the theme. A theme that lives only in a remark or in the last line does not count; it has to be in something that happens.\nIn this world-driven story, let the soul live through awe, noticing, persistence, care, or collaboration in a surprising world — NEVER manufacture an arrogant mistake or embarrassment just to carry the theme.\n  - id=\"wanting\" (Wanting): I got the thing I wanted, and the wanting was the better part.\n      the question under it: Why do I want what I want, and what happens when I get it or do not?\n      at this age it tends to live as: Mine, and then yours; the whole story can be that one turn.\n      the trap: Both things are obtained, or giving feels wonderful at once.\n  - id=\"solitude\" (Thinking differently): I thought something nobody else thought, and everyone has thoughts like that.\n      the question under it: What if I think something nobody else thinks?\n      at this age it tends to live as: The lead likes or thinks something the others do not, and goes quiet about it. The feeling is shown and allowed. Then the lead finds out that someone else has a different thing of their own.\n      the trap: The feeling is waved away ('don't be silly'); or the child changes to fit in; or a grown-up gives a speech about being special.\n  - id=\"making\" (Making and doing): Mine came out wobbly, and I loved making it.\n      the question under it: Is doing it the important part, even when it does not come out right?\n      at this age it tends to live as: The lead makes something (a cake, a tower, a drawing) with their whole attention. The making is the story; how it turns out matters less.\n      the trap: A grown-up judges how good it is or corrects it into a perfect one; or it turns out perfect after all.\n\n--- 4. OUTLINE ---\nCRAFT RULES THAT SHAPE THE OUTLINE:\n- The opening establishes who the story is about, where they are, and the pull that takes them in.\n- A character asks each choice question in their own voice.\n- The two options of a choice differ in kind, not in size of the same thing, and their say-words must not sound alike.\n- Both endings land cleanly and differ in what happens (a setback does not need to be completely undone; a keepsake is optional).\n- Third-person narration about the lead (no 'we/us/our' outside dialogue; inside a storyteller's tale, the storyteller says 'I').\n- Where the story visits a real place a child could stand in, a character shows once, lightly, that they know where to stand. Competence, never warning.\n\n\nTHE WANT, UNITY, AND COST:\n- ONE unifying situation & goal: build the whole story (s1 through s4) around ONE clear occasion/activity and ONE concrete, tangible thing the lead wants to reach, make, find, or experience — never an abstract goal ('understand', 'prove', 'explain'), never a pasted character-card tic, and never a scattered chain of props introduced in s1 and abandoned in s2. Every person, group, prop, and scale detail must be grounded clearly on first appearance for a first-time audio listener.\n- Real cost: one concrete setback, miss, wrong turn, or refusal lands in s2a/s2b/s3 (never the s1 opening) and is felt, never brushed off. Magic never fixes the setback — the child handles or adapts to it with their own wits, patience, and hands. No peril or menace.\n- Grown-ups have a small want of their own and never take over the child's activity.\nTHE SIZE OF THE COST: At this age a cost is active and concrete: missing the first chance (a train stop, a creature hiding, a slippery grab), a wrong turn or guess that yields the next turn, a trade or wait, or a build/rescue that slips. Never shame, never a telling-off, never a loss bigger than the afternoon.\n\nWHERE THE TURN LANDS: at the very END of the segment before the last. The final segment is the landing — what changed or stayed — not a new problem and not a summary. (For this story that means: end of s3.)\n\n--- ALREADY USED NEARBY — AVOID REPEATING ---\n19 nearby stories already exist. Choose a fresh title and fresh props:\nProps already used nearby: notebook, radio, map, camera, telescope, tin, binoculars, photograph, magnifying glass, lantern, jar.\nTitles already taken nearby: “The Runaway Juice Bubble”; “The Great Birdie Copycat”; “Grandma Nell and the Dawn Chorus”; “The Wave at the Edge of Forever”; “The Clock That Drank the Light”; “The Star That Danced with Nothing”; “The Moon That Kept Missing”; “The Moon That Never Quite Falls”; “The Pull That Carried Us”; “The Ocean's Front Door”; “The River Inside the Sea”; “Suki Snips the Moon”.\nOverused props library-wide: map (39 stories), notebook (31 stories), jar (25 stories), lantern (17 stories), tin (15 stories), magnifying glass (12 stories), bucket (11 stories), radio (11 stories).\n\nThe story uses a SINGLE REAL BRANCH (no mid-story rejoin): s1 -> s2 -> s3 -> c1 (splits) -> s4a or s4b (two genuinely different endings). Segments s1, s2, and s3 form one unbroken rising story (opening hook -> exploration and real setback -> peak tension right before the climax). Then c1 invites the child to choose how the climax unfolds: s4a and s4b must differ in what HAPPENS (two genuinely distinct actions/resolutions — never identical openings that only swap a helper's prop), not only in mood. c1's question must address the child listener directly and model two natural full-sentence replies (`spoken_sentence`).\n\nHOW MUCH THE PLAN SAYS: a crisp blueprint, not a draft. A writer turns this plan into prose, so leave scene craft to them. For each segment write 1–2 tight blueprint sentences (~30–55 words) saying what turns and where things stand when the segment ends — no dialogue lines, no similes, no jokes, and no blow-by-blow choreography. Keep every causal link clear (never compress away why something happens or how the world works). Say each thing once: what is in opening_premise, protagonist_want, stakes_beat, keepsake, or selected_materials does not need to be repeated in segment lines. Everywhere else in the JSON, keep each field to one short plain sentence; selected_materials holds 3 to 4 distinct facts, each a plain statement a grown-up would agree is true. Use everyday words: the plan is read by the writer, and its words end up in a story for a child of 6.\n\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema:\n{\n  \"pattern\": \"<one of: journey, romp, mystery>\",\n  \"pattern_why\": \"<one plain sentence>\",\n  \"teller\": \"<one of: named_hero>\",\n  \"title\": \"<2 to 5 vivid, warm, memorable words evoking the heart of this story; avoid putting a character's name in the title unless it truly cannot work without one (most titles should have NO character name), and avoid formulaic 'The X That Y', 'The X of/in/on the Y', or repetitive number-plus-noun patterns>\",\n  \"opening_premise\": \"<1-2 crisp sentences preserving HOW/WHY the lead enters this setting and any key world rule from the brainstorm, so a first-time audio listener immediately pictures what is happening>\",\n  \"spine\": \"<the one thread holding it together, one line>\",\n  \"protagonist_want\": \"<ONE concrete, tangible thing the LEAD is trying to get, make, reach, or do — never 'understand', 'explain', 'prove', 'finish a chart showing why', or a feeling-word>\",\n  \"stakes_beat\": {\"segment\": \"<s2 or s3 — where the cost lands, never the s1 opening snag>\", \"cost\": \"<what is lost, broken, missed, traded, or refused — concrete>\", \"undone_in\": \"<segment id where it is repaired or adapted to, or null if left open>\"},\n  \"motif\": \"<the single image grown through the story>\",\n  \"cast\": [{\"id\": \"<registry id from THE CAST block; the lead always>\", \"role_in_story\": \"<what they do in this story>\", \"want_here\": \"<one concrete thing they want in THIS story>\", \"function\": \"<one of: source_of_friction | keepsake_giver | knows_the_place | asks_the_choice | foil | carer | the_lead>\", \"enters_in\": \"<segment id where they first appear>\"}],\n  \"keepsake\": <null, unless the story itself produces a small thing that goes home; then {\"item\": \"<a thing the lead has already seen or handled earlier>\", \"from\": \"<'found', 'made', or the registry id of who gives it>\", \"why\": \"<one short phrase: what it has to do with what happened>\"}. Prefer a thing the lead finds or makes. Never a reward, a certificate or a token handed over to mark a lesson.>,\n  \"left_out\": [{\"id\": \"<a registry id from THE CAST block you did NOT stage>\", \"why\": \"<one plain sentence>\"}],\n  \"soul\": {\"theme\": \"<one of the dealt theme ids, or null>\", \"both_true\": \"<the two truths of THIS story, in your words, joined by 'and'>\", \"how_it_lives\": \"<two sentences: the moment that carries it (what the lead does or notices) and the segment it happens in; and what it means to the lead there>\", \"why_none\": \"<only if theme is null>\"},\n  \"slots\": {\"<slot_name>\": {\"role\": \"<what the child picked in playful_callback>\", \"kind\": \"playthrough\", \"ask_child\": false, \"default\": \"<option A value>\", \"allowed_values\": [\"<option A value>\", \"<option B value>\"]}},\n  \"selected_materials\": [\"<fact> (moment: <what the lead sees, tries, asks or is shown, and where>)\"],\n  \"segments\": [{\"id\": \"s1\", \"summary\": \"<1-2 crisp blueprint sentences (~30-55 words): what turns and where things stand when this segment ends — never a full prose paragraph>\", \"character_want\": \"<one crisp concrete pursuit>\", \"dramatic_tension\": \"<one crisp line: what is still open>\"}],\n  \"choice_points\": [{\"id\": \"c1\", \"rejoins\": false, \"asked_by\": \"<the person in the scene who asks>\", \"question\": \"<direct-to-child draft modeling both full-sentence options; prose writer writes the final spoken line>\", \"options\": [{\"say_word\": \"<1-2 words>\", \"spoken_sentence\": \"<short natural full sentence the child says back>\", \"match_keywords\": [\"<keyword>\"], \"label\": \"<what the child chooses>\", \"tone_lean\": \"bold|gentle\", \"curiosity_lean\": \"how_it_works|what_its_for|just_experience\", \"next_segment\": \"s4a\"}]}],\n  \"micro_interactions\": [{\"id\": \"m1\", \"after_segment\": \"s1\", \"kind\": \"functional_callback|science_prediction|perspective_read|clue_detective|developmental_probe\", \"developmental_domain\": \"<only for developmental_probe, else null>\", \"erikson_stage\": \"<only for developmental_probe, else null>\", \"prompt\": \"<direct-to-child spoken prompt modeling both full-sentence options>\", \"options\": [{\"spoken_sentence\": \"<full sentence the child says back>\", \"match_keywords\": [\"<keyword>\"], \"label\": \"<short label>\", \"sets_slots\": {\"<slot_name>\": \"<value>\"}, \"scout_signal\": \"<plain signal tag for developmental_probe, else null>\", \"reaction\": \"<1-3 warm spoken sentences flowing right back into the story>\"}]}],\n  \"safety_beat\": \"<where calm competence is shown, or 'not needed: setting is not a real place a child could stand in'>\"\n}\nInclude all five segments (s1, s2, s3, s4a, s4b) and the single climax choice point c1 (with exactly two options leading to s4a and s4b). Include every requested light micro-interaction with strictly two full-sentence A/B options.\n",
+        "response": "{\"pattern\": \"journey\", \"pattern_why\": \"The trip itself — launch, first float, floating lunch, suiting up, the porch rail — is the plot, and each stage brings the next marvel and the next real rule of the world.\", \"teller\": \"named_hero\", \"tone\": {\"dominant\": \"curious_wonder\", \"accent\": \"big_adventure\"}, \"title\": \"The Wobbliest Star\", \"opening_premise\": \"Once a year the orbiting station saves two spare seats on a crew rocket for the 'Pocket Astronauts,' and this summer the gold envelope drops through the letterbox of the secondhand bookshop where Felix and Bo live — rule one printed right on it: up there, nothing stays where you put it, everything floats unless you clip it, strap it, or stick it. Felix already knows his one pouch item: a paper star he folds and tapes at the counter, one leg stubbornly short, which he means to clip to the station's outside porch rail himself on the junior spacewalk.\", \"spine\": \"A hand-folded paper star must travel from a bookshop counter to the station's outside porch rail, surviving launch, first float, and getting lost in a world where nothing falls down.\", \"protagonist_want\": \"Clip his own folded paper star to the station's outside porch rail with his own hand during the junior spacewalk.\", \"stakes_beat\": {\"segment\": \"s2\", \"cost\": \"The star slips out of Felix's pouch mid-flight and vanishes somewhere in the floating cabin — his made thing, gone, in a place where lost things never land on the floor.\", \"undone_in\": \"s3\"}, \"motif\": \"a paper star with one short leg\", \"accent_carrier\": \"the launch\", \"cast\": [{\"id\": \"felix\", \"role_in_story\": \"Pocket Astronaut who folds the wobbly paper star and carries it all the way to the open hatch\", \"want_here\": \"Clip his paper star to the station's porch rail with his own hand on the junior spacewalk\", \"function\": \"the_lead\", \"enters_in\": \"s1\"}, {\"id\": \"bo\", \"role_in_story\": \"Fellow Pocket Astronaut who spots the filter grille's fluttering secret, then goes small and quiet at the open hatch\", \"want_here\": \"See Earth from outside with his own eyes\", \"function\": \"asks_the_choice\", \"enters_in\": \"s1\"}], \"keepsake\": {\"item\": \"the paper star\", \"from\": \"made\", \"why\": \"it hung on the porch rail for the whole stay and comes home with the clip's dent in one leg\"}, \"soul\": {\"theme\": \"wanting\", \"both_true\": \"Felix wants the clipping moment with his whole heart, and that wanting can open his hand without disappearing.\", \"how_it_lives\": \"Through s1 to s3 the wanting is the engine — folding the star, guarding it, fishing it back — and at the end of s3, at the open hatch, Felix sees Bo gone small and quiet while his own stiff glove opens with the clip on his palm. For Felix the want is fully felt at the exact moment it could become a gift, and whichever branch follows, the wanting was never wasted.\"}, \"slots\": {\"fishing_tool\": {\"role\": \"the pocket tool the child picked for Felix to carry on the flight\", \"kind\": \"playthrough\", \"ask_child\": false, \"default\": \"tether cord loop\", \"allowed_values\": [\"tether cord loop\", \"repair tape tab\"]}}, \"selected_materials\": [\"On a spaceship everything floats unless it is clipped, strapped, or stuck down (moment: s1-s2, rule one from the envelope comes true as straps, pouches, and lunch drift loose around Felix).\", \"Astronauts eat tortillas and squeeze-pouch applesauce because floating bread crumbs would get everywhere (moment: s2 lunch, Felix chases a folding tortilla that tries to sail away).\", \"Lost things in a space station ride the moving cabin air and end up stuck on the air-return filter grille (moment: s3, Bo spots the grille wearing a fluttering beard of lost threads and Felix fishes his star free).\", \"Spacesuit gloves are stiff like balloons, and astronauts buddy-check each other because nobody can reach their own backpack (moment: s3 suiting up, the double-click check before the hatch opens).\"], \"segments\": [{\"id\": \"s1\", \"summary\": \"The gold envelope makes Felix and Bo Pocket Astronauts, and rule one — everything floats unless you clip it, strap it, or stick it — is already coming true as launch squeezes them deep into their seats, the engines cut, and straps drift up around them. Felix's folded star rides in his pouch as a crew member offers each child one pocket tool for the flight, and Felix reaches to pick.\", \"character_want\": \"Fold his star, ride the launch, and keep the star safe for the porch rail.\", \"dramatic_tension\": \"Which one pocket tool should go in Felix's thigh pocket?\"}, {\"id\": \"s2\", \"summary\": \"First-float somersaults and a lunch of tortillas and squeeze-applesauce — bread crumbs float, so bread stays home — carry them toward the station. When Felix unzips his pouch to check the star, it is gone: slipped out and adrift somewhere in a cabin where nothing falls to the floor.\", \"character_want\": \"Find the star before they reach the station.\", \"dramatic_tension\": \"His made thing is lost in a place where lost things never land anywhere.\"}, {\"id\": \"s3\", \"summary\": \"Bo spots the air-return grille wearing a fluttering beard of lost threads — lost things ride the cabin's moving air to the filter — and Felix fishes his star free with {fishing_tool}. Suiting up brings stiff balloon gloves and a double-click buddy check, then the hatch opens on floorless black, Bo goes very small and quiet, and Felix's glove opens with the clip on his palm.\", \"character_want\": \"Get the star back, pass the buddy check, and reach the porch rail.\", \"dramatic_tension\": \"Bo is frozen at the open hatch while Felix's whole dream sits in his open hand.\"}, {\"id\": \"s4a\", \"summary\": \"Felix tethers out and clips the star to the porch rail himself, knees wobbly in the stiff suit, while Bo watches every move from the hatch. Seeing it done safely, Bo comes hand-over-hand along the rail, Felix steadies his boots, and they watch Earth slide from black to blue-gold with the far gray Moon beyond — the wobbliest star now the station's smallest rail-star for their stay.\", \"character_want\": \"Do the clipping so Bo can see exactly how it is done and dare to come out.\", \"dramatic_tension\": \"Can watching Felix turn Bo's fear into one hand over the other?\"}, {\"id\": \"s4b\", \"summary\": \"Felix puts the clip in Bo's glove and takes the dull helper job, holding Bo's boots steady while Bo presses the stiff fingers closed and clips the star to the rail. Earth slides from black to blue-gold below them, Felix's chest gives one small squeeze and then something warmer, and the wobbliest star becomes the station's smallest rail-star for their stay.\", \"character_want\": \"Give Bo the first place and hold him steady through it.\", \"dramatic_tension\": \"Can Felix let go of the moment he dreamed about the whole way up?\"}], \"choice_points\": [{\"id\": \"c1\", \"rejoins\": false, \"asked_by\": \"bo\", \"question\": \"Bo's helmet bumps Felix's and his voice comes small over the radio: 'You dreamed it the whole way up, Felix. Is it your turn or mine?' What do you think? Say: 'Felix should clip it first and show Bo how.' or 'Bo should clip it and Felix should help.'\", \"options\": [{\"say_word\": \"Felix first\", \"spoken_sentence\": \"Felix should clip it first and show Bo how.\", \"match_keywords\": [\"felix\", \"first\", \"show\"], \"label\": \"Felix clips the star first so Bo can watch how it is done\", \"tone_lean\": \"bold\", \"curiosity_lean\": \"how_it_works\", \"next_segment\": \"s4a\"}, {\"say_word\": \"Bo's turn\", \"spoken_sentence\": \"Bo should clip it and Felix should help.\", \"match_keywords\": [\"bo\", \"clip\", \"help\"], \"label\": \"Felix gives Bo the clip and the first place, and holds his boots\", \"tone_lean\": \"gentle\", \"curiosity_lean\": \"just_experience\", \"next_segment\": \"s4b\"}]}], \"micro_interactions\": [{\"id\": \"m1\", \"after_segment\": \"s1\", \"kind\": \"functional_callback\", \"prompt\": \"The crew member is holding out two pocket tools for the flight, and you get to pick for Felix. Say: 'Felix should take the tether cord loop.' or 'Felix should take the repair tape tab.'\", \"options\": [{\"spoken_sentence\": \"Felix should take the tether cord loop.\", \"match_keywords\": [\"tether\", \"cord\", \"loop\"], \"label\": \"tether cord loop\", \"sets_slots\": {\"fishing_tool\": \"tether cord loop\"}, \"scout_signal\": null, \"reaction\": \"Zip — the tether cord loop slides into Felix's thigh pocket, snug and ready. If anything tries to float away up there, he has a catcher now.\"}, {\"spoken_sentence\": \"Felix should take the repair tape tab.\", \"match_keywords\": [\"repair\", \"tape\", \"tab\"], \"label\": \"repair tape tab\", \"sets_slots\": {\"fishing_tool\": \"repair tape tab\"}, \"scout_signal\": null, \"reaction\": \"Zip — the shiny repair tape tab slides into Felix's thigh pocket, sticky side covered and ready. If anything needs grabbing or mending up there, he is set.\"}]}, {\"id\": \"m2\", \"after_segment\": \"s2\", \"kind\": \"developmental_probe\", \"prompt\": \"Oh no — the star is gone and Felix's tummy feels tight. What should he do? Say: 'I think Felix should tell Bo right away.' or 'I think Felix should look alone a little first.'\", \"options\": [{\"spoken_sentence\": \"I think Felix should tell Bo right away.\", \"match_keywords\": [\"tell\", \"bo\", \"away\"], \"label\": \"tell Bo and ask for help\", \"sets_slots\": {}, \"scout_signal\": \"speaks_up_and_shares_the_problem\", \"reaction\": \"Felix gulps and says it out loud — and Bo's eyes go round and start scanning the cabin at once. Two lookers are faster than one.\"}, {\"spoken_sentence\": \"I think Felix should look alone a little first.\", \"match_keywords\": [\"look\", \"alone\", \"first\"], \"label\": \"search quietly by himself first\", \"sets_slots\": {}, \"scout_signal\": \"tries_quietly_on_his_own_first\", \"reaction\": \"Felix peeks under straps and behind his seat, quiet as he can — but the cabin is big and the star is small, and Bo soon notices his friend's worried face and joins the hunt.\"}], \"developmental_domain\": \"mistake_repair\", \"erikson_stage\": \"initiative_vs_guilt\"}], \"safety_beat\": \"In s3 the buddy check shows calm competence: tethers are clipped to the rail before the hatch opens, and each spacesuit is double-click checked by a friend because nobody can reach their own backpack.\", \"cast_dropped\": [], \"cast_left_out\": [], \"plan_style\": \"short\", \"story_mode\": \"wonder_leap\", \"stakes_driver\": \"world_driven\"}",
+        "attempts": 0,
+        "elapsed_seconds": 0.0,
+        "error": null,
+        "reused": true
+      },
+      {
+        "kind": "model",
+        "stage": "prose",
+        "label": "5 · prose — all segments",
+        "model": "moonshotai/kimi-k3",
+        "prompt": "Write the complete prose for a children's story that will be HEARD aloud, not read. Write all segments in this one reply so the voice, controlling image, and facts stay consistent from start to finish.\n\n# Segment Writing Guide\n\nWrite a children's story meant to be **heard aloud**, not read silently. Every sentence should make a child of the given age lean in rather than drift.\n\n## Voice, rhythm, and age register\n- Tell the story in the **third person** about the lead. Never use \"we\", \"us\", \"our\", or \"let's\" in the narration. Characters may say \"we\" inside spoken dialogue. (The only exception is a storyteller's tale, where the storyteller says \"I\".)\n- **Vary sentence length and rhythm.** Build a picture with a longer sentence, then land the moment with a short one. Never write a string of flat, same-length sentences (such as four-word sentences stacked in a row).\n- **Match register to the listener's age.** Younger children (3–6) enjoy crisp action, short and medium sentences, and occasional playful repetition. Older children (9–12) need fuller syntax, real ideas, and quieter beats—never talk down to them with primer-level sentences or childish decoration.\n- Use everyday words the listener knows. When a topic word or real name is unfamiliar, show or briefly explain what it means in the same sentence or the next.\n\n## Craft, specificity, and character\n- **Let dialogue and physical action carry the scene.** Avoid flat summary narration (\"he looked at X, he looked at Y, he thought hard\"). Show what people do, notice, and say.\n- **Use concrete, fresh sensory details** drawn from a child's everyday world—what a thing feels like, weighs, sounds like, or looks like. Never repeat the same simile, joke, or character tic across segments; keep each beat fresh and particular to this story.\n- **Make characters sound like themselves.** Use their habits and voice naturally when the moment invites it, not as a mechanical tag repeated in every scene.\n- **Introduce grown-ups briefly** the first time they appear (who they are or what they are doing at their place), so a child starting with this story can follow. Children need no introduction.\n- **Grown-ups speak in complete sentences** a child can follow. They answer when the child asks, help after the child has tried, and share why a thing is interesting—never explaining before the child has looked or tried, never delivering the whole answer in a long speech, and never restating what the child has already worked out.\n- Do not refer to a character's habit or history unless the sentence makes sense on its own to a first-time listener.\n\n## Story tension, facts, and safety\n- The plan fixes only where each segment ends. Invent the small incidents, dialogue, and sensory details along the way.\n- **Let the topic arrive through doing, trying, and noticing.** The child works out the discovery through action rather than having a grown-up hand it over or announce facts out of nowhere.\n- **No morals or takeaways anywhere.** Neither the narrator nor any character may state what the story or a mistake \"teaches\" (in dialogue or narration, at any point in the story—not only in the final paragraph). Do not repeat the same catchphrase or refrain across segments.\n- **Make the cost felt.** When something goes wrong, misses, or is refused, let it land in the character's body and in what they do next—do not brush it off in the next sentence.\n- Keep every physical and topic fact **true and consistent** (the same colours, numbers, times, and objects throughout).\n- Stay completely clear of the topic's avoid list. No injury detail, peril, menace, or scolding. In a real place a child could stand in, show calm, matter-of-fact competence once without fear or warning.\n- Feelings are mostly shown through what people do and say. If the story's underlying theme is about an emotion, name the feeling plainly once or twice beside what the body does.\n- Never use developmental evaluation words: assessment, mastery, milestone, delayed, gifted, grade level.\n\n## Choices and endings\n- When asked to write a choice question, write it as the last spoken line of the scene, by a character present, naming both options in words the child can say back. Do not repeat the question inside the segment.\n- Before the final paragraph of an ending, make clear how the lead's want turned out. End on a plain physical detail or action—never on a lesson, moral, or realisation. If an object goes home, it must have appeared earlier.\n- The two endings must differ in what happens and share no sentences.\n\n## Audio format\n- Break each segment into **several short paragraphs** (one beat or spoken line per paragraph), separated by a blank line. Never return one unbroken block.\n- Use plain spellings for text-to-speech: no markdown, no asterisks, no parentheses or stage directions, no stretched spellings, no word repeated three times, and no invented sound-words.\n\n\n--- THIS STORY ---\nTOPIC: Astronauts and Space Travel (knowledge_domain.astronauts_and_space_travel)\nAt this age the topic is: suiting up for a spacewalk; what an astronaut packs for a trip to space\nWords to use naturally: spacesuit, launch, spacewalk\nNEVER include (own + inherited avoid list): astronauts lost or stranded in space; spacecraft in mortal danger\nWider doors (neighbours a branch could glimpse): The Moon, Flight\nPattern: journey. Teller: named_hero. Tone: curious_wonder + big_adventure. Age: 6.\nTitle: The Wobbliest Star\nOpening premise & world entry (ground this cleanly in s1 so a first-time audio listener immediately gets it): Once a year the orbiting station saves two spare seats on a crew rocket for the 'Pocket Astronauts,' and this summer the gold envelope drops through the letterbox of the secondhand bookshop where Felix and Bo live — rule one printed right on it: up there, nothing stays where you put it, everything floats unless you clip it, strap it, or stick it. Felix already knows his one pouch item: a paper star he folds and tapes at the counter, one leg stubbornly short, which he means to clip to the station's outside porch rail himself on the junior spacewalk.\nMotif to grow: a paper star with one short leg\nWhat the lead wants: Clip his own folded paper star to the station's outside porch rail with his own hand during the junior spacewalk.\nWhat it costs: lands in s2: The star slips out of Felix's pouch mid-flight and vanishes somewhere in the floating cabin — his made thing, gone, in a place where lost things never land on the floor. (repaired in s3)\nWHERE THE TURN LANDS: at the very END of the segment before the last. The final segment is the landing — what changed or stayed — not a new problem and not a summary.\nAccent carried by: the launch\nSlots available (use as {slot_name} placeholders): {\"fishing_tool\": {\"role\": \"the pocket tool the child picked for Felix to carry on the flight\", \"kind\": \"playthrough\", \"ask_child\": false, \"default\": \"tether cord loop\", \"allowed_values\": [\"tether cord loop\", \"repair tape tab\"]}}\nOptional keepsake: the paper star (given by made; it hung on the porch rail for the whole stay and comes home with the clip's dent in one leg). Show it earlier in the story if it goes home; no speech about what it means.\nSafety / competence beat (weave lightly in action, never lecture): In s3 the buddy check shows calm competence: tethers are clipped to the rail before the hatch opens, and each spacesuit is double-click checked by a friend because nobody can reach their own backpack.\nTwo things are true at once in this story, and the story does not choose between them: Felix wants the clipping moment with his whole heart, and that wanting can open his hand without disappearing.\n  How it lives here: Through s1 to s3 the wanting is the engine — folding the star, guarding it, fishing it back — and at the end of s3, at the open hatch, Felix sees Bo gone small and quiet while his own stiff glove opens with the clip on his palm. For Felix the want is fully felt at the exact moment it could become a gift, and whichever branch follows, the wanting was never wasted.\n  Rules: nobody says either truth and nobody resolves them; no grown-up explains; a child may say one half in their own words once, and nobody answers with the other half. It shows in what the lead does and what it costs.\n  The trap to avoid: Both things are obtained, or giving feels wonderful at once.\n\n--- PLANNED SUBJECT DISCOVERIES (weave naturally through action, zero lecturing) ---\n- On a spaceship everything floats unless it is clipped, strapped, or stuck down (moment: s1-s2, rule one from the envelope comes true as straps, pouches, and lunch drift loose around Felix).\n- Astronauts eat tortillas and squeeze-pouch applesauce because floating bread crumbs would get everywhere (moment: s2 lunch, Felix chases a folding tortilla that tries to sail away).\n- Lost things in a space station ride the moving cabin air and end up stuck on the air-return filter grille (moment: s3, Bo spots the grille wearing a fluttering beard of lost threads and Felix fishes his star free).\n- Spacesuit gloves are stiff like balloons, and astronauts buddy-check each other because nobody can reach their own backpack (moment: s3 suiting up, the double-click check before the hatch opens).\n\n--- THE CAST (these people, and no other named humans) ---\n\nFelix, 6 — the lead\n  temperament: To pull everyone into the excitement of an idea, game, or discovery — and share the moment when people light up.\n  wants in THIS story: Clip his paper star to the station's porch rail with his own hand on the junior spacewalk\n  flaw: Changes the rules mid-game the second he is about to lose or thinks of a grander twist, until the other kids call him out or walk off.\n  but also: The moment another child is shy, stuck, or left out, he quietly steps back so they get the best turn while he takes the quiet helper job.\n  voice: Enthusiastic, playful, expressive; jumps two steps ahead, tries big solemn or silly voices to spark a smile, and bargains fast when caught bending a game's rules — vary his phrasing fresh each story.\n  at 5-6: Changes the rules when he is losing, tries a grand dramatic twist, and learns how to share the game.\n  never: solves a real-world problem with pretend magic; his games open the door, then real wits and hands carry the day\n  never: lectures about art or culture; he tries the rhythm, draws the picture, or acts the scene out\n\nBo, 5 — companion\n  temperament: To hold onto a wonderful thing he finds and explore it up close.\n  wants in THIS story: See Earth from outside with his own eyes\n  flaw: Fiercely possessive of exciting finds and acts on five-year-old impulse before thinking twice.\n  but also: Gives away the thing he loves most, at once, to whoever is sad or stuck.\n  voice: In his SPEECH only (never in the narration about him): natural five-year-old talk — sometimes rambling, sometimes blunt and short. Takes everything literally. Asks the question that stops the grown-ups. Changes his mind out loud.\n  at 5-6: Mine, and then yours — the whole story can be that one turn.\n  never: is comic relief or the mascot; what he notices is what the planners in the room missed\n\nCast rules: use only the named humans above (unnamed world people are fine; named animals must keep real biology). Never mention anyone without a card above. Write fresh, natural dialogue true to each person's temperament without repeating mechanical catchphrases or describing looks. Introduce any prop, grown-up, or group naturally on first mention so a first-time audio listener immediately pictures the scene. Use a person's name at most once per paragraph, follow each grown-up's sharing manner, and give the child their own paragraph to act or answer.\n\n--- STRUCTURE ---\nFive segments and one climax choice question: s1 -> s2 -> s3 -> c1 -> ONE of s4a or s4b. s1, s2, and s3 are one unbroken path; c1 splits into two genuinely different endings (s4a and s4b) that share no sentences.\n\n--- THE PLAN ---\nThe plan below fixes only where each segment ends. What happens on the way, what is said, and which objects appear are yours to invent.\ns1: by the end: The gold envelope makes Felix and Bo Pocket Astronauts, and rule one — everything floats unless you clip it, strap it, or stick it — is already coming true as launch squeezes them deep into their seats, the engines cut, and straps drift up around them. Felix's folded star rides in his pouch as a crew member offers each child one pocket tool for the flight, and Felix reaches to pick.\n  what the lead is after: Fold his star, ride the launch, and keep the star safe for the porch rail.\n  what is still open: Which one pocket tool should go in Felix's thigh pocket?\nMICRO-INTERACTION PROMPT AFTER s1 (\"m1_prompt\", kind: functional_callback): Write the narrator's lead-in in warm, lively voice anchored in the exact action, expression, sound, or joke you just wrote in s1 — NEVER use stock phrasing like '<name> has gone very quiet. What do you think is going on inside <name>?' Keep it crisp (34 words at most), address the child directly, avoid nested double quotes, and end with the exact verbatim options: Say: \"Felix should take the tether cord loop.\" or \"Felix should take the repair tape tab.\". Plan draft for meaning only (revoice warmly from the scene you just wrote): The crew member is holding out two pocket tools for the flight, and you get to pick for Felix. Say: 'Felix should take the tether cord loop.' or 'Felix should take the repair tape tab.'\nAFTER s1, this light micro-interaction plays to the child: The crew member is holding out two pocket tools for the flight, and you get to pick for Felix. Say: 'Felix should take the tether cord loop.' or 'Felix should take the repair tape tab.' — end s1 cleanly on the scene action so that moment flows naturally, and do NOT repeat, ask, or paraphrase that prompt sentence inside s1.\ns2: by the end: First-float somersaults and a lunch of tortillas and squeeze-applesauce — bread crumbs float, so bread stays home — carry them toward the station. When Felix unzips his pouch to check the star, it is gone: slipped out and adrift somewhere in a cabin where nothing falls to the floor.\n  what the lead is after: Find the star before they reach the station.\n  what is still open: His made thing is lost in a place where lost things never land anywhere.\nMICRO-INTERACTION PROMPT AFTER s2 (\"m2_prompt\", kind: developmental_probe): Write the narrator's lead-in in warm, lively voice anchored in the exact action, expression, sound, or joke you just wrote in s2 — NEVER use stock phrasing like '<name> has gone very quiet. What do you think is going on inside <name>?' Keep it crisp (34 words at most), address the child directly, avoid nested double quotes, and end with the exact verbatim options: Say: \"I think Felix should tell Bo right away.\" or \"I think Felix should look alone a little first.\". Plan draft for meaning only (revoice warmly from the scene you just wrote): Oh no — the star is gone and Felix's tummy feels tight. What should he do? Say: 'I think Felix should tell Bo right away.' or 'I think Felix should look alone a little first.'\nCALLBACK CONTINUITY for s2: NEVER hardcode either literal choice ('tether cord loop' or 'repair tape tab') in prose — either refer to it neutrally (e.g., 'her signal' or 'the sound they picked') OR use `{fishing_tool}` in its own standalone sentence so the text never contradicts what the child chose.\nAFTER s2, this light micro-interaction plays to the child: Oh no — the star is gone and Felix's tummy feels tight. What should he do? Say: 'I think Felix should tell Bo right away.' or 'I think Felix should look alone a little first.' — end s2 cleanly on the scene action so that moment flows naturally, and do NOT repeat, ask, or paraphrase that prompt sentence inside s2.\ns3: by the end: Bo spots the air-return grille wearing a fluttering beard of lost threads — lost things ride the cabin's moving air to the filter — and Felix fishes his star free with {fishing_tool}. Suiting up brings stiff balloon gloves and a double-click buddy check, then the hatch opens on floorless black, Bo goes very small and quiet, and Felix's glove opens with the clip on his palm.\n  what the lead is after: Get the star back, pass the buddy check, and reach the porch rail.\n  what is still open: Bo is frozen at the open hatch while Felix's whole dream sits in his open hand.\nTHE CHOICE AFTER THIS UNIT (c1). The child chooses next. Write the question as \"c1_question\": either pure narrator voice addressing the child listener directly, OR a brief in-character line from bo (closed cleanly in quotes, e.g. '\"...,\" says bo.') FOLLOWED OUTSIDE the quotes by the narrator asking the child directly and modeling both full-sentence options (e.g., 'What should <lead> do? Say: \"...\" or \"...\"'). NEVER put 'What should ... do? Say: \"...\"' inside a character's quotation marks, never nest double quotes, and never invent or borrow another character's name. Keep it crisp (38 words at most). The options: spoken_sentence \"Felix should clip it first and show Bo how.\" (label: Felix clips the star first so Bo can watch how it is done); spoken_sentence \"Bo should clip it and Felix should help.\" (label: Felix gives Bo the clip and the first place, and holds his boots). The plan's draft, for meaning only: Bo's helmet bumps Felix's and his voice comes small over the radio: 'You dreamed it the whole way up, Felix. Is it your turn or mine?' What do you think? Say: 'Felix should clip it first and show Bo how.' or 'Bo should clip it and Felix should help.'. End the segment's prose so this cue comes naturally next; do not repeat the question inside the segment. The question is separate from the segment: it does not make the segment any longer, and the segment keeps to its word target.\nCALLBACK REQUIREMENT for s3: naturally call back the child's earlier pick using the exact placeholder `{fishing_tool}` (bare spoken values: 'tether cord loop' or 'repair tape tab') in ONE standalone sentence that reads smoothly with either value (include 'the' or 'a' before the placeholder when grammar needs an article, since bare slot values omit leading articles) and contains NO other `{slot}` placeholders (so audio pre-renders cleanly as 2 clips). NEVER hardcode either literal option ('tether cord loop' or 'repair tape tab') anywhere outside `{fishing_tool}`.\ns4a: by the end: Felix tethers out and clips the star to the porch rail himself, knees wobbly in the stiff suit, while Bo watches every move from the hatch. Seeing it done safely, Bo comes hand-over-hand along the rail, Felix steadies his boots, and they watch Earth slide from black to blue-gold with the far gray Moon beyond — the wobbliest star now the station's smallest rail-star for their stay.\n  what the lead is after: Do the clipping so Bo can see exactly how it is done and dare to come out.\n  what is still open: Can watching Felix turn Bo's fear into one hand over the other?\nCALLBACK CONTINUITY for s4a: NEVER hardcode either literal choice ('tether cord loop' or 'repair tape tab') in prose — either refer to it neutrally (e.g., 'her signal' or 'the sound they picked') OR use `{fishing_tool}` in its own standalone sentence so the text never contradicts what the child chose.\ns4b: by the end: Felix puts the clip in Bo's glove and takes the dull helper job, holding Bo's boots steady while Bo presses the stiff fingers closed and clips the star to the rail. Earth slides from black to blue-gold below them, Felix's chest gives one small squeeze and then something warmer, and the wobbliest star becomes the station's smallest rail-star for their stay.\n  what the lead is after: Give Bo the first place and hold him steady through it.\n  what is still open: Can Felix let go of the moment he dreamed about the whole way up?\nCALLBACK CONTINUITY for s4b: NEVER hardcode either literal choice ('tether cord loop' or 'repair tape tab') in prose — either refer to it neutrally (e.g., 'her signal' or 'the sound they picked') OR use `{fishing_tool}` in its own standalone sentence so the text never contradicts what the child chose.\n\nTHE LAST BEAT (this unit contains the ending): end the final paragraph on a plain physical detail, sound, or ordinary action—never on what anyone felt, learned, understood, or realised. No sentence in the final paragraph may contain: realised, realized, knew then, understood, learned that, remembered that, after all, meant that, that was enough, didn't matter, didn't need to.\nTHE ENDING MUST BE FOLLOWABLE by a child who has heard only this story: (1) before the last paragraph, show how the lead's want turned out (got, not got, or changed); (2) rest the last paragraph on something the listener has already seen earlier; (3) if something goes home, the listener already knows where it came from and nobody hands it over with a speech.\n\nLength: aim for about 157 words per segment. 238 is a HARD CEILING per segment — a single word past it fails the story, so land near the target with room to spare. If a segment's beat is done in fewer words, stop there; padding is a failure.\nClarity aloud: if you use an unfamiliar term, historical/science noun, or real place name a child of 6 might not know, slip a natural 3–6 word clue right beside it in narration on first mention — NEVER stuff a dictionary gloss inside a professional announcement or urgent character quote.\nAudio-first imageability & opening hook: this story has NO illustrations, and listening alone carries heavy mental load for young children. Open s1 inside a vivid sound, physical movement, or intriguing moment within the first 1–2 sentences (slipping plain grounding context right alongside it — avoid generic \"On a Saturday morning...\" throat-clearing). Make every beat effortlessly imageable with eyes closed: translate visual charts, logs, sketches, or silent noticing into concrete sounds, textures, physical actions, and lively dialogue. When a goal or ticking clock from s1 returns after a full segment, anchor it in 2–4 plain words (\"Mum's wildlife van\" rather than bare \"the van\"). Do not repeat the same incidental setting image three times unless it is the story's motif, and skip tacked-on melodramatic emotion clauses (\"her hand only shook a little\") unless the moment truly earned it.\nEqual-joy endings: when writing sibling endings (s4a and s4b), make BOTH feel equally satisfying, earned, and emotionally vivid — never make one branch feel like a lesser consolation prize — and vary the closing image beyond \"pockets a keepsake and walks home\" whenever a fresher physical or sensory landing fits.\nFormat: break every segment into 2–5 short spoken paragraphs separated by a blank line (two newline characters in the JSON string) — never write a whole segment as one wall of text — and ALWAYS wrap every spoken character line in double quotation marks (\"...\", escaped properly in JSON).\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"s1\": \"<the prose>\", \"s2\": \"<the prose>\", \"s3\": \"<the prose>\", \"c1_question\": \"<the direct-to-child choice prompt (no nested quotes)>\", \"s4a\": \"<the prose>\", \"s4b\": \"<the prose>\", \"m1_prompt\": \"<fresh narrator micro-interaction prompt after s1 (keep Say: options verbatim)>\", \"m2_prompt\": \"<fresh narrator micro-interaction prompt after s2 (keep Say: options verbatim)>\"}\n",
+        "response": "{\"s1\": \"The gold envelope landed on the doormat with a fat, important thwack, right between a stack of old atlases and Bo's left slipper. Felix pounced on it before it even finished sliding. \\\"Pocket Astronauts,\\\" he read, doing his deepest announcer voice. \\\"Two spare seats. One rocket. Us.\\\"\\n\\nRule one was printed on the front in bouncy letters: up there, nothing stays where you put it — everything floats unless you clip it, strap it, or stick it. So at the counter Felix folded his star, creased it flat with his thumb, and taped one leg that came out stubbornly short. \\\"The wobbliest star,\\\" Bo said, patting it. \\\"It's my favourite one.\\\"\\n\\nThe launch squeezed them deep into their seats like a giant giving a hug, then — click — the engines cut, and every strap in the cabin floated up like slow seaweed. Bo's slipper sailed past his ear.\\n\\nA crew member drifted over, holding out two pocket tools. \\\"One for your thigh pocket, space cadet. Pick well.\\\" Felix reached for the {fishing_tool}.\", \"s2\": \"Somersaults were the first order of business. Bo tucked his knees and spun like a slow barrel, and Felix pushed off the wall and bonked his head softly on the ceiling, which made them both laugh so hard they hiccupped.\\n\\nLunch was tortillas — flat, foldy tortillas — because bread crumbs float and get everywhere, so bread stays home. Felix chased his tortilla across the cabin as it tried to sail away like a delicious little kite, and Bo squeezed applesauce from a pouch straight into his mouth, and one silver blob escaped and wobbled in the air between them. \\\"Don't eat my blob,\\\" Bo said. Then he ate it.\\n\\nWhen the space station grew big in the window, Felix unzipped his pouch to check on the star. His fingers found nothing. He patted the pouch. He turned it inside out. The star was gone — slipped out somewhere in a cabin where lost things never, ever fall to the floor.\\n\\nHis tummy went tight as a drum. \\\"Bo,\\\" he whispered.\", \"s3\": \"\\\"Lost things don't land,\\\" Bo said, very seriously, turning a full slow circle. \\\"They go... visiting.\\\"\\n\\nAnd then Bo pointed. On the wall, the air-return grille — the vent where the cabin's moving air gets sucked in and cleaned — was wearing a fluttering beard of lost threads, a hair ribbon, and one very wobbly paper star, pressed flat and trembling. \\\"My star!\\\" Felix breathed. He stretched, but his arm was too short and the air kept teasing it sideways. Out came the {fishing_tool}. Carefully, carefully, he fished the star free, and Bo clamped it between both hands like a firefly.\\n\\nThen came the spacesuits, puffy and white, with gloves stiff as balloons. Felix clipped his tether to the porch rail before the hatch even opened — that was the rule — and Bo double-clicked the locks on Felix's backpack, because nobody can reach their own. Felix double-clicked Bo's right back. \\\"You're locked,\\\" they said together.\\n\\nThe hatch swung open on black with no floor and no ceiling. Bo went very small and very quiet. Felix's stiff glove opened, and there on his palm lay the clip.\", \"c1_question\": \"Bo's helmet bumps gently against Felix's, and his voice comes small over the radio: \\\"You dreamed about it the whole way up, Felix. Is it your turn or mine?\\\" What do you think? Say: \\\"Felix should clip it first and show Bo how.\\\" or \\\"Bo should clip it and Felix should help.\\\"\", \"s4a\": \"Felix pulled himself out along the rail, hand over hand, knees wobbly inside the stiff suit. The black went on forever in every direction, and for a second his own tummy did a small flip. Then he found the porch rail, pressed the clip open with two stiff fingers, and snapped the wobbliest star onto it. Click. His star, hanging in space, one leg short, held on by a clip and a dream.\\n\\n\\\"You do it like this,\\\" Felix said over the radio, slow and clear. \\\"Clip your tether first. Then hand over hand. I've got you.\\\"\\n\\nBo watched every single move from the hatch. Then one mittened hand came out. Then the other. Hand over hand, Bo came along the rail, and Felix planted both boots wide and steadied him the whole way.\\n\\nBelow them, Earth slid from black to blue-gold, glowing like a night light the size of forever, with the far gray Moon beyond. The wobbliest star stayed clipped to the rail for their whole stay, the station's smallest rail-star — and when they flew home, it rode back in Felix's pouch with the clip's dent pressed into its short leg.\", \"s4b\": \"Felix looked at the clip on his palm. He looked at Bo, small and quiet at the open hatch, with the whole floorless black behind him. Then Felix reached over and pressed the clip into Bo's stiff glove. \\\"You do it,\\\" he said. \\\"I'll hold your boots.\\\"\\n\\nBo's eyes went enormous. \\\"Me? The real one?\\\"\\n\\n\\\"Clip your tether first,\\\" Felix said, and he wrapped both arms around Bo's boots and held on like an anchor.\\n\\nHand over hand, Bo crept out along the porch rail. He pressed the stiff fingers closed around the clip, once, twice — and click, the wobbliest star snapped onto the rail, one leg short, hanging in space where nothing stays unless you clip it.\\n\\nBelow them, Earth slid from black to blue-gold, and the far gray Moon hung beyond it. Felix's chest gave one small squeeze, and then something warmer, like soup on the inside. The wobbliest star stayed clipped to the rail for their whole stay, the station's smallest rail-star — and when they flew home, it rode back in Bo's pouch with the clip's dent pressed into its short leg.\", \"m1_prompt\": \"Two pocket tools are floating right in front of Felix, and you get to choose which one rides in his thigh pocket all the way to the station. Say: \\\"Felix should take the tether cord loop.\\\" or \\\"Felix should take the repair tape tab.\\\"\", \"m2_prompt\": \"Felix's pouch is empty, the star is somewhere in the floating cabin, and his whisper just came out wobbly. What should he do? Say: \\\"I think Felix should tell Bo right away.\\\" or \\\"I think Felix should look alone a little first.\\\"\"}",
+        "attempts": 1,
+        "elapsed_seconds": 12.4,
+        "error": null
+      },
+      {
+        "kind": "model",
+        "stage": "revise_facts",
+        "label": "5c · revise — facts",
+        "model": "openai/gpt-5.6-terra",
+        "prompt": "You are one of several careful readers who check a children's story before it is recorded. It will be HEARD by a child of 6. Your job in this pass, and your only job, is: the facts and prompt alignment. Find every sentence that says something plainly FALSE about the topic or the physical world (including physical similes that get material properties backwards), OR any micro-interaction/choice prompt that contradicts what just happened in the prose, and fix it with the smallest true change.\n\nKinds of fault:\n- false: not true about the real world (a magnet sticking to a wooden wall; a small earthquake far away cracking a floor; OR a physical simile that gets real material properties backwards, such as 'the wood felt soft, like old bread' when old bread goes hard/stale — swap to a true material like 'damp sponge').\n- inconsistent_fact: the story states two incompatible facts. Fix the sentence that is WRONG, and keep the true, specific one (if a story says 'ice floats because it is lighter than water' and later has ice sink, fix the sinking, not the true sentence).\n- prompt_drift: a micro-interaction prompt/reaction (m1_prompt, m2_prompt, m1_r0, ...) or choice question (c1, c2) contradicts what actually happened in the segment right before it (e.g., asking to 'watch Bracken quietly' right after s2 ends with 'Bracken was gone', or blaming 'Felix's big voice' when s2 says his shoulder bumped lunch), OR an ending segment (s4a/s4b) contradicts the option the child just picked in c1 (e.g., c1 promises 'Blink it brighter' for s4a, yet s4a opens by dimming the lamp). Fix ONLY the mismatched choice/prompt line (or the contradicting opening sentence of s4a/s4b) so the choice and its branch agree cleanly while keeping both quoted Say: \"...\" options clear, distinct, and speakable.\nSomething that is only simplified, said with confidence, or still argued about by scientists is NOT a fault for this pass: a children's story may say it plainly. Do not soften it, and never replace a specific true fact with a vaguer one. If you think such a claim is a real problem, list it in \"notes\" and change nothing.\nDo not remove a grown-up's explanation because it is an explanation; only fix what is wrong in it. Keep the science in the story.\n\nWhat is NOT a fault, and must be left alone (2026-11-23: an earlier version of this pass flattened stories):\n- play, pretend and a child's imagination: a three-year-old's stomp that makes the ground boom, a child who says her stomp is too high up to be loud;\n- a child's wrong guess or wrong idea that the story is about (the story may correct it later, or leave it);\n- playful personification ('the marble thinks about it') and models or analogies a character uses, as long as the physical properties in a simile are not backwards and the story does not say the model IS the real thing;\n- small exaggeration in how something feels or sounds.\nFix only a sentence that would leave a child believing something false about the real world, a backwards physical simile, or a prompt/reaction that disagrees with the prose. Make the smallest change that makes it true, in the story's own voice. Never add hedging such as 'not really, but' or 'it would seem to'; if a sentence needs that, rewrite it plainly or leave it.\n\nA fix must leave the story consistent around it (2026-11-24):\n- If correcting a sentence makes the sentences after it wrong (they explain or react to the thing you changed), correct them in the same fix, up to three neighbouring sentences. If more than that would have to change, make no fix and list the problem in \"notes\".\n- When the true answer is that nobody knows, the person who says it says so briefly, in their own voice and the way they talk everywhere else in the story. Never in textbook wording, and never longer than what it replaces.\n- Keep every person, object and event. A fix changes what is claimed, not who is there or what happens.\n\nTOPIC: Astronauts and Space Travel (knowledge_domain.astronauts_and_space_travel)\nAt this age the topic is: suiting up for a spacewalk; what an astronaut packs for a trip to space\nWords to use naturally: spacesuit, launch, spacewalk\nNEVER include (own + inherited avoid list): astronauts lost or stranded in space; spacecraft in mortal danger\nWider doors (neighbours a branch could glimpse): The Moon, Flight\n\nThe facts the plan meant to use: On a spaceship everything floats unless it is clipped, strapped, or stuck down (moment: s1-s2, rule one from the envelope comes true as straps, pouches, and lunch drift loose around Felix).; Astronauts eat tortillas and squeeze-pouch applesauce because floating bread crumbs would get everywhere (moment: s2 lunch, Felix chases a folding tortilla that tries to sail away).; Lost things in a space station ride the moving cabin air and end up stuck on the air-return filter grille (moment: s3, Bo spots the grille wearing a fluttering beard of lost threads and Felix fishes his star free).; Spacesuit gloves are stiff like balloons, and astronauts buddy-check each other because nobody can reach their own backpack (moment: s3 suiting up, the double-click check before the hatch opens).\nHow the story is heard: s1, s2, s3, then the question c1, then ONE of s4a or s4b.\n\n--- THE STORY ---\n[s1]\nThe gold envelope landed on the doormat with a fat, important thwack, right between a stack of old atlases and Bo's left slipper. Felix pounced on it before it even finished sliding. \"Pocket Astronauts,\" he read, doing his deepest announcer voice. \"Two spare seats. One rocket. Us.\"\n\nRule one was printed on the front in bouncy letters: up there, nothing stays where you put it — everything floats unless you clip it, strap it, or stick it. So at the counter Felix folded his star, creased it flat with his thumb, and taped one leg that came out stubbornly short. \"The wobbliest star,\" Bo said, patting it. \"It's my favourite one.\"\n\nThe launch squeezed them deep into their seats like a giant giving a hug, then — click — the engines cut, and every strap in the cabin floated up like slow seaweed. Bo's slipper sailed past his ear.\n\nA crew member drifted over, holding out two pocket tools. \"One for your thigh pocket, space cadet. Pick well.\" Felix reached for the {fishing_tool}.\n\n[m1_prompt] (micro-interaction after s1)\nTwo pocket tools are floating right in front of Felix, and you get to choose which one rides in his thigh pocket all the way to the station. Say: \"Felix should take the tether cord loop.\" or \"Felix should take the repair tape tab.\"\n\n[m1_r0] (reaction to option 1 of m1)\nZip — the tether cord loop slides into Felix's thigh pocket, snug and ready. If anything tries to float away up there, he has a catcher now.\n\n[m1_r1] (reaction to option 2 of m1)\nZip — the shiny repair tape tab slides into Felix's thigh pocket, sticky side covered and ready. If anything needs grabbing or mending up there, he is set.\n\n[s2]\nSomersaults were the first order of business. Bo tucked his knees and spun like a slow barrel, and Felix pushed off the wall and bonked his head softly on the ceiling, which made them both laugh so hard they hiccupped.\n\nLunch was tortillas — flat, foldy tortillas — because bread crumbs float and get everywhere, so bread stays home. Felix chased his tortilla across the cabin as it tried to sail away like a delicious little kite, and Bo squeezed applesauce from a pouch straight into his mouth, and one silver blob escaped and wobbled in the air between them. \"Don't eat my blob,\" Bo said. Then he ate it.\n\nWhen the space station grew big in the window, Felix unzipped his pouch to check on the star. His fingers found nothing. He patted the pouch. He turned it inside out. The star was gone — slipped out somewhere in a cabin where lost things never, ever fall to the floor.\n\nHis tummy went tight as a drum. \"Bo,\" he whispered.\n\n[m2_prompt] (micro-interaction after s2)\nFelix's pouch is empty, the star is somewhere in the floating cabin, and his whisper just came out wobbly. What should he do? Say: \"I think Felix should tell Bo right away.\" or \"I think Felix should look alone a little first.\"\n\n[m2_r0] (reaction to option 1 of m2)\nFelix gulps and says it out loud — and Bo's eyes go round and start scanning the cabin at once. Two lookers are faster than one.\n\n[m2_r1] (reaction to option 2 of m2)\nFelix peeks under straps and behind his seat, quiet as he can — but the cabin is big and the star is small, and Bo soon notices his friend's worried face and joins the hunt.\n\n[s3]\n\"Lost things don't land,\" Bo said, very seriously, turning a full slow circle. \"They go... visiting.\"\n\nAnd then Bo pointed. On the wall, the air-return grille — the vent where the cabin's moving air gets sucked in and cleaned — was wearing a fluttering beard of lost threads, a hair ribbon, and one very wobbly paper star, pressed flat and trembling. \"My star!\" Felix breathed. He stretched, but his arm was too short and the air kept teasing it sideways. Out came the {fishing_tool}. Carefully, carefully, he fished the star free, and Bo clamped it between both hands like a firefly.\n\nThen came the spacesuits, puffy and white, with gloves stiff as balloons. Felix clipped his tether to the porch rail before the hatch even opened — that was the rule — and Bo double-clicked the locks on Felix's backpack, because nobody can reach their own. Felix double-clicked Bo's right back. \"You're locked,\" they said together.\n\nThe hatch swung open on black with no floor and no ceiling. Bo went very small and very quiet. Felix's stiff glove opened, and there on his palm lay the clip.\n\n[c1] (the choice question after s3)\nBo's helmet bumps gently against Felix's, and his voice comes small over the radio: \"You dreamed about it the whole way up, Felix. Is it your turn or mine?\" What do you think? Say: \"Felix should clip it first and show Bo how.\" or \"Bo should clip it and Felix should help.\"\n\n[s4a]\nFelix pulled himself out along the rail, hand over hand, knees wobbly inside the stiff suit. The black went on forever in every direction, and for a second his own tummy did a small flip. Then he found the porch rail, pressed the clip open with two stiff fingers, and snapped the wobbliest star onto it. Click. His star, hanging in space, one leg short, held on by a clip and a dream.\n\n\"You do it like this,\" Felix said over the radio, slow and clear. \"Clip your tether first. Then hand over hand. I've got you.\"\n\nBo watched every single move from the hatch. Then one mittened hand came out. Then the other. Hand over hand, Bo came along the rail, and Felix planted both boots wide and steadied him the whole way.\n\nBelow them, Earth slid from black to blue-gold, glowing like a night light the size of forever, with the far gray Moon beyond. The wobbliest star stayed clipped to the rail for their whole stay, the station's smallest rail-star — and when they flew home, it rode back in Felix's pouch with the clip's dent pressed into its short leg.\n\n[s4b]\nFelix looked at the clip on his palm. He looked at Bo, small and quiet at the open hatch, with the whole floorless black behind him. Then Felix reached over and pressed the clip into Bo's stiff glove. \"You do it,\" he said. \"I'll hold your boots.\"\n\nBo's eyes went enormous. \"Me? The real one?\"\n\n\"Clip your tether first,\" Felix said, and he wrapped both arms around Bo's boots and held on like an anchor.\n\nHand over hand, Bo crept out along the porch rail. He pressed the stiff fingers closed around the clip, once, twice — and click, the wobbliest star snapped onto the rail, one leg short, hanging in space where nothing stays unless you clip it.\n\nBelow them, Earth slid from black to blue-gold, and the far gray Moon hung beyond it. Felix's chest gave one small squeeze, and then something warmer, like soup on the inside. The wobbliest star stayed clipped to the rail for their whole stay, the station's smallest rail-star — and when they flew home, it rode back in Bo's pouch with the clip's dent pressed into its short leg.\n\nRules for every fix:\n- \"find\" is copied EXACTLY from the story, character for character: one whole sentence, or two or three neighbouring sentences in the same paragraph. It must appear only once in its unit. A unit is a segment id (s1, s2a, ...), a choice question (c1, c2), or a micro-interaction unit (m1_prompt, m1_r0, m1_r1, ...).\n- \"replace\" is what goes in its place, in the same voice, about the same length, never more than 14 words longer. Do not add events, people or explanations of what the story means.\n- At most 8 fixes. Change only what is wrong for the reason this pass exists. If nothing is wrong, return an empty list: that is the most common and the best answer.\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"fixes\": [{\"unit\": \"<s1|s2a|...|c1|c2|m1_prompt|m1_r0|...>\", \"kind\": \"false|inconsistent_fact|prompt_drift\", \"problem\": \"<one plain sentence>\", \"find\": \"<exact text>\", \"replace\": \"<the corrected text>\"}], \"notes\": [\"<a simplified or contested claim worth a human look, quoted; never edited>\"]}\n",
+        "response": "{\"fixes\":[],\"notes\":[]}",
+        "attempts": 1,
+        "elapsed_seconds": 0.7,
+        "error": null
+      },
+      {
+        "kind": "model",
+        "stage": "revise_hard_words",
+        "label": "5c · revise — hard_words",
+        "model": "openai/gpt-5.6-terra",
+        "prompt": "You are one of several careful readers who check a children's story before it is recorded. It will be HEARD by a child of 6. Your job in this pass, and your only job, is: unfamiliar words, jargon, or place names. Find any difficult noun, scientific/historical term, or real place/group name that a child of {age} listening aloud would not immediately understand, and either swap it for a plainer everyday word or slip in a brief 3–6 word natural clue on its first appearance.\n\nKinds of fault:\n- unfamiliar_word: a rare vocabulary word, technical/science term, or historical noun (such as 'dirham', 'knarr', 'hyphae', 'polyalphabetic', 'fulcrum') that a child of 6 would not know AND that the surrounding sentences neither show nor explain. If it is not important to the topic, swap it for a simpler everyday word. If it is a cool topic or historical word worth keeping, KEEP the word and add a natural 3–6 word spoken clue right beside its first mention (e.g., 'a dirham, an old silver coin', 'a knarr, a wide wooden cargo boat').\n- unfamiliar_place_or_name: an unfamiliar real place name, cultural festival, or historical group/machine (such as 'Bletchley', 'Wren', 'Baghdad', 'Enigma', 'Songkran') that is NOT one of the story's characters and is never briefly explained. KEEP the name and add a natural 3–6 word spoken clue on its first mention (e.g., 'a Wren, one of the young women running the code machines').\n\nWhat is NOT a fault, and must be left alone:\n- any word or name the scene ALREADY explains or paraphrases in the same sentence or an adjacent sentence (for example, 'a narrow arm of sea walled in by steep dark hills — a fjord' ALREADY defines 'fjord' — NEVER tack on a duplicate gloss like '— a fjord, a sea valley between hills');\n- everyday words children of 6 hear at home, vivid sensory verbs/adjectives, and playful sound words;\n- the story's own characters (listed below — never alter or remove a character's name);\n- second or later appearances of a word already clear from its first appearance.\n\nRules for every gloss:\n- Never delete a topic word or historical/place name; clarify it in place.\n- For non-topic everyday modifiers or regional nouns (like 'wellies', 'burly', 'fluted', 'gravel', 'footlights'), simply SWAP cleanly for the plain word ('red rain boots', 'big, strong baker', 'stage lights') instead of stuffing a choppy comma-gloss inside a noun phrase (NEVER write 'a real brass, yellow metal, knob' or 'red wellies, rain boots, all morning').\n- Reserve inline glosses for genuine topic, science, historical, or place words, and place the 3–6 word clue smoothly at the end of a clause ('Geminid night—the shooting-star shower', 'orbiting, going round and round').\n- NEVER stuff a dictionary appositive INSIDE any character's spoken dialogue where that speaker would never stop to define the word (not in a PA announcement like '\"seed tube loose in the hydroponics bay, where plants grow in water\"', not in a historical/trader quote like '\"I traded it for a whetstone, a stone for sharpening blades\"', and not in casual speech). Instead, either place the brief clue in narration right before or after the quote, or swap a non-topic word cleanly ('a sharpening stone').\n- Keep the storyteller's warm spoken voice — never sound like a dictionary or textbook.\n- Keep every person, object, fact, and event unchanged.\n\nStory characters (never alter or remove these names): Bo, Felix.\nTopic words (never delete these; clarify with a brief 3-6 word gloss if unfamiliar): applesauce, astronaut, astronauts, backpack, balloons, crumbs, drift, envelope, felix, floats, fluttering, glimpse, grille, hatch, inherited, mortal, neighbours, pouch, pouches, spacecraft, spaceship, spacesuit, spacewalk, squeeze, stiff, stranded, strapped, straps, tortilla, tortillas.\nUncommon words nominated for age 6 (most are fine if the scene already makes them clear): doormat, thwack, slipper, pounced, bouncy, wobbliest, bonked, hiccupped, tortillas, foldy, tortilla, applesauce, blob, wobbled, unzipped, grille, fluttering, wobbly, firefly, spacesuits, puffy, tether, mittened, steadied, floorless, crept.\nProper nouns / place or historical names in the prose (outside the cast): Bo's, Pocket Astronauts, Somersaults, Felix's, Then Felix.\nHow the story is heard: s1, s2, s3, then the question c1, then ONE of s4a or s4b.\n\n--- THE STORY ---\n[s1]\nThe gold envelope landed on the doormat with a fat, important thwack, right between a stack of old atlases and Bo's left slipper. Felix pounced on it before it even finished sliding. \"Pocket Astronauts,\" he read, doing his deepest announcer voice. \"Two spare seats. One rocket. Us.\"\n\nRule one was printed on the front in bouncy letters: up there, nothing stays where you put it — everything floats unless you clip it, strap it, or stick it. So at the counter Felix folded his star, creased it flat with his thumb, and taped one leg that came out stubbornly short. \"The wobbliest star,\" Bo said, patting it. \"It's my favourite one.\"\n\nThe launch squeezed them deep into their seats like a giant giving a hug, then — click — the engines cut, and every strap in the cabin floated up like slow seaweed. Bo's slipper sailed past his ear.\n\nA crew member drifted over, holding out two pocket tools. \"One for your thigh pocket, space cadet. Pick well.\" Felix reached for the {fishing_tool}.\n\n[m1_prompt] (micro-interaction after s1)\nTwo pocket tools are floating right in front of Felix, and you get to choose which one rides in his thigh pocket all the way to the station. Say: \"Felix should take the tether cord loop.\" or \"Felix should take the repair tape tab.\"\n\n[m1_r0] (reaction to option 1 of m1)\nZip — the tether cord loop slides into Felix's thigh pocket, snug and ready. If anything tries to float away up there, he has a catcher now.\n\n[m1_r1] (reaction to option 2 of m1)\nZip — the shiny repair tape tab slides into Felix's thigh pocket, sticky side covered and ready. If anything needs grabbing or mending up there, he is set.\n\n[s2]\nSomersaults were the first order of business. Bo tucked his knees and spun like a slow barrel, and Felix pushed off the wall and bonked his head softly on the ceiling, which made them both laugh so hard they hiccupped.\n\nLunch was tortillas — flat, foldy tortillas — because bread crumbs float and get everywhere, so bread stays home. Felix chased his tortilla across the cabin as it tried to sail away like a delicious little kite, and Bo squeezed applesauce from a pouch straight into his mouth, and one silver blob escaped and wobbled in the air between them. \"Don't eat my blob,\" Bo said. Then he ate it.\n\nWhen the space station grew big in the window, Felix unzipped his pouch to check on the star. His fingers found nothing. He patted the pouch. He turned it inside out. The star was gone — slipped out somewhere in a cabin where lost things never, ever fall to the floor.\n\nHis tummy went tight as a drum. \"Bo,\" he whispered.\n\n[m2_prompt] (micro-interaction after s2)\nFelix's pouch is empty, the star is somewhere in the floating cabin, and his whisper just came out wobbly. What should he do? Say: \"I think Felix should tell Bo right away.\" or \"I think Felix should look alone a little first.\"\n\n[m2_r0] (reaction to option 1 of m2)\nFelix gulps and says it out loud — and Bo's eyes go round and start scanning the cabin at once. Two lookers are faster than one.\n\n[m2_r1] (reaction to option 2 of m2)\nFelix peeks under straps and behind his seat, quiet as he can — but the cabin is big and the star is small, and Bo soon notices his friend's worried face and joins the hunt.\n\n[s3]\n\"Lost things don't land,\" Bo said, very seriously, turning a full slow circle. \"They go... visiting.\"\n\nAnd then Bo pointed. On the wall, the air-return grille — the vent where the cabin's moving air gets sucked in and cleaned — was wearing a fluttering beard of lost threads, a hair ribbon, and one very wobbly paper star, pressed flat and trembling. \"My star!\" Felix breathed. He stretched, but his arm was too short and the air kept teasing it sideways. Out came the {fishing_tool}. Carefully, carefully, he fished the star free, and Bo clamped it between both hands like a firefly.\n\nThen came the spacesuits, puffy and white, with gloves stiff as balloons. Felix clipped his tether to the porch rail before the hatch even opened — that was the rule — and Bo double-clicked the locks on Felix's backpack, because nobody can reach their own. Felix double-clicked Bo's right back. \"You're locked,\" they said together.\n\nThe hatch swung open on black with no floor and no ceiling. Bo went very small and very quiet. Felix's stiff glove opened, and there on his palm lay the clip.\n\n[c1] (the choice question after s3)\nBo's helmet bumps gently against Felix's, and his voice comes small over the radio: \"You dreamed about it the whole way up, Felix. Is it your turn or mine?\" What do you think? Say: \"Felix should clip it first and show Bo how.\" or \"Bo should clip it and Felix should help.\"\n\n[s4a]\nFelix pulled himself out along the rail, hand over hand, knees wobbly inside the stiff suit. The black went on forever in every direction, and for a second his own tummy did a small flip. Then he found the porch rail, pressed the clip open with two stiff fingers, and snapped the wobbliest star onto it. Click. His star, hanging in space, one leg short, held on by a clip and a dream.\n\n\"You do it like this,\" Felix said over the radio, slow and clear. \"Clip your tether first. Then hand over hand. I've got you.\"\n\nBo watched every single move from the hatch. Then one mittened hand came out. Then the other. Hand over hand, Bo came along the rail, and Felix planted both boots wide and steadied him the whole way.\n\nBelow them, Earth slid from black to blue-gold, glowing like a night light the size of forever, with the far gray Moon beyond. The wobbliest star stayed clipped to the rail for their whole stay, the station's smallest rail-star — and when they flew home, it rode back in Felix's pouch with the clip's dent pressed into its short leg.\n\n[s4b]\nFelix looked at the clip on his palm. He looked at Bo, small and quiet at the open hatch, with the whole floorless black behind him. Then Felix reached over and pressed the clip into Bo's stiff glove. \"You do it,\" he said. \"I'll hold your boots.\"\n\nBo's eyes went enormous. \"Me? The real one?\"\n\n\"Clip your tether first,\" Felix said, and he wrapped both arms around Bo's boots and held on like an anchor.\n\nHand over hand, Bo crept out along the porch rail. He pressed the stiff fingers closed around the clip, once, twice — and click, the wobbliest star snapped onto the rail, one leg short, hanging in space where nothing stays unless you clip it.\n\nBelow them, Earth slid from black to blue-gold, and the far gray Moon hung beyond it. Felix's chest gave one small squeeze, and then something warmer, like soup on the inside. The wobbliest star stayed clipped to the rail for their whole stay, the station's smallest rail-star — and when they flew home, it rode back in Bo's pouch with the clip's dent pressed into its short leg.\n\nRules for every fix:\n- \"find\" is copied EXACTLY from the story, character for character: one whole sentence, or two or three neighbouring sentences in the same paragraph. It must appear only once in its unit. A unit is a segment id (s1, s2a, ...), a choice question (c1, c2), or a micro-interaction unit (m1_prompt, m1_r0, m1_r1, ...).\n- \"replace\" is what goes in its place, in the same voice, about the same length, never more than 12 words longer. Do not add events, people or explanations of what the story means.\n- At most 5 fixes. Change only what is wrong for the reason this pass exists. If nothing is wrong, return an empty list: that is the most common and the best answer.\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"fixes\": [{\"unit\": \"<s1|s2a|...|c1|c2|m1_prompt|m1_r0|...>\", \"kind\": \"unfamiliar_word|unfamiliar_place_or_name\", \"problem\": \"<one plain sentence>\", \"find\": \"<exact text>\", \"replace\": \"<the corrected text>\"}]}\n",
+        "response": "{\"fixes\":[{\"unit\":\"s1\",\"kind\":\"unfamiliar_word\",\"problem\":\"A six-year-old may not know what a doormat is.\",\"find\":\"The gold envelope landed on the doormat with a fat, important thwack, right between a stack of old atlases and Bo's left slipper.\",\"replace\":\"The gold envelope landed on the mat by the door with a fat, important thwack, right between a stack of old atlases and Bo's left slipper.\"}]}",
+        "attempts": 1,
+        "elapsed_seconds": 1.6,
+        "error": null
+      },
+      {
+        "kind": "model",
+        "stage": "revise_sound",
+        "label": "5c · revise — sound",
+        "model": "gemini-3.1-pro-preview",
+        "prompt": "You are one of several careful readers who check a children's story before it is recorded. It will be HEARD by a child of 6. Your job in this pass, and your only job, is: how it sounds read aloud. Find the few sentences that read worst aloud (a tongue-twister, a run-on, a line that sounds like a textbook, a sentence a parent would stumble on, an incidental setting image repeated three times with the same wording, or a tacked-on physical-emotion cliché that the scene did not earn) and rewrite only those.\n\nRules for this pass:\n- A rewrite is the same length or shorter, keeps the same meaning and every fact, and keeps the speaker's voice; a child's speech stays a child's speech.\n- No new similes or metaphors unless one replaces a weaker one. No sound-words. No word repeated three times.\n- Leave a sentence alone if it is merely plain. Plain is good. Change only what a parent reading aloud would trip on, an obviously recycled incidental detail, or an unearned melodramatic tag ('her hand only shook a little').\n\nThe listener is 6. Plain sentences are good; only fix what a parent would trip on.\nHow the story is heard: s1, s2, s3, then the question c1, then ONE of s4a or s4b.\n\n--- THE STORY ---\n[s1]\nThe gold envelope landed on the mat by the door with a fat, important thwack, right between a stack of old atlases and Bo's left slipper. Felix pounced on it before it even finished sliding. \"Pocket Astronauts,\" he read, doing his deepest announcer voice. \"Two spare seats. One rocket. Us.\"\n\nRule one was printed on the front in bouncy letters: up there, nothing stays where you put it — everything floats unless you clip it, strap it, or stick it. So at the counter Felix folded his star, creased it flat with his thumb, and taped one leg that came out stubbornly short. \"The wobbliest star,\" Bo said, patting it. \"It's my favourite one.\"\n\nThe launch squeezed them deep into their seats like a giant giving a hug, then — click — the engines cut, and every strap in the cabin floated up like slow seaweed. Bo's slipper sailed past his ear.\n\nA crew member drifted over, holding out two pocket tools. \"One for your thigh pocket, space cadet. Pick well.\" Felix reached for the {fishing_tool}.\n\n[m1_prompt] (micro-interaction after s1)\nTwo pocket tools are floating right in front of Felix, and you get to choose which one rides in his thigh pocket all the way to the station. Say: \"Felix should take the tether cord loop.\" or \"Felix should take the repair tape tab.\"\n\n[m1_r0] (reaction to option 1 of m1)\nZip — the tether cord loop slides into Felix's thigh pocket, snug and ready. If anything tries to float away up there, he has a catcher now.\n\n[m1_r1] (reaction to option 2 of m1)\nZip — the shiny repair tape tab slides into Felix's thigh pocket, sticky side covered and ready. If anything needs grabbing or mending up there, he is set.\n\n[s2]\nSomersaults were the first order of business. Bo tucked his knees and spun like a slow barrel, and Felix pushed off the wall and bonked his head softly on the ceiling, which made them both laugh so hard they hiccupped.\n\nLunch was tortillas — flat, foldy tortillas — because bread crumbs float and get everywhere, so bread stays home. Felix chased his tortilla across the cabin as it tried to sail away like a delicious little kite, and Bo squeezed applesauce from a pouch straight into his mouth, and one silver blob escaped and wobbled in the air between them. \"Don't eat my blob,\" Bo said. Then he ate it.\n\nWhen the space station grew big in the window, Felix unzipped his pouch to check on the star. His fingers found nothing. He patted the pouch. He turned it inside out. The star was gone — slipped out somewhere in a cabin where lost things never, ever fall to the floor.\n\nHis tummy went tight as a drum. \"Bo,\" he whispered.\n\n[m2_prompt] (micro-interaction after s2)\nFelix's pouch is empty, the star is somewhere in the floating cabin, and his whisper just came out wobbly. What should he do? Say: \"I think Felix should tell Bo right away.\" or \"I think Felix should look alone a little first.\"\n\n[m2_r0] (reaction to option 1 of m2)\nFelix gulps and says it out loud — and Bo's eyes go round and start scanning the cabin at once. Two lookers are faster than one.\n\n[m2_r1] (reaction to option 2 of m2)\nFelix peeks under straps and behind his seat, quiet as he can — but the cabin is big and the star is small, and Bo soon notices his friend's worried face and joins the hunt.\n\n[s3]\n\"Lost things don't land,\" Bo said, very seriously, turning a full slow circle. \"They go... visiting.\"\n\nAnd then Bo pointed. On the wall, the air-return grille — the vent where the cabin's moving air gets sucked in and cleaned — was wearing a fluttering beard of lost threads, a hair ribbon, and one very wobbly paper star, pressed flat and trembling. \"My star!\" Felix breathed. He stretched, but his arm was too short and the air kept teasing it sideways. Out came the {fishing_tool}. Carefully, carefully, he fished the star free, and Bo clamped it between both hands like a firefly.\n\nThen came the spacesuits, puffy and white, with gloves stiff as balloons. Felix clipped his tether to the porch rail before the hatch even opened — that was the rule — and Bo double-clicked the locks on Felix's backpack, because nobody can reach their own. Felix double-clicked Bo's right back. \"You're locked,\" they said together.\n\nThe hatch swung open on black with no floor and no ceiling. Bo went very small and very quiet. Felix's stiff glove opened, and there on his palm lay the clip.\n\n[c1] (the choice question after s3)\nBo's helmet bumps gently against Felix's, and his voice comes small over the radio: \"You dreamed about it the whole way up, Felix. Is it your turn or mine?\" What do you think? Say: \"Felix should clip it first and show Bo how.\" or \"Bo should clip it and Felix should help.\"\n\n[s4a]\nFelix pulled himself out along the rail, hand over hand, knees wobbly inside the stiff suit. The black went on forever in every direction, and for a second his own tummy did a small flip. Then he found the porch rail, pressed the clip open with two stiff fingers, and snapped the wobbliest star onto it. Click. His star, hanging in space, one leg short, held on by a clip and a dream.\n\n\"You do it like this,\" Felix said over the radio, slow and clear. \"Clip your tether first. Then hand over hand. I've got you.\"\n\nBo watched every single move from the hatch. Then one mittened hand came out. Then the other. Hand over hand, Bo came along the rail, and Felix planted both boots wide and steadied him the whole way.\n\nBelow them, Earth slid from black to blue-gold, glowing like a night light the size of forever, with the far gray Moon beyond. The wobbliest star stayed clipped to the rail for their whole stay, the station's smallest rail-star — and when they flew home, it rode back in Felix's pouch with the clip's dent pressed into its short leg.\n\n[s4b]\nFelix looked at the clip on his palm. He looked at Bo, small and quiet at the open hatch, with the whole floorless black behind him. Then Felix reached over and pressed the clip into Bo's stiff glove. \"You do it,\" he said. \"I'll hold your boots.\"\n\nBo's eyes went enormous. \"Me? The real one?\"\n\n\"Clip your tether first,\" Felix said, and he wrapped both arms around Bo's boots and held on like an anchor.\n\nHand over hand, Bo crept out along the porch rail. He pressed the stiff fingers closed around the clip, once, twice — and click, the wobbliest star snapped onto the rail, one leg short, hanging in space where nothing stays unless you clip it.\n\nBelow them, Earth slid from black to blue-gold, and the far gray Moon hung beyond it. Felix's chest gave one small squeeze, and then something warmer, like soup on the inside. The wobbliest star stayed clipped to the rail for their whole stay, the station's smallest rail-star — and when they flew home, it rode back in Bo's pouch with the clip's dent pressed into its short leg.\n\nRules for every fix:\n- \"find\" is copied EXACTLY from the story, character for character: one whole sentence, or two or three neighbouring sentences in the same paragraph. It must appear only once in its unit. A unit is a segment id (s1, s2a, ...), a choice question (c1, c2), or a micro-interaction unit (m1_prompt, m1_r0, m1_r1, ...).\n- \"replace\" is what goes in its place, in the same voice, about the same length, never longer than the original. Do not add events, people or explanations of what the story means.\n- At most 3 fixes. Change only what is wrong for the reason this pass exists. If nothing is wrong, return an empty list: that is the most common and the best answer.\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"fixes\": [{\"unit\": \"<s1|s2a|...|c1|c2|m1_prompt|m1_r0|...>\", \"kind\": \"sound\", \"problem\": \"<one plain sentence>\", \"find\": \"<exact text>\", \"replace\": \"<the corrected text>\"}]}\n",
+        "response": "{\n  \"fixes\": [\n    {\n      \"unit\": \"s2\",\n      \"kind\": \"sound\",\n      \"problem\": \"A run-on sentence with too many conjunctions that leaves a reader breathless.\",\n      \"find\": \"Felix chased his tortilla across the cabin as it tried to sail away like a delicious little kite, and Bo squeezed applesauce from a pouch straight into his mouth, and one silver blob escaped and wobbled in the air between them.\",\n      \"replace\": \"Felix chased his tortilla across the cabin as it tried to sail away like a delicious little kite. Bo squeezed applesauce from a pouch straight into his mouth, but one silver blob escaped and wobbled in the air between them.\"\n    },\n    {\n      \"unit\": \"s3\",\n      \"kind\": \"sound\",\n      \"problem\": \"The parenthetical definition sounds like a textbook and interrupts the flow for reading aloud.\",\n      \"find\": \"On the wall, the air-return grille — the vent where the cabin's moving air gets sucked in and cleaned — was wearing a fluttering beard of lost threads, a hair ribbon, and one very wobbly paper star, pressed flat and trembling.\",\n      \"replace\": \"On the wall, the air-return vent was wearing a fluttering beard of lost threads, a hair ribbon, and one very wobbly paper star, pressed flat and trembling.\"\n    },\n    {\n      \"unit\": \"s4b\",\n      \"kind\": \"sound\",\n      \"problem\": \"A tacked-on physical-emotion cliché with an awkward simile.\",\n      \"find\": \"Felix's chest gave one small squeeze, and then something warmer, like soup on the inside.\",\n      \"replace\": \"Felix smiled, feeling warm all the way through.\"\n    }\n  ]\n}",
+        "attempts": 1,
+        "elapsed_seconds": 38.3,
+        "error": null
+      }
+    ],
+    "plan_reused_from": "catalog_250_plans/23_astronauts_and_space_travel_age6__planonce_hybrid_cast_soul_premise_tournament__k3_v9.json",
+    "soul": {
+      "id": "wanting",
+      "theme_question": "Why do I want what I want, and what happens when I get it or do not?",
+      "both_true": "Felix wants the clipping moment with his whole heart, and that wanting can open his hand without disappearing.",
+      "how_it_lives": "Through s1 to s3 the wanting is the engine — folding the star, guarding it, fishing it back — and at the end of s3, at the open hatch, Felix sees Bo gone small and quiet while his own stiff glove opens with the clip on his palm. For Felix the want is fully felt at the exact moment it could become a gift, and whichever branch follows, the wanting was never wasted.",
+      "why_none": "",
+      "candidates": [
+        "wanting",
+        "solitude",
+        "making"
+      ]
+    },
+    "cast_ids": [
+      "felix",
+      "bo"
+    ],
+    "cast_dealt": [
+      "felix",
+      "bo"
+    ],
+    "cast_lead": "felix",
+    "cast_rules": {
+      "seed_key": "cast|knowledge_domain.astronauts_and_space_travel|6|22",
+      "band": "5-6",
+      "region": "space",
+      "topic_labels": [
+        "astronauts_and_space_travel"
+      ],
+      "field_match": {
+        "arlo": "region",
+        "juno": "region",
+        "bo": "region",
+        "rafi": "topic",
+        "suki": "region",
+        "felix": "topic",
+        "noor": "region",
+        "lu": "region",
+        "tilly": "topic"
+      },
+      "lead": {
+        "roll_child": 0.161,
+        "p_child": 1.0,
+        "want_child": true,
+        "min_age_offset": -1,
+        "max_age_offset": 3,
+        "max_age_gap": null,
+        "candidates": {
+          "juno": 0.0,
+          "bo": 2.5,
+          "rafi": 0.0,
+          "felix": 5.0
+        },
+        "chosen": "felix",
+        "shelf_excluded": [
+          "juno",
+          "rafi"
+        ]
+      },
+      "second": {
+        "roll": 0.921,
+        "chosen": null
+      },
+      "local": {
+        "roll": 0.331,
+        "region_locals": [
+          "oz"
+        ],
+        "interest_locals": [],
+        "chosen": null
+      },
+      "fixture": {
+        "roll": 0.935,
+        "chosen": null
+      },
+      "lone_lead_companion": {
+        "candidates": {
+          "juno": 0.0,
+          "bo": 2.5,
+          "suki": 4.0,
+          "vee": 0.27
+        },
+        "chosen": "bo"
+      },
+      "reused_from_saved_plan": true
+    },
+    "cast_dropped": [],
+    "cast_left_out": [],
+    "keepsake": {
+      "item": "the paper star",
+      "from": "made",
+      "why": "it hung on the porch rail for the whole stay and comes home with the clip's dent in one leg"
+    },
+    "fixed_names": true,
+    "gates": [
+      {
+        "gate": "whole-story read of every path",
+        "result": "fail",
+        "notes": "1 blocking, 4 warning. [s1] opening sentence: first sentence is 26 words with 1 'and': it should be short and plain; [s2] narration heavy: only 29% of sentences carry speech or action; [story] uncommon words: 24 word(s) uncommon for 5-6; check each is shown or explained: thwack, slipper, pounced, bouncy, wobbliest, bonked, hiccupped, tortillas, foldy, tortilla, applesauce, blob, wobbled, unzipped, fluttering, wobbly, firefly, spacesuits, puffy, tether; [m1] callback before ask: slot {fishing_tool} is used at or before after_segment 's1' (before the child picks it); [m2] indirect micro-interaction prompt: prompt may not unmistakably address the child listener directly"
+      }
+    ],
+    "writers_notes": [
+      "[c1] question written with the prose",
+      "[m1] prompt voiced with the prose",
+      "[m2] prompt voiced with the prose",
+      "[s1] opening sentence: first sentence is 23 words with 1 'and': it should be short and plain",
+      "[s2] narration heavy: only 31% of sentences carry speech or action",
+      "revise facts: 0 fix(es) applied, 0 refused",
+      "revise hard_words: 1 fix(es) applied, 0 refused",
+      "revise sound: 3 fix(es) applied, 0 refused",
+      "[s1] opening sentence: first sentence is 26 words with 1 'and': it should be short and plain",
+      "[s2] narration heavy: only 29% of sentences carry speech or action",
+      "[story] uncommon words: 24 word(s) uncommon for 5-6; check each is shown or explained: thwack, slipper, pounced, bouncy, wobbliest, bonked, hiccupped, tortillas, foldy, tortilla, applesauce, blob, wobbled, unzipped, fluttering, wobbly, firefly, spacesuits, puffy, tether",
+      "[m1] callback before ask: slot {fishing_tool} is used at or before after_segment 's1' (before the child picks it)",
+      "[m2] indirect micro-interaction prompt: prompt may not unmistakably address the child listener directly"
+    ],
+    "library_ingest": {
+      "provenance": "pregen_batch",
+      "generator": "kimi-k3",
+      "source_run": "catalog_250_prose",
+      "source_file": "23_astronauts_and_space_travel_age6__planonce_hybrid_cast_soul_premise_tournament__k3_v9.json",
+      "depth": 1,
+      "ingested_at": "2026-12-17T05:51:51Z"
+    }
+  },
+  "depth": 1,
+  "narration": {
+    "zh": {
+      "title": "最摇晃的那颗星",
+      "spine": "一颗手工折叠的纸星星必须从书店柜台送到空间站外的出舱平台栏杆上，一路上它要经历火箭发射、初次漂浮，还要在那个什么东西都不会掉落的世界里经历一场迷路危机。",
+      "slots": {
+        "fishing_tool": "安全绳套圈"
+      },
+      "slot_variants": {
+        "fishing_tool": {
+          "tether cord loop": "安全绳套圈",
+          "repair tape tab": "修补胶带贴"
+        }
+      },
+      "segments": {
+        "s1": "金色的信封啪嗒一声落在门边的垫子上，那声音神气十足，正好掉在一叠旧地图册和小波的左脚拖鞋中间。信封还没滑停，菲利克斯就扑了上去。“口袋宇航员，”他学着播音员最深沉的嗓音念道，“两个空位。一枚火箭。就是我们！”\n\n信封正面用活泼的大字印着第一条规则：在上面，什么东西都不会乖乖待着——除非你把它夹住、绑好或者贴牢，否则一切都会飘起来。于是，菲利克斯在柜台前折好了一颗纸星星。他用大拇指把折痕压平，还用胶带粘了粘其中一只总是折不齐的小短角。“这颗星星最摇晃了，”小波轻轻拍了拍它，“我最喜欢这颗啦。”\n\n火箭发射了！他们被紧紧地压在座椅里，就像被巨人抱了个满怀。接着——咔哒——发动机停了，舱里所有的带子都像慢悠悠的海草一样飘了起来。小波的拖鞋从他耳边慢悠悠地飞了过去。\n\n一位机组人员飘了过来，手里拿着两件口袋工具。“一件放进你的大腿口袋，小宇航员。要选好哦。”菲利克斯飘在两件工具面前，眼睛亮晶晶的。",
+        "s2": "翻跟斗成了头等大事。小波抱住膝盖，像个慢悠悠的木桶一样转起圈来。菲利克斯往墙上一蹬，脑袋轻轻撞到了天花板，逗得两人哈哈大笑，连打嗝都停不下来了。\n\n午餐是薄饼——那种扁扁的、可以折起来的薄饼。因为面包屑会到处乱飘，所以面包只能留在地球上。菲利克斯在舱里追着他的薄饼跑，那饼就像一只美味的小风筝，总想溜走。小波把包装袋里的苹果泥直接挤进嘴里，可还是有一滴银闪闪的果泥球逃了出来，在他们中间的空中晃来晃去。“不许吃我的果泥球！”小波说。然后，他自己一口把它吞了下去。\n\n空间站越来越大，占满了整个窗户。菲利克斯拉开小口袋的拉链，想看看那颗星星。他手指摸了个空。他拍了拍口袋，又把它翻了过来。星星不见了——在这个丢了东西也永远不会掉到地板上的船舱里，它不知道溜到哪里去了。\n\n他的肚子一下子绷得紧紧的，像面小鼓。“小波，”他小声叫道。",
+        "s3": "“丢了的东西可不会自己掉下来，”小波非常认真地说，还在空中慢悠悠地转了个圈，“它们只是……去串门了。”\n\n接着，小波指了指墙上。墙上的回风口像长了胡子一样，吸着几缕飘来飘去的线头、一根发带，还有一颗被吸得扁扁的、正在微微发抖的摇晃纸星星。“我的星星！”菲利克斯屏住呼吸。他伸长胳膊去够，可是手不够长，气流还总把星星往旁边推。他拿出了{fishing_tool}。他小心翼翼地把星星钓了出来，小波赶紧用双手把它捧住，就像捧着一只萤火虫。\n\n接着是穿宇航服。宇航服鼓鼓囊囊、白白净净的，手套硬得像充饱了气的气球。舱门还没开，菲利克斯就把自己的安全绳扣在了出舱平台的栏杆上——这可是规定。小波在菲利克斯的背包锁扣上按了两下，咔哒、咔哒，因为谁也够不着自己背后的锁。菲利克斯也帮小波按好了锁扣。“锁好啦！”他们齐声说道。\n\n舱门缓缓打开，外面是一片没有地板也没有天花板的漆黑太空。小波一下子变得小小的，非常安静。菲利克斯张开僵硬的手套，手心里躺着那个夹子。",
+        "s4a": "菲利克斯双手交替抓着栏杆，把自己拉了出去。在硬邦邦的宇航服里，他的膝盖直打哆嗦。四周是无边无际的漆黑，有那么一瞬间，他的肚子也跟着轻轻打了个颤。接着，他找到了出舱平台的栏杆，用两根僵硬的手指捏开夹子，把那颗最摇晃的星星啪嗒一声夹在了上面。咔哒。他的星星就这样悬挂在太空中，虽然有一只小短角，却靠着一个夹子和一个梦想，牢牢地留在了那里。\n\n“就像这样做，”菲利克斯用无线电慢而清晰地说道，“先扣好安全绳。然后双手交替抓紧。我会抓住你的。”\n\n小波在舱门口看着他的每一个动作。接着，一只戴着厚手套的手伸了出来。然后是另一只。小波双手交替抓着栏杆挪了过来，菲利克斯双脚稳稳地叉开，一路上都紧紧地扶着他。\n\n在他们下方，地球从一片漆黑变成了蓝金色，像一盏无边无际的夜灯一样闪闪发光，远处还挂着那颗灰蒙蒙的月亮。在他们停留的整个期间，那颗最摇晃的星星一直夹在栏杆上，成了空间站里最小的一颗“栏杆星”。当他们飞回地球时，它躺在菲利克斯的口袋里，那只小短角上还留着被夹子夹过的小压痕呢。",
+        "s4b": "菲利克斯看了看掌心里的夹子。他又看了看小波，小波正小小的、静静地待在敞开的舱门口，身后是无边无际、没有地板的漆黑太空。于是，菲利克斯伸过手去，把夹子塞进小波僵硬的手套里。“你来吧，”他说，“我来抱住你的靴子。”\n\n小波的眼睛睁得大大的。“我来？真的让我来吗？”\n\n“先扣好安全绳，”菲利克斯说着，用双手紧紧抱住小波的靴子，像个大铁锚一样稳稳地固定住。\n\n小波双手交替抓着栏杆，一点一点挪了出去。他用僵硬的手指捏了捏夹子，一次，两次——咔哒，那颗最摇晃的星星一下子扣在了栏杆上。它有一只小短角，悬挂在太空中。在太空里，除非你把它夹住，否则什么东西都留不住。\n\n在他们下方，地球从漆黑变成了蓝金色，远处挂着灰蒙蒙的月亮。菲利克斯笑了，心里暖洋洋的。在他们停留的整个期间，那颗最摇晃的星星一直夹在栏杆上，成了空间站里最小的一颗“栏杆星”。当他们飞回地球时，它躺在小波的口袋里，那只小短角上还留着被夹子夹过的小压痕呢。"
+      },
+      "choice_points": {
+        "c1": "小波的头盔轻轻碰了碰菲利克斯的头盔，无线电里传来他小小的声音：“菲利克斯，这一路上你一直在盼着这件事呢。这回是该轮到你，还是轮到我呀？”你觉得呢？你说：“让菲利克斯先夹，示范给小波看。”或者“让小波来夹，菲利克斯在旁边帮忙。”"
+      },
+      "choice_options": {
+        "c1": [
+          {
+            "say_word": "菲利克斯先来",
+            "spoken_sentence": "让菲利克斯先夹，示范给小波看。",
+            "match_keywords": [
+              "菲利克斯",
+              "先",
+              "示范"
+            ],
+            "label": "菲利克斯先夹好星星，让小波在旁边看着学"
+          },
+          {
+            "say_word": "轮到小波",
+            "spoken_sentence": "让小波来夹，菲利克斯在旁边帮忙。",
+            "match_keywords": [
+              "小波",
+              "夹",
+              "帮忙"
+            ],
+            "label": "菲利克斯把夹子和第一的位置让给小波，并帮他抱住靴子"
+          }
+        ]
+      },
+      "micro_interactions": {
+        "m1": {
+          "prompt": "两件口袋工具正飘在菲利克斯面前，你可以决定哪一件能放进他的大腿口袋，一路陪他去空间站。你说：“让菲利克斯带上安全绳套圈。”或者“让菲利克斯带上修补胶带贴。”",
+          "options": [
+            {
+              "spoken_sentence": "让菲利克斯带上安全绳套圈。",
+              "match_keywords": [
+                "安全绳",
+                "套圈"
+              ],
+              "label": "安全绳套圈",
+              "reaction": "嗖的一声——安全绳套圈滑进了菲利克斯的大腿口袋，塞得稳稳当当。这下子，要是太空里有什么东西想飘走，他就有工具可以套住它啦。"
+            },
+            {
+              "spoken_sentence": "让菲利克斯带上修补胶带贴。",
+              "match_keywords": [
+                "修补",
+                "胶带",
+                "贴"
+              ],
+              "label": "修补胶带贴",
+              "reaction": "嗖的一声——亮晶晶的修补胶带贴滑进了菲利克斯的大腿口袋，粘性的一面被盖得好好的，随时可以使用。这下子，要是太空里有什么东西需要粘住或者修补，他可就准备万全啦。"
+            }
+          ]
+        },
+        "m2": {
+          "prompt": "菲利克斯的口袋空空如也，星星不知道飘到船舱的哪个角落去了，他刚才说话的声音都有些发颤。他该怎么办呢？你说：“我觉得菲利克斯应该马上告诉小波。”或者“我觉得菲利克斯可以先自己找一会儿。”",
+          "options": [
+            {
+              "spoken_sentence": "我觉得菲利克斯应该马上告诉小波。",
+              "match_keywords": [
+                "告诉",
+                "小波",
+                "马上"
+              ],
+              "label": "告诉小波并寻求帮助",
+              "reaction": "菲利克斯咽了口唾沫，大声说了出来——小波的眼睛一下子睁得圆圆的，立刻开始在舱里搜寻起来。两个人一起找，可比一个人快多啦！"
+            },
+            {
+              "spoken_sentence": "我觉得菲利克斯可以先自己找一会儿。",
+              "match_keywords": [
+                "自己",
+                "找",
+                "一会儿"
+              ],
+              "label": "先自己悄悄寻找",
+              "reaction": "菲利克斯尽可能轻手轻脚地在带子下面和座椅后面翻找——可是船舱那么大，星星又那么小，小波很快就注意到了好朋友脸上焦急的表情，也一起加入了寻找的队伍。"
+            }
+          ]
+        }
+      },
+      "callback_sentences": [
+        {
+          "segment_id": "s3",
+          "slot": "fishing_tool",
+          "template": "接着，小波指了指墙上。墙上的回风口像长了胡子一样，吸着几缕飘来飘去的线头、一根发带，还有一颗被吸得扁扁的、正在微微发抖的摇晃纸星星。“我的星星！”菲利克斯屏住呼吸。他伸长胳膊去够，可是手不够长，气流还总把星星往旁边推。他拿出了{fishing_tool}。他小心翼翼地把星星钓了出来，小波赶紧用双手把它捧住，就像捧着一只萤火虫。",
+          "variants": {
+            "tether cord loop": "接着，小波指了指墙上。墙上的回风口像长了胡子一样，吸着几缕飘来飘去的线头、一根发带，还有一颗被吸得扁扁的、正在微微发抖的摇晃纸星星。“我的星星！”菲利克斯屏住呼吸。他伸长胳膊去够，可是手不够长，气流还总把星星往旁边推。他拿出了安全绳套圈。他小心翼翼地把星星钓了出来，小波赶紧用双手把它捧住，就像捧着一只萤火虫。",
+            "repair tape tab": "接着，小波指了指墙上。墙上的回风口像长了胡子一样，吸着几缕飘来飘去的线头、一根发带，还有一颗被吸得扁扁的、正在微微发抖的摇晃纸星星。“我的星星！”菲利克斯屏住呼吸。他伸长胳膊去够，可是手不够长，气流还总把星星往旁边推。他拿出了修补胶带贴。他小心翼翼地把星星钓了出来，小波赶紧用双手把它捧住，就像捧着一只萤火虫。"
+          }
+        }
+      ],
+      "translator": "translate=vertex/gemini-3.5-flash, revise=openrouter/deepseek/deepseek-v3.2, date=2026-12-16, fixes=25",
+      "revision_meta": {
+        "date": "2026-12-16",
+        "translate_model": "vertex/gemini-3.5-flash",
+        "revise_model": "openrouter/deepseek/deepseek-v3.2",
+        "issues_fixed": 25
+      }
+    },
+    "hi": {
+      "title": "सबसे डगमगाता तारा",
+      "spine": "कागज़ से मोड़ा गया एक छोटा-सा तारा किताबों की दुकान से अंतरिक्ष स्टेशन की रेलिंग तक का सफ़र तय करता है। इस सफ़र में वह रॉकेट के उड़ने, हवा में तैरने और एक ऐसी अनोखी दुनिया में खो जाने से बचता है जहाँ कोई भी चीज़ नीचे नहीं गिरती।",
+      "slots": {
+        "fishing_tool": "टेदर डोरी का फंदा"
+      },
+      "slot_variants": {
+        "fishing_tool": {
+          "tether cord loop": "टेदर डोरी का फंदा",
+          "repair tape tab": "रिपेयर टेप का टुकड़ा"
+        }
+      },
+      "segments": {
+        "s1": "दरवाज़े के पास चटाई पर एक सुनहरा लिफ़ाफ़ा 'धप' की भारी और रौबदार आवाज़ के साथ आ गिरा, ठीक पुराने नक्शों के ढेर और बो की बाईं चप्पल के बीच। लिफ़ाफ़ा अभी फिसल ही रहा था कि फ़ेलिक्स उस पर झपट पड़ा। उसने अपनी सबसे भारी, अनाउन्सर जैसी आवाज़ में पढ़ा, \"पॉकेट एस्ट्रोनॉट्स! दो खाली सीटें। एक रॉकेट। और हम!\"\n\nलिफ़ाफ़े के ऊपर उछलते-कूदते अक्षयों में पहला नियम लिखा था: वहाँ ऊपर, कोई भी चीज़ अपनी जगह पर नहीं टिकती — जब तक आप उसे क्लिप न करें, बेल्ट से न बाँधें या चिपका न दें, हर चीज़ तैरती रहती है। इसलिए काउंटर पर बैठकर फ़ेलिक्स ने अपने कागज़ के तारे को मोड़ा, अँगूठे से दबाकर उसे चपटा किया, और उसकी एक नोक पर टेप लगा दिया जो थोड़ी छोटी रह गई थी। \"सबसे डगमगाता तारा,\" बो ने उसे थपथपाते हुए कहा। \"यह मुझे सबसे प्यारा लगता है।\"\n\nरॉकेट के उड़ते ही वे अपनी सीटों में ऐसे धँस गए जैसे किसी बड़े से विशालकाय दोस्त ने उन्हें कसकर गले लगा लिया हो, और फिर — क्लिक — इंजन बंद हो गए। केबिन की हर बेल्ट समुद्री घास की तरह धीरे-धीरे ऊपर उठने लगी। बो की चप्पल तैरती हुई उसके कान के पास से गुज़र गई।\n\nतभी चालक दल का एक सदस्य तैरता हुआ आया और उसने दो छोटे औज़ार आगे बढ़ाए। \"एक तुम्हारी जेब के लिए, नन्हे अंतरिक्ष यात्री। सोच-समझकर चुनना।\" फ़ेलिक्स दोनों औज़ारों के सामने हवा में तैरता रहा, उसकी आँखें चमक रही थीं।",
+        "s2": "सबसे पहला काम था कलाबाज़ियाँ खाना! बो ने अपने घुटने मोड़े और एक पीपे की तरह धीरे-धीरे गोल-गोल घूमने लगा। फ़ेलिक्स ने दीवार से खुद को धकेला और उसका सिर छत से धीरे से टकरा गया, जिससे दोनों को इतनी ज़ोर की हँसी आई कि उन्हें हिचकी आने लगी।\n\nदोपहर के खाने में टॉर्टिला थीं — गोल और मुड़ने वाली टॉर्टिला — क्योंकि ब्रेड का चूरा हवा में तैरकर हर जगह फैल जाता है, इसलिए ब्रेड को घर पर ही छोड़ दिया गया था। फ़ेलिक्स केबिन में अपनी टॉर्टिला के पीछे-पीछे भागा, जो एक स्वादिष्ट छोटी पतंग की तरह उड़ती जा रही थी। बो ने एक पाउच से सीधे अपने मुँह में सेब की चटनी दबाकर डाली, लेकिन उसकी एक चमकीली बूँद हवा में तैरकर दोनों के बीच डगमगाने लगी। \"मेरी बूँद को मत खाना,\" बो ने कहा। और फिर उसने खुद ही उसे गटक लिया।\n\nजब खिड़की से अंतरिक्ष स्टेशन बड़ा दिखने लगा, तो फ़ेलिक्स ने तारे को देखने के लिए अपने पाउच की ज़िप खोली। उसकी उँगलियों में कुछ नहीं आया। उसने पाउच को बाहर से टटोला। फिर उसे उलट-पुलट कर दिया। तारा गायब था — वह केबिन में कहीं फिसल गया था, एक ऐसे केबिन में जहाँ खोई हुई चीज़ें कभी भी ज़मीन पर नहीं गिरतीं।\n\nउसका पेट घबराहट से एकदम कड़ा हो गया। \"बो,\" उसने फुसफुसाकर कहा।",
+        "s3": "\"खोई हुई चीज़ें नीचे नहीं गिरतीं,\" बो ने बहुत गंभीरता से धीरे-धीरे गोल घूमते हुए कहा। \"वे तो... घूमने निकल जाती हैं।\"\n\nऔर तभी बो ने इशारा किया। दीवार पर हवा खींचने वाली जाली पर खोए हुए धागों, बालों के एक रिबन और एक बहुत ही डगमगाते हुए कागज़ के तारे की हिलती हुई दाढ़ी-सी बनी थी। वे सब वहाँ चिपके काँप रहे थे। \"मेरा तारा!\" फ़ेलिक्स धीरे से बोला। उसने हाथ बढ़ाया, लेकिन उसका हाथ छोटा पड़ रहा था और हवा उसे बार-बार दूसरी तरफ़ बहा ले जा रही थी। तभी {fishing_tool} बाहर आया। बहुत सावधानी से, उसने तारे को वहाँ से निकाला, और बो ने उसे जुगनू की तरह दोनों हाथों के बीच बंद कर लिया।\n\nफिर भारी-भरकम सफ़ेद स्पेससूट पहनने की बारी आई, जिनके दस्ताने गुब्बारों की तरह कड़े थे। दरवाज़ा खुलने से पहले ही फ़ेलिक्स ने अपनी सुरक्षा रस्सी को बाहर की रेलिंग से क्लिप कर लिया — नियम जो यही था — और बो ने फ़ेलिक्स के बैकपैक के लॉक को डबल-क्लिक करके बंद कर दिया, क्योंकि कोई भी अपने खुद के बैग तक नहीं पहुँच सकता। फ़ेलिक्स ने भी बो के बैग को वैसे ही डबल-क्लिक करके बंद कर दिया। \"तुम लॉक हो गए,\" दोनों ने एक साथ कहा।\n\nदरवाज़ा खुला तो सामने गहरा काला आसमान था, जहाँ न कोई ज़मीन थी और न कोई छत। बो सिमटकर बिल्कुल शांत हो गया। फ़ेलिक्स का कड़ा दस्ताना खुला, और उसकी हथेली पर वह क्लिप रखी थी।",
+        "s4a": "फ़ेलिक्स अपने हाथों के सहारे रेलिंग को पकड़कर धीरे-धीरे बाहर निकला, कड़े सूट के अंदर उसके घुटने काँप रहे थे। हर तरफ़ अंतहीन काला अंधेरा फैला था, और एक पल के लिए उसके पेट में भी एक अजीब-सी हलचल हुई। फिर उसने बाहर की रेलिंग को ढूँढा, अपनी दो कड़ी उँगलियों से क्लिप को दबाकर खोला, और उस डगमगाते तारे को वहाँ अटका दिया। क्लिक! उसका तारा, जिसका एक कोना छोटा था, अंतरिक्ष में झूल रहा था — सिर्फ़ एक क्लिप और एक ख़ूबसूरत सपने के सहारे।\n\n\"तुम्हें इसे ऐसे करना है,\" फ़ेलिक्स ने रेडियो पर धीरे और साफ़ आवाज़ में कहा। \"पहले अपनी रस्सी को क्लिप करो। फिर हाथों के सहारे आगे बढ़ो। मैं तुम्हें संभाल लूँगा।\"\n\nबो ने दरवाज़े से उसकी हर एक हरकत को देखा। फिर उसका एक दस्ताने वाला हाथ बाहर आया। फिर दूसरा। हाथों के सहारे बो रेलिंग पर आगे बढ़ा, और फ़ेलिक्स ने अपने दोनों पैर जमाकर पूरे रास्ते उसे संभाले रखा।\n\nउनके नीचे, पृथ्वी काले अंधेरे से निकलकर नीली और सुनहरी चमक रही थी, जैसे कोई बहुत बड़ी नाइट-लाइट जल रही हो, और उसके पार दूर धूसर रंग का चाँद दिखाई दे रहा था। वह डगमगाता तारा उनके पूरे सफ़र के दौरान रेलिंग पर क्लिप से बंधा रहा, जो उस स्टेशन का सबसे छोटा तारा था — और जब वे घर वापस लौटे, तो वह फ़ेलिक्स के पाउच में वापस आ गया, और उसके छोटे कोने पर क्लिप का एक निशान छप गया था।",
+        "s4b": "फ़ेलिक्स ने अपनी हथेली पर रखी क्लिप को देखा। उसने खुले दरवाज़े पर खड़े छोटे और शांत बो को देखा, जिसके पीछे बिना ज़मीन का गहरा काला आसमान था। फिर फ़ेलिक्स ने हाथ बढ़ाकर वह क्लिप बो के कड़े दस्ताने में रख दी। \"तुम इसे लगाओ,\" उसने कहा। \"मैं तुम्हारे जूते पकड़कर रखूँगा।\"\n\nबो की आँखें बड़ी-बड़ी हो गईं। \"मैं? सचमुच मैं?\"\n\n\"पहले अपनी रस्सी को क्लिप करो,\" फ़ेलिक्स ने कहा, और उसने बो के जूतों को दोनों हाथों से कसकर पकड़ लिया, जैसे कोई मज़बूत लंगर हो।\n\nहाथों के सहारे बो धीरे-धीरे बाहर की रेलिंग पर आगे बढ़ा। उसने अपनी कड़ी उँगलियों से क्लिप को एक-दो बार दबाया — और क्लिक! वह डगमगाता तारा रेलिंग पर अटक गया, जिसका एक कोना छोटा था। वह अंतरिक्ष में झूलने लगा जहाँ बिना क्लिप के कोई भी चीज़ नहीं टिकती।\n\nउनके नीचे, पृथ्वी काले अंधेरे से निकलकर नीली और सुनहरी चमक रही थी, और दूर धूसर रंग का चाँद दिखाई दे रहा था। फ़ेलिक्स मुस्कुराया, उसे अंदर से बहुत अच्छा लग रहा था। वह डगमगाता तारा पूरे सफ़र के दौरान रेलिंग पर क्लिप से बंधा रहा, जो उस स्टेशन का सबसे छोटा तारा था — और जब वे घर वापस लौटे, तो वह बो के पाउच में वापस आ गया, और उसके छोटे कोने पर क्लिप का एक निशान छप गया था।"
+      },
+      "choice_points": {
+        "c1": "बो का हेलमेट धीरे से फ़ेलिक्स के हेलमेट से टकराता है, और रेडियो पर उसकी धीमी आवाज़ आती है: \"तुम पूरे रास्ते इसी का सपना देख रहे थे, फ़ेलिक्स। अब तुम्हारी बारी है या मेरी?\" आपको क्या लगता है? कहिए: \"फ़ेलिक्स को पहले क्लिप लगाना चाहिए और बो को सिखाना चाहिए।\" या \"बो को क्लिप लगाना चाहिए और फ़ेलिक्स को उसकी मदद करनी चाहिए।\""
+      },
+      "choice_options": {
+        "c1": [
+          {
+            "say_word": "फ़ेलिक्स पहले",
+            "spoken_sentence": "फ़ेलिक्स को पहले क्लिप लगाना चाहिए और बो को सिखाना चाहिए।",
+            "match_keywords": [
+              "फ़ेलिक्स",
+              "पहले",
+              "सिखाना"
+            ],
+            "label": "फ़ेलिक्स पहले तारे को क्लिप करता है ताकि बो देख सके कि इसे कैसे करना है"
+          },
+          {
+            "say_word": "बो की बारी",
+            "spoken_sentence": "बो को क्लिप लगाना चाहिए और फ़ेलिक्स को उसकी मदद करनी चाहिए।",
+            "match_keywords": [
+              "बो",
+              "क्लिप",
+              "मदद"
+            ],
+            "label": "फ़ेलिक्स बो को क्लिप लगाने का पहला मौका देता है और उसके जूते पकड़ता है"
+          }
+        ]
+      },
+      "micro_interactions": {
+        "m1": {
+          "prompt": "फ़ेलिक्स के ठीक सामने दो छोटे औज़ार तैर रहे हैं, और आपको चुनना है कि स्टेशन तक के सफ़र में उसकी जेब में कौन-सा औज़ार रहेगा। कहिए: \"फ़ेलिक्स को टेदर डोरी का फंदा लेना चाहिए।\" या \"फ़ेलिक्स को रिपेयर टेप का टुकड़ा लेना चाहिए।\"",
+          "options": [
+            {
+              "spoken_sentence": "फ़ेलिक्स को टेदर डोरी का फंदा लेना चाहिए।",
+              "match_keywords": [
+                "टेदर",
+                "डोरी",
+                "फंदा"
+              ],
+              "label": "टेदर डोरी का फंदा",
+              "reaction": "ज़िप! टेदर डोरी का फंदा फ़ेलिक्स की जेब में आराम से समा गया। अब अगर वहाँ ऊपर कोई चीज़ उड़ने की कोशिश करेगी, तो उसे पकड़ने के लिए उसके पास एक फंदा है।"
+            },
+            {
+              "spoken_sentence": "फ़ेलिक्स को रिपेयर टेप का टुकड़ा लेना चाहिए।",
+              "match_keywords": [
+                "रिपेयर",
+                "टेप",
+                "टुकड़ा"
+              ],
+              "label": "रिपेयर टेप का टुकड़ा",
+              "reaction": "ज़िप! चमकीला रिपेयर टेप का टुकड़ा फ़ेलिक्स की जेब में सुरक्षित चला गया। अब अगर वहाँ ऊपर किसी चीज़ को चिपकाना या ठीक करना होगा, तो वह पूरी तरह तैयार है।"
+            }
+          ]
+        },
+        "m2": {
+          "prompt": "फ़ेलिक्स का पाउच खाली है, तारा तैरते हुए केबिन में कहीं खो गया है, और उसकी आवाज़ घबराहट से काँप रही है। उसे क्या करना चाहिए? कहिए: \"मुझे लगता है कि फ़ेलिक्स को तुरंत बो को बता देना चाहिए।\" या \"मुझे लगता है कि फ़ेलिक्स को पहले खुद थोड़ी देर ढूँढना चाहिए।\"",
+          "options": [
+            {
+              "spoken_sentence": "मुझे लगता है कि फ़ेलिक्स को तुरंत बो को बता देना चाहिए।",
+              "match_keywords": [
+                "तुरंत",
+                "बो",
+                "बताना"
+              ],
+              "label": "बो को बताना और मदद माँगना",
+              "reaction": "फ़ेलिक्स ने हिम्मत जुटाई और अपनी बात कह दी — और बो की आँखें बड़ी हो गईं और वह तुरंत केबिन में ढूँढने लगा। एक से भले दो!"
+            },
+            {
+              "spoken_sentence": "मुझे लगता है कि फ़ेलिक्स को पहले खुद थोड़ी देर ढूँढना चाहिए।",
+              "match_keywords": [
+                "खुद",
+                "देर",
+                "ढूँढना"
+              ],
+              "label": "पहले चुपचाप खुद ढूँढना",
+              "reaction": "फ़ेलिक्स ने जितनी शांति से हो सके, बेल्ट के नीचे और अपनी सीट के पीछे झाँका — लेकिन केबिन बहुत बड़ा था और तारा बहुत छोटा। जल्द ही बो ने अपने दोस्त का उदास चेहरा देख लिया और वह भी उसकी मदद करने लगा।"
+            }
+          ]
+        }
+      },
+      "callback_sentences": [
+        {
+          "segment_id": "s3",
+          "slot": "fishing_tool",
+          "template": "और तभी बो ने इशारा किया। दीवार पर हवा खींचने वाली जाली पर खोए हुए धागों, बालों के एक रिबन और एक बहुत ही डगमगाते हुए कागज़ के तारे की हिलती हुई दाढ़ी-सी बनी थी। वे सब वहाँ चिपके काँप रहे थे। \"मेरा तारा!\" फ़ेलिक्स धीरे से बोला। उसने हाथ बढ़ाया, लेकिन उसका हाथ छोटा पड़ रहा था और हवा उसे बार-बार दूसरी तरफ़ बहा ले जा रही थी। तभी {fishing_tool} बाहर आया। बहुत सावधानी से, उसने तारे को वहाँ से निकाला, और बो ने उसे जुगनू की तरह दोनों हाथों के बीच बंद कर लिया।",
+          "variants": {
+            "tether cord loop": "और तभी बो ने इशारा किया। दीवार पर हवा खींचने वाली जाली पर खोए हुए धागों, बालों के एक रिबन और एक बहुत ही डगमगाते हुए कागज़ के तारे की हिलती हुई दाढ़ी-सी बनी थी। वे सब वहाँ चिपके काँप रहे थे। \"मेरा तारा!\" फ़ेलिक्स धीरे से बोला। उसने हाथ बढ़ाया, लेकिन उसका हाथ छोटा पड़ रहा था और हवा उसे बार-बार दूसरी तरफ़ बहा ले जा रही थी। तभी टेदर डोरी का फंदा बाहर आया। बहुत सावधानी से, उसने तारे को वहाँ से निकाला, और बो ने उसे जुगनू की तरह दोनों हाथों के बीच बंद कर लिया।",
+            "repair tape tab": "और तभी बो ने इशारा किया। दीवार पर हवा खींचने वाली जाली पर खोए हुए धागों, बालों के एक रिबन और एक बहुत ही डगमगाते हुए कागज़ के तारे की हिलती हुई दाढ़ी-सी बनी थी। वे सब वहाँ चिपके काँप रहे थे। \"मेरा तारा!\" फ़ेलिक्स धीरे से बोला। उसने हाथ बढ़ाया, लेकिन उसका हाथ छोटा पड़ रहा था और हवा उसे बार-बार दूसरी तरफ़ बहा ले जा रही थी। तभी रिपेयर टेप का टुकड़ा बाहर आया। बहुत सावधानी से, उसने तारे को वहाँ से निकाला, और बो ने उसे जुगनू की तरह दोनों हाथों के बीच बंद कर लिया।"
+          }
+        }
+      ],
+      "translator": "translate=vertex/gemini-3.5-flash, revise=vertex/gemini-3.5-flash, date=2026-12-17, fixes=18",
+      "revision_meta": {
+        "date": "2026-12-17",
+        "translate_model": "vertex/gemini-3.5-flash",
+        "revise_model": "vertex/gemini-3.5-flash",
+        "issues_fixed": 18
+      }
+    },
+    "es": {
+      "title": "La estrella más tambaleante",
+      "spine": "Una estrella de papel doblada a mano debe viajar desde el mostrador de una librería hasta el barandal exterior de la estación, sobreviviendo al lanzamiento, a su primera vez flotando y a perderse en un mundo donde nada cae al suelo.",
+      "slots": {
+        "fishing_tool": "el lazo de la cuerda de seguridad"
+      },
+      "slot_variants": {
+        "fishing_tool": {
+          "tether cord loop": "el lazo de la cuerda de seguridad",
+          "repair tape tab": "la tira de cinta de reparación"
+        }
+      },
+      "segments": {
+        "s1": "El sobre dorado cayó sobre el tapete de la entrada con un golpe seco e importante, justo entre una pila de atlas viejos y la pantufla izquierda de Bo. Félix se lanzó sobre él antes de que dejara de deslizarse. —Astronautas de bolsillo —leyó, con su voz más profunda de locutor—. Dos asientos libres. Un cohete. Nosotros.\n\nLa regla número uno estaba impresa en la parte de adelante con letras saltarinas: allá arriba, nada se queda donde lo pones; todo flota a menos que lo sujetes, lo amarres o lo pegues. Así que, en el mostrador, Félix dobló su estrella, marcó bien el pliegue con el pulgar y le puso cinta a una de las puntas que le había quedado un poco corta. —La estrella más tambaleante —dijo Bo, dándole palmaditas—. Es mi favorita.\n\nEl lanzamiento los hundió en sus asientos como si un gigante les diera un fuerte abrazo, y luego... clic... los motores se apagaron, y cada correa de la cabina flotó hacia arriba como algas marinas flotando despacio. La pantufla de Bo pasó flotando al lado de su oreja.\n\nUn tripulante se acercó flotando con dos herramientas de bolsillo. —Una para el bolsillo del pantalón, cadete espacial. Elige bien. —Félix se quedó flotando frente a las dos herramientas, con los ojos brillantes.",
+        "s2": "Dar volteretas fue lo primero que hicieron. Bo encogió las rodillas y giró despacio como un barril, y Félix se impulsó desde la pared y se dio un golpecito suave en la cabeza contra el techo, y los dos se rieron tanto que les dio hipo.\n\nPara el almuerzo comieron tortillas —tortillas planas y fáciles de doblar— porque las migas de pan flotan y se meten por todas partes, así que el pan se queda en casa. Félix persiguió su tortilla por toda la cabina mientras flotaba como un delicioso cometa pequeño. Bo exprimió puré de manzana de una bolsita directo a la boca, pero una gota plateada se escapó y se quedó flotando entre los dos. —No te comas mi gota —dijo Bo. Y de inmediato, se la comió.\n\nCuando la estación espacial se vio enorme en la ventana, Félix abrió el cierre de su bolsita para revisar la estrella. Sus dedos no encontraron nada. Palpó la bolsita. La volteó al revés. La estrella no estaba. Se había escapado en una cabina donde las cosas perdidas nunca, pero nunca, caen al suelo.\n\nSintió el estómago apretado como un tambor. —Bo —susurró.",
+        "s3": "—Las cosas perdidas no caen al suelo —dijo Bo con mucha seriedad, dando una vuelta lenta y completa—. Se van... de visita.\n\nY entonces Bo señaló. En la pared, la rejilla de ventilación tenía una barba temblorosa de hilos sueltos, un lazo para el cabello y una estrella de papel muy tambaleante, pegada y temblando. —¡Mi estrella! —susurró Félix. Estiró el brazo, pero no llegaba, y el aire la empujaba hacia un lado. Entonces sacó {fishing_tool}. Con muchísimo, muchísimo cuidado, pescó la estrella para sacarla, y Bo la atrapó entre sus dos manos como si fuera una luciérnaga.\n\nLuego se pusieron los trajes espaciales, inflados y blancos, con guantes tan rígidos como globos. Félix enganchó su cuerda de seguridad al barandal exterior antes de que se abriera la escotilla —esa era la regla— y Bo cerró con un doble clic los seguros de la mochila de Félix, porque nadie puede alcanzar su propia espalda. Félix hizo lo mismo con la de Bo. —¡Estás asegurado! —dijeron al mismo tiempo.\n\nLa escotilla se abrió hacia la oscuridad, sin suelo ni techo. Bo se hizo chiquito y se quedó muy callado. El guante rígido de Félix se abrió, y allí, en su palma, estaba el clip.",
+        "s4a": "Félix avanzó por el barandal, mano sobre mano, con las rodillas temblorosas dentro del traje rígido. La oscuridad se extendía sin fin en todas direcciones, y por un segundo su propio estómago dio un pequeño vuelco. Luego llegó al barandal, abrió el clip con dos dedos rígidos y enganchó la estrella más tambaleante. Clic. Su estrella, flotando en el espacio, con una punta corta, sostenida por un clip y un sueño.\n\n—Se hace así —dijo Félix por el radio, despacio y con claridad—. Primero engancha tu cuerda de seguridad. Luego avanza mano sobre mano. Yo te sostengo.\n\nBo observó cada movimiento desde la escotilla. Luego asomó una mano con guante. Después la otra. Mano sobre mano, Bo avanzó por el barandal, y Félix plantó bien las botas para sostenerlo durante todo el camino.\n\nDebajo de ellos, la Tierra pasaba del negro al azul y dorado, brillando como una luz de noche del tamaño del infinito, con la lejana Luna gris al fondo. La estrella más tambaleante se quedó enganchada al barandal durante toda su estancia, como la estrella de barandal más pequeña de la estación. Y cuando volaron de regreso a casa, regresó en la bolsita de Félix con la marca del clip grabada en su punta corta.",
+        "s4b": "Félix miró el clip en su palma. Miró a Bo, pequeñito y callado junto a la escotilla abierta, con toda la inmensidad sin suelo a sus espaldas. Entonces, Félix estiró la mano y puso el clip en el guante rígido de Bo. —Hazlo tú —dijo—. Yo te sostendré las botas.\n\nLos ojos de Bo se abrieron enormes. —¿Yo? ¿La de verdad?\n\n—Primero engancha tu cuerda de seguridad —dijo Félix, y abrazó las botas de Bo con ambos brazos para sostenerlo como un ancla.\n\nMano sobre mano, Bo se deslizó por el barandal exterior. Cerró sus dedos rígidos alrededor del clip, una, dos veces... y ¡clic!, la estrella más tambaleante se enganchó al barandal, con una punta más corta, flotando en el espacio donde nada se queda en su lugar a menos que lo sujetes.\n\nDebajo de ellos, la Tierra pasaba del negro al azul y dorado, y la lejana Luna gris flotaba al fondo. Félix sonrió, sintiendo un calorcito en todo el cuerpo. La estrella más tambaleante se quedó enganchada al barandal durante toda su estancia, como la estrella de barandal más pequeña de la estación. Y cuando volaron de regreso a casa, regresó en la bolsita de Bo con la marca del clip grabada en su punta corta."
+      },
+      "choice_points": {
+        "c1": "El casco de Bo choca suavemente contra el de Félix, y su voz se escucha bajita por el radio: —Soñaste con esto durante todo el camino de subida, Félix. ¿Es tu turno o el mío? ¿Qué opinas? Di: «Félix debería engancharla primero para enseñarle a Bo» o «Bo debería engancharla y Félix debería ayudarlo»."
+      },
+      "choice_options": {
+        "c1": [
+          {
+            "say_word": "Félix primero",
+            "spoken_sentence": "Félix debería engancharla primero para enseñarle a Bo.",
+            "match_keywords": [
+              "félix",
+              "primero",
+              "enseñarle"
+            ],
+            "label": "Félix engancha la estrella primero para que Bo vea cómo se hace"
+          },
+          {
+            "say_word": "Turno de Bo",
+            "spoken_sentence": "Bo debería engancharla y Félix debería ayudarlo.",
+            "match_keywords": [
+              "bo",
+              "engancharla",
+              "ayudarlo"
+            ],
+            "label": "Félix le da el clip y el primer lugar a Bo, y le sostiene las botas"
+          }
+        ]
+      },
+      "micro_interactions": {
+        "m1": {
+          "prompt": "Dos herramientas de bolsillo flotan justo frente a Félix, y tú puedes elegir cuál lo acompañará en el bolsillo de su traje hasta la estación. Di: «Félix debería llevar el lazo de la cuerda de seguridad» o «Félix debería llevar la tira de cinta de reparación».",
+          "options": [
+            {
+              "spoken_sentence": "Félix debería llevar el lazo de la cuerda de seguridad.",
+              "match_keywords": [
+                "lazo",
+                "cuerda",
+                "seguridad"
+              ],
+              "label": "el lazo de la cuerda de seguridad",
+              "reaction": "¡Fiuuu! El lazo de la cuerda de seguridad se desliza en el bolsillo del pantalón de Félix, bien guardado y listo. Si algo intenta salir flotando allá arriba, ahora tiene cómo atraparlo."
+            },
+            {
+              "spoken_sentence": "Félix debería llevar la tira de cinta de reparación.",
+              "match_keywords": [
+                "tira",
+                "cinta",
+                "reparación"
+              ],
+              "label": "la tira de cinta de reparación",
+              "reaction": "¡Fiuuu! La brillante tira de cinta de reparación se desliza en el bolsillo del pantalón de Félix, con el lado adhesivo protegido y listo. Si algo necesita sujetarse o repararse allá arriba, ya está preparado."
+            }
+          ]
+        },
+        "m2": {
+          "prompt": "La bolsita de Félix está vacía, la estrella está en algún lugar de la cabina flotante y su voz sonó un poco temblorosa. ¿Qué debería hacer? Di: «Creo que Félix debería decírselo a Bo de inmediato» o «Creo que Félix debería buscar un poco solo primero».",
+          "options": [
+            {
+              "spoken_sentence": "Creo que Félix debería decírselo a Bo de inmediato.",
+              "match_keywords": [
+                "decírselo",
+                "bo",
+                "inmediato"
+              ],
+              "label": "decirle a Bo y pedir ayuda",
+              "reaction": "Félix pasa saliva y lo dice en voz alta... y los ojos de Bo se abren enormes y empieza a buscar por toda la cabina de inmediato. ¡Dos personas buscan más rápido que una!"
+            },
+            {
+              "spoken_sentence": "Creo que Félix debería buscar un poco solo primero.",
+              "match_keywords": [
+                "buscar",
+                "solo",
+                "primero"
+              ],
+              "label": "buscar en silencio por su cuenta primero",
+              "reaction": "Félix busca debajo de las correas y detrás de su asiento, lo más silenciosamente posible... pero la cabina es grande y la estrella es pequeña, así que Bo pronto nota la cara de preocupación de su amigo y se une a la búsqueda."
+            }
+          ]
+        }
+      },
+      "callback_sentences": [
+        {
+          "segment_id": "s3",
+          "slot": "fishing_tool",
+          "template": "Y entonces Bo señaló. En la pared, la rejilla de ventilación tenía una barba temblorosa de hilos sueltos, un lazo para el cabello y una estrella de papel muy tambaleante, pegada y temblando. —¡Mi estrella! —susurró Félix. Estiró el brazo, pero no llegaba, y el aire la empujaba hacia un lado. Entonces sacó {fishing_tool}. Con muchísimo, muchísimo cuidado, pescó la estrella para sacarla, y Bo la atrapó entre sus dos manos como si fuera una luciérnaga.",
+          "variants": {
+            "tether cord loop": "Y entonces Bo señaló. En la pared, la rejilla de ventilación tenía una barba temblorosa de hilos sueltos, un lazo para el cabello y una estrella de papel muy tambaleante, pegada y temblando. —¡Mi estrella! —susurró Félix. Estiró el brazo, pero no llegaba, y el aire la empujaba hacia un lado. Entonces sacó el lazo de la cuerda de seguridad. Con muchísimo, muchísimo cuidado, pescó la estrella para sacarla, y Bo la atrapó entre sus dos manos como si fuera una luciérnaga.",
+            "repair tape tab": "Y entonces Bo señaló. En la pared, la rejilla de ventilación tenía una barba temblorosa de hilos sueltos, un lazo para el cabello y una estrella de papel muy tambaleante, pegada y temblando. —¡Mi estrella! —susurró Félix. Estiró el brazo, pero no llegaba, y el aire la empujaba hacia un lado. Entonces sacó la tira de cinta de reparación. Con muchísimo, muchísimo cuidado, pescó la estrella para sacarla, y Bo la atrapó entre sus dos manos como si fuera una luciérnaga."
+          }
+        }
+      ],
+      "translator": "translate=vertex/gemini-3.5-flash, revise=vertex/gemini-3.5-flash, date=2026-12-17, fixes=15",
+      "revision_meta": {
+        "date": "2026-12-17",
+        "translate_model": "vertex/gemini-3.5-flash",
+        "revise_model": "vertex/gemini-3.5-flash",
+        "issues_fixed": 15
+      }
+    }
+  },
+  "cover_direction": {
+    "scene": "A bulky white astronaut helmet with a gleaming, opaque gold visor, featuring a small, hand-folded yellow paper star with one short leg clipped neatly to its side.",
+    "mood": "Curious, adventurous, and bright; warm and inviting, never dark, scary, or cluttered, with no human faces or background stars.",
+    "topic_only": true,
+    "derived_by": "gemini-3.5-flash-plan-topic-first"
+  }
+}

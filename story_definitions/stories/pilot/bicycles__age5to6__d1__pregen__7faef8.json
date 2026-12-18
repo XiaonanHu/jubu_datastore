@@ -1,0 +1,1432 @@
+{
+  "id": "story.bicycles.age5to6.d1.pregen.7faef8",
+  "title": "The Charging Station",
+  "age_band": "5-6",
+  "topics": {
+    "knowledge_domain": "knowledge_domain.bicycles",
+    "sel_theme": null,
+    "value_lesson": null,
+    "story_element": null,
+    "secondary": []
+  },
+  "pattern": "problem_and_fix",
+  "teller": "named_hero",
+  "tone": {
+    "dominant": "big_adventure",
+    "accent": "silly"
+  },
+  "spine": "One feet-up downhill trial turns into the discovery of what really keeps a little bike upright.",
+  "shape": "single_branch",
+  "slots": {
+    "start_signal": {
+      "role": "the go-signal the child picked to start each trial run",
+      "kind": "playthrough",
+      "ask_child": false,
+      "default": "bell ring",
+      "allowed_values": [
+        "bell ring",
+        "countdown shout"
+      ]
+    }
+  },
+  "start_segment": "s1",
+  "segments": [
+    {
+      "id": "s1",
+      "text": "The squeak of chalk on bumpy stone blocks bounced off the bookshop windows under Felix's flat, where he was drawing a long straight line down the gentle slope of the Saturday market square. The stalls were closed today, so the whole stone hill belonged to him and his red bike.\n\n\"This,\" Felix announced, \"is the feet-up trial. You ride down and you never, ever touch the ground.\" He dragged the old laundry basket from the bookshop doorway and set it at the bottom with a happy thump.\n\nBefore any riding, he walked the line slowly, picking the smooth cobbles, steering clear of wobbly stones and the stall legs. His helmet was already buckled, snug as a hug.\n\nA small bike rolled up beside him. Suki. Helmet on, chin up.\n\n\"I ride it too,\" she said. \"All by myself. No hands on my saddle.\"\n\nFelix gripped his handlebars, ready for the very first run. All he needed now was the starting signal.",
+      "next": {
+        "kind": "segment",
+        "id": "s2"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "Felix pushed off and coasted down the chalk line in a slow, wobbly side-to-side path, arms out like a tightrope walker. \"Look how wobbly I can be!\"\n\nBehind him, Suki's little legs pumped fast small circles, and her small bike rolled down straighter and steadier than his. That would not do.\n\n\"New rule!\" Felix called, braking hard. \"If your foot touches the ground, it charges your wheels. Like a power station. Then you ride forever.\"\n\nSuki squinted at him but kept pedaling, pushing the pedals round. Then the slope leveled out flat. Her short legs slowed. The pedals stopped. The small bike wobbled once, twice, and tipped gently onto the cobbles with a soft clatter.\n\nFelix hurried over.\n\nSuki sat up, pressed her ear flat against her wheel, and listened with great seriousness.\n\n\"I meant to do that,\" she said. \"I am testing if the stones are awake. They are asleep.\"\n\nHer bike lay on the cobbles, still and quiet, and no amount of foot-touching made it move again.",
+      "next": {
+        "kind": "segment",
+        "id": "s3"
+      }
+    },
+    {
+      "id": "s3",
+      "text": "Felix got halfway down his next run, wobbling and weaving, when his feet slammed onto the cobbles all by themselves. He stood there a second, straddling the red bike. Then he walked back up the slope without a single word.\n\nHe picked up Suki's small bike, held the saddle steady, and waited.\n\n\"No helping,\" Suki warned, climbing on.\n\n\"I'm just holding the saddle,\" Felix said. \"The saddle likes me.\"\n\nThen came the {start_signal}. Suki pushed off, and Felix jogged beside her, hand light on the saddle. Her little legs spun faster and faster. Under his palm, the frame buzzed and trembled, then went smooth and steady, like the bike had stopped being nervous. Her quick spinning wheels were holding her up all on their own.\n\nThey crossed the flat part and she was still up.\n\n\"Now,\" Suki said, hushed and fierce, \"I want the last stretch by myself.\"\n\nFelix lifted his hand away.",
+      "next": {
+        "kind": "choice",
+        "id": "c1"
+      }
+    },
+    {
+      "id": "s4a",
+      "text": "Felix lifted his hand from the saddle. \"Deal,\" he said. \"You pedal, and I'll run beside you.\"\n\nThey lined up where the slope began to flatten. Off went the {start_signal}, and Suki's legs spun into fast small circles. Felix ran alongside, sneakers slapping the cobbles, holding the saddle with just his fingertips now.\n\nUnder his hand the frame hummed, steady as a purring cat. He could feel the chain tugging through the metal, sending the push from her pedals to the back wheel. The wheels spun so fast they blurred.\n\nThe humming held. No wobble. Not even a shiver.\n\nFelix lifted his hand away.\n\nSuki rode the last stretch alone, wind rushing past her helmet, straight down the chalk line and into the laundry-basket finish with a bonk that made her shriek with laughter.\n\nFelix cheered louder than anyone in the whole square, louder than the pigeons, louder than the church clock.\n\n\"Nobody touched my saddle,\" Suki announced to the stones. \"You saw that.\"\n\nShe lifted the small bike, walked it back up the slope, and chalked a second line beside the first, this one with her own name at the start.",
+      "next": null
+    },
+    {
+      "id": "s4b",
+      "text": "Felix looked up the chalk line, then down at the flat stretch where Suki's bike had fallen. \"New plan,\" he said. \"The hill does the first pushing. Hills are very good at pushing.\"\n\nHe walked both bikes back to the top, his red one and her small one, and lined her front wheel up on the chalk start.\n\n\"Feet on pedals,\" he said. \"The slope will start your wheels spinning, and spinning wheels hold you up.\"\n\nOff went the {start_signal}, and Suki rolled away down the slope. The hill pushed her faster and faster with no pedaling at all, her wheels spinning quick, the wind already rushing past her helmet.\n\nAt the flat part her legs jumped onto the pedals and pumped fast, and the little bike stayed up.\n\nFelix hopped on his red bike and rode behind her on purpose, so he could watch.\n\nSuki sailed straight through the laundry-basket finish with a bonk, and spun around grinning.\n\n\"The hill helped,\" she admitted, \"but the pedaling was me.\"\n\nShe picked up the chalk and drew a fat star at the start line, right where her front wheel had been.",
+      "next": null
+    }
+  ],
+  "choice_points": [
+    {
+      "id": "c1",
+      "rejoins": false,
+      "question": "Suki is rolling steady, and she wants the last stretch all by herself. What should they do? Say: \"Felix should hold on and run beside her.\" or \"They should start from the top of the slope.\"",
+      "options": [
+        {
+          "say_word": "Run along",
+          "spoken_sentence": "Felix should hold on and run beside her.",
+          "match_keywords": [
+            "hold",
+            "run"
+          ],
+          "label": "Felix holds the saddle and runs alongside until the wheels balance her",
+          "tone_lean": "gentle",
+          "curiosity_lean": "how_it_works",
+          "next_segment": "s4a",
+          "sets_slots": {}
+        },
+        {
+          "say_word": "Hilltop",
+          "spoken_sentence": "They should start from the top of the slope.",
+          "match_keywords": [
+            "top",
+            "slope"
+          ],
+          "label": "The bikes start from the top so the hill gives Suki her speed",
+          "tone_lean": "bold",
+          "curiosity_lean": "just_experience",
+          "next_segment": "s4b",
+          "sets_slots": {}
+        }
+      ]
+    }
+  ],
+  "micro_interactions": [
+    {
+      "id": "m1",
+      "after_segment": "s1",
+      "kind": "functional_callback",
+      "prompt": "Felix is standing at the top of his chalk line, Suki is waiting on her little bike, and the whole trial needs one thing: a starting signal. Which should it be? Say: \"Ring the bell to start it.\" or \"Shout a big countdown to start.\"",
+      "options": [
+        {
+          "spoken_sentence": "Ring the bell to start it.",
+          "match_keywords": [
+            "bell",
+            "ring"
+          ],
+          "label": "bell ring",
+          "sets_slots": {
+            "start_signal": "bell ring"
+          },
+          "scout_signal": null,
+          "reaction": "Ding! The bell's bright ring bounces off the bookshop windows. Suki grips her handlebars, ready to roll."
+        },
+        {
+          "spoken_sentence": "Shout a big countdown to start.",
+          "match_keywords": [
+            "countdown",
+            "shout"
+          ],
+          "label": "countdown shout",
+          "sets_slots": {
+            "start_signal": "countdown shout"
+          },
+          "scout_signal": null,
+          "reaction": "A countdown it is, and Felix puffs up like a rocket announcer. Suki grips her handlebars, ready to roll."
+        }
+      ],
+      "prompt_draft": "Felix is ready for the very first run, but he needs a starting signal. Which one should he use? Say: \"Ring the bell to start it.\" or \"Shout a big countdown to start.\""
+    },
+    {
+      "id": "m2",
+      "after_segment": "s2",
+      "kind": "developmental_probe",
+      "prompt": "Suki's bike is lying on the cobbles, her ear is pressed to the wheel, and Felix's charging rule turned out to be only pretend. What should Felix do now? Say: \"Felix should tell Suki the truth.\" or \"Felix should keep the charging game going.\"",
+      "options": [
+        {
+          "spoken_sentence": "Felix should tell Suki the truth.",
+          "match_keywords": [
+            "tell",
+            "truth"
+          ],
+          "label": "own the made-up rule",
+          "sets_slots": {},
+          "scout_signal": "owns a made-up rule after a wobble",
+          "reaction": "That takes a brave breath. Felix looks at his chalk lines and feels the made-up rule go wobbly in his chest."
+        },
+        {
+          "spoken_sentence": "Felix should keep the charging game going.",
+          "match_keywords": [
+            "keep",
+            "game"
+          ],
+          "label": "stay in the pretend game",
+          "sets_slots": {},
+          "scout_signal": "stays in pretend to save face",
+          "reaction": "The game is a fun one, but games can't spin a wheel. Felix knows Suki's bike needs something real."
+        }
+      ],
+      "developmental_domain": "mistake_repair",
+      "erikson_stage": "initiative_vs_guilt",
+      "prompt_draft": "Suki's bike is lying on the cobbles, and Felix's charging rule was only pretend. What should Felix do now? Say: \"Felix should tell Suki the truth.\" or \"Felix should keep the charging game going.\""
+    }
+  ],
+  "callback_sentences": [
+    {
+      "segment_id": "s3",
+      "slot": "start_signal",
+      "template": "Then came the {start_signal}.",
+      "variants": {
+        "bell ring": "Then came the bell ring.",
+        "countdown shout": "Then came the countdown shout."
+      }
+    },
+    {
+      "segment_id": "s4a",
+      "slot": "start_signal",
+      "template": "Off went the {start_signal}, and Suki's legs spun into fast small circles.",
+      "variants": {
+        "bell ring": "Off went the bell ring, and Suki's legs spun into fast small circles.",
+        "countdown shout": "Off went the countdown shout, and Suki's legs spun into fast small circles."
+      }
+    },
+    {
+      "segment_id": "s4b",
+      "slot": "start_signal",
+      "template": "Off went the {start_signal}, and Suki rolled away down the slope.",
+      "variants": {
+        "bell ring": "Off went the bell ring, and Suki rolled away down the slope.",
+        "countdown shout": "Off went the countdown shout, and Suki rolled away down the slope."
+      }
+    }
+  ],
+  "status": "draft",
+  "build_record": {
+    "request": {
+      "topic": "knowledge_domain.bicycles",
+      "topic_tier": "deep_dive",
+      "parent_topic": "knowledge_domain.engines_and_vehicles",
+      "age_band": "5-6",
+      "age": 6,
+      "shape": "single_branch",
+      "include_micro_interactions": true,
+      "family_context": "none — library story for everyone",
+      "seed": 24
+    },
+    "prompt_version": "segment_writing_v3.5+plan_once_v7e",
+    "pattern_choice": {
+      "chosen": "problem_and_fix",
+      "why": "plan-once: A stalled bike, a made-up rule that charmingly fails, and a retry guided by a real physical clue are exactly the try-fail-try-again shape of problem_and_fix.",
+      "backup": "problem_and_fix",
+      "candidates": []
+    },
+    "tone_choice": {
+      "chosen": {
+        "dominant": "big_adventure",
+        "accent": "silly"
+      },
+      "accent_carrier": "Suki, whose deadpan four-year-old excuses carry the silliness",
+      "why": "house world tone (curious_wonder)"
+    },
+    "teller_choice": {
+      "chosen": "named_hero",
+      "why": "chosen by the planner in the plan-once call, from the tellers the cast allows: ['named_hero']"
+    },
+    "value_decision": {
+      "included": false
+    },
+    "cast": [
+      {
+        "id": "felix",
+        "role_in_story": "lead",
+        "want_here": "Ride the chalked slope feet-up and be the expert who shows how it's done",
+        "function": "the_lead",
+        "enters_in": "s1"
+      },
+      {
+        "id": "suki",
+        "role_in_story": "younger sister and fellow rider",
+        "want_here": "Ride the slope by herself with nobody holding the saddle",
+        "function": "foil",
+        "enters_in": "s1"
+      }
+    ],
+    "materials": {
+      "selected": [
+        "A bicycle balances much more easily when its wheels are spinning fast, and wobbles when they turn slowly (moment: in s3 Felix's hand on Suki's saddle feels the wobble smooth out as her pedaling quickens).",
+        "On flat ground a rider must keep pedaling to keep the wheels turning, or the bike slows and tips (moment: in s2 Suki stalls where the slope levels out and her short legs can't keep the pedals going).",
+        "A downhill slope pushes a bicycle along with no pedaling at all (moment: in s1 the trial uses the square's gentle slope, and in s4b the hill gives Suki her starting speed).",
+        "The chain carries the push from the pedals to the back wheel (moment: in s4a Felix feels the chain's tug through the frame as Suki pushes off)."
+      ],
+      "gathered_but_unused": []
+    },
+    "safety_beat": "In s1 Felix walks the chalk course first and picks the smooth line of cobbles clear of the market stalls, and both children already have helmets on as ordinary riding kit.",
+    "motif": "Charging: pretend wheel-power versus wheels that truly charge themselves by spinning.",
+    "shelf_at_build_time": [],
+    "authored_by": "generated by plan-once (one planning call) + the pipeline's prose stages (storytelling.generation.plan_once)",
+    "polish_pass": {
+      "applied": false,
+      "reason": "polish disabled in config",
+      "drafts_before_polish": {
+        "s1": "The squeak of chalk on cobbles bounced off the bookshop windows under Felix's flat, where he was drawing a long straight line down the gentle slope of the Saturday market square. The stalls were closed today, so the whole stone hill belonged to him and his red bike.\n\n\"This,\" Felix announced, \"is the feet-up trial. You ride down and you never, ever touch the ground.\" He dragged the old laundry basket from the bookshop doorway and set it at the bottom with a happy thump.\n\nBefore any riding, he walked the line slowly, picking the smooth cobbles, steering clear of wobbly stones and the stall legs. His helmet was already buckled, snug as a hug.\n\nA small bike rolled up beside him. Suki. Helmet on, chin up.\n\n\"I ride it too,\" she said. \"All by myself. No hands on my saddle.\"\n\nFelix gripped his handlebars, ready for the very first run. All he needed now was the starting signal.",
+        "s2": "Felix pushed off and coasted down the chalk line in a slow, wobbly zigzag, arms out like a tightrope walker. \"Look how wobbly I can be!\"\n\nBehind him, Suki's little legs pumped fast small circles, and her small bike rolled down straighter and steadier than his. That would not do.\n\n\"New rule!\" Felix called, braking hard. \"If your foot touches the ground, it charges your wheels. Like a power station. Then you ride forever.\"\n\nSuki squinted at him but kept pedaling. Then the slope leveled out flat. Her short legs slowed. The pedals stopped. The small bike wobbled once, twice, and tipped gently onto the cobbles with a soft clatter.\n\nFelix's stomach did a small flip. He hurried over.\n\nSuki sat up, pressed her ear flat against her wheel, and listened with great seriousness.\n\n\"I meant to do that,\" she said. \"I am testing if the stones are awake. They are asleep.\"\n\nHer bike lay on the cobbles, still and quiet, and no amount of foot-touching made it move again.",
+        "s3": "Felix got halfway down his next run, wobbling and weaving, when his feet slammed onto the cobbles all by themselves. He stood there a second, straddling the red bike. Then he walked back up the slope without a single word.\n\nHe picked up Suki's small bike, held the saddle steady, and waited.\n\n\"No helping,\" Suki warned, climbing on.\n\n\"I'm just holding the saddle,\" Felix said. \"The saddle likes me.\"\n\nThen came the {start_signal}. Suki pushed off, and Felix jogged beside her, hand light on the saddle. Her little legs spun faster and faster. Under his palm, the frame buzzed and trembled, then went smooth and steady, like the bike had stopped being nervous. Her quick spinning wheels were holding her up all on their own.\n\nThey crossed the flat part and she was still up.\n\n\"Now,\" Suki said, hushed and fierce, \"I want the last stretch by myself.\"\n\nFelix kept his hand where it was.",
+        "s4a": "Felix tightened his grip on the saddle. \"Deal,\" he said. \"I run, you pedal, and my hand will know when.\"\n\nThey lined up where the slope began to flatten. Off went the {start_signal}, and Suki's legs spun into fast small circles. Felix ran alongside, sneakers slapping the cobbles, holding the saddle with just his fingertips now.\n\nUnder his hand the frame hummed, steady as a purring cat. He could feel the chain tugging through the metal, pulling the push from her pedals into the back wheel. The wheels spun so fast they blurred.\n\nThe humming held. No wobble. Not even a shiver.\n\nFelix lifted his hand away.\n\nSuki rode the last stretch alone, wind rushing past her helmet, straight down the chalk line and into the laundry-basket finish with a bonk that made her shriek with laughter.\n\nFelix cheered louder than anyone in the whole square, louder than the pigeons, louder than the church clock.\n\n\"Nobody touched my saddle,\" Suki announced to the stones. \"You saw that.\"\n\nShe lifted the small bike, walked it back up the slope, and chalked a second line beside the first, this one with her own name at the start.",
+        "s4b": "Felix looked up the chalk line, then down at the flat stretch where Suki's bike had fallen. \"New plan,\" he said. \"The hill does the first pushing. Hills are very good at pushing.\"\n\nHe walked both bikes back to the top, his red one and her small one, and lined her front wheel up on the chalk start.\n\n\"Feet on pedals,\" he said. \"The slope will start your wheels spinning, and spinning wheels hold you up.\"\n\nOff went the {start_signal}, and Suki rolled away down the slope. The hill pushed her faster and faster with no pedaling at all, her wheels spinning quick, the wind already rushing past her helmet.\n\nAt the flat part her legs jumped onto the pedals and pumped fast small circles, and the little bike stayed up, stayed up, stayed up.\n\nFelix hopped on his red bike and rode behind her on purpose, so he could watch.\n\nSuki sailed straight through the laundry-basket finish with a bonk, and spun around grinning.\n\n\"The hill helped,\" she admitted, \"but the pedaling was me.\"\n\nShe picked up the chalk and drew a fat star at the start line, right where her front wheel had been."
+      }
+    },
+    "read_through": null,
+    "revision": {
+      "order": [
+        "facts",
+        "hard_words",
+        "sound"
+      ],
+      "not_in_story_before": [],
+      "uncommon_nominated": [
+        "squeak",
+        "cobbles",
+        "bookshop",
+        "thump",
+        "wobbly",
+        "snug",
+        "handlebars",
+        "zigzag",
+        "tightrope",
+        "steadier",
+        "squinted",
+        "wobbled",
+        "clatter",
+        "hurried",
+        "wobbling",
+        "straddling",
+        "trembled",
+        "flatten",
+        "purring",
+        "wobble",
+        "shiver",
+        "bonk",
+        "shriek"
+      ],
+      "proper_nouns_nominated": [
+        "Felix's",
+        "Suki's"
+      ],
+      "keep_names": [
+        "Felix",
+        "Suki"
+      ],
+      "topic_words": [
+        "bicycle",
+        "bicycles",
+        "competence",
+        "downhill",
+        "felix",
+        "felix's",
+        "inherited",
+        "pedal",
+        "pedaling",
+        "pedals",
+        "quickens",
+        "rotating",
+        "saddle",
+        "slope",
+        "stalls",
+        "suki",
+        "suki's",
+        "uphill",
+        "wobble",
+        "wobbles",
+        "wobbly"
+      ],
+      "before": {
+        "s1": "The squeak of chalk on cobbles bounced off the bookshop windows under Felix's flat, where he was drawing a long straight line down the gentle slope of the Saturday market square. The stalls were closed today, so the whole stone hill belonged to him and his red bike.\n\n\"This,\" Felix announced, \"is the feet-up trial. You ride down and you never, ever touch the ground.\" He dragged the old laundry basket from the bookshop doorway and set it at the bottom with a happy thump.\n\nBefore any riding, he walked the line slowly, picking the smooth cobbles, steering clear of wobbly stones and the stall legs. His helmet was already buckled, snug as a hug.\n\nA small bike rolled up beside him. Suki. Helmet on, chin up.\n\n\"I ride it too,\" she said. \"All by myself. No hands on my saddle.\"\n\nFelix gripped his handlebars, ready for the very first run. All he needed now was the starting signal.",
+        "s2": "Felix pushed off and coasted down the chalk line in a slow, wobbly zigzag, arms out like a tightrope walker. \"Look how wobbly I can be!\"\n\nBehind him, Suki's little legs pumped fast small circles, and her small bike rolled down straighter and steadier than his. That would not do.\n\n\"New rule!\" Felix called, braking hard. \"If your foot touches the ground, it charges your wheels. Like a power station. Then you ride forever.\"\n\nSuki squinted at him but kept pedaling. Then the slope leveled out flat. Her short legs slowed. The pedals stopped. The small bike wobbled once, twice, and tipped gently onto the cobbles with a soft clatter.\n\nFelix's stomach did a small flip. He hurried over.\n\nSuki sat up, pressed her ear flat against her wheel, and listened with great seriousness.\n\n\"I meant to do that,\" she said. \"I am testing if the stones are awake. They are asleep.\"\n\nHer bike lay on the cobbles, still and quiet, and no amount of foot-touching made it move again.",
+        "s3": "Felix got halfway down his next run, wobbling and weaving, when his feet slammed onto the cobbles all by themselves. He stood there a second, straddling the red bike. Then he walked back up the slope without a single word.\n\nHe picked up Suki's small bike, held the saddle steady, and waited.\n\n\"No helping,\" Suki warned, climbing on.\n\n\"I'm just holding the saddle,\" Felix said. \"The saddle likes me.\"\n\nThen came the {start_signal}. Suki pushed off, and Felix jogged beside her, hand light on the saddle. Her little legs spun faster and faster. Under his palm, the frame buzzed and trembled, then went smooth and steady, like the bike had stopped being nervous. Her quick spinning wheels were holding her up all on their own.\n\nThey crossed the flat part and she was still up.\n\n\"Now,\" Suki said, hushed and fierce, \"I want the last stretch by myself.\"\n\nFelix kept his hand where it was.",
+        "s4a": "Felix tightened his grip on the saddle. \"Deal,\" he said. \"I run, you pedal, and my hand will know when.\"\n\nThey lined up where the slope began to flatten. Off went the {start_signal}, and Suki's legs spun into fast small circles. Felix ran alongside, sneakers slapping the cobbles, holding the saddle with just his fingertips now.\n\nUnder his hand the frame hummed, steady as a purring cat. He could feel the chain tugging through the metal, pulling the push from her pedals into the back wheel. The wheels spun so fast they blurred.\n\nThe humming held. No wobble. Not even a shiver.\n\nFelix lifted his hand away.\n\nSuki rode the last stretch alone, wind rushing past her helmet, straight down the chalk line and into the laundry-basket finish with a bonk that made her shriek with laughter.\n\nFelix cheered louder than anyone in the whole square, louder than the pigeons, louder than the church clock.\n\n\"Nobody touched my saddle,\" Suki announced to the stones. \"You saw that.\"\n\nShe lifted the small bike, walked it back up the slope, and chalked a second line beside the first, this one with her own name at the start.",
+        "s4b": "Felix looked up the chalk line, then down at the flat stretch where Suki's bike had fallen. \"New plan,\" he said. \"The hill does the first pushing. Hills are very good at pushing.\"\n\nHe walked both bikes back to the top, his red one and her small one, and lined her front wheel up on the chalk start.\n\n\"Feet on pedals,\" he said. \"The slope will start your wheels spinning, and spinning wheels hold you up.\"\n\nOff went the {start_signal}, and Suki rolled away down the slope. The hill pushed her faster and faster with no pedaling at all, her wheels spinning quick, the wind already rushing past her helmet.\n\nAt the flat part her legs jumped onto the pedals and pumped fast small circles, and the little bike stayed up, stayed up, stayed up.\n\nFelix hopped on his red bike and rode behind her on purpose, so he could watch.\n\nSuki sailed straight through the laundry-basket finish with a bonk, and spun around grinning.\n\n\"The hill helped,\" she admitted, \"but the pedaling was me.\"\n\nShe picked up the chalk and drew a fat star at the start line, right where her front wheel had been.",
+        "c1": "Suki is rolling steady, and she wants the last stretch all by herself. What should they do? Say: \"Felix should hold on and run beside her.\" or \"They should start from the top of the slope.\"",
+        "m1_prompt": "Felix is standing at the top of his chalk line, Suki is waiting on her little bike, and the whole trial needs one thing: a starting signal. Which should it be? Say: \"Ring the bell to start it.\" or \"Shout a big countdown to start.\"",
+        "m1_r0": "Ding! The bell's bright ring bounces off the bookshop windows. Suki grips her handlebars, ready to roll.",
+        "m1_r1": "A countdown it is, and Felix puffs up like a rocket announcer. Suki grips her handlebars, ready to roll.",
+        "m2_prompt": "Suki's bike is lying on the cobbles, her ear is pressed to the wheel, and Felix's charging rule turned out to be only pretend. What should Felix do now? Say: \"Felix should tell Suki the truth.\" or \"Felix should keep the charging game going.\"",
+        "m2_r0": "That takes a brave breath. Felix looks at his chalk lines and feels the made-up rule go wobbly in his chest.",
+        "m2_r1": "The game is a fun one, but games can't spin a wheel. Felix knows Suki's bike needs something real."
+      },
+      "facts": {
+        "fixes": [
+          {
+            "unit": "s3",
+            "kind": "prompt_drift",
+            "problem": "Felix keeps holding the saddle after Suki asks for the last stretch by herself.",
+            "find": "Felix kept his hand where it was.",
+            "replace": "Felix lifted his hand away.",
+            "applied": true,
+            "paragraph_before": "Felix kept his hand where it was.",
+            "paragraph_after": "Felix lifted his hand away."
+          },
+          {
+            "unit": "s4a",
+            "kind": "prompt_drift",
+            "problem": "This branch has Felix hold on even though Suki's stated choice was to ride the last stretch by herself.",
+            "find": "Felix tightened his grip on the saddle. \"Deal,\" he said. \"I run, you pedal, and my hand will know when.\"",
+            "replace": "Felix lifted his hand from the saddle. \"Deal,\" he said. \"You pedal, and I'll run beside you.\"",
+            "applied": true,
+            "paragraph_before": "Felix tightened his grip on the saddle. \"Deal,\" he said. \"I run, you pedal, and my hand will know when.\"",
+            "paragraph_after": "Felix lifted his hand from the saddle. \"Deal,\" he said. \"You pedal, and I'll run beside you.\""
+          }
+        ],
+        "extra": {
+          "notes": []
+        },
+        "applied": 2,
+        "refused": 0
+      },
+      "hard_words": {
+        "fixes": [
+          {
+            "unit": "s1",
+            "kind": "unfamiliar_word",
+            "problem": "“Cobbles” may be unfamiliar to a six-year-old listener.",
+            "find": "The squeak of chalk on cobbles bounced off the bookshop windows under Felix's flat, where he was drawing a long straight line down the gentle slope of the Saturday market square.",
+            "replace": "The squeak of chalk on bumpy stone blocks bounced off the bookshop windows under Felix's flat, where he was drawing a long straight line down the gentle slope of the Saturday market square.",
+            "applied": true,
+            "paragraph_before": "The squeak of chalk on cobbles bounced off the bookshop windows under Felix's flat, where he was drawing a long straight line down the gentle slope of the Saturday market square. The stalls were closed today, so the whole stone hill belonged to him and his red bike.",
+            "paragraph_after": "The squeak of chalk on bumpy stone blocks bounced off the bookshop windows under Felix's flat, where he was drawing a long straight line down the gentle slope of the Saturday market square. The stalls were closed today, so the whole stone hill belonged to him and his red bike."
+          },
+          {
+            "unit": "s1",
+            "kind": "unfamiliar_word",
+            "problem": "“Stalls” may be unfamiliar in this market meaning.",
+            "find": "The stalls were closed today, so the whole stone hill belonged to him and his red bike.",
+            "replace": "The market stands were closed today, so the whole stone hill belonged to him and his red bike.",
+            "applied": false,
+            "why_not": "a unfamiliar_word fix may not remove the topic's own word"
+          },
+          {
+            "unit": "s2",
+            "kind": "unfamiliar_word",
+            "problem": "“Zigzag” may be unfamiliar to a six-year-old listener.",
+            "find": "Felix pushed off and coasted down the chalk line in a slow, wobbly zigzag, arms out like a tightrope walker.",
+            "replace": "Felix pushed off and coasted down the chalk line in a slow, wobbly side-to-side path, arms out like a tightrope walker.",
+            "applied": true,
+            "paragraph_before": "Felix pushed off and coasted down the chalk line in a slow, wobbly zigzag, arms out like a tightrope walker. \"Look how wobbly I can be!\"",
+            "paragraph_after": "Felix pushed off and coasted down the chalk line in a slow, wobbly side-to-side path, arms out like a tightrope walker. \"Look how wobbly I can be!\""
+          },
+          {
+            "unit": "s2",
+            "kind": "unfamiliar_word",
+            "problem": "“Pedaling” may need a brief clue when it first appears.",
+            "find": "Suki squinted at him but kept pedaling.",
+            "replace": "Suki squinted at him but kept pedaling, pushing the pedals round.",
+            "applied": true,
+            "paragraph_before": "Suki squinted at him but kept pedaling. Then the slope leveled out flat. Her short legs slowed. The pedals stopped. The small bike wobbled once, twice, and tipped gently onto the cobbles with a soft clatter.",
+            "paragraph_after": "Suki squinted at him but kept pedaling, pushing the pedals round. Then the slope leveled out flat. Her short legs slowed. The pedals stopped. The small bike wobbled once, twice, and tipped gently onto the cobbles with a soft clatter."
+          }
+        ],
+        "extra": {},
+        "applied": 3,
+        "refused": 1
+      },
+      "sound": {
+        "fixes": [
+          {
+            "unit": "s2",
+            "kind": "sound",
+            "problem": "Unearned physical-emotion cliché for a gentle 0mph tip-over.",
+            "find": "Felix's stomach did a small flip. He hurried over.",
+            "replace": "Felix hurried over.",
+            "applied": true,
+            "paragraph_before": "Felix's stomach did a small flip. He hurried over.",
+            "paragraph_after": "Felix hurried over."
+          },
+          {
+            "unit": "s4a",
+            "kind": "sound",
+            "problem": "Tongue-twister with repeating 'p' sounds.",
+            "find": "He could feel the chain tugging through the metal, pulling the push from her pedals into the back wheel.",
+            "replace": "He could feel the chain tugging through the metal, sending the push from her pedals to the back wheel.",
+            "applied": true,
+            "paragraph_before": "Under his hand the frame hummed, steady as a purring cat. He could feel the chain tugging through the metal, pulling the push from her pedals into the back wheel. The wheels spun so fast they blurred.",
+            "paragraph_after": "Under his hand the frame hummed, steady as a purring cat. He could feel the chain tugging through the metal, sending the push from her pedals to the back wheel. The wheels spun so fast they blurred."
+          },
+          {
+            "unit": "s4b",
+            "kind": "sound",
+            "problem": "Recycled imagery repeated exactly three times across the story ('fast small circles').",
+            "find": "At the flat part her legs jumped onto the pedals and pumped fast small circles, and the little bike stayed up, stayed up, stayed up.",
+            "replace": "At the flat part her legs jumped onto the pedals and pumped fast, and the little bike stayed up.",
+            "applied": true,
+            "paragraph_before": "At the flat part her legs jumped onto the pedals and pumped fast small circles, and the little bike stayed up, stayed up, stayed up.",
+            "paragraph_after": "At the flat part her legs jumped onto the pedals and pumped fast, and the little bike stayed up."
+          }
+        ],
+        "extra": {},
+        "applied": 3,
+        "refused": 0
+      }
+    },
+    "choice_questions_written": {
+      "c1": "Suki is rolling steady, and she wants the last stretch all by herself. What should they do? Say: \"Felix should hold on and run beside her.\" or \"They should start from the top of the slope.\""
+    },
+    "endings_reask": {
+      "shared_before": 0,
+      "min_shared_trigger": 4,
+      "shared_after": null,
+      "taken": false
+    },
+    "length_reasks": [],
+    "plan_style": "short",
+    "plan_length": {
+      "words": {
+        "summary": 278,
+        "want": 66,
+        "tension": 66
+      },
+      "total_words": 410,
+      "over": [
+        "s1.summary (54 words, cap 32)",
+        "s2.summary (59 words, cap 32)",
+        "s2.want (16 words, cap 8)",
+        "s2.tension (17 words, cap 10)",
+        "s3.summary (56 words, cap 32)",
+        "s3.tension (16 words, cap 10)",
+        "s4a.summary (52 words, cap 32)",
+        "s4a.want (13 words, cap 8)",
+        "s4b.summary (57 words, cap 32)",
+        "s4b.want (17 words, cap 8)"
+      ]
+    },
+    "plan_check": null,
+    "plan_tournament": null,
+    "outline": {
+      "pattern": "problem_and_fix",
+      "pattern_why": "A stalled bike, a made-up rule that charmingly fails, and a retry guided by a real physical clue are exactly the try-fail-try-again shape of problem_and_fix.",
+      "teller": "named_hero",
+      "tone": {
+        "dominant": "big_adventure",
+        "accent": "silly"
+      },
+      "title": "The Charging Station",
+      "opening_premise": "Saturday morning on the cobbled market square outside the secondhand bookshop under their flat, Felix has chalked a downhill balance trial with a laundry-basket finish: ride the gentle slope without once touching a foot to the ground. Suki has brought her small bike to the start line, determined to ride it by herself.",
+      "spine": "One feet-up downhill trial turns into the discovery of what really keeps a little bike upright.",
+      "protagonist_want": "Ride his red bike down the chalked market-square slope without once putting a foot on the cobbles, and be the one who shows everyone how it's done.",
+      "stakes_beat": {
+        "segment": "s2",
+        "cost": "Suki's bike stalls on the flat and tips gently onto the cobbles, spilling her dignity, and Felix's made-up charging rule leaves the whole trial stuck.",
+        "undone_in": "s4a/s4b"
+      },
+      "motif": "Charging: pretend wheel-power versus wheels that truly charge themselves by spinning.",
+      "accent_carrier": "Suki, whose deadpan four-year-old excuses carry the silliness",
+      "cast": [
+        {
+          "id": "felix",
+          "role_in_story": "lead",
+          "want_here": "Ride the chalked slope feet-up and be the expert who shows how it's done",
+          "function": "the_lead",
+          "enters_in": "s1"
+        },
+        {
+          "id": "suki",
+          "role_in_story": "younger sister and fellow rider",
+          "want_here": "Ride the slope by herself with nobody holding the saddle",
+          "function": "foil",
+          "enters_in": "s1"
+        }
+      ],
+      "keepsake": null,
+      "soul": {
+        "theme": "self",
+        "both_true": "I wanted to be the expert who shows everyone how it's done, and I became someone who truly helps by holding on quietly and letting go.",
+        "how_it_lives": "In s3 Felix stops his own run mid-wobble, plants his feet, and walks back without a word to hold Suki's saddle, taking the quiet helper job. Under his hand he feels her fast spinning steady the frame, and being the one who steadies her starts to feel better than being the one who shows off."
+      },
+      "slots": {
+        "start_signal": {
+          "role": "the go-signal the child picked to start each trial run",
+          "kind": "playthrough",
+          "ask_child": false,
+          "default": "bell ring",
+          "allowed_values": [
+            "bell ring",
+            "countdown shout"
+          ]
+        }
+      },
+      "selected_materials": [
+        "A bicycle balances much more easily when its wheels are spinning fast, and wobbles when they turn slowly (moment: in s3 Felix's hand on Suki's saddle feels the wobble smooth out as her pedaling quickens).",
+        "On flat ground a rider must keep pedaling to keep the wheels turning, or the bike slows and tips (moment: in s2 Suki stalls where the slope levels out and her short legs can't keep the pedals going).",
+        "A downhill slope pushes a bicycle along with no pedaling at all (moment: in s1 the trial uses the square's gentle slope, and in s4b the hill gives Suki her starting speed).",
+        "The chain carries the push from the pedals to the back wheel (moment: in s4a Felix feels the chain's tug through the frame as Suki pushes off)."
+      ],
+      "segments": [
+        {
+          "id": "s1",
+          "summary": "Felix chalks a feet-up downhill trial on the gentle market-square slope and walks the line first, choosing smooth cobbles clear of the stalls, helmets already on as ordinary kit. Suki rolls up on her small bike insisting she will ride it alone, and Felix is about to pick the signal that starts every run.",
+          "character_want": "Felix wants a perfect feet-up run down the chalk line.",
+          "dramatic_tension": "Suki says she is riding the trial too, all by herself."
+        },
+        {
+          "id": "s2",
+          "summary": "Felix coasts down in a slow, showy wobble while Suki's quick little pedal-circles roll steadier, so he announces that touching the ground now charges your wheels. Where the slope levels out, Suki's short legs stall the pedals; her bike tips gently onto the cobbles, and she insists she meant to test the stones, ear pressed flat to her wheel.",
+          "character_want": "Felix wants to stay the expert of the trial even as Suki rolls steadier than him.",
+          "dramatic_tension": "Suki's bike is down on the cobbles and the made-up charging rule can't get it rolling again."
+        },
+        {
+          "id": "s3",
+          "summary": "Felix plants his feet mid-run, walks back without a word, and holds Suki's saddle, the made-up rule dropped. Felix gives the {start_signal}, and Suki pushes off with the saddle steady under his hand. As her small circles quicken he feels the frame tremble, then smooth out, and Suki declares she wants the last stretch by herself.",
+          "character_want": "Felix wants to feel what actually keeps Suki's bike upright.",
+          "dramatic_tension": "Suki is ready to try the last stretch alone, but which way should they do it?"
+        },
+        {
+          "id": "s4a",
+          "summary": "Felix holds the saddle and runs alongside while Suki pedals fast small circles; when he feels the wheels hum steady and the chain pull through the frame, he lets go. Suki rides the last stretch alone, wind rushing past her helmet, straight through the laundry-basket finish, and Felix cheers louder than anyone.",
+          "character_want": "Felix wants to hold steady until Suki's wheels can balance her all alone.",
+          "dramatic_tension": "Will his hand know the right moment to let go?"
+        },
+        {
+          "id": "s4b",
+          "summary": "Felix walks both bikes back to the top of the slope so the hill can do the first pushing; Suki rolls off and the downhill spins her wheels fast enough to hold her up. She pedals quick circles across the flat, wind rushing past her helmet, through the basket finish, with Felix riding behind her on purpose.",
+          "character_want": "Suki wants the hill to give her the start so she can ride the whole line herself.",
+          "dramatic_tension": "Can she keep the quick circles going once the slope runs out?"
+        }
+      ],
+      "choice_points": [
+        {
+          "id": "c1",
+          "rejoins": false,
+          "asked_by": "suki",
+          "question": "Suki is rolling steady, and she wants the last stretch all by herself. What should they do? Say: \"Felix should hold on and run beside her.\" or \"They should start from the top of the slope.\"",
+          "options": [
+            {
+              "say_word": "Run along",
+              "spoken_sentence": "Felix should hold on and run beside her.",
+              "match_keywords": [
+                "hold",
+                "run"
+              ],
+              "label": "Felix holds the saddle and runs alongside until the wheels balance her",
+              "tone_lean": "gentle",
+              "curiosity_lean": "how_it_works",
+              "next_segment": "s4a"
+            },
+            {
+              "say_word": "Hilltop",
+              "spoken_sentence": "They should start from the top of the slope.",
+              "match_keywords": [
+                "top",
+                "slope"
+              ],
+              "label": "The bikes start from the top so the hill gives Suki her speed",
+              "tone_lean": "bold",
+              "curiosity_lean": "just_experience",
+              "next_segment": "s4b"
+            }
+          ],
+          "question_draft": "Suki looks up at Felix and asks: should he hold her saddle and run beside her, or should they start from the top of the slope so the hill gives the push? Say: \"Felix should hold on and run beside her.\" or \"They should start from the top of the slope.\""
+        }
+      ],
+      "micro_interactions": [
+        {
+          "id": "m1",
+          "after_segment": "s1",
+          "kind": "functional_callback",
+          "prompt": "Felix is standing at the top of his chalk line, Suki is waiting on her little bike, and the whole trial needs one thing: a starting signal. Which should it be? Say: \"Ring the bell to start it.\" or \"Shout a big countdown to start.\"",
+          "options": [
+            {
+              "spoken_sentence": "Ring the bell to start it.",
+              "match_keywords": [
+                "bell",
+                "ring"
+              ],
+              "label": "bell ring",
+              "sets_slots": {
+                "start_signal": "bell ring"
+              },
+              "scout_signal": null,
+              "reaction": "Ding! The bell's bright ring bounces off the bookshop windows. Suki grips her handlebars, ready to roll."
+            },
+            {
+              "spoken_sentence": "Shout a big countdown to start.",
+              "match_keywords": [
+                "countdown",
+                "shout"
+              ],
+              "label": "countdown shout",
+              "sets_slots": {
+                "start_signal": "countdown shout"
+              },
+              "scout_signal": null,
+              "reaction": "A countdown it is, and Felix puffs up like a rocket announcer. Suki grips her handlebars, ready to roll."
+            }
+          ],
+          "prompt_draft": "Felix is ready for the very first run, but he needs a starting signal. Which one should he use? Say: \"Ring the bell to start it.\" or \"Shout a big countdown to start.\""
+        },
+        {
+          "id": "m2",
+          "after_segment": "s2",
+          "kind": "developmental_probe",
+          "prompt": "Suki's bike is lying on the cobbles, her ear is pressed to the wheel, and Felix's charging rule turned out to be only pretend. What should Felix do now? Say: \"Felix should tell Suki the truth.\" or \"Felix should keep the charging game going.\"",
+          "options": [
+            {
+              "spoken_sentence": "Felix should tell Suki the truth.",
+              "match_keywords": [
+                "tell",
+                "truth"
+              ],
+              "label": "own the made-up rule",
+              "sets_slots": {},
+              "scout_signal": "owns a made-up rule after a wobble",
+              "reaction": "That takes a brave breath. Felix looks at his chalk lines and feels the made-up rule go wobbly in his chest."
+            },
+            {
+              "spoken_sentence": "Felix should keep the charging game going.",
+              "match_keywords": [
+                "keep",
+                "game"
+              ],
+              "label": "stay in the pretend game",
+              "sets_slots": {},
+              "scout_signal": "stays in pretend to save face",
+              "reaction": "The game is a fun one, but games can't spin a wheel. Felix knows Suki's bike needs something real."
+            }
+          ],
+          "developmental_domain": "mistake_repair",
+          "erikson_stage": "initiative_vs_guilt",
+          "prompt_draft": "Suki's bike is lying on the cobbles, and Felix's charging rule was only pretend. What should Felix do now? Say: \"Felix should tell Suki the truth.\" or \"Felix should keep the charging game going.\""
+        }
+      ],
+      "safety_beat": "In s1 Felix walks the chalk course first and picks the smooth line of cobbles clear of the market stalls, and both children already have helmets on as ordinary riding kit.",
+      "cast_dropped": [],
+      "cast_left_out": [],
+      "plan_style": "short",
+      "story_mode": "grounded",
+      "stakes_driver": "flaw_driven"
+    },
+    "protagonist_want": "Ride his red bike down the chalked market-square slope without once putting a foot on the cobbles, and be the one who shows everyone how it's done.",
+    "stakes_beat": {
+      "segment": "s2",
+      "cost": "Suki's bike stalls on the flat and tips gently onto the cobbles, spilling her dignity, and Felix's made-up charging rule leaves the whole trial stuck.",
+      "undone_in": "s4a/s4b"
+    },
+    "resolution": "final",
+    "story_mode": "grounded",
+    "stakes_driver": "flaw_driven",
+    "story_energy": null,
+    "segment_word_ceiling": 210,
+    "pattern_candidates": [
+      "make_and_build",
+      "problem_and_fix",
+      "mystery"
+    ],
+    "premise_first": true,
+    "premise_text": null,
+    "echo_context": {
+      "topic_id": "knowledge_domain.bicycles",
+      "hops": 2,
+      "has_registry": true,
+      "neighbourhood_story_count": 0,
+      "near_names": [],
+      "near_props": [],
+      "near_titles": [],
+      "near_openings": [],
+      "global_names": [
+        "Pip",
+        "Grandpa",
+        "Maya",
+        "Storyteller",
+        "Grandma",
+        "Okafor",
+        "Wren",
+        "Theo",
+        "Grandmother",
+        "Nico",
+        "Dr Okafor",
+        "Sam"
+      ],
+      "global_roles": [
+        "dr (19 stories)",
+        "grandma (18 stories)",
+        "grandpa (18 stories)",
+        "captain (8 stories)",
+        "storyteller (7 stories)",
+        "ranger (6 stories)"
+      ],
+      "global_props": [
+        "what did you find (55 stories)",
+        "map (39 stories)",
+        "notebook (31 stories)",
+        "jar (25 stories)",
+        "lantern (17 stories)",
+        "tin (15 stories)",
+        "magnifying glass (12 stories)",
+        "bucket (11 stories)",
+        "radio (11 stories)",
+        "camera (11 stories)",
+        "photograph (10 stories)",
+        "telescope (9 stories)"
+      ]
+    },
+    "material_sheet": null,
+    "topic_brief": "TOPIC: Bicycles (knowledge_domain.bicycles)\nAt this age the topic is: the wobbly magic moment when the bike stays up all by itself and the wind rushes past your helmet\nWords to use naturally: pedal, balance, wheel\nAspects worth rotating between: learning_to_balance, chains_and_gears, going_uphill_and_down, fixing_a_flat\nNEVER include (own + inherited avoid list): crash injuries; helmets framed through fear instead of everyday competence",
+    "trace": [
+      {
+        "kind": "rules",
+        "stage": "topic_brief",
+        "label": "KG · topic brief (from the knowledge graph)",
+        "inputs": {
+          "topic_id": "knowledge_domain.bicycles",
+          "age": 6,
+          "shape": "single_branch"
+        },
+        "decision": {
+          "brief": "TOPIC: Bicycles (knowledge_domain.bicycles)\nAt this age the topic is: the wobbly magic moment when the bike stays up all by itself and the wind rushes past your helmet\nWords to use naturally: pedal, balance, wheel\nAspects worth rotating between: learning_to_balance, chains_and_gears, going_uphill_and_down, fixing_a_flat\nNEVER include (own + inherited avoid list): crash injuries; helmets framed through fear instead of everyday competence"
+        }
+      },
+      {
+        "kind": "rules",
+        "stage": "teller_rule",
+        "label": "3e · tellers this cast allows (rules, no model)",
+        "inputs": {
+          "cast": [
+            "felix",
+            "suki"
+          ],
+          "storytellers_in_cast": []
+        },
+        "decision": {
+          "allowed": [
+            "named_hero"
+          ]
+        }
+      },
+      {
+        "kind": "rules",
+        "stage": "echo",
+        "label": "3c · anti-echo: what the 0 nearby stories used (rules, no model)",
+        "inputs": {
+          "hops": 2,
+          "neighbourhood_topics": [
+            "knowledge_domain.bicycles",
+            "knowledge_domain.boats_and_floating",
+            "knowledge_domain.engines_and_vehicles",
+            "knowledge_domain.flight",
+            "knowledge_domain.simple_machines"
+          ]
+        },
+        "decision": {
+          "near_names": [],
+          "near_props": [],
+          "near_titles": [],
+          "near_openings": [],
+          "global_names": [
+            "Pip",
+            "Grandpa",
+            "Maya",
+            "Storyteller",
+            "Grandma",
+            "Okafor",
+            "Wren",
+            "Theo",
+            "Grandmother",
+            "Nico",
+            "Dr Okafor",
+            "Sam"
+          ],
+          "global_roles": [
+            "dr (19 stories)",
+            "grandma (18 stories)",
+            "grandpa (18 stories)",
+            "captain (8 stories)",
+            "storyteller (7 stories)",
+            "ranger (6 stories)"
+          ],
+          "global_props": [
+            "what did you find (55 stories)",
+            "map (39 stories)",
+            "notebook (31 stories)",
+            "jar (25 stories)",
+            "lantern (17 stories)",
+            "tin (15 stories)",
+            "magnifying glass (12 stories)",
+            "bucket (11 stories)",
+            "radio (11 stories)",
+            "camera (11 stories)",
+            "photograph (10 stories)",
+            "telescope (9 stories)"
+          ]
+        }
+      },
+      {
+        "kind": "model",
+        "stage": "outline",
+        "label": "1–4 · plan REUSED from catalog_250_plans/25_bicycles_age6__planonce_hybrid_cast_soul_premise_tournament__k3_v9.json (no planning call)",
+        "model": "moonshotai/kimi-k3",
+        "prompt": "You are designing one single-branch children's story, then outlining it. Do not write prose yet.\n\nTOPIC: Bicycles (knowledge_domain.bicycles)\nAt this age the topic is: the wobbly magic moment when the bike stays up all by itself and the wind rushes past your helmet\nWords to use naturally: pedal, balance, wheel\nAspects worth rotating between: learning_to_balance, chains_and_gears, going_uphill_and_down, fixing_a_flat\nNEVER include (own + inherited avoid list): crash injuries; helmets framed through fear instead of everyday competence\n\nAge: 6. Choice points: 1.\n\n--- WORLD & IMAGINATION (GROUNDED WONDER) ---\nSet this story in the real everyday world (home, garden, shore, park, street, workshop, or out on a real outing). Find genuine surprise, sensory delight, or playful scale-shift inside ordinary life without forcing magical travel. Never reduce an invisible-science topic (like the brain, germs, or electricity) to an unrelated mechanical toy analogy — either test the phenomenon directly in the child's own body and senses, or let the real phenomenon itself drive the action. In s1, give a crisp 1–2 sentence orienting premise so a first-time listener immediately knows where the characters are and what game, project, or outing they are starting.\n\n--- 1. PATTERN ---\nPick the pattern this topic's material can best feed for a child of 6:\n  - make_and_build: Wanting to make something, and getting there step by step.\n  - problem_and_fix: Something is wrong or blocked; try, fail differently, try again, solve it.\n  - mystery: A gentle question opens; clues accumulate; the answer satisfies.\nBeats in order (jobs to accomplish, not a script):\n  make_and_build: the thing the lead wants to make, and why -> gathering what is needed -> the first part, with a wobble -> what the wobble taught the lead -> the moment it finally works -> warm landing\n  problem_and_fix: the ordinary thing the lead cares about -> the snag arrives -> a first try that charmingly does not work -> what the failure revealed -> the try that works, earned by that clue -> warm landing\n  mystery: the odd thing the lead notices -> the question said out loud -> a first clue -> a second clue that changes the first -> the answer, true and satisfying -> warm landing\n\n--- 2. TRUE MATERIAL ---\nChoose 3 to 4 distinct, cool, age-right facts covering different aspects of this subject (not the same single fact repeated), clear of any avoid items in the topic brief. Spread them across different segments so a listener discovers several fascinating things naturally through action, sensory noticing, and curiosity — never as a stiff lecture or trivia dump, and never cram extra facts if fewer fit the story more naturally. Tie each fact to a concrete story moment: \"<fact> (moment: <what the lead sees, tries, asks, or is shown, and in which segment>)\". A grown-up may explain a fact when the lead asks, looks confused, or has tried first; facts never arrive as an unasked list.\n\n--- 3. TELLER ---\nTeller: named_hero — Third person about the lead. The narrator never addresses the listening child. A character in the scene asks the choice questions.\n\n--- 3b. WHO IS IN IT (the cast) ---\nThe cast is dealt, not invented. Stage the people below; the lead's want is the protagonist_want.\n--- THE CAST (these people, and no other named humans) ---\n\nFelix, 6 — the lead: MUST appear; the story is about what THEY want\n  who they are to the others: Older brother of Suki; their family lives in a flat above a little bookshop in town.\n  temperament: To pull everyone into the excitement of an idea, game, or discovery — and share the moment when people light up.\n  flaw: Changes the rules mid-game the second he is about to lose or thinks of a grander twist, until the other kids call him out or walk off.\n  but also: The moment another child is shy, stuck, or left out, he quietly steps back so they get the best turn while he takes the quiet helper job.\n  personality expressions dealt for THIS story (pick whichever ONE fits this topic's world best; ignore the other):\n    - Rigging up a quick cardboard, paper, or sound-effect prop to test an idea hands-on\n    - Inventing a playful backyard or street pretend game with escalating rules (and scrambling when friends catch him changing them)\n  voice: Enthusiastic, playful, expressive; jumps two steps ahead, tries big solemn or silly voices to spark a smile, and bargains fast when caught bending a game's rules — vary his phrasing fresh each story.\n  at 5-6: Changes the rules when he is losing, tries a grand dramatic twist, and learns how to share the game.\n  never: solves a real-world problem with pretend magic; his games open the door, then real wits and hands carry the day\n  never: lectures about art or culture; he tries the rhythm, draws the picture, or acts the scene out\n\nSuki, 4 — available: also in the story if it needs them, with a want of their own\n  who they are to the others: Younger sister of Felix; their family lives in a flat in town.\n  temperament: To be big enough to handle big-kid tasks on her own.\n  flaw: Refuses help until the thing wobbles, spills, or is plainly too high — then insists she meant to do that with deadpan four-year-old logic.\n  but also: The second something is tiny, wobbly, or frightened (a worm on the pavement, a baby bird, a tower someone else built), her fast hands go impossibly slow and gentle.\n  personality expressions dealt for THIS story (pick whichever ONE fits this topic's world best; ignore the other):\n    - Testing the world directly with her ears and hands — pressing her ear flat against surfaces, tapping, and comparing sizes to her own height\n    - Insisting she is big enough to reach, pour, or test something herself without being lifted, then inventing a cleverer way after a spill\n  voice: In her SPEECH only (never in the narration about her): bright, blunt four-year-old sentences — never baby talk. Proud when insisting, deadpan-silly when inventing excuses, suddenly hushed when something surprises her.\n  at 5-6: Says \"I meant to do that\" with ridiculous four-year-old logic, then admits she needed a stool.\n  never: speaks in baby talk (no \"wittle\" or mispronounced letters); she is four, not a caricature\n  never: is played as helpless or purely cute; her physical tests genuinely turn up clues\n\nCast rules: the lead MUST appear and drives what happens; others are AVAILABLE only if needed. No new named humans (unnamed world people—cook, teacher, pilot—are welcome; animals/creatures may be named while keeping real biology). Never mention anyone from a card's 'who they are' line who has no card above. Grown-ups share knowledge when the child asks or tries first, never taking over or lecturing. Write each person's want_here fresh for THIS scene — every prop, creature, or activity must belong organically to this setting and be clearly introduced for a first-time listener.\n\nRecord in \"cast\" exactly the people from this block you stage, by registry id, each with role_in_story, want_here (one concrete thing they want in THIS story), a function (what the story needs them for) and the segment they first enter. A staged person is never a silent prop: if you cannot name their function, do not stage them. Every person from this block you do NOT stage goes in \"left_out\" with one plain reason.\n\n--- 3c. THE QUESTION UNDER THE STORY ---\nA story worth hearing twice stands between two things that are both true, and does not choose. Below are three such tensions. Choose ONE that this topic's material and this cast can carry, or none if none fits (say why). Write the two truths of THIS story in your own words (not a line from the list), joined by 'and', and how they live here in one moment the lead does or notices. Nobody in the story states the two truths or resolves them. Record it as \"soul\".\nThe soul is a quiet thread, not the plot. The plot is the lead's want and stakes; do not force the want, the setback, or the choices to fit the theme. A theme that lives only in a remark or in the last line does not count; it has to be in something that happens.\n  - id=\"self\" (What I can do): It did not work when I tried, and I am still someone who can do it.\n      the question under it: What can I do by myself, and what does trying tell me about who I am?\n      at this age it tends to live as: The lead tries something they want to do, with their own hands. It works and they feel sure of themselves; or it goes wrong, they look straight at what went wrong, and a grown-up helps only after the lead has had a go.\n      the trap: An adult tells the child who they are or how clever they are; or the grown-up does the hard part for them.\n  - id=\"solitude\" (Thinking differently): I thought something nobody else thought, and everyone has thoughts like that.\n      the question under it: What if I think something nobody else thinks?\n      at this age it tends to live as: The lead likes or thinks something the others do not, and goes quiet about it. The feeling is shown and allowed. Then the lead finds out that someone else has a different thing of their own.\n      the trap: The feeling is waved away ('don't be silly'); or the child changes to fit in; or a grown-up gives a speech about being special.\n  - id=\"wanting\" (Wanting): I got the thing I wanted, and the wanting was the better part.\n      the question under it: Why do I want what I want, and what happens when I get it or do not?\n      at this age it tends to live as: Mine, and then yours; the whole story can be that one turn.\n      the trap: Both things are obtained, or giving feels wonderful at once.\n\n--- 4. OUTLINE ---\nCRAFT RULES THAT SHAPE THE OUTLINE:\n- The opening establishes who the story is about, where they are, and the pull that takes them in.\n- A character asks each choice question in their own voice.\n- The two options of a choice differ in kind, not in size of the same thing, and their say-words must not sound alike.\n- Both endings land cleanly and differ in what happens (a setback does not need to be completely undone; a keepsake is optional).\n- Third-person narration about the lead (no 'we/us/our' outside dialogue; inside a storyteller's tale, the storyteller says 'I').\n- Where the story visits a real place a child could stand in, a character shows once, lightly, that they know where to stand. Competence, never warning.\n\n\nTHE WANT, UNITY, AND COST:\n- ONE unifying situation & goal: build the whole story (s1 through s4) around ONE clear occasion/activity and ONE concrete, tangible thing the lead wants to reach, make, find, or experience — never an abstract goal ('understand', 'prove', 'explain'), never a pasted character-card tic, and never a scattered chain of props introduced in s1 and abandoned in s2. Every person, group, prop, and scale detail must be grounded clearly on first appearance for a first-time audio listener.\n- Real cost: one concrete setback, miss, wrong turn, or refusal lands in s2a/s2b/s3 (never the s1 opening) and is felt, never brushed off. Magic never fixes the setback — the child handles or adapts to it with their own wits, patience, and hands. No peril or menace.\n- Grown-ups have a small want of their own and never take over the child's activity.\nTHE SIZE OF THE COST: At this age a cost is active and concrete: missing the first chance (a train stop, a creature hiding, a slippery grab), a wrong turn or guess that yields the next turn, a trade or wait, or a build/rescue that slips. Never shame, never a telling-off, never a loss bigger than the afternoon.\n\nWHERE THE TURN LANDS: in the FINAL segment. The cost is still unrepaired when the segment before it ends; the last segment earns the repair, adaptation, or landing. Do not resolve early. (For this story that means: s4a and s4b.)\n\n--- ALREADY USED NEARBY — AVOID REPEATING ---\n0 nearby stories already exist. Choose a fresh title and fresh props:\nOverused props library-wide: map (39 stories), notebook (31 stories), jar (25 stories), lantern (17 stories), tin (15 stories), magnifying glass (12 stories), bucket (11 stories), radio (11 stories).\n\nThe story uses a SINGLE REAL BRANCH (no mid-story rejoin): s1 -> s2 -> s3 -> c1 (splits) -> s4a or s4b (two genuinely different endings). Segments s1, s2, and s3 form one unbroken rising story (opening hook -> exploration and real setback -> peak tension right before the climax). Then c1 invites the child to choose how the climax unfolds: s4a and s4b must differ in what HAPPENS (two genuinely distinct actions/resolutions — never identical openings that only swap a helper's prop), not only in mood. c1's question must address the child listener directly and model two natural full-sentence replies (`spoken_sentence`).\n\nHOW MUCH THE PLAN SAYS: a crisp blueprint, not a draft. A writer turns this plan into prose, so leave scene craft to them. For each segment write 1–2 tight blueprint sentences (~30–55 words) saying what turns and where things stand when the segment ends — no dialogue lines, no similes, no jokes, and no blow-by-blow choreography. Keep every causal link clear (never compress away why something happens or how the world works). Say each thing once: what is in opening_premise, protagonist_want, stakes_beat, keepsake, or selected_materials does not need to be repeated in segment lines. Everywhere else in the JSON, keep each field to one short plain sentence; selected_materials holds 3 to 4 distinct facts, each a plain statement a grown-up would agree is true. Use everyday words: the plan is read by the writer, and its words end up in a story for a child of 6.\n\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema:\n{\n  \"pattern\": \"<one of: make_and_build, problem_and_fix, mystery>\",\n  \"pattern_why\": \"<one plain sentence>\",\n  \"teller\": \"<one of: named_hero>\",\n  \"title\": \"<2 to 5 vivid, warm, memorable words evoking the heart of this story; avoid putting a character's name in the title unless it truly cannot work without one (most titles should have NO character name), and avoid formulaic 'The X That Y', 'The X of/in/on the Y', or repetitive number-plus-noun patterns>\",\n  \"opening_premise\": \"<1-2 crisp sentences preserving HOW/WHY the lead enters this setting and any key world rule from the brainstorm, so a first-time audio listener immediately pictures what is happening>\",\n  \"spine\": \"<the one thread holding it together, one line>\",\n  \"protagonist_want\": \"<ONE concrete, tangible thing the LEAD is trying to get, make, reach, or do — never 'understand', 'explain', 'prove', 'finish a chart showing why', or a feeling-word>\",\n  \"stakes_beat\": {\"segment\": \"<s2 or s3 — where the cost lands, never the s1 opening snag>\", \"cost\": \"<what is lost, broken, missed, traded, or refused — concrete>\", \"undone_in\": \"<segment id where it is repaired or adapted to, or null if left open>\"},\n  \"motif\": \"<the single image grown through the story>\",\n  \"cast\": [{\"id\": \"<registry id from THE CAST block; the lead always>\", \"role_in_story\": \"<what they do in this story>\", \"want_here\": \"<one concrete thing they want in THIS story>\", \"function\": \"<one of: source_of_friction | keepsake_giver | knows_the_place | asks_the_choice | foil | carer | the_lead>\", \"enters_in\": \"<segment id where they first appear>\"}],\n  \"keepsake\": <null, unless the story itself produces a small thing that goes home; then {\"item\": \"<a thing the lead has already seen or handled earlier>\", \"from\": \"<'found', 'made', or the registry id of who gives it>\", \"why\": \"<one short phrase: what it has to do with what happened>\"}. Prefer a thing the lead finds or makes. Never a reward, a certificate or a token handed over to mark a lesson.>,\n  \"left_out\": [{\"id\": \"<a registry id from THE CAST block you did NOT stage>\", \"why\": \"<one plain sentence>\"}],\n  \"soul\": {\"theme\": \"<one of the dealt theme ids, or null>\", \"both_true\": \"<the two truths of THIS story, in your words, joined by 'and'>\", \"how_it_lives\": \"<two sentences: the moment that carries it (what the lead does or notices) and the segment it happens in; and what it means to the lead there>\", \"why_none\": \"<only if theme is null>\"},\n  \"slots\": {\"<slot_name>\": {\"role\": \"<what the child picked in playful_callback>\", \"kind\": \"playthrough\", \"ask_child\": false, \"default\": \"<option A value>\", \"allowed_values\": [\"<option A value>\", \"<option B value>\"]}},\n  \"selected_materials\": [\"<fact> (moment: <what the lead sees, tries, asks or is shown, and where>)\"],\n  \"segments\": [{\"id\": \"s1\", \"summary\": \"<1-2 crisp blueprint sentences (~30-55 words): what turns and where things stand when this segment ends — never a full prose paragraph>\", \"character_want\": \"<one crisp concrete pursuit>\", \"dramatic_tension\": \"<one crisp line: what is still open>\"}],\n  \"choice_points\": [{\"id\": \"c1\", \"rejoins\": false, \"asked_by\": \"<the person in the scene who asks>\", \"question\": \"<direct-to-child draft modeling both full-sentence options; prose writer writes the final spoken line>\", \"options\": [{\"say_word\": \"<1-2 words>\", \"spoken_sentence\": \"<short natural full sentence the child says back>\", \"match_keywords\": [\"<keyword>\"], \"label\": \"<what the child chooses>\", \"tone_lean\": \"bold|gentle\", \"curiosity_lean\": \"how_it_works|what_its_for|just_experience\", \"next_segment\": \"s4a\"}]}],\n  \"micro_interactions\": [{\"id\": \"m1\", \"after_segment\": \"s1\", \"kind\": \"functional_callback|science_prediction|perspective_read|clue_detective|developmental_probe\", \"developmental_domain\": \"<only for developmental_probe, else null>\", \"erikson_stage\": \"<only for developmental_probe, else null>\", \"prompt\": \"<direct-to-child spoken prompt modeling both full-sentence options>\", \"options\": [{\"spoken_sentence\": \"<full sentence the child says back>\", \"match_keywords\": [\"<keyword>\"], \"label\": \"<short label>\", \"sets_slots\": {\"<slot_name>\": \"<value>\"}, \"scout_signal\": \"<plain signal tag for developmental_probe, else null>\", \"reaction\": \"<1-3 warm spoken sentences flowing right back into the story>\"}]}],\n  \"safety_beat\": \"<where calm competence is shown, or 'not needed: setting is not a real place a child could stand in'>\"\n}\nInclude all five segments (s1, s2, s3, s4a, s4b) and the single climax choice point c1 (with exactly two options leading to s4a and s4b). Include every requested light micro-interaction with strictly two full-sentence A/B options.\n",
+        "response": "{\"pattern\": \"problem_and_fix\", \"pattern_why\": \"A stalled bike, a made-up rule that charmingly fails, and a retry guided by a real physical clue are exactly the try-fail-try-again shape of problem_and_fix.\", \"teller\": \"named_hero\", \"tone\": {\"dominant\": \"big_adventure\", \"accent\": \"silly\"}, \"title\": \"The Charging Station\", \"opening_premise\": \"Saturday morning on the cobbled market square outside the secondhand bookshop under their flat, Felix has chalked a downhill balance trial with a laundry-basket finish: ride the gentle slope without once touching a foot to the ground. Suki has brought her small bike to the start line, determined to ride it by herself.\", \"spine\": \"One feet-up downhill trial turns into the discovery of what really keeps a little bike upright.\", \"protagonist_want\": \"Ride his red bike down the chalked market-square slope without once putting a foot on the cobbles, and be the one who shows everyone how it's done.\", \"stakes_beat\": {\"segment\": \"s2\", \"cost\": \"Suki's bike stalls on the flat and tips gently onto the cobbles, spilling her dignity, and Felix's made-up charging rule leaves the whole trial stuck.\", \"undone_in\": \"s4a/s4b\"}, \"motif\": \"Charging: pretend wheel-power versus wheels that truly charge themselves by spinning.\", \"accent_carrier\": \"Suki, whose deadpan four-year-old excuses carry the silliness\", \"cast\": [{\"id\": \"felix\", \"role_in_story\": \"lead\", \"want_here\": \"Ride the chalked slope feet-up and be the expert who shows how it's done\", \"function\": \"the_lead\", \"enters_in\": \"s1\"}, {\"id\": \"suki\", \"role_in_story\": \"younger sister and fellow rider\", \"want_here\": \"Ride the slope by herself with nobody holding the saddle\", \"function\": \"foil\", \"enters_in\": \"s1\"}], \"keepsake\": null, \"soul\": {\"theme\": \"self\", \"both_true\": \"I wanted to be the expert who shows everyone how it's done, and I became someone who truly helps by holding on quietly and letting go.\", \"how_it_lives\": \"In s3 Felix stops his own run mid-wobble, plants his feet, and walks back without a word to hold Suki's saddle, taking the quiet helper job. Under his hand he feels her fast spinning steady the frame, and being the one who steadies her starts to feel better than being the one who shows off.\"}, \"slots\": {\"start_signal\": {\"role\": \"the go-signal the child picked to start each trial run\", \"kind\": \"playthrough\", \"ask_child\": false, \"default\": \"bell ring\", \"allowed_values\": [\"bell ring\", \"countdown shout\"]}}, \"selected_materials\": [\"A bicycle balances much more easily when its wheels are spinning fast, and wobbles when they turn slowly (moment: in s3 Felix's hand on Suki's saddle feels the wobble smooth out as her pedaling quickens).\", \"On flat ground a rider must keep pedaling to keep the wheels turning, or the bike slows and tips (moment: in s2 Suki stalls where the slope levels out and her short legs can't keep the pedals going).\", \"A downhill slope pushes a bicycle along with no pedaling at all (moment: in s1 the trial uses the square's gentle slope, and in s4b the hill gives Suki her starting speed).\", \"The chain carries the push from the pedals to the back wheel (moment: in s4a Felix feels the chain's tug through the frame as Suki pushes off).\"], \"segments\": [{\"id\": \"s1\", \"summary\": \"Felix chalks a feet-up downhill trial on the gentle market-square slope and walks the line first, choosing smooth cobbles clear of the stalls, helmets already on as ordinary kit. Suki rolls up on her small bike insisting she will ride it alone, and Felix is about to pick the signal that starts every run.\", \"character_want\": \"Felix wants a perfect feet-up run down the chalk line.\", \"dramatic_tension\": \"Suki says she is riding the trial too, all by herself.\"}, {\"id\": \"s2\", \"summary\": \"Felix coasts down in a slow, showy wobble while Suki's quick little pedal-circles roll steadier, so he announces that touching the ground now charges your wheels. Where the slope levels out, Suki's short legs stall the pedals; her bike tips gently onto the cobbles, and she insists she meant to test the stones, ear pressed flat to her wheel.\", \"character_want\": \"Felix wants to stay the expert of the trial even as Suki rolls steadier than him.\", \"dramatic_tension\": \"Suki's bike is down on the cobbles and the made-up charging rule can't get it rolling again.\"}, {\"id\": \"s3\", \"summary\": \"Felix plants his feet mid-run, walks back without a word, and holds Suki's saddle, the made-up rule dropped. Felix gives the {start_signal}, and Suki pushes off with the saddle steady under his hand. As her small circles quicken he feels the frame tremble, then smooth out, and Suki declares she wants the last stretch by herself.\", \"character_want\": \"Felix wants to feel what actually keeps Suki's bike upright.\", \"dramatic_tension\": \"Suki is ready to try the last stretch alone, but which way should they do it?\"}, {\"id\": \"s4a\", \"summary\": \"Felix holds the saddle and runs alongside while Suki pedals fast small circles; when he feels the wheels hum steady and the chain pull through the frame, he lets go. Suki rides the last stretch alone, wind rushing past her helmet, straight through the laundry-basket finish, and Felix cheers louder than anyone.\", \"character_want\": \"Felix wants to hold steady until Suki's wheels can balance her all alone.\", \"dramatic_tension\": \"Will his hand know the right moment to let go?\"}, {\"id\": \"s4b\", \"summary\": \"Felix walks both bikes back to the top of the slope so the hill can do the first pushing; Suki rolls off and the downhill spins her wheels fast enough to hold her up. She pedals quick circles across the flat, wind rushing past her helmet, through the basket finish, with Felix riding behind her on purpose.\", \"character_want\": \"Suki wants the hill to give her the start so she can ride the whole line herself.\", \"dramatic_tension\": \"Can she keep the quick circles going once the slope runs out?\"}], \"choice_points\": [{\"id\": \"c1\", \"rejoins\": false, \"asked_by\": \"suki\", \"question\": \"Suki looks up at Felix and asks: should he hold her saddle and run beside her, or should they start from the top of the slope so the hill gives the push? Say: \\\"Felix should hold on and run beside her.\\\" or \\\"They should start from the top of the slope.\\\"\", \"options\": [{\"say_word\": \"Run along\", \"spoken_sentence\": \"Felix should hold on and run beside her.\", \"match_keywords\": [\"hold\", \"run\"], \"label\": \"Felix holds the saddle and runs alongside until the wheels balance her\", \"tone_lean\": \"gentle\", \"curiosity_lean\": \"how_it_works\", \"next_segment\": \"s4a\"}, {\"say_word\": \"Hilltop\", \"spoken_sentence\": \"They should start from the top of the slope.\", \"match_keywords\": [\"top\", \"slope\"], \"label\": \"The bikes start from the top so the hill gives Suki her speed\", \"tone_lean\": \"bold\", \"curiosity_lean\": \"just_experience\", \"next_segment\": \"s4b\"}]}], \"micro_interactions\": [{\"id\": \"m1\", \"after_segment\": \"s1\", \"kind\": \"functional_callback\", \"prompt\": \"Felix is ready for the very first run, but he needs a starting signal. Which one should he use? Say: \\\"Ring the bell to start it.\\\" or \\\"Shout a big countdown to start.\\\"\", \"options\": [{\"spoken_sentence\": \"Ring the bell to start it.\", \"match_keywords\": [\"bell\", \"ring\"], \"label\": \"bell ring\", \"sets_slots\": {\"start_signal\": \"bell ring\"}, \"scout_signal\": null, \"reaction\": \"Ding! The bell's bright ring bounces off the bookshop windows. Suki grips her handlebars, ready to roll.\"}, {\"spoken_sentence\": \"Shout a big countdown to start.\", \"match_keywords\": [\"countdown\", \"shout\"], \"label\": \"countdown shout\", \"sets_slots\": {\"start_signal\": \"countdown shout\"}, \"scout_signal\": null, \"reaction\": \"A countdown it is, and Felix puffs up like a rocket announcer. Suki grips her handlebars, ready to roll.\"}]}, {\"id\": \"m2\", \"after_segment\": \"s2\", \"kind\": \"developmental_probe\", \"prompt\": \"Suki's bike is lying on the cobbles, and Felix's charging rule was only pretend. What should Felix do now? Say: \\\"Felix should tell Suki the truth.\\\" or \\\"Felix should keep the charging game going.\\\"\", \"options\": [{\"spoken_sentence\": \"Felix should tell Suki the truth.\", \"match_keywords\": [\"tell\", \"truth\"], \"label\": \"own the made-up rule\", \"sets_slots\": {}, \"scout_signal\": \"owns a made-up rule after a wobble\", \"reaction\": \"That takes a brave breath. Felix looks at his chalk lines and feels the made-up rule go wobbly in his chest.\"}, {\"spoken_sentence\": \"Felix should keep the charging game going.\", \"match_keywords\": [\"keep\", \"game\"], \"label\": \"stay in the pretend game\", \"sets_slots\": {}, \"scout_signal\": \"stays in pretend to save face\", \"reaction\": \"The game is a fun one, but games can't spin a wheel. Felix knows Suki's bike needs something real.\"}], \"developmental_domain\": \"mistake_repair\", \"erikson_stage\": \"initiative_vs_guilt\"}], \"safety_beat\": \"In s1 Felix walks the chalk course first and picks the smooth line of cobbles clear of the market stalls, and both children already have helmets on as ordinary riding kit.\", \"cast_dropped\": [], \"cast_left_out\": [], \"plan_style\": \"short\", \"story_mode\": \"grounded\", \"stakes_driver\": \"flaw_driven\"}",
+        "attempts": 0,
+        "elapsed_seconds": 0.0,
+        "error": null,
+        "reused": true
+      },
+      {
+        "kind": "model",
+        "stage": "prose",
+        "label": "5 · prose — all segments",
+        "model": "moonshotai/kimi-k3",
+        "prompt": "Write the complete prose for a children's story that will be HEARD aloud, not read. Write all segments in this one reply so the voice, controlling image, and facts stay consistent from start to finish.\n\n# Segment Writing Guide\n\nWrite a children's story meant to be **heard aloud**, not read silently. Every sentence should make a child of the given age lean in rather than drift.\n\n## Voice, rhythm, and age register\n- Tell the story in the **third person** about the lead. Never use \"we\", \"us\", \"our\", or \"let's\" in the narration. Characters may say \"we\" inside spoken dialogue. (The only exception is a storyteller's tale, where the storyteller says \"I\".)\n- **Vary sentence length and rhythm.** Build a picture with a longer sentence, then land the moment with a short one. Never write a string of flat, same-length sentences (such as four-word sentences stacked in a row).\n- **Match register to the listener's age.** Younger children (3–6) enjoy crisp action, short and medium sentences, and occasional playful repetition. Older children (9–12) need fuller syntax, real ideas, and quieter beats—never talk down to them with primer-level sentences or childish decoration.\n- Use everyday words the listener knows. When a topic word or real name is unfamiliar, show or briefly explain what it means in the same sentence or the next.\n\n## Craft, specificity, and character\n- **Let dialogue and physical action carry the scene.** Avoid flat summary narration (\"he looked at X, he looked at Y, he thought hard\"). Show what people do, notice, and say.\n- **Use concrete, fresh sensory details** drawn from a child's everyday world—what a thing feels like, weighs, sounds like, or looks like. Never repeat the same simile, joke, or character tic across segments; keep each beat fresh and particular to this story.\n- **Make characters sound like themselves.** Use their habits and voice naturally when the moment invites it, not as a mechanical tag repeated in every scene.\n- **Introduce grown-ups briefly** the first time they appear (who they are or what they are doing at their place), so a child starting with this story can follow. Children need no introduction.\n- **Grown-ups speak in complete sentences** a child can follow. They answer when the child asks, help after the child has tried, and share why a thing is interesting—never explaining before the child has looked or tried, never delivering the whole answer in a long speech, and never restating what the child has already worked out.\n- Do not refer to a character's habit or history unless the sentence makes sense on its own to a first-time listener.\n\n## Story tension, facts, and safety\n- The plan fixes only where each segment ends. Invent the small incidents, dialogue, and sensory details along the way.\n- **Let the topic arrive through doing, trying, and noticing.** The child works out the discovery through action rather than having a grown-up hand it over or announce facts out of nowhere.\n- **No morals or takeaways anywhere.** Neither the narrator nor any character may state what the story or a mistake \"teaches\" (in dialogue or narration, at any point in the story—not only in the final paragraph). Do not repeat the same catchphrase or refrain across segments.\n- **Make the cost felt.** When something goes wrong, misses, or is refused, let it land in the character's body and in what they do next—do not brush it off in the next sentence.\n- Keep every physical and topic fact **true and consistent** (the same colours, numbers, times, and objects throughout).\n- Stay completely clear of the topic's avoid list. No injury detail, peril, menace, or scolding. In a real place a child could stand in, show calm, matter-of-fact competence once without fear or warning.\n- Feelings are mostly shown through what people do and say. If the story's underlying theme is about an emotion, name the feeling plainly once or twice beside what the body does.\n- Never use developmental evaluation words: assessment, mastery, milestone, delayed, gifted, grade level.\n\n## Choices and endings\n- When asked to write a choice question, write it as the last spoken line of the scene, by a character present, naming both options in words the child can say back. Do not repeat the question inside the segment.\n- Before the final paragraph of an ending, make clear how the lead's want turned out. End on a plain physical detail or action—never on a lesson, moral, or realisation. If an object goes home, it must have appeared earlier.\n- The two endings must differ in what happens and share no sentences.\n\n## Audio format\n- Break each segment into **several short paragraphs** (one beat or spoken line per paragraph), separated by a blank line. Never return one unbroken block.\n- Use plain spellings for text-to-speech: no markdown, no asterisks, no parentheses or stage directions, no stretched spellings, no word repeated three times, and no invented sound-words.\n\n\n--- THIS STORY ---\nTOPIC: Bicycles (knowledge_domain.bicycles)\nAt this age the topic is: the wobbly magic moment when the bike stays up all by itself and the wind rushes past your helmet\nWords to use naturally: pedal, balance, wheel\nAspects worth rotating between: learning_to_balance, chains_and_gears, going_uphill_and_down, fixing_a_flat\nNEVER include (own + inherited avoid list): crash injuries; helmets framed through fear instead of everyday competence\nPattern: problem_and_fix. Teller: named_hero. Tone: big_adventure + silly. Age: 6.\nTitle: The Charging Station\nOpening premise & world entry (ground this cleanly in s1 so a first-time audio listener immediately gets it): Saturday morning on the cobbled market square outside the secondhand bookshop under their flat, Felix has chalked a downhill balance trial with a laundry-basket finish: ride the gentle slope without once touching a foot to the ground. Suki has brought her small bike to the start line, determined to ride it by herself.\nMotif to grow: Charging: pretend wheel-power versus wheels that truly charge themselves by spinning.\nWhat the lead wants: Ride his red bike down the chalked market-square slope without once putting a foot on the cobbles, and be the one who shows everyone how it's done.\nWhat it costs: lands in s2: Suki's bike stalls on the flat and tips gently onto the cobbles, spilling her dignity, and Felix's made-up charging rule leaves the whole trial stuck. (repaired in s4a/s4b)\nWHERE THE TURN LANDS: in the FINAL segment. The cost is still unrepaired when the segment before it ends; the last segment earns the repair, adaptation, or landing. Do not resolve early.\nAccent carried by: Suki, whose deadpan four-year-old excuses carry the silliness\nSlots available (use as {slot_name} placeholders): {\"start_signal\": {\"role\": \"the go-signal the child picked to start each trial run\", \"kind\": \"playthrough\", \"ask_child\": false, \"default\": \"bell ring\", \"allowed_values\": [\"bell ring\", \"countdown shout\"]}}\nSafety / competence beat (weave lightly in action, never lecture): In s1 Felix walks the chalk course first and picks the smooth line of cobbles clear of the market stalls, and both children already have helmets on as ordinary riding kit.\nTwo things are true at once in this story, and the story does not choose between them: I wanted to be the expert who shows everyone how it's done, and I became someone who truly helps by holding on quietly and letting go.\n  How it lives here: In s3 Felix stops his own run mid-wobble, plants his feet, and walks back without a word to hold Suki's saddle, taking the quiet helper job. Under his hand he feels her fast spinning steady the frame, and being the one who steadies her starts to feel better than being the one who shows off.\n  Rules: nobody says either truth and nobody resolves them; no grown-up explains; a child may say one half in their own words once, and nobody answers with the other half. It shows in what the lead does and what it costs.\n  The trap to avoid: An adult tells the child who they are or how clever they are; or the grown-up does the hard part for them.\n\n--- PLANNED SUBJECT DISCOVERIES (weave naturally through action, zero lecturing) ---\n- A bicycle balances much more easily when its wheels are spinning fast, and wobbles when they turn slowly (moment: in s3 Felix's hand on Suki's saddle feels the wobble smooth out as her pedaling quickens).\n- On flat ground a rider must keep pedaling to keep the wheels turning, or the bike slows and tips (moment: in s2 Suki stalls where the slope levels out and her short legs can't keep the pedals going).\n- A downhill slope pushes a bicycle along with no pedaling at all (moment: in s1 the trial uses the square's gentle slope, and in s4b the hill gives Suki her starting speed).\n- The chain carries the push from the pedals to the back wheel (moment: in s4a Felix feels the chain's tug through the frame as Suki pushes off).\n\n--- THE CAST (these people, and no other named humans) ---\n\nFelix, 6 — the lead\n  temperament: To pull everyone into the excitement of an idea, game, or discovery — and share the moment when people light up.\n  wants in THIS story: Ride the chalked slope feet-up and be the expert who shows how it's done\n  flaw: Changes the rules mid-game the second he is about to lose or thinks of a grander twist, until the other kids call him out or walk off.\n  but also: The moment another child is shy, stuck, or left out, he quietly steps back so they get the best turn while he takes the quiet helper job.\n  voice: Enthusiastic, playful, expressive; jumps two steps ahead, tries big solemn or silly voices to spark a smile, and bargains fast when caught bending a game's rules — vary his phrasing fresh each story.\n  at 5-6: Changes the rules when he is losing, tries a grand dramatic twist, and learns how to share the game.\n  never: solves a real-world problem with pretend magic; his games open the door, then real wits and hands carry the day\n  never: lectures about art or culture; he tries the rhythm, draws the picture, or acts the scene out\n\nSuki, 4 — companion\n  temperament: To be big enough to handle big-kid tasks on her own.\n  wants in THIS story: Ride the slope by herself with nobody holding the saddle\n  flaw: Refuses help until the thing wobbles, spills, or is plainly too high — then insists she meant to do that with deadpan four-year-old logic.\n  but also: The second something is tiny, wobbly, or frightened (a worm on the pavement, a baby bird, a tower someone else built), her fast hands go impossibly slow and gentle.\n  voice: In her SPEECH only (never in the narration about her): bright, blunt four-year-old sentences — never baby talk. Proud when insisting, deadpan-silly when inventing excuses, suddenly hushed when something surprises her.\n  at 5-6: Says \"I meant to do that\" with ridiculous four-year-old logic, then admits she needed a stool.\n  never: speaks in baby talk (no \"wittle\" or mispronounced letters); she is four, not a caricature\n  never: is played as helpless or purely cute; her physical tests genuinely turn up clues\n\nCast rules: use only the named humans above (unnamed world people are fine; named animals must keep real biology). Never mention anyone without a card above. Write fresh, natural dialogue true to each person's temperament without repeating mechanical catchphrases or describing looks. Introduce any prop, grown-up, or group naturally on first mention so a first-time audio listener immediately pictures the scene. Use a person's name at most once per paragraph, follow each grown-up's sharing manner, and give the child their own paragraph to act or answer.\n\n--- STRUCTURE ---\nFive segments and one climax choice question: s1 -> s2 -> s3 -> c1 -> ONE of s4a or s4b. s1, s2, and s3 are one unbroken path; c1 splits into two genuinely different endings (s4a and s4b) that share no sentences.\n\n--- THE PLAN ---\nThe plan below fixes only where each segment ends. What happens on the way, what is said, and which objects appear are yours to invent.\ns1: by the end: Felix chalks a feet-up downhill trial on the gentle market-square slope and walks the line first, choosing smooth cobbles clear of the stalls, helmets already on as ordinary kit. Suki rolls up on her small bike insisting she will ride it alone, and Felix is about to pick the signal that starts every run.\n  what the lead is after: Felix wants a perfect feet-up run down the chalk line.\n  what is still open: Suki says she is riding the trial too, all by herself.\nMICRO-INTERACTION PROMPT AFTER s1 (\"m1_prompt\", kind: functional_callback): Write the narrator's lead-in in warm, lively voice anchored in the exact action, expression, sound, or joke you just wrote in s1 — NEVER use stock phrasing like '<name> has gone very quiet. What do you think is going on inside <name>?' Keep it crisp (34 words at most), address the child directly, avoid nested double quotes, and end with the exact verbatim options: Say: \"Ring the bell to start it.\" or \"Shout a big countdown to start.\". Plan draft for meaning only (revoice warmly from the scene you just wrote): Felix is ready for the very first run, but he needs a starting signal. Which one should he use? Say: \"Ring the bell to start it.\" or \"Shout a big countdown to start.\"\nAFTER s1, this light micro-interaction plays to the child: Felix is ready for the very first run, but he needs a starting signal. Which one should he use? Say: \"Ring the bell to start it.\" or \"Shout a big countdown to start.\" — end s1 cleanly on the scene action so that moment flows naturally, and do NOT repeat, ask, or paraphrase that prompt sentence inside s1.\ns2: by the end: Felix coasts down in a slow, showy wobble while Suki's quick little pedal-circles roll steadier, so he announces that touching the ground now charges your wheels. Where the slope levels out, Suki's short legs stall the pedals; her bike tips gently onto the cobbles, and she insists she meant to test the stones, ear pressed flat to her wheel.\n  what the lead is after: Felix wants to stay the expert of the trial even as Suki rolls steadier than him.\n  what is still open: Suki's bike is down on the cobbles and the made-up charging rule can't get it rolling again.\nMICRO-INTERACTION PROMPT AFTER s2 (\"m2_prompt\", kind: developmental_probe): Write the narrator's lead-in in warm, lively voice anchored in the exact action, expression, sound, or joke you just wrote in s2 — NEVER use stock phrasing like '<name> has gone very quiet. What do you think is going on inside <name>?' Keep it crisp (34 words at most), address the child directly, avoid nested double quotes, and end with the exact verbatim options: Say: \"Felix should tell Suki the truth.\" or \"Felix should keep the charging game going.\". Plan draft for meaning only (revoice warmly from the scene you just wrote): Suki's bike is lying on the cobbles, and Felix's charging rule was only pretend. What should Felix do now? Say: \"Felix should tell Suki the truth.\" or \"Felix should keep the charging game going.\"\nCALLBACK CONTINUITY for s2: NEVER hardcode either literal choice ('bell ring' or 'countdown shout') in prose — either refer to it neutrally (e.g., 'her signal' or 'the sound they picked') OR use `{start_signal}` in its own standalone sentence so the text never contradicts what the child chose.\nAFTER s2, this light micro-interaction plays to the child: Suki's bike is lying on the cobbles, and Felix's charging rule was only pretend. What should Felix do now? Say: \"Felix should tell Suki the truth.\" or \"Felix should keep the charging game going.\" — end s2 cleanly on the scene action so that moment flows naturally, and do NOT repeat, ask, or paraphrase that prompt sentence inside s2.\ns3: by the end: Felix plants his feet mid-run, walks back without a word, and holds Suki's saddle, the made-up rule dropped. Felix gives the {start_signal}, and Suki pushes off with the saddle steady under his hand. As her small circles quicken he feels the frame tremble, then smooth out, and Suki declares she wants the last stretch by herself.\n  what the lead is after: Felix wants to feel what actually keeps Suki's bike upright.\n  what is still open: Suki is ready to try the last stretch alone, but which way should they do it?\nTHE CHOICE AFTER THIS UNIT (c1). The child chooses next. Write the question as \"c1_question\": either pure narrator voice addressing the child listener directly, OR a brief in-character line from suki (closed cleanly in quotes, e.g. '\"...,\" says suki.') FOLLOWED OUTSIDE the quotes by the narrator asking the child directly and modeling both full-sentence options (e.g., 'What should <lead> do? Say: \"...\" or \"...\"'). NEVER put 'What should ... do? Say: \"...\"' inside a character's quotation marks, never nest double quotes, and never invent or borrow another character's name. Keep it crisp (38 words at most). The options: spoken_sentence \"Felix should hold on and run beside her.\" (label: Felix holds the saddle and runs alongside until the wheels balance her); spoken_sentence \"They should start from the top of the slope.\" (label: The bikes start from the top so the hill gives Suki her speed). The plan's draft, for meaning only: Suki looks up at Felix and asks: should he hold her saddle and run beside her, or should they start from the top of the slope so the hill gives the push? Say: \"Felix should hold on and run beside her.\" or \"They should start from the top of the slope.\". End the segment's prose so this cue comes naturally next; do not repeat the question inside the segment. The question is separate from the segment: it does not make the segment any longer, and the segment keeps to its word target.\nCALLBACK REQUIREMENT for s3: naturally call back the child's earlier pick using the exact placeholder `{start_signal}` (bare spoken values: 'bell ring' or 'countdown shout') in ONE standalone sentence that reads smoothly with either value (include 'the' or 'a' before the placeholder when grammar needs an article, since bare slot values omit leading articles) and contains NO other `{slot}` placeholders (so audio pre-renders cleanly as 2 clips). NEVER hardcode either literal option ('bell ring' or 'countdown shout') anywhere outside `{start_signal}`.\ns4a: by the end: Felix holds the saddle and runs alongside while Suki pedals fast small circles; when he feels the wheels hum steady and the chain pull through the frame, he lets go. Suki rides the last stretch alone, wind rushing past her helmet, straight through the laundry-basket finish, and Felix cheers louder than anyone.\n  what the lead is after: Felix wants to hold steady until Suki's wheels can balance her all alone.\n  what is still open: Will his hand know the right moment to let go?\nCALLBACK CONTINUITY for s4a: NEVER hardcode either literal choice ('bell ring' or 'countdown shout') in prose — either refer to it neutrally (e.g., 'her signal' or 'the sound they picked') OR use `{start_signal}` in its own standalone sentence so the text never contradicts what the child chose.\ns4b: by the end: Felix walks both bikes back to the top of the slope so the hill can do the first pushing; Suki rolls off and the downhill spins her wheels fast enough to hold her up. She pedals quick circles across the flat, wind rushing past her helmet, through the basket finish, with Felix riding behind her on purpose.\n  what the lead is after: Suki wants the hill to give her the start so she can ride the whole line herself.\n  what is still open: Can she keep the quick circles going once the slope runs out?\nCALLBACK CONTINUITY for s4b: NEVER hardcode either literal choice ('bell ring' or 'countdown shout') in prose — either refer to it neutrally (e.g., 'her signal' or 'the sound they picked') OR use `{start_signal}` in its own standalone sentence so the text never contradicts what the child chose.\n\nTHE LAST BEAT (this unit contains the ending): end the final paragraph on a plain physical detail, sound, or ordinary action—never on what anyone felt, learned, understood, or realised. No sentence in the final paragraph may contain: realised, realized, knew then, understood, learned that, remembered that, after all, meant that, that was enough, didn't matter, didn't need to.\nTHE ENDING MUST BE FOLLOWABLE by a child who has heard only this story: (1) before the last paragraph, show how the lead's want turned out (got, not got, or changed); (2) rest the last paragraph on something the listener has already seen earlier; (3) if something goes home, the listener already knows where it came from and nobody hands it over with a speech.\n\nLength: aim for about 138 words per segment. 210 is a HARD CEILING per segment — a single word past it fails the story, so land near the target with room to spare. If a segment's beat is done in fewer words, stop there; padding is a failure.\nClarity aloud: if you use an unfamiliar term, historical/science noun, or real place name a child of 6 might not know, slip a natural 3–6 word clue right beside it in narration on first mention — NEVER stuff a dictionary gloss inside a professional announcement or urgent character quote.\nAudio-first imageability & opening hook: this story has NO illustrations, and listening alone carries heavy mental load for young children. Open s1 inside a vivid sound, physical movement, or intriguing moment within the first 1–2 sentences (slipping plain grounding context right alongside it — avoid generic \"On a Saturday morning...\" throat-clearing). Make every beat effortlessly imageable with eyes closed: translate visual charts, logs, sketches, or silent noticing into concrete sounds, textures, physical actions, and lively dialogue. When a goal or ticking clock from s1 returns after a full segment, anchor it in 2–4 plain words (\"Mum's wildlife van\" rather than bare \"the van\"). Do not repeat the same incidental setting image three times unless it is the story's motif, and skip tacked-on melodramatic emotion clauses (\"her hand only shook a little\") unless the moment truly earned it.\nEqual-joy endings: when writing sibling endings (s4a and s4b), make BOTH feel equally satisfying, earned, and emotionally vivid — never make one branch feel like a lesser consolation prize — and vary the closing image beyond \"pockets a keepsake and walks home\" whenever a fresher physical or sensory landing fits.\nFormat: break every segment into 2–5 short spoken paragraphs separated by a blank line (two newline characters in the JSON string) — never write a whole segment as one wall of text — and ALWAYS wrap every spoken character line in double quotation marks (\"...\", escaped properly in JSON).\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"s1\": \"<the prose>\", \"s2\": \"<the prose>\", \"s3\": \"<the prose>\", \"c1_question\": \"<the direct-to-child choice prompt (no nested quotes)>\", \"s4a\": \"<the prose>\", \"s4b\": \"<the prose>\", \"m1_prompt\": \"<fresh narrator micro-interaction prompt after s1 (keep Say: options verbatim)>\", \"m2_prompt\": \"<fresh narrator micro-interaction prompt after s2 (keep Say: options verbatim)>\"}\n",
+        "response": "{\"s1\": \"The squeak of chalk on cobbles bounced off the bookshop windows under Felix's flat, where he was drawing a long straight line down the gentle slope of the Saturday market square. The stalls were closed today, so the whole stone hill belonged to him and his red bike.\\n\\n\\\"This,\\\" Felix announced, \\\"is the feet-up trial. You ride down and you never, ever touch the ground.\\\" He dragged the old laundry basket from the bookshop doorway and set it at the bottom with a happy thump.\\n\\nBefore any riding, he walked the line slowly, picking the smooth cobbles, steering clear of wobbly stones and the stall legs. His helmet was already buckled, snug as a hug.\\n\\nA small bike rolled up beside him. Suki. Helmet on, chin up.\\n\\n\\\"I ride it too,\\\" she said. \\\"All by myself. No hands on my saddle.\\\"\\n\\nFelix gripped his handlebars, ready for the very first run. All he needed now was the starting signal.\", \"s2\": \"Felix pushed off and coasted down the chalk line in a slow, wobbly zigzag, arms out like a tightrope walker. \\\"Look how wobbly I can be!\\\"\\n\\nBehind him, Suki's little legs pumped fast small circles, and her small bike rolled down straighter and steadier than his. That would not do.\\n\\n\\\"New rule!\\\" Felix called, braking hard. \\\"If your foot touches the ground, it charges your wheels. Like a power station. Then you ride forever.\\\"\\n\\nSuki squinted at him but kept pedaling. Then the slope leveled out flat. Her short legs slowed. The pedals stopped. The small bike wobbled once, twice, and tipped gently onto the cobbles with a soft clatter.\\n\\nFelix's stomach did a small flip. He hurried over.\\n\\nSuki sat up, pressed her ear flat against her wheel, and listened with great seriousness.\\n\\n\\\"I meant to do that,\\\" she said. \\\"I am testing if the stones are awake. They are asleep.\\\"\\n\\nHer bike lay on the cobbles, still and quiet, and no amount of foot-touching made it move again.\", \"s3\": \"Felix got halfway down his next run, wobbling and weaving, when his feet slammed onto the cobbles all by themselves. He stood there a second, straddling the red bike. Then he walked back up the slope without a single word.\\n\\nHe picked up Suki's small bike, held the saddle steady, and waited.\\n\\n\\\"No helping,\\\" Suki warned, climbing on.\\n\\n\\\"I'm just holding the saddle,\\\" Felix said. \\\"The saddle likes me.\\\"\\n\\nThen came the {start_signal}. Suki pushed off, and Felix jogged beside her, hand light on the saddle. Her little legs spun faster and faster. Under his palm, the frame buzzed and trembled, then went smooth and steady, like the bike had stopped being nervous. Her quick spinning wheels were holding her up all on their own.\\n\\nThey crossed the flat part and she was still up.\\n\\n\\\"Now,\\\" Suki said, hushed and fierce, \\\"I want the last stretch by myself.\\\"\\n\\nFelix kept his hand where it was.\", \"c1_question\": \"Suki is rolling steady, and she wants the last stretch all by herself. What should they do? Say: \\\"Felix should hold on and run beside her.\\\" or \\\"They should start from the top of the slope.\\\"\", \"s4a\": \"Felix tightened his grip on the saddle. \\\"Deal,\\\" he said. \\\"I run, you pedal, and my hand will know when.\\\"\\n\\nThey lined up where the slope began to flatten. Off went the {start_signal}, and Suki's legs spun into fast small circles. Felix ran alongside, sneakers slapping the cobbles, holding the saddle with just his fingertips now.\\n\\nUnder his hand the frame hummed, steady as a purring cat. He could feel the chain tugging through the metal, pulling the push from her pedals into the back wheel. The wheels spun so fast they blurred.\\n\\nThe humming held. No wobble. Not even a shiver.\\n\\nFelix lifted his hand away.\\n\\nSuki rode the last stretch alone, wind rushing past her helmet, straight down the chalk line and into the laundry-basket finish with a bonk that made her shriek with laughter.\\n\\nFelix cheered louder than anyone in the whole square, louder than the pigeons, louder than the church clock.\\n\\n\\\"Nobody touched my saddle,\\\" Suki announced to the stones. \\\"You saw that.\\\"\\n\\nShe lifted the small bike, walked it back up the slope, and chalked a second line beside the first, this one with her own name at the start.\", \"s4b\": \"Felix looked up the chalk line, then down at the flat stretch where Suki's bike had fallen. \\\"New plan,\\\" he said. \\\"The hill does the first pushing. Hills are very good at pushing.\\\"\\n\\nHe walked both bikes back to the top, his red one and her small one, and lined her front wheel up on the chalk start.\\n\\n\\\"Feet on pedals,\\\" he said. \\\"The slope will start your wheels spinning, and spinning wheels hold you up.\\\"\\n\\nOff went the {start_signal}, and Suki rolled away down the slope. The hill pushed her faster and faster with no pedaling at all, her wheels spinning quick, the wind already rushing past her helmet.\\n\\nAt the flat part her legs jumped onto the pedals and pumped fast small circles, and the little bike stayed up, stayed up, stayed up.\\n\\nFelix hopped on his red bike and rode behind her on purpose, so he could watch.\\n\\nSuki sailed straight through the laundry-basket finish with a bonk, and spun around grinning.\\n\\n\\\"The hill helped,\\\" she admitted, \\\"but the pedaling was me.\\\"\\n\\nShe picked up the chalk and drew a fat star at the start line, right where her front wheel had been.\", \"m1_prompt\": \"Felix is standing at the top of his chalk line, Suki is waiting on her little bike, and the whole trial needs one thing: a starting signal. Which should it be? Say: \\\"Ring the bell to start it.\\\" or \\\"Shout a big countdown to start.\\\"\", \"m2_prompt\": \"Suki's bike is lying on the cobbles, her ear is pressed to the wheel, and Felix's charging rule turned out to be only pretend. What should Felix do now? Say: \\\"Felix should tell Suki the truth.\\\" or \\\"Felix should keep the charging game going.\\\"\"}",
+        "attempts": 1,
+        "elapsed_seconds": 10.7,
+        "error": null
+      },
+      {
+        "kind": "model",
+        "stage": "revise_facts",
+        "label": "5c · revise — facts",
+        "model": "openai/gpt-5.6-terra",
+        "prompt": "You are one of several careful readers who check a children's story before it is recorded. It will be HEARD by a child of 6. Your job in this pass, and your only job, is: the facts and prompt alignment. Find every sentence that says something plainly FALSE about the topic or the physical world (including physical similes that get material properties backwards), OR any micro-interaction/choice prompt that contradicts what just happened in the prose, and fix it with the smallest true change.\n\nKinds of fault:\n- false: not true about the real world (a magnet sticking to a wooden wall; a small earthquake far away cracking a floor; OR a physical simile that gets real material properties backwards, such as 'the wood felt soft, like old bread' when old bread goes hard/stale — swap to a true material like 'damp sponge').\n- inconsistent_fact: the story states two incompatible facts. Fix the sentence that is WRONG, and keep the true, specific one (if a story says 'ice floats because it is lighter than water' and later has ice sink, fix the sinking, not the true sentence).\n- prompt_drift: a micro-interaction prompt/reaction (m1_prompt, m2_prompt, m1_r0, ...) or choice question (c1, c2) contradicts what actually happened in the segment right before it (e.g., asking to 'watch Bracken quietly' right after s2 ends with 'Bracken was gone', or blaming 'Felix's big voice' when s2 says his shoulder bumped lunch), OR an ending segment (s4a/s4b) contradicts the option the child just picked in c1 (e.g., c1 promises 'Blink it brighter' for s4a, yet s4a opens by dimming the lamp). Fix ONLY the mismatched choice/prompt line (or the contradicting opening sentence of s4a/s4b) so the choice and its branch agree cleanly while keeping both quoted Say: \"...\" options clear, distinct, and speakable.\nSomething that is only simplified, said with confidence, or still argued about by scientists is NOT a fault for this pass: a children's story may say it plainly. Do not soften it, and never replace a specific true fact with a vaguer one. If you think such a claim is a real problem, list it in \"notes\" and change nothing.\nDo not remove a grown-up's explanation because it is an explanation; only fix what is wrong in it. Keep the science in the story.\n\nWhat is NOT a fault, and must be left alone (2026-11-23: an earlier version of this pass flattened stories):\n- play, pretend and a child's imagination: a three-year-old's stomp that makes the ground boom, a child who says her stomp is too high up to be loud;\n- a child's wrong guess or wrong idea that the story is about (the story may correct it later, or leave it);\n- playful personification ('the marble thinks about it') and models or analogies a character uses, as long as the physical properties in a simile are not backwards and the story does not say the model IS the real thing;\n- small exaggeration in how something feels or sounds.\nFix only a sentence that would leave a child believing something false about the real world, a backwards physical simile, or a prompt/reaction that disagrees with the prose. Make the smallest change that makes it true, in the story's own voice. Never add hedging such as 'not really, but' or 'it would seem to'; if a sentence needs that, rewrite it plainly or leave it.\n\nA fix must leave the story consistent around it (2026-11-24):\n- If correcting a sentence makes the sentences after it wrong (they explain or react to the thing you changed), correct them in the same fix, up to three neighbouring sentences. If more than that would have to change, make no fix and list the problem in \"notes\".\n- When the true answer is that nobody knows, the person who says it says so briefly, in their own voice and the way they talk everywhere else in the story. Never in textbook wording, and never longer than what it replaces.\n- Keep every person, object and event. A fix changes what is claimed, not who is there or what happens.\n\nTOPIC: Bicycles (knowledge_domain.bicycles)\nAt this age the topic is: the wobbly magic moment when the bike stays up all by itself and the wind rushes past your helmet\nWords to use naturally: pedal, balance, wheel\nAspects worth rotating between: learning_to_balance, chains_and_gears, going_uphill_and_down, fixing_a_flat\nNEVER include (own + inherited avoid list): crash injuries; helmets framed through fear instead of everyday competence\n\nThe facts the plan meant to use: A bicycle balances much more easily when its wheels are spinning fast, and wobbles when they turn slowly (moment: in s3 Felix's hand on Suki's saddle feels the wobble smooth out as her pedaling quickens).; On flat ground a rider must keep pedaling to keep the wheels turning, or the bike slows and tips (moment: in s2 Suki stalls where the slope levels out and her short legs can't keep the pedals going).; A downhill slope pushes a bicycle along with no pedaling at all (moment: in s1 the trial uses the square's gentle slope, and in s4b the hill gives Suki her starting speed).; The chain carries the push from the pedals to the back wheel (moment: in s4a Felix feels the chain's tug through the frame as Suki pushes off).\nHow the story is heard: s1, s2, s3, then the question c1, then ONE of s4a or s4b.\n\n--- THE STORY ---\n[s1]\nThe squeak of chalk on cobbles bounced off the bookshop windows under Felix's flat, where he was drawing a long straight line down the gentle slope of the Saturday market square. The stalls were closed today, so the whole stone hill belonged to him and his red bike.\n\n\"This,\" Felix announced, \"is the feet-up trial. You ride down and you never, ever touch the ground.\" He dragged the old laundry basket from the bookshop doorway and set it at the bottom with a happy thump.\n\nBefore any riding, he walked the line slowly, picking the smooth cobbles, steering clear of wobbly stones and the stall legs. His helmet was already buckled, snug as a hug.\n\nA small bike rolled up beside him. Suki. Helmet on, chin up.\n\n\"I ride it too,\" she said. \"All by myself. No hands on my saddle.\"\n\nFelix gripped his handlebars, ready for the very first run. All he needed now was the starting signal.\n\n[m1_prompt] (micro-interaction after s1)\nFelix is standing at the top of his chalk line, Suki is waiting on her little bike, and the whole trial needs one thing: a starting signal. Which should it be? Say: \"Ring the bell to start it.\" or \"Shout a big countdown to start.\"\n\n[m1_r0] (reaction to option 1 of m1)\nDing! The bell's bright ring bounces off the bookshop windows. Suki grips her handlebars, ready to roll.\n\n[m1_r1] (reaction to option 2 of m1)\nA countdown it is, and Felix puffs up like a rocket announcer. Suki grips her handlebars, ready to roll.\n\n[s2]\nFelix pushed off and coasted down the chalk line in a slow, wobbly zigzag, arms out like a tightrope walker. \"Look how wobbly I can be!\"\n\nBehind him, Suki's little legs pumped fast small circles, and her small bike rolled down straighter and steadier than his. That would not do.\n\n\"New rule!\" Felix called, braking hard. \"If your foot touches the ground, it charges your wheels. Like a power station. Then you ride forever.\"\n\nSuki squinted at him but kept pedaling. Then the slope leveled out flat. Her short legs slowed. The pedals stopped. The small bike wobbled once, twice, and tipped gently onto the cobbles with a soft clatter.\n\nFelix's stomach did a small flip. He hurried over.\n\nSuki sat up, pressed her ear flat against her wheel, and listened with great seriousness.\n\n\"I meant to do that,\" she said. \"I am testing if the stones are awake. They are asleep.\"\n\nHer bike lay on the cobbles, still and quiet, and no amount of foot-touching made it move again.\n\n[m2_prompt] (micro-interaction after s2)\nSuki's bike is lying on the cobbles, her ear is pressed to the wheel, and Felix's charging rule turned out to be only pretend. What should Felix do now? Say: \"Felix should tell Suki the truth.\" or \"Felix should keep the charging game going.\"\n\n[m2_r0] (reaction to option 1 of m2)\nThat takes a brave breath. Felix looks at his chalk lines and feels the made-up rule go wobbly in his chest.\n\n[m2_r1] (reaction to option 2 of m2)\nThe game is a fun one, but games can't spin a wheel. Felix knows Suki's bike needs something real.\n\n[s3]\nFelix got halfway down his next run, wobbling and weaving, when his feet slammed onto the cobbles all by themselves. He stood there a second, straddling the red bike. Then he walked back up the slope without a single word.\n\nHe picked up Suki's small bike, held the saddle steady, and waited.\n\n\"No helping,\" Suki warned, climbing on.\n\n\"I'm just holding the saddle,\" Felix said. \"The saddle likes me.\"\n\nThen came the {start_signal}. Suki pushed off, and Felix jogged beside her, hand light on the saddle. Her little legs spun faster and faster. Under his palm, the frame buzzed and trembled, then went smooth and steady, like the bike had stopped being nervous. Her quick spinning wheels were holding her up all on their own.\n\nThey crossed the flat part and she was still up.\n\n\"Now,\" Suki said, hushed and fierce, \"I want the last stretch by myself.\"\n\nFelix kept his hand where it was.\n\n[c1] (the choice question after s3)\nSuki is rolling steady, and she wants the last stretch all by herself. What should they do? Say: \"Felix should hold on and run beside her.\" or \"They should start from the top of the slope.\"\n\n[s4a]\nFelix tightened his grip on the saddle. \"Deal,\" he said. \"I run, you pedal, and my hand will know when.\"\n\nThey lined up where the slope began to flatten. Off went the {start_signal}, and Suki's legs spun into fast small circles. Felix ran alongside, sneakers slapping the cobbles, holding the saddle with just his fingertips now.\n\nUnder his hand the frame hummed, steady as a purring cat. He could feel the chain tugging through the metal, pulling the push from her pedals into the back wheel. The wheels spun so fast they blurred.\n\nThe humming held. No wobble. Not even a shiver.\n\nFelix lifted his hand away.\n\nSuki rode the last stretch alone, wind rushing past her helmet, straight down the chalk line and into the laundry-basket finish with a bonk that made her shriek with laughter.\n\nFelix cheered louder than anyone in the whole square, louder than the pigeons, louder than the church clock.\n\n\"Nobody touched my saddle,\" Suki announced to the stones. \"You saw that.\"\n\nShe lifted the small bike, walked it back up the slope, and chalked a second line beside the first, this one with her own name at the start.\n\n[s4b]\nFelix looked up the chalk line, then down at the flat stretch where Suki's bike had fallen. \"New plan,\" he said. \"The hill does the first pushing. Hills are very good at pushing.\"\n\nHe walked both bikes back to the top, his red one and her small one, and lined her front wheel up on the chalk start.\n\n\"Feet on pedals,\" he said. \"The slope will start your wheels spinning, and spinning wheels hold you up.\"\n\nOff went the {start_signal}, and Suki rolled away down the slope. The hill pushed her faster and faster with no pedaling at all, her wheels spinning quick, the wind already rushing past her helmet.\n\nAt the flat part her legs jumped onto the pedals and pumped fast small circles, and the little bike stayed up, stayed up, stayed up.\n\nFelix hopped on his red bike and rode behind her on purpose, so he could watch.\n\nSuki sailed straight through the laundry-basket finish with a bonk, and spun around grinning.\n\n\"The hill helped,\" she admitted, \"but the pedaling was me.\"\n\nShe picked up the chalk and drew a fat star at the start line, right where her front wheel had been.\n\nRules for every fix:\n- \"find\" is copied EXACTLY from the story, character for character: one whole sentence, or two or three neighbouring sentences in the same paragraph. It must appear only once in its unit. A unit is a segment id (s1, s2a, ...), a choice question (c1, c2), or a micro-interaction unit (m1_prompt, m1_r0, m1_r1, ...).\n- \"replace\" is what goes in its place, in the same voice, about the same length, never more than 14 words longer. Do not add events, people or explanations of what the story means.\n- At most 8 fixes. Change only what is wrong for the reason this pass exists. If nothing is wrong, return an empty list: that is the most common and the best answer.\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"fixes\": [{\"unit\": \"<s1|s2a|...|c1|c2|m1_prompt|m1_r0|...>\", \"kind\": \"false|inconsistent_fact|prompt_drift\", \"problem\": \"<one plain sentence>\", \"find\": \"<exact text>\", \"replace\": \"<the corrected text>\"}], \"notes\": [\"<a simplified or contested claim worth a human look, quoted; never edited>\"]}\n",
+        "response": "{\"fixes\":[{\"unit\":\"s3\",\"kind\":\"prompt_drift\",\"problem\":\"Felix keeps holding the saddle after Suki asks for the last stretch by herself.\",\"find\":\"Felix kept his hand where it was.\",\"replace\":\"Felix lifted his hand away.\"},{\"unit\":\"s4a\",\"kind\":\"prompt_drift\",\"problem\":\"This branch has Felix hold on even though Suki's stated choice was to ride the last stretch by herself.\",\"find\":\"Felix tightened his grip on the saddle. \\\"Deal,\\\" he said. \\\"I run, you pedal, and my hand will know when.\\\"\",\"replace\":\"Felix lifted his hand from the saddle. \\\"Deal,\\\" he said. \\\"You pedal, and I'll run beside you.\\\"\"}],\"notes\":[]}",
+        "attempts": 1,
+        "elapsed_seconds": 2.8,
+        "error": null
+      },
+      {
+        "kind": "model",
+        "stage": "revise_hard_words",
+        "label": "5c · revise — hard_words",
+        "model": "openai/gpt-5.6-terra",
+        "prompt": "You are one of several careful readers who check a children's story before it is recorded. It will be HEARD by a child of 6. Your job in this pass, and your only job, is: unfamiliar words, jargon, or place names. Find any difficult noun, scientific/historical term, or real place/group name that a child of {age} listening aloud would not immediately understand, and either swap it for a plainer everyday word or slip in a brief 3–6 word natural clue on its first appearance.\n\nKinds of fault:\n- unfamiliar_word: a rare vocabulary word, technical/science term, or historical noun (such as 'dirham', 'knarr', 'hyphae', 'polyalphabetic', 'fulcrum') that a child of 6 would not know AND that the surrounding sentences neither show nor explain. If it is not important to the topic, swap it for a simpler everyday word. If it is a cool topic or historical word worth keeping, KEEP the word and add a natural 3–6 word spoken clue right beside its first mention (e.g., 'a dirham, an old silver coin', 'a knarr, a wide wooden cargo boat').\n- unfamiliar_place_or_name: an unfamiliar real place name, cultural festival, or historical group/machine (such as 'Bletchley', 'Wren', 'Baghdad', 'Enigma', 'Songkran') that is NOT one of the story's characters and is never briefly explained. KEEP the name and add a natural 3–6 word spoken clue on its first mention (e.g., 'a Wren, one of the young women running the code machines').\n\nWhat is NOT a fault, and must be left alone:\n- any word or name the scene ALREADY explains or paraphrases in the same sentence or an adjacent sentence (for example, 'a narrow arm of sea walled in by steep dark hills — a fjord' ALREADY defines 'fjord' — NEVER tack on a duplicate gloss like '— a fjord, a sea valley between hills');\n- everyday words children of 6 hear at home, vivid sensory verbs/adjectives, and playful sound words;\n- the story's own characters (listed below — never alter or remove a character's name);\n- second or later appearances of a word already clear from its first appearance.\n\nRules for every gloss:\n- Never delete a topic word or historical/place name; clarify it in place.\n- For non-topic everyday modifiers or regional nouns (like 'wellies', 'burly', 'fluted', 'gravel', 'footlights'), simply SWAP cleanly for the plain word ('red rain boots', 'big, strong baker', 'stage lights') instead of stuffing a choppy comma-gloss inside a noun phrase (NEVER write 'a real brass, yellow metal, knob' or 'red wellies, rain boots, all morning').\n- Reserve inline glosses for genuine topic, science, historical, or place words, and place the 3–6 word clue smoothly at the end of a clause ('Geminid night—the shooting-star shower', 'orbiting, going round and round').\n- NEVER stuff a dictionary appositive INSIDE any character's spoken dialogue where that speaker would never stop to define the word (not in a PA announcement like '\"seed tube loose in the hydroponics bay, where plants grow in water\"', not in a historical/trader quote like '\"I traded it for a whetstone, a stone for sharpening blades\"', and not in casual speech). Instead, either place the brief clue in narration right before or after the quote, or swap a non-topic word cleanly ('a sharpening stone').\n- Keep the storyteller's warm spoken voice — never sound like a dictionary or textbook.\n- Keep every person, object, fact, and event unchanged.\n\nStory characters (never alter or remove these names): Felix, Suki.\nTopic words (never delete these; clarify with a brief 3-6 word gloss if unfamiliar): bicycle, bicycles, competence, downhill, felix, felix's, inherited, pedal, pedaling, pedals, quickens, rotating, saddle, slope, stalls, suki, suki's, uphill, wobble, wobbles, wobbly.\nUncommon words nominated for age 6 (most are fine if the scene already makes them clear): squeak, cobbles, bookshop, thump, wobbly, snug, handlebars, zigzag, tightrope, steadier, squinted, wobbled, clatter, hurried, wobbling, straddling, trembled, flatten, purring, wobble, shiver, bonk, shriek.\nProper nouns / place or historical names in the prose (outside the cast): Felix's, Suki's.\nHow the story is heard: s1, s2, s3, then the question c1, then ONE of s4a or s4b.\n\n--- THE STORY ---\n[s1]\nThe squeak of chalk on cobbles bounced off the bookshop windows under Felix's flat, where he was drawing a long straight line down the gentle slope of the Saturday market square. The stalls were closed today, so the whole stone hill belonged to him and his red bike.\n\n\"This,\" Felix announced, \"is the feet-up trial. You ride down and you never, ever touch the ground.\" He dragged the old laundry basket from the bookshop doorway and set it at the bottom with a happy thump.\n\nBefore any riding, he walked the line slowly, picking the smooth cobbles, steering clear of wobbly stones and the stall legs. His helmet was already buckled, snug as a hug.\n\nA small bike rolled up beside him. Suki. Helmet on, chin up.\n\n\"I ride it too,\" she said. \"All by myself. No hands on my saddle.\"\n\nFelix gripped his handlebars, ready for the very first run. All he needed now was the starting signal.\n\n[m1_prompt] (micro-interaction after s1)\nFelix is standing at the top of his chalk line, Suki is waiting on her little bike, and the whole trial needs one thing: a starting signal. Which should it be? Say: \"Ring the bell to start it.\" or \"Shout a big countdown to start.\"\n\n[m1_r0] (reaction to option 1 of m1)\nDing! The bell's bright ring bounces off the bookshop windows. Suki grips her handlebars, ready to roll.\n\n[m1_r1] (reaction to option 2 of m1)\nA countdown it is, and Felix puffs up like a rocket announcer. Suki grips her handlebars, ready to roll.\n\n[s2]\nFelix pushed off and coasted down the chalk line in a slow, wobbly zigzag, arms out like a tightrope walker. \"Look how wobbly I can be!\"\n\nBehind him, Suki's little legs pumped fast small circles, and her small bike rolled down straighter and steadier than his. That would not do.\n\n\"New rule!\" Felix called, braking hard. \"If your foot touches the ground, it charges your wheels. Like a power station. Then you ride forever.\"\n\nSuki squinted at him but kept pedaling. Then the slope leveled out flat. Her short legs slowed. The pedals stopped. The small bike wobbled once, twice, and tipped gently onto the cobbles with a soft clatter.\n\nFelix's stomach did a small flip. He hurried over.\n\nSuki sat up, pressed her ear flat against her wheel, and listened with great seriousness.\n\n\"I meant to do that,\" she said. \"I am testing if the stones are awake. They are asleep.\"\n\nHer bike lay on the cobbles, still and quiet, and no amount of foot-touching made it move again.\n\n[m2_prompt] (micro-interaction after s2)\nSuki's bike is lying on the cobbles, her ear is pressed to the wheel, and Felix's charging rule turned out to be only pretend. What should Felix do now? Say: \"Felix should tell Suki the truth.\" or \"Felix should keep the charging game going.\"\n\n[m2_r0] (reaction to option 1 of m2)\nThat takes a brave breath. Felix looks at his chalk lines and feels the made-up rule go wobbly in his chest.\n\n[m2_r1] (reaction to option 2 of m2)\nThe game is a fun one, but games can't spin a wheel. Felix knows Suki's bike needs something real.\n\n[s3]\nFelix got halfway down his next run, wobbling and weaving, when his feet slammed onto the cobbles all by themselves. He stood there a second, straddling the red bike. Then he walked back up the slope without a single word.\n\nHe picked up Suki's small bike, held the saddle steady, and waited.\n\n\"No helping,\" Suki warned, climbing on.\n\n\"I'm just holding the saddle,\" Felix said. \"The saddle likes me.\"\n\nThen came the {start_signal}. Suki pushed off, and Felix jogged beside her, hand light on the saddle. Her little legs spun faster and faster. Under his palm, the frame buzzed and trembled, then went smooth and steady, like the bike had stopped being nervous. Her quick spinning wheels were holding her up all on their own.\n\nThey crossed the flat part and she was still up.\n\n\"Now,\" Suki said, hushed and fierce, \"I want the last stretch by myself.\"\n\nFelix lifted his hand away.\n\n[c1] (the choice question after s3)\nSuki is rolling steady, and she wants the last stretch all by herself. What should they do? Say: \"Felix should hold on and run beside her.\" or \"They should start from the top of the slope.\"\n\n[s4a]\nFelix lifted his hand from the saddle. \"Deal,\" he said. \"You pedal, and I'll run beside you.\"\n\nThey lined up where the slope began to flatten. Off went the {start_signal}, and Suki's legs spun into fast small circles. Felix ran alongside, sneakers slapping the cobbles, holding the saddle with just his fingertips now.\n\nUnder his hand the frame hummed, steady as a purring cat. He could feel the chain tugging through the metal, pulling the push from her pedals into the back wheel. The wheels spun so fast they blurred.\n\nThe humming held. No wobble. Not even a shiver.\n\nFelix lifted his hand away.\n\nSuki rode the last stretch alone, wind rushing past her helmet, straight down the chalk line and into the laundry-basket finish with a bonk that made her shriek with laughter.\n\nFelix cheered louder than anyone in the whole square, louder than the pigeons, louder than the church clock.\n\n\"Nobody touched my saddle,\" Suki announced to the stones. \"You saw that.\"\n\nShe lifted the small bike, walked it back up the slope, and chalked a second line beside the first, this one with her own name at the start.\n\n[s4b]\nFelix looked up the chalk line, then down at the flat stretch where Suki's bike had fallen. \"New plan,\" he said. \"The hill does the first pushing. Hills are very good at pushing.\"\n\nHe walked both bikes back to the top, his red one and her small one, and lined her front wheel up on the chalk start.\n\n\"Feet on pedals,\" he said. \"The slope will start your wheels spinning, and spinning wheels hold you up.\"\n\nOff went the {start_signal}, and Suki rolled away down the slope. The hill pushed her faster and faster with no pedaling at all, her wheels spinning quick, the wind already rushing past her helmet.\n\nAt the flat part her legs jumped onto the pedals and pumped fast small circles, and the little bike stayed up, stayed up, stayed up.\n\nFelix hopped on his red bike and rode behind her on purpose, so he could watch.\n\nSuki sailed straight through the laundry-basket finish with a bonk, and spun around grinning.\n\n\"The hill helped,\" she admitted, \"but the pedaling was me.\"\n\nShe picked up the chalk and drew a fat star at the start line, right where her front wheel had been.\n\nRules for every fix:\n- \"find\" is copied EXACTLY from the story, character for character: one whole sentence, or two or three neighbouring sentences in the same paragraph. It must appear only once in its unit. A unit is a segment id (s1, s2a, ...), a choice question (c1, c2), or a micro-interaction unit (m1_prompt, m1_r0, m1_r1, ...).\n- \"replace\" is what goes in its place, in the same voice, about the same length, never more than 12 words longer. Do not add events, people or explanations of what the story means.\n- At most 5 fixes. Change only what is wrong for the reason this pass exists. If nothing is wrong, return an empty list: that is the most common and the best answer.\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"fixes\": [{\"unit\": \"<s1|s2a|...|c1|c2|m1_prompt|m1_r0|...>\", \"kind\": \"unfamiliar_word|unfamiliar_place_or_name\", \"problem\": \"<one plain sentence>\", \"find\": \"<exact text>\", \"replace\": \"<the corrected text>\"}]}\n",
+        "response": "{\"fixes\":[{\"unit\":\"s1\",\"kind\":\"unfamiliar_word\",\"problem\":\"“Cobbles” may be unfamiliar to a six-year-old listener.\",\"find\":\"The squeak of chalk on cobbles bounced off the bookshop windows under Felix's flat, where he was drawing a long straight line down the gentle slope of the Saturday market square.\",\"replace\":\"The squeak of chalk on bumpy stone blocks bounced off the bookshop windows under Felix's flat, where he was drawing a long straight line down the gentle slope of the Saturday market square.\"},{\"unit\":\"s1\",\"kind\":\"unfamiliar_word\",\"problem\":\"“Stalls” may be unfamiliar in this market meaning.\",\"find\":\"The stalls were closed today, so the whole stone hill belonged to him and his red bike.\",\"replace\":\"The market stands were closed today, so the whole stone hill belonged to him and his red bike.\"},{\"unit\":\"s2\",\"kind\":\"unfamiliar_word\",\"problem\":\"“Zigzag” may be unfamiliar to a six-year-old listener.\",\"find\":\"Felix pushed off and coasted down the chalk line in a slow, wobbly zigzag, arms out like a tightrope walker.\",\"replace\":\"Felix pushed off and coasted down the chalk line in a slow, wobbly side-to-side path, arms out like a tightrope walker.\"},{\"unit\":\"s2\",\"kind\":\"unfamiliar_word\",\"problem\":\"“Pedaling” may need a brief clue when it first appears.\",\"find\":\"Suki squinted at him but kept pedaling.\",\"replace\":\"Suki squinted at him but kept pedaling, pushing the pedals round.\"}]}",
+        "attempts": 1,
+        "elapsed_seconds": 4.0,
+        "error": null
+      },
+      {
+        "kind": "model",
+        "stage": "revise_sound",
+        "label": "5c · revise — sound",
+        "model": "gemini-3.1-pro-preview",
+        "prompt": "You are one of several careful readers who check a children's story before it is recorded. It will be HEARD by a child of 6. Your job in this pass, and your only job, is: how it sounds read aloud. Find the few sentences that read worst aloud (a tongue-twister, a run-on, a line that sounds like a textbook, a sentence a parent would stumble on, an incidental setting image repeated three times with the same wording, or a tacked-on physical-emotion cliché that the scene did not earn) and rewrite only those.\n\nRules for this pass:\n- A rewrite is the same length or shorter, keeps the same meaning and every fact, and keeps the speaker's voice; a child's speech stays a child's speech.\n- No new similes or metaphors unless one replaces a weaker one. No sound-words. No word repeated three times.\n- Leave a sentence alone if it is merely plain. Plain is good. Change only what a parent reading aloud would trip on, an obviously recycled incidental detail, or an unearned melodramatic tag ('her hand only shook a little').\n\nThe listener is 6. Plain sentences are good; only fix what a parent would trip on.\nHow the story is heard: s1, s2, s3, then the question c1, then ONE of s4a or s4b.\n\n--- THE STORY ---\n[s1]\nThe squeak of chalk on bumpy stone blocks bounced off the bookshop windows under Felix's flat, where he was drawing a long straight line down the gentle slope of the Saturday market square. The stalls were closed today, so the whole stone hill belonged to him and his red bike.\n\n\"This,\" Felix announced, \"is the feet-up trial. You ride down and you never, ever touch the ground.\" He dragged the old laundry basket from the bookshop doorway and set it at the bottom with a happy thump.\n\nBefore any riding, he walked the line slowly, picking the smooth cobbles, steering clear of wobbly stones and the stall legs. His helmet was already buckled, snug as a hug.\n\nA small bike rolled up beside him. Suki. Helmet on, chin up.\n\n\"I ride it too,\" she said. \"All by myself. No hands on my saddle.\"\n\nFelix gripped his handlebars, ready for the very first run. All he needed now was the starting signal.\n\n[m1_prompt] (micro-interaction after s1)\nFelix is standing at the top of his chalk line, Suki is waiting on her little bike, and the whole trial needs one thing: a starting signal. Which should it be? Say: \"Ring the bell to start it.\" or \"Shout a big countdown to start.\"\n\n[m1_r0] (reaction to option 1 of m1)\nDing! The bell's bright ring bounces off the bookshop windows. Suki grips her handlebars, ready to roll.\n\n[m1_r1] (reaction to option 2 of m1)\nA countdown it is, and Felix puffs up like a rocket announcer. Suki grips her handlebars, ready to roll.\n\n[s2]\nFelix pushed off and coasted down the chalk line in a slow, wobbly side-to-side path, arms out like a tightrope walker. \"Look how wobbly I can be!\"\n\nBehind him, Suki's little legs pumped fast small circles, and her small bike rolled down straighter and steadier than his. That would not do.\n\n\"New rule!\" Felix called, braking hard. \"If your foot touches the ground, it charges your wheels. Like a power station. Then you ride forever.\"\n\nSuki squinted at him but kept pedaling, pushing the pedals round. Then the slope leveled out flat. Her short legs slowed. The pedals stopped. The small bike wobbled once, twice, and tipped gently onto the cobbles with a soft clatter.\n\nFelix's stomach did a small flip. He hurried over.\n\nSuki sat up, pressed her ear flat against her wheel, and listened with great seriousness.\n\n\"I meant to do that,\" she said. \"I am testing if the stones are awake. They are asleep.\"\n\nHer bike lay on the cobbles, still and quiet, and no amount of foot-touching made it move again.\n\n[m2_prompt] (micro-interaction after s2)\nSuki's bike is lying on the cobbles, her ear is pressed to the wheel, and Felix's charging rule turned out to be only pretend. What should Felix do now? Say: \"Felix should tell Suki the truth.\" or \"Felix should keep the charging game going.\"\n\n[m2_r0] (reaction to option 1 of m2)\nThat takes a brave breath. Felix looks at his chalk lines and feels the made-up rule go wobbly in his chest.\n\n[m2_r1] (reaction to option 2 of m2)\nThe game is a fun one, but games can't spin a wheel. Felix knows Suki's bike needs something real.\n\n[s3]\nFelix got halfway down his next run, wobbling and weaving, when his feet slammed onto the cobbles all by themselves. He stood there a second, straddling the red bike. Then he walked back up the slope without a single word.\n\nHe picked up Suki's small bike, held the saddle steady, and waited.\n\n\"No helping,\" Suki warned, climbing on.\n\n\"I'm just holding the saddle,\" Felix said. \"The saddle likes me.\"\n\nThen came the {start_signal}. Suki pushed off, and Felix jogged beside her, hand light on the saddle. Her little legs spun faster and faster. Under his palm, the frame buzzed and trembled, then went smooth and steady, like the bike had stopped being nervous. Her quick spinning wheels were holding her up all on their own.\n\nThey crossed the flat part and she was still up.\n\n\"Now,\" Suki said, hushed and fierce, \"I want the last stretch by myself.\"\n\nFelix lifted his hand away.\n\n[c1] (the choice question after s3)\nSuki is rolling steady, and she wants the last stretch all by herself. What should they do? Say: \"Felix should hold on and run beside her.\" or \"They should start from the top of the slope.\"\n\n[s4a]\nFelix lifted his hand from the saddle. \"Deal,\" he said. \"You pedal, and I'll run beside you.\"\n\nThey lined up where the slope began to flatten. Off went the {start_signal}, and Suki's legs spun into fast small circles. Felix ran alongside, sneakers slapping the cobbles, holding the saddle with just his fingertips now.\n\nUnder his hand the frame hummed, steady as a purring cat. He could feel the chain tugging through the metal, pulling the push from her pedals into the back wheel. The wheels spun so fast they blurred.\n\nThe humming held. No wobble. Not even a shiver.\n\nFelix lifted his hand away.\n\nSuki rode the last stretch alone, wind rushing past her helmet, straight down the chalk line and into the laundry-basket finish with a bonk that made her shriek with laughter.\n\nFelix cheered louder than anyone in the whole square, louder than the pigeons, louder than the church clock.\n\n\"Nobody touched my saddle,\" Suki announced to the stones. \"You saw that.\"\n\nShe lifted the small bike, walked it back up the slope, and chalked a second line beside the first, this one with her own name at the start.\n\n[s4b]\nFelix looked up the chalk line, then down at the flat stretch where Suki's bike had fallen. \"New plan,\" he said. \"The hill does the first pushing. Hills are very good at pushing.\"\n\nHe walked both bikes back to the top, his red one and her small one, and lined her front wheel up on the chalk start.\n\n\"Feet on pedals,\" he said. \"The slope will start your wheels spinning, and spinning wheels hold you up.\"\n\nOff went the {start_signal}, and Suki rolled away down the slope. The hill pushed her faster and faster with no pedaling at all, her wheels spinning quick, the wind already rushing past her helmet.\n\nAt the flat part her legs jumped onto the pedals and pumped fast small circles, and the little bike stayed up, stayed up, stayed up.\n\nFelix hopped on his red bike and rode behind her on purpose, so he could watch.\n\nSuki sailed straight through the laundry-basket finish with a bonk, and spun around grinning.\n\n\"The hill helped,\" she admitted, \"but the pedaling was me.\"\n\nShe picked up the chalk and drew a fat star at the start line, right where her front wheel had been.\n\nRules for every fix:\n- \"find\" is copied EXACTLY from the story, character for character: one whole sentence, or two or three neighbouring sentences in the same paragraph. It must appear only once in its unit. A unit is a segment id (s1, s2a, ...), a choice question (c1, c2), or a micro-interaction unit (m1_prompt, m1_r0, m1_r1, ...).\n- \"replace\" is what goes in its place, in the same voice, about the same length, never longer than the original. Do not add events, people or explanations of what the story means.\n- At most 3 fixes. Change only what is wrong for the reason this pass exists. If nothing is wrong, return an empty list: that is the most common and the best answer.\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"fixes\": [{\"unit\": \"<s1|s2a|...|c1|c2|m1_prompt|m1_r0|...>\", \"kind\": \"sound\", \"problem\": \"<one plain sentence>\", \"find\": \"<exact text>\", \"replace\": \"<the corrected text>\"}]}\n",
+        "response": "{\n  \"fixes\": [\n    {\n      \"unit\": \"s2\",\n      \"kind\": \"sound\",\n      \"problem\": \"Unearned physical-emotion cliché for a gentle 0mph tip-over.\",\n      \"find\": \"Felix's stomach did a small flip. He hurried over.\",\n      \"replace\": \"Felix hurried over.\"\n    },\n    {\n      \"unit\": \"s4a\",\n      \"kind\": \"sound\",\n      \"problem\": \"Tongue-twister with repeating 'p' sounds.\",\n      \"find\": \"He could feel the chain tugging through the metal, pulling the push from her pedals into the back wheel.\",\n      \"replace\": \"He could feel the chain tugging through the metal, sending the push from her pedals to the back wheel.\"\n    },\n    {\n      \"unit\": \"s4b\",\n      \"kind\": \"sound\",\n      \"problem\": \"Recycled imagery repeated exactly three times across the story ('fast small circles').\",\n      \"find\": \"At the flat part her legs jumped onto the pedals and pumped fast small circles, and the little bike stayed up, stayed up, stayed up.\",\n      \"replace\": \"At the flat part her legs jumped onto the pedals and pumped fast, and the little bike stayed up.\"\n    }\n  ]\n}",
+        "attempts": 1,
+        "elapsed_seconds": 93.0,
+        "error": null
+      }
+    ],
+    "plan_reused_from": "catalog_250_plans/25_bicycles_age6__planonce_hybrid_cast_soul_premise_tournament__k3_v9.json",
+    "soul": {
+      "id": "self",
+      "theme_question": "What can I do by myself, and what does trying tell me about who I am?",
+      "both_true": "I wanted to be the expert who shows everyone how it's done, and I became someone who truly helps by holding on quietly and letting go.",
+      "how_it_lives": "In s3 Felix stops his own run mid-wobble, plants his feet, and walks back without a word to hold Suki's saddle, taking the quiet helper job. Under his hand he feels her fast spinning steady the frame, and being the one who steadies her starts to feel better than being the one who shows off.",
+      "why_none": "",
+      "candidates": [
+        "self",
+        "solitude",
+        "wanting"
+      ]
+    },
+    "cast_ids": [
+      "felix",
+      "suki"
+    ],
+    "cast_dealt": [
+      "felix",
+      "suki"
+    ],
+    "cast_lead": "felix",
+    "cast_rules": {
+      "seed_key": "cast|knowledge_domain.bicycles|6|24",
+      "band": "5-6",
+      "region": "how_things_work",
+      "topic_labels": [
+        "bicycles",
+        "engines_and_vehicles"
+      ],
+      "field_match": {
+        "arlo": "region",
+        "rafi": "region",
+        "suki": "region",
+        "noor": "region",
+        "hal": "topic",
+        "lu": "region",
+        "vee": "topic"
+      },
+      "lead": {
+        "roll_child": 0.966,
+        "p_child": 1.0,
+        "want_child": true,
+        "min_age_offset": -1,
+        "max_age_offset": 3,
+        "max_age_gap": null,
+        "candidates": {
+          "juno": 0.8,
+          "bo": 1.0,
+          "rafi": 1.5,
+          "felix": 1.0
+        },
+        "chosen": "felix",
+        "shelf_excluded": []
+      },
+      "second": {
+        "roll": 0.666,
+        "chosen": null
+      },
+      "local": {
+        "roll": 0.594,
+        "region_locals": [
+          "gus"
+        ],
+        "interest_locals": [],
+        "chosen": null
+      },
+      "fixture": {
+        "roll": 0.227,
+        "chosen": null
+      },
+      "lone_lead_companion": {
+        "candidates": {
+          "juno": 0.8,
+          "bo": 1.0,
+          "suki": 4.0,
+          "vee": 1.35
+        },
+        "chosen": "suki"
+      },
+      "reused_from_saved_plan": true
+    },
+    "cast_dropped": [],
+    "cast_left_out": [],
+    "keepsake": null,
+    "fixed_names": true,
+    "gates": [
+      {
+        "gate": "whole-story read of every path",
+        "result": "pass",
+        "notes": "0 blocking, 6 warning. [s1] opening sentence: first sentence is 33 words with 0 'and': it should be short and plain; [s3] flat rhythm: sentence lengths vary little (spread 4.9); [s4a] flat rhythm: 4 sentences in a row of near-identical length; [story] uncommon words: 24 word(s) uncommon for 5-6; check each is shown or explained: squeak, bumpy, bookshop, thump, cobbles, wobbly, snug, suki, handlebars, tightrope, steadier, squinted, wobbled, clatter, hurried, wobbling, straddling, trembled, flatten, purring; [m1] indirect micro-interaction prompt: prompt may not unmistakably address the child listener directly; [m2] indirect micro-interaction prompt: prompt may not unmistakably address the child listener directly"
+      }
+    ],
+    "writers_notes": [
+      "[c1] question written with the prose",
+      "[m1] prompt voiced with the prose",
+      "[m2] prompt voiced with the prose",
+      "[s1] opening sentence: first sentence is 31 words with 0 'and': it should be short and plain",
+      "[s2] flat rhythm: 4 sentences in a row of near-identical length",
+      "[s3] flat rhythm: sentence lengths vary little (spread 4.8)",
+      "[s4a] flat rhythm: 4 sentences in a row of near-identical length",
+      "revise facts: 2 fix(es) applied, 0 refused",
+      "revise hard_words: 3 fix(es) applied, 1 refused",
+      "revise sound: 3 fix(es) applied, 0 refused",
+      "[s1] opening sentence: first sentence is 33 words with 0 'and': it should be short and plain",
+      "[s3] flat rhythm: sentence lengths vary little (spread 4.9)",
+      "[s4a] flat rhythm: 4 sentences in a row of near-identical length",
+      "[story] uncommon words: 24 word(s) uncommon for 5-6; check each is shown or explained: squeak, bumpy, bookshop, thump, cobbles, wobbly, snug, suki, handlebars, tightrope, steadier, squinted, wobbled, clatter, hurried, wobbling, straddling, trembled, flatten, purring",
+      "[m1] indirect micro-interaction prompt: prompt may not unmistakably address the child listener directly",
+      "[m2] indirect micro-interaction prompt: prompt may not unmistakably address the child listener directly"
+    ],
+    "library_ingest": {
+      "provenance": "pregen_batch",
+      "generator": "kimi-k3",
+      "source_run": "catalog_250_prose",
+      "source_file": "25_bicycles_age6__planonce_hybrid_cast_soul_premise_tournament__k3_v9.json",
+      "depth": 1,
+      "ingested_at": "2026-12-17T05:51:52Z"
+    }
+  },
+  "depth": 1,
+  "narration": {
+    "zh": {
+      "title": "神奇的充电站",
+      "spine": "一次双脚离地的下坡大挑战，让两个好朋友发现了保持自行车平衡的真正秘密。",
+      "slots": {
+        "start_signal": "叮铃铃的铃声"
+      },
+      "slot_variants": {
+        "start_signal": {
+          "bell ring": "叮铃铃的铃声",
+          "countdown shout": "响亮的倒计时"
+        }
+      },
+      "segments": {
+        "s1": "菲利克斯家楼下书店的玻璃窗上，正回荡着粉笔在凹凸不平的石板路上吱扭吱扭的响声。他正在周六集市广场的缓坡上，画一条长长的直线。今天集市不营业，整座石头小山都属于他和他的红色小自行车啦！\n\n“这，”菲利克斯大声宣布，“是‘双脚不着地大挑战’！你得一直骑下去，脚绝对绝对不能碰到地面。”他从书店门口拖出那只旧洗衣筐，往坡底一放，发出“咚”的一声脆响，心里美滋滋的。\n\n骑车之前，他先沿着那条线慢慢走了一遍，专门挑平整的鹅卵石走，避开那些晃晃悠悠的石头和摊位的铁架子。他的头盔已经扣得妥妥帖帖，像个暖洋洋的拥抱。\n\n这时，一辆小小的自行车溜达到了他身边。是苏琪！她也戴着头盔，神气地扬着小下巴。\n\n“我也要挑战，”她说，“完全靠我自己，谁也不许扶我的车座。”\n\n菲利克斯紧紧握住车把，准备进行第一次挑战。现在，就差一个出发信号啦！",
+        "s2": "菲利克斯用力一蹬，沿着粉笔线滑了下去。他骑得晃晃悠悠，车头一会儿偏左，一会儿偏右，两只胳膊像走钢丝一样张得大大的。“看我，晃得多好玩！”\n\n在他身后，苏琪的小短腿飞快地转着小圈圈，她的小自行车骑得又直又稳，比他的棒多了。这可不行，菲利克斯想。\n\n“新规则！”菲利克斯一个急刹，大喊道，“如果你的脚碰到地面，就能给车轮充电！就像充电站一样。然后，你就能一直骑，永远不停！”\n\n苏琪眯起眼睛瞅了瞅他，但脚下没停，继续使劲蹬着踏板。可是，斜坡渐渐变平了。她的小短腿慢了下来，脚踏板不动了。小自行车晃了一晃，两晃，然后“啪嗒”一声，轻轻地倒在鹅卵石地面上。\n\n菲利克斯赶紧跑了过去。\n\n苏琪坐起身，把耳朵紧紧贴在车轮上，一脸严肃地听着。\n\n“我是故意摔倒的，”她认真地说，“我在听石头醒了没有。它们还在睡觉呢。”\n\n她的自行车静静地躺在鹅卵石上，一动也不动。看来，光用脚碰一碰，车轮可不会自己转起来。",
+        "s3": "菲利克斯第二次尝试，才骑到一半，车子就左摇右晃起来，他的双脚不由自主地“啪”一下踩在了鹅卵石上。他跨在红色小车上呆立了一秒钟，然后一言不发，默默地推着车走回了坡顶。\n\n他帮苏琪扶起她的小自行车，牢牢地抓住车座，静静地等待着。\n\n“不许帮我哦，”苏琪一边往车上爬，一边警告他。\n\n“我只是扶着车座，”菲利克斯说，“车座挺喜欢我的。”\n\n接着，{start_signal}来了！苏琪用力一蹬，菲利克斯一手轻轻扶着车座，陪着她小跑起来。苏琪的小短腿越蹬越快。在菲利克斯的手掌下，车架先是嗡嗡地颤动，接着变得又平又稳，就像这辆小车突然不紧张了似的。飞快旋转的车轮，自己就把车身稳稳地撑住了！\n\n他们穿过了平坦的路段，她依然稳稳地骑在车上！\n\n“现在，”苏琪压低声音，神气十足地说，“最后那段路，我要自己骑！”\n\n菲利克斯松开了手。",
+        "s4a": "菲利克斯把手从车座上拿开。“一言为定！”他说，“你用力蹬，我跑在旁边陪着你。”\n\n他们在斜坡开始变平的地方排好队。{start_signal}一发出，苏琪的双腿飞快地转起了小圈圈。菲利克斯在旁边并排跑着，运动鞋啪嗒啪嗒地踩着鹅卵石，现在他只用指尖轻轻地碰着车座。\n\n在他的手掌下，车架嗡嗡作响，稳得像只打呼噜的小猫。他能感觉到链条拉动着金属，把她蹬脚踏板的力量源源不断地传给后轮。车轮转得飞快，都快变成一团影子了！\n\n这种平稳的震动一直持续着。一点儿不晃，连抖都不抖一下。\n\n菲利克斯把手完全拿开了。\n\n苏琪独自骑完了最后一段路！风呼呼地从她的头盔旁吹过，她笔直地沿着粉笔线冲了下去，最后“咚”的一声撞进了洗衣筐终点，逗得她咯咯大笑起来。\n\n菲利克斯大声欢呼起来，他的声音比整个广场上的任何人都响亮，比鸽子的叫声响，比教堂的钟声还要响呢！\n\n“谁也没有碰我的车座，”苏琪神气地对地上的石头宣布，“你们都看到了吧！”\n\n她抱起小自行车，推着它走回坡顶，在第一条粉笔线旁边又画了第二条线，还在起点神气地写上了自己的名字。",
+        "s4b": "菲利克斯看了看粉笔线，又瞧了瞧刚才苏琪摔倒的平地。“有了新计划！”他说，“让小山来帮我们推第一把。小山最擅长推车了！”\n\n他把两辆自行车都推回了坡顶——他的红色小车和她的小车，然后把她的前轮对准了粉笔画的起点线。\n\n“把脚踩在脚踏板上，”他说，“斜坡会让你的车轮自己转起来，只要车轮转得快，你就不会倒！”\n\n{start_signal}一发，苏琪就顺着斜坡滑了下去。下坡推着她，越跑越快，根本不用蹬车，车轮就飞快地转了起来，风呼呼地从她的头盔旁吹过。\n\n到了平地，她的双脚立刻踩上脚踏板，飞快地蹬了起来，小自行车稳稳当当，一点儿也没倒！\n\n菲利克斯也跳上他的红色小车，故意跟在她后面骑，好在一旁看着她。\n\n苏琪笔直地冲过了洗衣筐终点，“咚”的一声撞了上去，然后转过身，咧开嘴咯咯直笑。\n\n“小山确实帮了忙，”她承认道，“不过，后面可全是我自己蹬的哦！”\n\n她拿起粉笔，在起点线上画了一颗胖乎乎的大星星，正好就在她刚才前轮停靠的地方。"
+      },
+      "choice_points": {
+        "c1": "苏琪骑得很稳，她想自己挑战最后一段路。他们该怎么办呢？你可以说：“让菲利克斯扶着车，在旁边陪她跑。”或者说：“让他们从斜坡顶上重新开始。”"
+      },
+      "choice_options": {
+        "c1": [
+          {
+            "say_word": "陪她跑",
+            "spoken_sentence": "让菲利克斯扶着车，在旁边陪她跑。",
+            "match_keywords": [
+              "扶",
+              "跑"
+            ],
+            "label": "菲利克斯扶着车座陪她跑，直到车子保持平衡"
+          },
+          {
+            "say_word": "从坡顶开始",
+            "spoken_sentence": "让他们从斜坡顶上重新开始。",
+            "match_keywords": [
+              "坡顶",
+              "重新"
+            ],
+            "label": "从坡顶开始，让斜坡给苏琪提供速度"
+          }
+        ]
+      },
+      "micro_interactions": {
+        "m1": {
+          "prompt": "菲利克斯站在粉笔线的起点，苏琪骑在小车上准备就绪。现在，这场大挑战只差一样东西啦——那就是出发信号！选哪个好呢？你可以说：“按响车铃出发！”或者说：“大声倒计时出发！”",
+          "options": [
+            {
+              "spoken_sentence": "按响车铃出发！",
+              "match_keywords": [
+                "车铃",
+                "按响"
+              ],
+              "label": "bell ring",
+              "reaction": "“叮铃铃！”清脆的铃声在书店的玻璃窗上欢快地回荡。苏琪握紧车把，准备出发啦！"
+            },
+            {
+              "spoken_sentence": "大声倒计时出发！",
+              "match_keywords": [
+                "倒计时",
+                "大声"
+              ],
+              "label": "countdown shout",
+              "reaction": "“三、二、一，出发！”菲利克斯像火箭发射员一样挺起胸膛，大声喊道。苏琪握紧车把，准备出发啦！"
+            }
+          ]
+        },
+        "m2": {
+          "prompt": "苏琪的自行车躺在鹅卵石上，她正把耳朵贴在车轮上听呢。其实，菲利克斯刚才说的“充电规则”只是他编出来的。菲利克斯现在该怎么办呢？你可以说：“菲利克斯应该告诉苏琪真相。”或者说：“菲利克斯应该把充电游戏继续玩下去。”",
+          "options": [
+            {
+              "spoken_sentence": "菲利克斯应该告诉苏琪真相。",
+              "match_keywords": [
+                "真相",
+                "告诉"
+              ],
+              "label": "own the made-up rule",
+              "reaction": "这可需要不小的勇气呢。菲利克斯看着地上的粉笔线，觉得心里那个编出来的规则也变得摇摇晃晃的。"
+            },
+            {
+              "spoken_sentence": "菲利克斯应该把充电游戏继续玩下去。",
+              "match_keywords": [
+                "游戏",
+                "继续"
+              ],
+              "label": "stay in the pretend game",
+              "reaction": "假装的游戏虽然好玩，但可没办法让车轮真正转起来。菲利克斯心里明白，苏琪的自行车需要一点真正的帮助。"
+            }
+          ]
+        }
+      },
+      "callback_sentences": [
+        {
+          "segment_id": "s3",
+          "slot": "start_signal",
+          "template": "接着，{start_signal}来了！苏琪用力一蹬，菲利克斯一手轻轻扶着车座，陪着她小跑起来。苏琪的小短腿越蹬越快。在菲利克斯的手掌下，车架先是嗡嗡地颤动，接着变得又平又稳，就像这辆小车突然不紧张了似的。飞快旋转的车轮，自己就把车身稳稳地撑住了！",
+          "variants": {
+            "bell ring": "接着，叮铃铃的铃声来了！苏琪用力一蹬，菲利克斯一手轻轻扶着车座，陪着她小跑起来。苏琪的小短腿越蹬越快。在菲利克斯的手掌下，车架先是嗡嗡地颤动，接着变得又平又稳，就像这辆小车突然不紧张了似的。飞快旋转的车轮，自己就把车身稳稳地撑住了！",
+            "countdown shout": "接着，响亮的倒计时来了！苏琪用力一蹬，菲利克斯一手轻轻扶着车座，陪着她小跑起来。苏琪的小短腿越蹬越快。在菲利克斯的手掌下，车架先是嗡嗡地颤动，接着变得又平又稳，就像这辆小车突然不紧张了似的。飞快旋转的车轮，自己就把车身稳稳地撑住了！"
+          }
+        },
+        {
+          "segment_id": "s4a",
+          "slot": "start_signal",
+          "template": "他们在斜坡开始变平的地方排好队。{start_signal}一发出，苏琪的双腿飞快地转起了小圈圈。菲利克斯在旁边并排跑着，运动鞋啪嗒啪嗒地踩着鹅卵石，现在他只用指尖轻轻地碰着车座。",
+          "variants": {
+            "bell ring": "他们在斜坡开始变平的地方排好队。叮铃铃的铃声一发出，苏琪的双腿飞快地转起了小圈圈。菲利克斯在旁边并排跑着，运动鞋啪嗒啪嗒地踩着鹅卵石，现在他只用指尖轻轻地碰着车座。",
+            "countdown shout": "他们在斜坡开始变平的地方排好队。响亮的倒计时一发出，苏琪的双腿飞快地转起了小圈圈。菲利克斯在旁边并排跑着，运动鞋啪嗒啪嗒地踩着鹅卵石，现在他只用指尖轻轻地碰着车座。"
+          }
+        },
+        {
+          "segment_id": "s4b",
+          "slot": "start_signal",
+          "template": "{start_signal}一发，苏琪就顺着斜坡滑了下去。下坡推着她，越跑越快，根本不用蹬车，车轮就飞快地转了起来，风呼呼地从她的头盔旁吹过。",
+          "variants": {
+            "bell ring": "叮铃铃的铃声一发，苏琪就顺着斜坡滑了下去。下坡推着她，越跑越快，根本不用蹬车，车轮就飞快地转了起来，风呼呼地从她的头盔旁吹过。",
+            "countdown shout": "响亮的倒计时一发，苏琪就顺着斜坡滑了下去。下坡推着她，越跑越快，根本不用蹬车，车轮就飞快地转了起来，风呼呼地从她的头盔旁吹过。"
+          }
+        }
+      ],
+      "translator": "translate=vertex/gemini-3.5-flash, revise=openrouter/deepseek/deepseek-v3.2, date=2026-12-16, fixes=23",
+      "revision_meta": {
+        "date": "2026-12-16",
+        "translate_model": "vertex/gemini-3.5-flash",
+        "revise_model": "openrouter/deepseek/deepseek-v3.2",
+        "issues_fixed": 23
+      }
+    },
+    "hi": {
+      "title": "चार्जिंग स्टेशन",
+      "spine": "ढलान पर बिना पैर टिकाए साइकिल चलाने की एक कोशिश से पता चलता है कि छोटी साइकिल को गिरने से असल में क्या चीज़ बचाती है।",
+      "slots": {
+        "start_signal": "घंटी की टन-टन"
+      },
+      "slot_variants": {
+        "start_signal": {
+          "bell ring": "घंटी की टन-टन",
+          "countdown shout": "उल्टी गिनती की आवाज़"
+        }
+      },
+      "segments": {
+        "s1": "फ़ेलिक्स के घर के नीचे किताबों की दुकान थी। दुकान की खिड़कियों से चाक की घिस-घिस की आवाज़ टकराकर गूँज रही थी। वह शनिवार वाले बाज़ार की हल्की-सी ढलान पर एक लंबी, सीधी लकीर खींच रहा था। आज बाज़ार बंद था, इसलिए पत्थरों की वह पूरी ढलान सिर्फ़ उसकी और उसकी लाल साइकिल की थी।\n\n\"इसे कहते हैं,\" फ़ेलिक्स ने शान से कहा, \"बिना पैर टिकाए चलने का खेल! तुम्हें साइकिल से नीचे जाना है और पैर ज़मीन पर बिलकुल भी नहीं टिकाने हैं।\" उसने किताबों की दुकान के दरवाज़े के पास से कपड़ों की पुरानी टोकरी खींची और उसे बड़ी खुशी से ढलान के नीचे 'धप' से रख दिया।\n\nसाइकिल चलाने से पहले, वह धीरे-धीरे लकीर पर चलकर गया। उसने चलने के लिए चिकने पत्थर चुने और हिलते हुए पत्थरों और दुकानों के स्टैंडों से बचकर रास्ता बनाया। उसका हेलमेट पहले से ही बँधा हुआ था, सिर पर एकदम आराम से फिट।\n\nतभी उसके पास एक छोटी-सी साइकिल आकर रुकी। वह सुकी थी—सिर पर हेलमेट और शान से सिर उठाए।\n\n\"मैं भी चलाऊँगी,\" उसने कहा। \"बिलकुल अकेले! मेरी सीट को कोई हाथ नहीं लगाएगा।\"\n\nफ़ेलिक्स ने अपनी साइकिल का हैंडल मज़बूती से पकड़ा, वह पहली बारी के लिए तैयार था। अब बस शुरू करने के इशारे की ज़रूरत थी।",
+        "s2": "फ़ेलिक्स ने पैर से धक्का दिया और बिना पैडल मारे चाक की लकीर पर धीरे-धीरे, डगमगाते हुए आगे बढ़ा। उसने रस्सी पर चलने वाले नट की तरह अपने दोनों हाथ फैला रखे थे। \"देखो, मैं कितना डगमगा रहा हूँ!\"\n\nउसके पीछे, सुकी के छोटे-छोटे पैर तेज़ी से गोल-गोल पैडल मार रहे थे, और उसकी छोटी साइकिल फ़ेलिक्स से ज़्यादा सीधी और बिना डगमगाए चल रही थी। यह तो नहीं चलेगा!\n\n\"नया नियम!\" फ़ेलिक्स ने ज़ोर से ब्रेक लगाते हुए कहा। \"अगर तुम्हारा पैर ज़मीन को छूता है, तो उससे तुम्हारे पहिये चार्ज हो जाते हैं। एक पावर स्टेशन की तरह! फिर तुम हमेशा चलते रहोगे।\"\n\nसुकी ने उसे आँखें सिकोड़कर देखा, लेकिन वह पैडल मारती रही, पैरों को गोल-गोल घुमाती रही। फिर ढलान ख़त्म हो गई और रास्ता सीधा हो गया। उसके छोटे पैरों की रफ़्तार धीमी हो गई। पैडल रुक गए। छोटी साइकिल एक बार डगमगाई, फिर दूसरी बार, और हल्की-सी आवाज़ के साथ पत्थरों पर एक तरफ़ गिर गई।\n\nफ़ेलिक्स भागकर उसके पास पहुँचा।\n\nसुकी उठकर बैठी, अपना कान पहिये से सटाया, और बड़े ध्यान से सुनने लगी।\n\n\"मैं तो ऐसा जानबूझकर कर रही थी,\" उसने कहा। \"मैं देख रही थी कि क्या ये पत्थर जाग रहे हैं। पर ये तो सो रहे हैं।\"\n\nउसकी साइकिल पत्थरों पर चुपचाप पड़ी थी, और पैर छूने से भी वह दोबारा नहीं चली।",
+        "s3": "अगली बार फ़ेलिक्स अभी आधी ढलान तक ही पहुँचा था, डगमगाता और बचता हुआ, कि अचानक उसके पैर अपने आप पत्थरों पर टिक गए। वह अपनी लाल साइकिल के ऊपर पैर फैलाए एक पल के लिए खड़ा रहा। फिर बिना कुछ बोले चुपचाप वापस ढलान के ऊपर चला गया।\n\nउसने सुकी की छोटी साइकिल उठाई, उसकी सीट को थामकर स्थिर रखा और इंतज़ार करने लगा।\n\n\"कोई मदद नहीं करेगा,\" सुकी ने साइकिल पर चढ़ते हुए चेतावनी दी।\n\n\"मैं तो बस सीट पकड़ रहा हूँ,\" फ़ेलिक्स ने कहा। \"यह सीट मुझे पसंद करती है।\"\n\nतभी {start_signal} सुनाई दी। सुकी ने धक्का दिया, और फ़ेलिक्स उसके साथ-साथ हल्के हाथ से सीट पकड़े दौड़ने लगा। सुकी के छोटे-छोटे पैर तेज़ी से घूमने लगे। फ़ेलिक्स की हथेली के नीचे साइकिल का ढाँचा थोड़ा थरथराया, और फिर एकदम सीधा और स्थिर हो गया, जैसे साइकिल का डर दूर हो गया हो। उसके तेज़ी से घूमते पहिये उसे अपने आप सँभाले हुए थे।\n\nउन्होंने सीधा रास्ता पार कर लिया और वह अभी भी साइकिल पर टिकी हुई थी।\n\n\"अब,\" सुकी ने दबी हुई लेकिन पक्की आवाज़ में कहा, \"आखिरी हिस्सा मैं अकेले पार करूँगी।\"\n\nफ़ेलिक्स ने अपना हाथ हटा लिया।",
+        "s4a": "फ़ेलिक्स ने सीट से अपना हाथ हटा लिया। \"पक्का!\" उसने कहा। \"तुम पैडल मारो, और मैं तुम्हारे साथ-साथ दौड़ूँगा।\"\n\nवे वहाँ खड़े हो गए जहाँ से ढलान सीधी होने लगती थी। जैसे ही {start_signal} सुनाई दी, सुकी के पैर तेज़ी से गोल-गोल घूमने लगे। फ़ेलिक्स उसके साथ-साथ दौड़ा, उसके जूते पत्थरों पर 'टप-टप' आवाज़ कर रहे थे, और अब उसने सीट को बस अपनी उँगलियों के पोरों से छू रखा था।\n\nउसके हाथ के नीचे साइकिल का ढाँचा म्याऊँ करती बिल्ली की तरह धीरे-धीरे गुनगुना रहा था। वह महसूस कर सकता था कि चेन लोहे के अंदर खिंच रही थी, जिससे पैडल की ताक़त पिछले पहिये तक पहुँच रही थी। पहिये इतनी तेज़ी से घूम रहे थे कि धुंधले दिखने लगे थे।\n\nवह गुनगुनाहट बनी रही। कोई डगमगाहट नहीं थी। ज़रा-सी भी कंपन नहीं।\n\nफ़ेलिक्स ने अपना हाथ पूरी तरह हटा लिया।\n\nसुकी ने आखिरी हिस्सा अकेले पार किया, हवा उसके हेलमेट से टकराती हुई निकल रही थी। वह सीधे चाक की लकीर पर चलती हुई कपड़ों की टोकरी से जा टकराई—'टुन'! और वह खिलखिलाकर हँस पड़ी।\n\nफ़ेलिक्स पूरे चौक में सबसे ज़्यादा ज़ोर से चिल्लाया, कबूतरों से भी ज़्यादा ज़ोर से, चर्च की घड़ी की आवाज़ से भी ज़्यादा ज़ोर से।\n\n\"मेरी सीट को किसी ने नहीं छुआ,\" सुकी ने पत्थरों से शान से कहा। \"तुम सबने देखा ना।\"\n\nउसने अपनी छोटी साइकिल उठाई, उसे वापस ढलान के ऊपर ले गई, और पहली लकीर के बगल में चाक से एक दूसरी लकीर खींची, जिसके शुरू में उसका अपना नाम लिखा था।",
+        "s4b": "फ़ेलिक्स ने चाक की लकीर को ऊपर देखा, फिर नीचे उस सीधे रास्ते को देखा जहाँ सुकी की साइकिल गिरी थी। \"नया प्लान,\" उसने कहा। \"पहला धक्का यह ढलान देगी। ढलान धक्का देने में बहुत अच्छी होती है।\"\n\nवह दोनों साइकिलों को वापस ऊपर ले गया, अपनी लाल वाली और उसकी छोटी वाली, और सुकी के अगले पहिये को चाक की शुरुआती लकीर पर खड़ा कर दिया।\n\n\"पैर पैडल पर रखो,\" उसने कहा। \"ढलान तुम्हारे पहियों को घुमाना शुरू कर देगी, और घूमते हुए पहिये तुम्हें गिरने नहीं देंगे।\"\n\nजैसे ही {start_signal} सुनाई दी, सुकी ढलान पर नीचे की ओर चल पड़ी। ढलान ने बिना पैडल मारे ही उसे तेज़ी से आगे धकेल दिया, उसके पहिये तेज़ी से घूमने लगे और हवा उसके हेलमेट से टकराने लगी।\n\nसीधे रास्ते पर आते ही उसने झट से पैडल पर पैर रखे और तेज़ी से चलाने लगी, और छोटी साइकिल बिना गिरे चलती रही।\n\nफ़ेलिक्स अपनी लाल साइकिल पर कूदा और जानबूझकर उसके पीछे-पीछे चला, ताकि वह सब देख सके।\n\nसुकी सीधे कपड़ों की टोकरी से टकराई—'टुन'—और मुस्कुराते हुए पीछे मुड़ी।\n\n\"ढलान ने मदद तो की,\" उसने माना, \"लेकिन पैडल तो मैंने ही मारे थे।\"\n\nउसने चाक उठाया और शुरुआती लकीर पर एक बड़ा-सा तारा बना दिया, ठीक उसी जगह जहाँ उसका अगला पहिया था।"
+      },
+      "choice_points": {
+        "c1": "सुकी बिना डगमगाए चल रही है, और वह आखिरी हिस्सा बिलकुल अकेले पार करना चाहती है। उन्हें क्या करना चाहिए? कहिए: \"फ़ेलिक्स को सीट पकड़कर उसके साथ दौड़ना चाहिए\" या \"उन्हें ढलान के सबसे ऊपर से शुरुआत करनी चाहिए।\""
+      },
+      "choice_options": {
+        "c1": [
+          {
+            "say_word": "साथ दौड़ना",
+            "spoken_sentence": "फ़ेलिक्स को सीट पकड़कर उसके साथ दौड़ना चाहिए।",
+            "match_keywords": [
+              "सीट",
+              "दौड़ना"
+            ],
+            "label": "फ़ेलिक्स सीट पकड़कर साथ दौड़े"
+          },
+          {
+            "say_word": "ढलान के ऊपर",
+            "spoken_sentence": "उन्हें ढलान के सबसे ऊपर से शुरुआत करनी चाहिए।",
+            "match_keywords": [
+              "ऊपर",
+              "शुरुआत"
+            ],
+            "label": "ढलान के ऊपर से शुरुआत करें"
+          }
+        ]
+      },
+      "micro_interactions": {
+        "m1": {
+          "prompt": "फ़ेलिक्स अपनी चाक की लकीर के ऊपर खड़ा है, सुकी अपनी छोटी साइकिल पर इंतज़ार कर रही है, और इस पूरे टेस्ट को बस एक चीज़ की ज़रूरत है: शुरू करने का इशारा। वह क्या होना चाहिए? कहिए: \"शुरू करने के लिए घंटी बजाओ\" या \"शुरू करने के लिए ज़ोर से उल्टी गिनती गाओ।\"",
+          "options": [
+            {
+              "spoken_sentence": "शुरू करने के लिए घंटी बजाओ।",
+              "match_keywords": [
+                "घंटी",
+                "बजाओ"
+              ],
+              "label": "घंटी की आवाज़",
+              "reaction": "टुन-टुन! घंटी की प्यारी आवाज़ किताबों की दुकान की खिड़कियों से टकराई। सुकी ने हैंडल पकड़ा, चलने के लिए तैयार!"
+            },
+            {
+              "spoken_sentence": "शुरू करने के लिए ज़ोर से उल्टी गिनती गाओ।",
+              "match_keywords": [
+                "उल्टी",
+                "गिनती"
+              ],
+              "label": "उल्टी गिनती की पुकार",
+              "reaction": "तो उल्टी गिनती शुरू करते हैं! फ़ेलिक्स ने रॉकेट उड़ाने वाले की तरह ज़ोर से आवाज़ लगाई। सुकी ने हैंडल पकड़ा, चलने के लिए तैयार!"
+            }
+          ]
+        },
+        "m2": {
+          "prompt": "सुकी की साइकिल पत्थरों पर पड़ी है, उसका कान पहिये से सटा है, और फ़ेलिक्स का चार्जिंग वाला नियम तो बस एक मज़ाक था। अब फ़ेलिक्स को क्या करना चाहिए? कहिए: \"फ़ेलिक्स को सुकी को सच बता देना चाहिए\" या \"फ़ेलिक्स को चार्जिंग वाला खेल जारी रखना चाहिए।\"",
+          "options": [
+            {
+              "spoken_sentence": "फ़ेलिक्स को सुकी को सच बता देना चाहिए।",
+              "match_keywords": [
+                "सच",
+                "बताना"
+              ],
+              "label": "अपना नियम सच बताना",
+              "reaction": "इसके लिए थोड़ी हिम्मत चाहिए। फ़ेलिक्स ने अपनी चाक की लकीरों को देखा और उसे लगा कि उसका बनाया हुआ नियम बस एक खेल था।"
+            },
+            {
+              "spoken_sentence": "फ़ेलिक्स को चार्जिंग वाला खेल जारी रखना चाहिए।",
+              "match_keywords": [
+                "खेल",
+                "जारी"
+              ],
+              "label": "खेल जारी रखना",
+              "reaction": "खेल तो मज़ेदार है, लेकिन खेल से पहिया नहीं घूम सकता। फ़ेलिक्स जानता है कि सुकी की साइकिल को किसी असली चीज़ की ज़रूरत है।"
+            }
+          ]
+        }
+      },
+      "callback_sentences": [
+        {
+          "segment_id": "s3",
+          "slot": "start_signal",
+          "template": "तभी {start_signal} सुनाई दी। सुकी ने धक्का दिया, और फ़ेलिक्स उसके साथ-साथ हल्के हाथ से सीट पकड़े दौड़ने लगा। सुकी के छोटे-छोटे पैर तेज़ी से घूमने लगे। फ़ेलिक्स की हथेली के नीचे साइकिल का ढाँचा थोड़ा थरथराया, और फिर एकदम सीधा और स्थिर हो गया, जैसे साइकिल का डर दूर हो गया हो। उसके तेज़ी से घूमते पहिये उसे अपने आप सँभाले हुए थे।",
+          "variants": {
+            "bell ring": "तभी घंटी की टन-टन सुनाई दी। सुकी ने धक्का दिया, और फ़ेलिक्स उसके साथ-साथ हल्के हाथ से सीट पकड़े दौड़ने लगा। सुकी के छोटे-छोटे पैर तेज़ी से घूमने लगे। फ़ेलिक्स की हथेली के नीचे साइकिल का ढाँचा थोड़ा थरथराया, और फिर एकदम सीधा और स्थिर हो गया, जैसे साइकिल का डर दूर हो गया हो। उसके तेज़ी से घूमते पहिये उसे अपने आप सँभाले हुए थे।",
+            "countdown shout": "तभी उल्टी गिनती की आवाज़ सुनाई दी। सुकी ने धक्का दिया, और फ़ेलिक्स उसके साथ-साथ हल्के हाथ से सीट पकड़े दौड़ने लगा। सुकी के छोटे-छोटे पैर तेज़ी से घूमने लगे। फ़ेलिक्स की हथेली के नीचे साइकिल का ढाँचा थोड़ा थरथराया, और फिर एकदम सीधा और स्थिर हो गया, जैसे साइकिल का डर दूर हो गया हो। उसके तेज़ी से घूमते पहिये उसे अपने आप सँभाले हुए थे।"
+          }
+        },
+        {
+          "segment_id": "s4a",
+          "slot": "start_signal",
+          "template": "वे वहाँ खड़े हो गए जहाँ से ढलान सीधी होने लगती थी। जैसे ही {start_signal} सुनाई दी, सुकी के पैर तेज़ी से गोल-गोल घूमने लगे। फ़ेलिक्स उसके साथ-साथ दौड़ा, उसके जूते पत्थरों पर 'टप-टप' आवाज़ कर रहे थे, and अब उसने सीट को बस अपनी उँगलियों के पोरों से छू रखा था।",
+          "variants": {
+            "bell ring": "वे वहाँ खड़े हो गए जहाँ से ढलान सीधी होने लगती थी। जैसे ही घंटी की टन-टन सुनाई दी, सुकी के पैर तेज़ी से गोल-गोल घूमने लगे। फ़ेलिक्स उसके साथ-साथ दौड़ा, उसके जूते पत्थरों पर 'टप-टप' आवाज़ कर रहे थे, and अब उसने सीट को बस अपनी उँगलियों के पोरों से छू रखा था।",
+            "countdown shout": "वे वहाँ खड़े हो गए जहाँ से ढलान सीधी होने लगती थी। जैसे ही उल्टी गिनती की आवाज़ सुनाई दी, सुकी के पैर तेज़ी से गोल-गोल घूमने लगे। फ़ेलिक्स उसके साथ-साथ दौड़ा, उसके जूते पत्थरों पर 'टप-टप' आवाज़ कर रहे थे, and अब उसने सीट को बस अपनी उँगलियों के पोरों से छू रखा था।"
+          }
+        },
+        {
+          "segment_id": "s4b",
+          "slot": "start_signal",
+          "template": "जैसे ही {start_signal} सुनाई दी, सुकी ढलान पर नीचे की ओर चल पड़ी। ढलान ने बिना पैडल मारे ही उसे तेज़ी से आगे धकेल दिया, उसके पहिये तेज़ी से घूमने लगे और हवा उसके हेलमेट से टकराने लगी।",
+          "variants": {
+            "bell ring": "जैसे ही घंटी की टन-टन सुनाई दी, सुकी ढलान पर नीचे की ओर चल पड़ी। ढलान ने बिना पैडल मारे ही उसे तेज़ी से आगे धकेल दिया, उसके पहिये तेज़ी से घूमने लगे और हवा उसके हेलमेट से टकराने लगी।",
+            "countdown shout": "जैसे ही उल्टी गिनती की आवाज़ सुनाई दी, सुकी ढलान पर नीचे की ओर चल पड़ी। ढलान ने बिना पैडल मारे ही उसे तेज़ी से आगे धकेल दिया, उसके पहिये तेज़ी से घूमने लगे और हवा उसके हेलमेट से टकराने लगी।"
+          }
+        }
+      ],
+      "translator": "translate=vertex/gemini-3.5-flash, revise=vertex/gemini-3.5-flash, date=2026-12-17, fixes=8",
+      "revision_meta": {
+        "date": "2026-12-17",
+        "translate_model": "vertex/gemini-3.5-flash",
+        "revise_model": "vertex/gemini-3.5-flash",
+        "issues_fixed": 8
+      }
+    },
+    "es": {
+      "title": "La estación de carga",
+      "spine": "Una bajada con los pies en el aire se convierte en el descubrimiento de lo que realmente mantiene en equilibrio a una bicicletita.",
+      "slots": {
+        "start_signal": "el sonido del timbre"
+      },
+      "slot_variants": {
+        "start_signal": {
+          "bell ring": "el sonido del timbre",
+          "countdown shout": "el grito de la cuenta regresiva"
+        }
+      },
+      "segments": {
+        "s1": "El chirrido de la tiza sobre los adoquines irregulares rebotaba en las ventanas de la librería, justo debajo del departamento de Félix. Allí estaba él, dibujando una línea larga y recta que bajaba por la suave pendiente de la plaza del mercado. Hoy los puestos estaban cerrados, así que toda la colina de piedra era para él y su bicicleta roja.\n\n—Esta —anunció Félix— es la prueba de pies arriba. Vas bajando y nunca, pero nunca, tocas el suelo. —Arrastró el viejo cesto de la ropa sucia desde la entrada de la librería y lo colocó al final de la bajada con un alegre golpe seco.\n\nAntes de subirse a la bicicleta, caminó despacio sobre la línea, eligiendo los adoquines más lisos y esquivando las piedras flojas y las patas de los puestos. Ya llevaba el casco abrochado, tan ajustadito como un abrazo.\n\nUna bicicletita se acercó rodando a su lado. Era Suki. Llevaba el casco puesto y la barbilla en alto.\n\n—Yo también voy a bajar —dijo ella—. Solita. Sin manos en mi asiento.\n\nFélix sujetó el manubrio, listo para la primerísima bajada. Lo único que le faltaba ahora era la señal de salida.",
+        "s2": "Félix se impulsó y se deslizó por la línea de tiza, tambaleándose lentamente de un lado a otro con los brazos abiertos como un equilibrista. —¡Mira cómo me tambaleo!\n\nDetrás de él, las piernitas de Suki pedaleaban rápido haciendo círculos pequeños, y su bicicletita bajaba más recta y firme que la de él. Eso no podía ser.\n\n—¡Nueva regla! —gritó Félix, frenando de golpe—. Si tu pie toca el suelo, recarga tus ruedas. Como una estación de carga. ¡Y así ruedas para siempre!\n\nSuki lo miró con los ojos entrecerrados, pero siguió pedaleando, sin parar de pedalear. De pronto, la pendiente se terminó y el suelo se volvió plano. Sus piernitas cortas pedalearon más despacio. Los pedales se detuvieron. La bicicletita se tambaleó una, dos veces, y se fue de lado suavemente sobre los adoquines con un leve ruido metálico.\n\nFélix corrió a verla.\n\nSuki se sentó, pegó la oreja a la rueda y escuchó con mucha seriedad.\n\n—Lo hice a propósito —dijo—. Estoy probando si las piedras están despiertas. Están dormidas.\n\nSu bicicleta seguía tirada en los adoquines, quieta y silenciosa, y por más que tocara el suelo con el pie, no se movía.",
+        "s3": "Félix llegó a la mitad de su siguiente bajada, tambaleándose y zigzagueando, cuando, de repente, sus pies tocaron los adoquines por sí solos. Se quedó allí un segundo, con la bicicleta roja entre las piernas. Luego, volvió a subir la pendiente sin decir una sola palabra.\n\nFélix levantó la bicicletita de Suki, sostuvo el asiento para mantenerla firme y esperó.\n\n—Sin ayudar —advirtió Suki mientras se subía.\n\n—Solo sostengo el asiento —dijo Félix—. Le caigo bien al asiento.\n\nEntonces se oyó {start_signal}. Suki se impulsó y Félix trotó a su lado, con la mano apoyada suavemente en el asiento. Las piernitas de ella giraban cada vez más rápido. Bajo la palma de Félix, el cuadro de la bici vibró y tembló, y luego se volvió suave y firme, como si la bicicleta ya no estuviera nerviosa. Las ruedas giraban tan rápido que la mantenían en equilibrio por sí solas.\n\nCruzaron la parte plana y ella seguía arriba.\n\n—Ahora —dijo Suki, con voz baja pero firme—, quiero hacer el último tramo yo solita.\n\nFélix quitó la mano.",
+        "s4a": "Félix quitó la mano del asiento. —Trato hecho —dijo—. Tú pedalea y yo corro a tu lado.\n\nSe alinearon donde la pendiente empezaba a nivelarse. Se oyó {start_signal} y las piernas de Suki empezaron a pedalear en círculos rápidos y pequeños. Félix corrió a su lado, con sus tenis golpeando los adoquines, sosteniendo el asiento apenas con la punta de los dedos.\n\nBajo su mano, el cuadro de la bici zumbaba, tan firme como un gato que ronronea. Podía sentir la cadena tirando a través del metal, llevando la fuerza de los pedales a la rueda trasera. Las ruedas giraban tan rápido que se veían borrosas.\n\nEl zumbido continuó. Sin tambaleos. Ni un solo temblor.\n\nFélix quitó la mano.\n\nSuki recorrió el último tramo sola, con el viento rozando su casco, directo por la línea de tiza hasta chocar contra el cesto de la ropa con un ¡pum! que la hizo gritar de risa.\n\nFélix celebró más fuerte que nadie en toda la plaza: más fuerte que las palomas y más fuerte que el reloj de la iglesia.\n\n—Nadie tocó mi asiento —les anunció Suki a las piedras—. Lo vieron.\n\nLevantó la bicicletita, caminó con ella de vuelta arriba de la pendiente y dibujó una segunda línea de tiza al lado de la primera, esta vez con su propio nombre al inicio.",
+        "s4b": "Félix miró la línea de tiza hacia arriba y luego hacia abajo, al tramo plano donde la bicicleta de Suki se había caído. —Nuevo plan —dijo—. La colina dará el primer empujón. Las colinas son buenísimas para empujar.\n\nLlevó ambas bicicletas de vuelta a la cima, su bicicleta roja y la pequeña de Suki, y alineó la rueda delantera de Suki con la línea de salida.\n\n—Pies en los pedales —dijo—. La pendiente hará que tus ruedas empiecen a girar, y las ruedas al girar te mantendrán arriba.\n\nSe oyó {start_signal} y Suki se deslizó pendiente abajo. La colina la empujaba cada vez más rápido sin tener que pedalear. Sus ruedas giraban velozmente y el viento ya soplaba contra su casco.\n\nAl llegar a la parte plana, sus piernas saltaron a los pedales y pedalearon rápido, y la bicicletita se mantuvo arriba.\n\nFélix se subió a su bicicleta roja y pedaleó detrás de ella a propósito, solo para verla.\n\nSuki pasó directo por la meta del cesto de ropa con un ¡pum! y dio la vuelta sonriendo de oreja a oreja.\n\n—La colina ayudó —admitió—, pero el pedaleo fue todo mío.\n\nTomó la tiza y dibujó una estrella gorda en la línea de salida, justo donde había estado su rueda delantera."
+      },
+      "choice_points": {
+        "c1": "Suki avanza con firmeza y quiere hacer el último tramo ella solita. ¿Qué deberían hacer? Di: \"Félix debería sostenerla y correr a su lado\" o \"Deberían empezar desde arriba de la pendiente\"."
+      },
+      "choice_options": {
+        "c1": [
+          {
+            "say_word": "Correr",
+            "spoken_sentence": "Félix debería sostenerla y correr a su lado.",
+            "match_keywords": [
+              "sostener",
+              "correr"
+            ],
+            "label": "Félix sostiene el asiento y corre a su lado hasta que las ruedas la equilibran"
+          },
+          {
+            "say_word": "Cima",
+            "spoken_sentence": "Deberían empezar desde arriba de la pendiente.",
+            "match_keywords": [
+              "arriba",
+              "pendiente"
+            ],
+            "label": "Las bicicletas empiezan desde arriba para que la colina le dé velocidad a Suki"
+          }
+        ]
+      },
+      "micro_interactions": {
+        "m1": {
+          "prompt": "Félix está parado al inicio de su línea de tiza, Suki espera en su bicicletita y a toda la prueba le falta una sola cosa: una señal de salida. ¿Cuál debería ser? Di: \"Tocar el timbre para empezar\" o \"Gritar una gran cuenta regresiva para empezar\".",
+          "options": [
+            {
+              "spoken_sentence": "Tocar el timbre para empezar.",
+              "match_keywords": [
+                "timbre",
+                "tocar"
+              ],
+              "label": "sonido del timbre",
+              "reaction": "¡Ding! El alegre sonido del timbre rebota en las ventanas de la librería. Suki sujeta el manubrio, lista para rodar."
+            },
+            {
+              "spoken_sentence": "Gritar una gran cuenta regresiva para empezar.",
+              "match_keywords": [
+                "cuenta",
+                "gritar"
+              ],
+              "label": "grito de cuenta regresiva",
+              "reaction": "¡Una cuenta regresiva será! Félix se infla de aire como un anunciador de cohetes espaciales. Suki sujeta el manubrio, lista para rodar."
+            }
+          ]
+        },
+        "m2": {
+          "prompt": "La bicicleta de Suki está tirada en los adoquines, ella tiene la oreja pegada a la rueda y la regla de recarga de Félix resultó ser solo un juego. ¿Qué debería hacer Félix ahora? Di: \"Félix debería decirle la verdad a Suki\" o \"Félix debería seguir con el juego de la recarga\".",
+          "options": [
+            {
+              "spoken_sentence": "Félix debería decirle la verdad a Suki.",
+              "match_keywords": [
+                "verdad",
+                "decirle"
+              ],
+              "label": "confesar la regla inventada",
+              "reaction": "Eso requiere respirar hondo y ser valiente. Félix mira sus líneas de tiza y siente que la regla inventada se tambalea en su pecho."
+            },
+            {
+              "spoken_sentence": "Félix debería seguir con el juego de la recarga.",
+              "match_keywords": [
+                "seguir",
+                "juego"
+              ],
+              "label": "seguir con el juego",
+              "reaction": "El juego es muy divertido, pero los juegos no pueden hacer girar una rueda. Félix sabe que la bicicleta de Suki necesita algo real."
+            }
+          ]
+        }
+      },
+      "callback_sentences": [
+        {
+          "segment_id": "s3",
+          "slot": "start_signal",
+          "template": "Entonces se oyó {start_signal}. Suki se impulsó y Félix trotó a su lado, con la mano apoyada suavemente en el asiento. Las piernitas de ella giraban cada vez más rápido. Bajo la palma de Félix, el cuadro de la bici vibró y tembló, y luego se volvió suave y firme, como si la bicicleta ya no estuviera nerviosa. Las ruedas giraban tan rápido que la mantenían en equilibrio por sí solas.",
+          "variants": {
+            "bell ring": "Entonces se oyó el sonido del timbre. Suki se impulsó y Félix trotó a su lado, con la mano apoyada suavemente en el asiento. Las piernitas de ella giraban cada vez más rápido. Bajo la palma de Félix, el cuadro de la bici vibró y tembló, y luego se volvió suave y firme, como si la bicicleta ya no estuviera nerviosa. Las ruedas giraban tan rápido que la mantenían en equilibrio por sí solas.",
+            "countdown shout": "Entonces se oyó el grito de la cuenta regresiva. Suki se impulsó y Félix trotó a su lado, con la mano apoyada suavemente en el asiento. Las piernitas de ella giraban cada vez más rápido. Bajo la palma de Félix, el cuadro de la bici vibró y tembló, y luego se volvió suave y firme, como si la bicicleta ya no estuviera nerviosa. Las ruedas giraban tan rápido que la mantenían en equilibrio por sí solas."
+          }
+        },
+        {
+          "segment_id": "s4a",
+          "slot": "start_signal",
+          "template": "Se alinearon donde la pendiente empezaba a nivelarse. Se oyó {start_signal} y las piernas de Suki empezaron a pedalear en círculos rápidos y pequeños. Félix corrió a su lado, con sus tenis golpeando los adoquines, sosteniendo el asiento apenas con la punta de los dedos.",
+          "variants": {
+            "bell ring": "Se alinearon donde la pendiente empezaba a nivelarse. Se oyó el sonido del timbre y las piernas de Suki empezaron a pedalear en círculos rápidos y pequeños. Félix corrió a su lado, con sus tenis golpeando los adoquines, sosteniendo el asiento apenas con la punta de los dedos.",
+            "countdown shout": "Se alinearon donde la pendiente empezaba a nivelarse. Se oyó el grito de la cuenta regresiva y las piernas de Suki empezaron a pedalear en círculos rápidos y pequeños. Félix corrió a su lado, con sus tenis golpeando los adoquines, sosteniendo el asiento apenas con la punta de los dedos."
+          }
+        },
+        {
+          "segment_id": "s4b",
+          "slot": "start_signal",
+          "template": "Se oyó {start_signal} y Suki se deslizó pendiente abajo. La colina la empujaba cada vez más rápido sin tener que pedalear. Sus ruedas giraban velozmente y el viento ya soplaba contra su casco.",
+          "variants": {
+            "bell ring": "Se oyó el sonido del timbre y Suki se deslizó pendiente abajo. La colina la empujaba cada vez más rápido sin tener que pedalear. Sus ruedas giraban velozmente y el viento ya soplaba contra su casco.",
+            "countdown shout": "Se oyó el grito de la cuenta regresiva y Suki se deslizó pendiente abajo. La colina la empujaba cada vez más rápido sin tener que pedalear. Sus ruedas giraban velozmente y el viento ya soplaba contra su casco."
+          }
+        }
+      ],
+      "translator": "translate=vertex/gemini-3.5-flash, revise=vertex/gemini-3.5-flash, date=2026-12-17, fixes=25",
+      "revision_meta": {
+        "date": "2026-12-17",
+        "translate_model": "vertex/gemini-3.5-flash",
+        "revise_model": "vertex/gemini-3.5-flash",
+        "issues_fixed": 25
+      }
+    }
+  },
+  "cover_direction": {
+    "scene": "A cheerful, bright red children's bicycle shown in a clean side-profile, featuring a small, friendly yellow safety flag waving from the rear axle.",
+    "mood": "Joyful, energetic, and full of motion; warm and inviting, never scary, static, or cluttered with background elements.",
+    "topic_only": true,
+    "derived_by": "gemini-3.5-flash-plan-topic-first"
+  }
+}

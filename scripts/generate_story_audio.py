@@ -47,7 +47,9 @@ Outputs:
 from __future__ import annotations
 
 import argparse
+from concurrent.futures import ThreadPoolExecutor, as_completed
 import json
+import threading
 import os
 import sys
 import time
@@ -74,6 +76,15 @@ DEFAULT_AUDIO_BUCKET = "buju-pilot-audio"  # override with BUJU_PILOT_AUDIO_BUCK
 CARTESIA_TTS_BYTES_URL = "https://api.cartesia.ai/tts/bytes"
 # Must match the Cartesia-Version jubu_backend pins (see cartesia_tts.py).
 CARTESIA_API_VERSION = "2026-03-01"
+OPENROUTER_SPEECH_URL = "https://openrouter.ai/api/v1/audio/speech"
+TTS_PROVIDER_CARTESIA = "cartesia"
+TTS_PROVIDER_OPENROUTER = "openrouter"
+VALID_TTS_PROVIDERS = (TTS_PROVIDER_CARTESIA, TTS_PROVIDER_OPENROUTER)
+# OpenRouter Seed TTS 3.0 HTTP call timeout & retry policy (structural defaults
+# matching CartesiaBatchClient; transient 429/5xx should not abort a batch).
+OPENROUTER_REQUEST_TIMEOUT_SECONDS = 120
+OPENROUTER_RETRY_ATTEMPTS = 4
+OPENROUTER_INITIAL_RETRY_DELAY_SECONDS = 2.0
 # Speech-only clips for phone playback: mp3 keeps files ~10x smaller than
 # wav; 44.1 kHz / 96 kbps is transparent for a single voice.
 DEFAULT_MP3_BIT_RATE = 128000  # override with "mp3_bit_rate" in audio_voices.json
@@ -105,7 +116,7 @@ def mp3_format(bit_rate: int) -> dict[str, Any]:
 # of a new language would train you to ignore this warning, which is worse
 # than not having it. Add a language once you have a few hundred clips to
 # take a median from.
-EXPECTED_BYTES_PER_CHAR = {"en": 850, "hi": 1250}
+EXPECTED_BYTES_PER_CHAR = {"en": 850, "es": 900, "hi": 1250}
 SILENT_TAIL_RATIO = 1.8
 # Short clips carry proportionally more mp3 header, so the ratio is only
 # meaningful once there is real speech in the file.
@@ -178,7 +189,15 @@ def voice_for_story(
         emotion = resolve("emotion", None) or (
             voice_config.get("tone_emotions") or {}
         ).get(tone)
+    provider = str(resolve("provider", TTS_PROVIDER_CARTESIA))
+    if provider not in VALID_TTS_PROVIDERS:
+        raise SystemExit(
+            f"unsupported TTS provider {provider!r} in {VOICE_CONFIG_PATH.name} "
+            f"(expected one of {', '.join(VALID_TTS_PROVIDERS)})"
+        )
     return {
+        "provider": provider,
+        "model_id": resolve("model_id", voice_config["model_id"]),
         "voice_id": resolve("voice_id", None),
         "speed": float(resolve("speed", 1.0)),
         "emotion": emotion,
@@ -198,14 +217,18 @@ def voice_for_story(
 # are stale and must be regenerated with --force — the script says so
 # rather than silently leaving a half-updated library.
 BAKED_IN_SETTINGS = (
-    "voice_id", "model_id", "speed", "emotion", "sentence_pause_ms", "mp3_bit_rate",
-    "short_sentence_chars", "short_sentence_pause_ms",
+    "provider", "voice_id", "model_id", "speed", "emotion", "sentence_pause_ms",
+    "mp3_bit_rate", "short_sentence_chars", "short_sentence_pause_ms",
 )
 
 
 def settings_drift(manifest_entry: dict[str, Any], current: dict[str, Any]) -> list[str]:
     """Names of baked-in settings that differ from the clips on disk."""
     def norm(key: str, value: Any) -> Any:
+        # Manifest entries created before multi-provider support implicitly
+        # used Cartesia.
+        if key == "provider" and not value:
+            return TTS_PROVIDER_CARTESIA
         # The short-sentence keys did not exist before 2026-09: a manifest
         # entry without them means "off", the same as 0 / None now.
         if key.startswith("short_sentence") and not value:
@@ -219,17 +242,17 @@ def settings_drift(manifest_entry: dict[str, Any], current: dict[str, Any]) -> l
     ]
 
 
-# Where to look for CARTESIA_API_KEY when it isn't exported: the sibling
-# backend repo's env files (the key already lives there; keeping it in ONE
-# place means it can never leak into this repo's git history).
+# Where to look for TTS API keys when not exported: the sibling backend repo's
+# env files (keys already live there; keeping them in ONE place means they can
+# never leak into this repo's git history).
 BACKEND_ENV_FILES = [
     REPO_ROOT.parent / "jubu_backend" / ".env.local",
     REPO_ROOT.parent / "jubu_backend" / ".env",
 ]
 
 
-def resolve_cartesia_api_key() -> str:
-    api_key = os.getenv("CARTESIA_API_KEY")
+def resolve_backend_api_key(env_var_name: str) -> str:
+    api_key = os.getenv(env_var_name)
     if api_key:
         return api_key
     for env_file in BACKEND_ENV_FILES:
@@ -237,16 +260,159 @@ def resolve_cartesia_api_key() -> str:
             continue
         for line in env_file.read_text(encoding="utf-8").splitlines():
             line = line.strip()
-            if line.startswith("CARTESIA_API_KEY="):
+            if line.startswith(f"{env_var_name}="):
                 value = line.split("=", 1)[1].strip().strip('"').strip("'")
                 if value:
-                    print(f"using CARTESIA_API_KEY from {env_file}")
+                    print(f"using {env_var_name} from {env_file}")
                     return value
     raise SystemExit(
-        "CARTESIA_API_KEY not found: export it, or keep it in "
+        f"{env_var_name} not found: export it, or keep it in "
         f"{BACKEND_ENV_FILES[0]} / {BACKEND_ENV_FILES[1]} (do NOT hardcode "
         "it in this script — this file is tracked by git)."
     )
+
+
+def resolve_cartesia_api_key() -> str:
+    return resolve_backend_api_key("CARTESIA_API_KEY")
+
+
+def _looks_like_mp3(audio: bytes) -> bool:
+    """True when bytes begin with an ID3 tag or an MPEG frame sync header."""
+    if len(audio) < 4:
+        return False
+    if audio[:3] == b"ID3":
+        return True
+    return audio[0] == 0xFF and (audio[1] & 0xE0) == 0xE0
+
+
+class OpenRouterSpeechBatchClient:
+    """Minimal OpenRouter /api/v1/audio/speech client (e.g. ByteDance Seed TTS 3.0)."""
+
+    def __init__(self) -> None:
+        api_key = resolve_backend_api_key("OPENROUTER_API_KEY")
+        self._session = requests.Session()
+        self._session.headers.update(
+            {
+                "Authorization": f"Bearer {api_key}",
+                "Content-Type": "application/json",
+            }
+        )
+        self._last_free_request_at = 0.0
+
+    @staticmethod
+    def _rate_limit_wait_seconds(response: requests.Response, fallback: float) -> float:
+        """Honour OpenRouter X-RateLimit-Reset (epoch ms) on 429 responses."""
+        reset_raw = response.headers.get("X-RateLimit-Reset")
+        if not reset_raw:
+            try:
+                meta = (response.json().get("error") or {}).get("metadata") or {}
+                reset_raw = (meta.get("headers") or {}).get("X-RateLimit-Reset")
+            except Exception:
+                reset_raw = None
+        if reset_raw:
+            try:
+                reset_ms = int(reset_raw)
+                wait = (reset_ms / 1000.0) - time.time() + 1.5
+                if 1.0 <= wait <= 75.0:
+                    return wait
+            except (TypeError, ValueError):
+                pass
+        return fallback
+
+    def _post_with_retry(
+        self,
+        payload: dict[str, Any],
+        attempts: int = OPENROUTER_RETRY_ATTEMPTS,
+    ):
+        is_free = str(payload.get("model") or "").endswith(":free")
+        max_attempts = max(attempts, 6) if is_free else attempts
+        delay = OPENROUTER_INITIAL_RETRY_DELAY_SECONDS
+        for attempt in range(1, max_attempts + 1):
+            if is_free:
+                # OpenRouter free-tier cap is 20 req/min; pace at ~3.2s/req.
+                elapsed = time.monotonic() - self._last_free_request_at
+                if elapsed < 3.2:
+                    time.sleep(3.2 - elapsed)
+                self._last_free_request_at = time.monotonic()
+            try:
+                response = self._session.post(
+                    OPENROUTER_SPEECH_URL,
+                    json=payload,
+                    timeout=OPENROUTER_REQUEST_TIMEOUT_SECONDS,
+                )
+            except requests.RequestException as exc:
+                if attempt == max_attempts:
+                    raise
+                print(
+                    f"    network error ({type(exc).__name__}); "
+                    f"retry {attempt}/{max_attempts - 1} in {delay:.0f}s"
+                )
+            else:
+                retryable = response.status_code == 429 or response.status_code >= 500
+                if not retryable or attempt == max_attempts:
+                    return response
+                wait = (
+                    self._rate_limit_wait_seconds(response, max(delay, 15.0))
+                    if response.status_code == 429
+                    else delay
+                )
+                print(
+                    f"    OpenRouter {response.status_code}; "
+                    f"retry {attempt}/{max_attempts - 1} in {wait:.0f}s"
+                )
+                time.sleep(wait)
+                delay *= 2
+                continue
+            time.sleep(delay)
+            delay *= 2
+        raise RuntimeError("unreachable")
+
+    def synthesize(
+        self,
+        text: str,
+        voice_id: str | None,
+        model_id: str,
+        speed: float,
+        emotion: str | None = None,
+        output_format: dict[str, Any] | None = None,
+        language: str = "en",
+    ) -> bytes:
+        del emotion, output_format, language
+        if "<break " in text:
+            raise ValueError(
+                "OpenRouter TTS does not accept Cartesia SSML <break/> tags — "
+                f"set sentence_pause_ms: 0 for this voice in {VOICE_CONFIG_PATH.name}"
+            )
+        payload: dict[str, Any] = {
+            "model": model_id,
+            "input": text,
+            "response_format": "mp3",
+        }
+        if voice_id is not None:
+            payload["voice"] = voice_id
+        if abs(speed - 1.0) > 1e-9:
+            payload["speed"] = speed
+        response = self._post_with_retry(payload)
+        if not response.ok:
+            detail = response.text[:300]
+            raise RuntimeError(
+                f"OpenRouter TTS {response.status_code} for {model_id}/{voice_id}: {detail}"
+            )
+        audio = response.content
+        if not _looks_like_mp3(audio):
+            raise RuntimeError(
+                f"OpenRouter TTS returned non-MP3 payload ({len(audio)} bytes) "
+                f"for {model_id}/{voice_id}"
+            )
+        return audio
+
+
+def create_tts_client(provider: str):
+    if provider == TTS_PROVIDER_CARTESIA:
+        return CartesiaBatchClient()
+    if provider == TTS_PROVIDER_OPENROUTER:
+        return OpenRouterSpeechBatchClient()
+    raise SystemExit(f"unsupported TTS provider: {provider!r}")
 
 
 class CartesiaBatchClient:
@@ -263,11 +429,11 @@ class CartesiaBatchClient:
             }
         )
 
-    def _post_with_retry(self, payload: dict[str, Any], attempts: int = 4):
-        """POST to Cartesia, retrying transient failures.
+    def _post_with_retry(self, payload: dict[str, Any], attempts: int = 6):
+        """POST to Cartesia, retrying transient failures and HTTP 429 rate limits.
 
-        A batch run is hours long and unattended; a single network blip or
-        5xx should not end it. Client errors (4xx) are returned as-is —
+        A batch run is hours long and unattended; a single network blip, 429,
+        or 5xx should not end it. Other 4xx errors are returned as-is —
         those are our fault and retrying won't help.
         """
         delay = 2.0
@@ -282,12 +448,25 @@ class CartesiaBatchClient:
                 print(f"    network error ({type(exc).__name__}); "
                       f"retry {attempt}/{attempts - 1} in {delay:.0f}s")
             else:
+                if response.status_code == 429 and attempt < attempts:
+                    retry_after = response.headers.get("Retry-After")
+                    wait = delay
+                    if retry_after:
+                        try:
+                            wait = max(1.0, float(retry_after))
+                        except ValueError:
+                            pass
+                    print(f"    Cartesia 429 rate limit; "
+                          f"retry {attempt}/{attempts - 1} in {wait:.1f}s")
+                    time.sleep(wait)
+                    delay = min(delay * 2, 30.0)
+                    continue
                 if response.status_code < 500 or attempt == attempts:
                     return response
                 print(f"    Cartesia {response.status_code}; "
                       f"retry {attempt}/{attempts - 1} in {delay:.0f}s")
             time.sleep(delay)
-            delay *= 2
+            delay = min(delay * 2, 30.0)
         raise RuntimeError("unreachable")
 
     def synthesize(
@@ -298,6 +477,7 @@ class CartesiaBatchClient:
         speed: float,
         emotion: str | None = None,
         output_format: dict[str, Any] | None = None,
+        language: str = "en",
     ) -> bytes:
         generation_config: dict[str, Any] = {}
         # Omit speed entirely at 1.0: a speed of exactly 1.0 should mean
@@ -310,7 +490,7 @@ class CartesiaBatchClient:
             "model_id": model_id,
             "transcript": text,
             "voice": {"mode": "id", "id": voice_id},
-            "language": "en",
+            "language": language,
             "output_format": output_format or mp3_format(DEFAULT_MP3_BIT_RATE),
             "generation_config": generation_config,
         }
@@ -331,14 +511,10 @@ class CartesiaBatchClient:
 
 
 def narration_units(story: dict[str, Any]) -> list[tuple[str, str]]:
-    """(unit_id, prose) pairs to voice: every segment, then every
-    tap-choice question — each becomes one or more paragraph chunks."""
-    units = [(segment["id"], segment["text"]) for segment in story["segments"]]
-    units.extend(
-        (choice_point["id"], choice_point["question"])
-        for choice_point in story["choice_points"]
-    )
-    return units
+    """(unit_id, prose) pairs to voice: every segment, every tap-choice
+    question, and every micro-interaction prompt + option reaction — each
+    becomes one or more paragraph chunks."""
+    return story_audio_chunks.narration_units(story)
 
 
 def narration_units_for_lang(
@@ -365,6 +541,13 @@ def narration_units_for_lang(
         )
     by_unit: dict[str, str] = dict(script.get("segments") or {})
     by_unit.update(script.get("choice_points") or {})
+    for mid, m_script in (script.get("micro_interactions") or {}).items():
+        if isinstance(m_script, dict):
+            if m_script.get("prompt"):
+                by_unit[f"{mid}_prompt"] = m_script["prompt"]
+            for opt_idx, opt in enumerate(m_script.get("options") or []):
+                if isinstance(opt, dict) and opt.get("reaction"):
+                    by_unit[f"{mid}_r{opt_idx}"] = opt["reaction"]
     out: list[tuple[str, str]] = []
     for unit_id, english_prose in english:
         translated = by_unit.get(unit_id)
@@ -404,29 +587,38 @@ def run_check_clips(voice_config: dict[str, Any], site_audio_dir: Path) -> int:
             bit_rate = int(track.get("mp3_bit_rate", 128000))
             for unit_id, chunks in sorted((track.get("segments") or {}).items()):
                 for chunk in chunks:
-                    path = site_audio_dir / story_id
+                    base_dir = site_audio_dir / story_id
                     if lang != "en":
-                        path = path / lang
-                    path = path / chunk["file"]
-                    if not path.is_file():
-                        continue
-                    checked += 1
-                    size = path.stat().st_size
-                    chars = chunk.get("chars") or 0
-                    if chars < SILENT_TAIL_MIN_CHARS:
-                        continue
-                    expected = _expected_bytes_per_char(lang, bit_rate, speed)
-                    if expected is None:
-                        skipped_langs.add(lang)
-                        continue
-                    if size / chars > expected * SILENT_TAIL_RATIO:
-                        flagged += 1
-                        print(
-                            f"  SILENCE  {story_id.rsplit('.', 1)[-1]} "
-                            f"{lang} {unit_id}/{chunk['file']}: "
-                            f"{size * 8 / bit_rate:.0f}s for {chars} chars "
-                            f"({size / chars / expected:.1f}x expected)"
-                        )
+                        base_dir = base_dir / lang
+                    files_to_check: list[tuple[str, int]] = [
+                        (chunk["file"], chunk.get("chars") or 0)
+                    ]
+                    variant_chars = chunk.get("variant_chars") or {}
+                    for val, vfile in sorted((chunk.get("variants") or {}).items()):
+                        if vfile != chunk["file"]:
+                            files_to_check.append(
+                                (vfile, variant_chars.get(val, chunk.get("chars") or 0))
+                            )
+                    for fname, chars in files_to_check:
+                        path = base_dir / fname
+                        if not path.is_file():
+                            continue
+                        checked += 1
+                        size = path.stat().st_size
+                        if chars < SILENT_TAIL_MIN_CHARS:
+                            continue
+                        expected = _expected_bytes_per_char(lang, bit_rate, speed)
+                        if expected is None:
+                            skipped_langs.add(lang)
+                            continue
+                        if size / chars > expected * SILENT_TAIL_RATIO:
+                            flagged += 1
+                            print(
+                                f"  SILENCE  {story_id.rsplit('.', 1)[-1]} "
+                                f"{lang} {unit_id}/{fname}: "
+                                f"{size * 8 / bit_rate:.0f}s for {chars} chars "
+                                f"({size / chars / expected:.1f}x expected)"
+                            )
     print(f"\nchecked {checked} clip(s), {flagged} suspect")
     if skipped_langs:
         print(
@@ -488,6 +680,7 @@ def _without_silent_tail(
           f"that is mostly silence. Retrying once.")
     second = client.synthesize(
         transcript, voice_id, model_id, speed, emotion, mp3_format(bit_rate),
+        language=lang,
     )
     if len(second) < len(audio):
         audio = second
@@ -512,15 +705,17 @@ def generate_story(
     """Generate all chunks for one story. Returns (manifest_entry,
     chars_sent, files_written)."""
     voice = voice_for_story(story, voice_config, lang)
+    provider = voice["provider"]
     voice_id = voice["voice_id"]
     speed = voice["speed"]
     emotion = voice["emotion"]
     sentence_pause_ms = voice["sentence_pause_ms"]
     short_sentence_chars = voice["short_sentence_chars"]
     short_sentence_pause_ms = voice["short_sentence_pause_ms"]
-    model_id = voice_config["model_id"]
+    model_id = voice["model_id"]
     mp3_bit_rate = int(voice_config.get("mp3_bit_rate", DEFAULT_MP3_BIT_RATE))
     current_settings = {
+        "provider": provider,
         "voice_id": voice_id,
         "model_id": model_id,
         "speed": speed,
@@ -543,21 +738,25 @@ def generate_story(
             f"but existing mp3s are kept. Re-run with --force to hear the "
             f"new settings."
         )
-    slots = story.get("slots") or {}
+    raw_slots = story.get("slots") or {}
+    slots = raw_slots
     # Resolve the script FIRST: a story with no script for this language must
     # fail with one clear line, not a slot warning about prose that does not
     # exist yet.
     units = narration_units_for_lang(story, lang)
+    localised_variants: dict[str, dict[str, str]] = {}
     if lang != "en":
         # Slot DEFAULTS are English ("the green cat's-eye marble"). Spoken
         # inside a translated sentence that lands as an English clause in the
         # middle of the story, so a script may localise them.
-        localised = ((story.get("narration") or {}).get(lang) or {}).get("slots") or {}
+        lang_script = (story.get("narration") or {}).get(lang) or {}
+        localised = lang_script.get("slots") or {}
+        localised_variants = lang_script.get("slot_variants") or {}
         slots = {
             name: ({**slot, "default": localised[name]} if name in localised else slot)
-            for name, slot in slots.items()
+            for name, slot in raw_slots.items()
         }
-        missing = [n for n in slots if n not in localised]
+        missing = [n for n in raw_slots if n not in localised]
         if missing:
             print(
                 f"  NOTE: slot(s) {missing} have no {lang} default — their "
@@ -569,16 +768,40 @@ def generate_story(
         story_dir = story_dir / lang
     story_dir.mkdir(parents=True, exist_ok=True)
 
+    # Index pre-rendered callback_sentences (which preserve sentence-initial
+    # capitalization like "Three soft taps." instead of "three soft taps.").
+    cb_by_unit: dict[str, list[dict[str, Any]]] = {}
+    if lang == "en":
+        for cb in story.get("callback_sentences") or []:
+            seg_id = cb.get("segment_id")
+            if seg_id and isinstance(cb.get("variants"), dict) and cb.get("template"):
+                cb_by_unit.setdefault(seg_id, []).append(cb)
+
+    def _spoken_with_callbacks(
+        unit_id: str, chunk_text: str, slot_overrides: dict[str, str]
+    ) -> str:
+        text = chunk_text
+        if lang == "en" and unit_id in cb_by_unit:
+            for cb in cb_by_unit[unit_id]:
+                cb_slot = cb.get("slot")
+                if not cb_slot or cb_slot not in raw_slots:
+                    continue
+                val = slot_overrides.get(cb_slot, raw_slots[cb_slot]["default"])
+                rendered = (cb.get("variants") or {}).get(val)
+                template = cb.get("template") or ""
+                if rendered and template and template in text:
+                    text = text.replace(template, rendered)
+        return story_audio_chunks.substitute_slot_values(text, slots, slot_overrides)
+
     manifest_segments: dict[str, list[dict[str, Any]]] = {}
     chars_sent = 0
     files_written = 0
+    lang_prefix = f"{lang}/" if lang != "en" else ""
     for unit_id, prose in units:
         chunk_entries: list[dict[str, Any]] = []
         for index, chunk_text in enumerate(story_audio_chunks.paragraph_chunks(prose)):
             slot_tokens = story_audio_chunks.declared_slot_tokens(chunk_text, slots)
-            spoken_text = story_audio_chunks.substitute_slot_values(
-                chunk_text, slots, {}
-            )
+            spoken_text = _spoken_with_callbacks(unit_id, chunk_text, {})
             transcript = story_audio_chunks.to_transcript(
                 spoken_text, sentence_pause_ms,
                 short_sentence_chars, short_sentence_pause_ms,
@@ -589,30 +812,89 @@ def generate_story(
                 started = time.monotonic()
                 audio = client.synthesize(
                     transcript, voice_id, model_id, speed, emotion,
-                    mp3_format(mp3_bit_rate),
+                    mp3_format(mp3_bit_rate), language=lang,
                 )
                 chars_sent += len(transcript)
                 audio, retried = _without_silent_tail(
                     audio, transcript, client, voice_id, model_id, speed,
-                    emotion, mp3_bit_rate, f"{story['id']}/{file_name}", lang,
+                    emotion, mp3_bit_rate, f"{story['id']}/{lang_prefix}{file_name}", lang,
                 )
                 if retried:
                     chars_sent += len(transcript)
                 file_path.write_bytes(audio)
                 files_written += 1
                 print(
-                    f"  {story['id']}/{lang if lang != 'en' else ''}"
-                    f"{'/' if lang != 'en' else ''}{file_name}: "
+                    f"  {story['id']}/{lang_prefix}{file_name}: "
                     f"{len(transcript)} chars in {time.monotonic() - started:.1f}s"
                 )
-            chunk_entries.append(
-                {
-                    "i": index,
-                    "file": file_name,
-                    "has_slot": bool(slot_tokens),
-                    "chars": len(transcript),
-                }
-            )
+            chunk_entry: dict[str, Any] = {
+                "i": index,
+                "file": file_name,
+                "has_slot": bool(slot_tokens),
+                "chars": len(transcript),
+            }
+            # Pre-generate all finite variant clips for playthrough slots with
+            # allowed_values (e.g. Step 3 V1 Hybrid playful_callback slots) so
+            # playback is 100% pre-generated with zero runtime TTS.
+            finite = story_audio_chunks.finite_chunk_slot(chunk_text, raw_slots)
+            if finite is not None:
+                slot_name, allowed_values = finite
+                canonical_default = raw_slots[slot_name]["default"]
+                variants_map: dict[str, str] = {}
+                variant_chars_map: dict[str, int] = {}
+                for var_idx, canonical_val in enumerate(allowed_values):
+                    is_default = canonical_val == canonical_default
+                    var_fname = story_audio_chunks.variant_file_name(
+                        unit_id, index, var_idx, is_default
+                    )
+                    if is_default:
+                        variants_map[canonical_val] = var_fname
+                        variant_chars_map[canonical_val] = len(transcript)
+                        continue
+                    if lang == "en":
+                        spoken_val = canonical_val
+                    else:
+                        spoken_val = (localised_variants.get(slot_name) or {}).get(canonical_val)
+                        if not spoken_val:
+                            raise SystemExit(
+                                f"{story['id']} narration['{lang}'].slot_variants[{slot_name!r}] "
+                                f"is missing value {canonical_val!r}"
+                            )
+                    var_spoken = _spoken_with_callbacks(
+                        unit_id, chunk_text, {slot_name: spoken_val}
+                    )
+                    var_transcript = story_audio_chunks.to_transcript(
+                        var_spoken, sentence_pause_ms,
+                        short_sentence_chars, short_sentence_pause_ms,
+                    )
+                    var_path = story_dir / var_fname
+                    if force or not var_path.is_file():
+                        started = time.monotonic()
+                        var_audio = client.synthesize(
+                            var_transcript, voice_id, model_id, speed, emotion,
+                            mp3_format(mp3_bit_rate), language=lang,
+                        )
+                        chars_sent += len(var_transcript)
+                        var_audio, retried = _without_silent_tail(
+                            var_audio, var_transcript, client, voice_id, model_id,
+                            speed, emotion, mp3_bit_rate,
+                            f"{story['id']}/{lang_prefix}{var_fname}", lang,
+                        )
+                        if retried:
+                            chars_sent += len(var_transcript)
+                        var_path.write_bytes(var_audio)
+                        files_written += 1
+                        print(
+                            f"  {story['id']}/{lang_prefix}{var_fname}: "
+                            f"{len(var_transcript)} chars in {time.monotonic() - started:.1f}s "
+                            f"[{slot_name}={canonical_val!r}]"
+                        )
+                    variants_map[canonical_val] = var_fname
+                    variant_chars_map[canonical_val] = len(var_transcript)
+                chunk_entry["slot"] = slot_name
+                chunk_entry["variants"] = variants_map
+                chunk_entry["variant_chars"] = variant_chars_map
+            chunk_entries.append(chunk_entry)
         manifest_segments[unit_id] = chunk_entries
     manifest_entry = dict(current_settings)
     manifest_entry["segments"] = manifest_segments
@@ -917,6 +1199,8 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--stories", nargs="+", metavar="ID_SUBSTRING",
                         help="voice stories whose id contains any given substring")
+    parser.add_argument("--stories-file", type=Path, metavar="FILE",
+                        help="newline-separated list of story id substrings to voice")
     parser.add_argument("--all", action="store_true",
                         help="voice the whole library (only after samples are approved)")
     parser.add_argument("--band", metavar="BAND",
@@ -949,11 +1233,16 @@ def main() -> int:
                              "to <story_id>/<CODE>/, leaving English untouched")
     parser.add_argument("--force", action="store_true",
                         help="regenerate mp3s that already exist")
+    parser.add_argument("--use-backup-voice", action="store_true",
+                        help="use the selected language's backup for the whole "
+                             "batch (requires --force)")
     parser.add_argument("--upload", action="store_true",
                         help="after generating, rsync each story's clips to "
                              "the serving bucket (gcloud auth required)")
     parser.add_argument("--site-audio-dir", type=Path, default=DEFAULT_SITE_AUDIO_DIR,
                         help=f"where mp3s land locally (default: {DEFAULT_SITE_AUDIO_DIR})")
+    parser.add_argument("--workers", type=int, default=1,
+                        help="number of parallel story workers (default 1; safe with Cartesia at 3-4)")
     args = parser.parse_args()
 
     voice_config = load_voice_config()
@@ -965,11 +1254,27 @@ def main() -> int:
         return run_audition(args.audition, voice_config, args.audition_band)
     if args.check_clips:
         return run_check_clips(voice_config, args.site_audio_dir)
+    if args.stories_file:
+        file_subs = [
+            line.strip()
+            for line in args.stories_file.read_text(encoding="utf-8").splitlines()
+            if line.strip() and not line.strip().startswith("#")
+        ]
+        args.stories = list(args.stories or []) + file_subs
     if not args.stories and not args.all and not args.band and not args.check_clips:
         parser.error(
             "pick stories with --stories or --band, or use --all / --audition "
             "/ --diagnose"
         )
+
+    if args.use_backup_voice:
+        language_settings = voice_config["languages"].get(args.lang, {})
+        backup = language_settings.get("backup")
+        if not backup:
+            parser.error(f"no backup voice configured for {args.lang!r}")
+        if not args.force:
+            parser.error("--use-backup-voice requires --force to avoid mixing voices in a story")
+        language_settings.update(backup)
 
     stories = bse.load_stories()
     if args.stories:
@@ -1018,57 +1323,91 @@ def main() -> int:
                 f"script yet — add story['narration']['{args.lang}'] first"
             )
 
-    client = CartesiaBatchClient()
     previous_manifest = load_manifest()
     new_manifest_entries: dict[str, Any] = {}
     total_chars = 0
     total_files = 0
-    for story in sorted(stories, key=lambda s: s["id"]):
+    manifest_lock = threading.Lock()
+    thread_local = threading.local()
+
+    def get_client(provider: str) -> Any:
+        clients = getattr(thread_local, "clients", None)
+        if clients is None:
+            clients = {}
+            thread_local.clients = clients
+        if provider not in clients:
+            clients[provider] = create_tts_client(provider)
+        return clients[provider]
+
+    def process_one(story: dict[str, Any]) -> tuple[str, dict[str, Any], int, int]:
         settings = voice_for_story(story, voice_config, args.lang)
+        provider = settings["provider"]
+        client = get_client(provider)
         print(
             f"{story['id']} [{args.lang}] ({story['teller']} / "
             f"{(story.get('tone') or {}).get('dominant')} → "
+            f"provider={provider}, model={settings['model_id']}, "
+            f"voice={settings['voice_id']}, "
             f"emotion={settings['emotion'] or 'none'}, "
             f"speed={settings['speed']}, "
             f"pause={settings['sentence_pause_ms']}ms"
             + (f", short<{settings['short_sentence_chars']}→"
                f"{settings['short_sentence_pause_ms']}ms"
                if settings['short_sentence_chars'] else "")
-            + "):"
+            + "):",
+            flush=True,
         )
         manifest_entry, chars_sent, files_written = generate_story(
             story, client, voice_config, args.site_audio_dir, args.force,
             previous_manifest, args.lang,
         )
-        if args.lang != "en":
-            # Keep English at the top level — 100+ existing entries have that
-            # shape and build_pilot_site reads it — and hang other languages
-            # off it, so one story is still one manifest entry.
-            existing = dict(previous_manifest.get(story["id"]) or {})
-            languages = dict(existing.get("languages") or {})
-            languages[args.lang] = manifest_entry
-            existing["languages"] = languages
-            manifest_entry = existing
-        else:
-            # Symmetrically: re-voicing English replaces the top level, so
-            # carry any sibling language tracks across or they are silently
-            # dropped and their clips — already in the bucket — go unlisted.
-            existing_languages = (previous_manifest.get(story["id"]) or {}).get(
-                "languages"
-            )
-            if existing_languages:
-                manifest_entry["languages"] = existing_languages
-        new_manifest_entries[story["id"]] = manifest_entry
-        # Persist per story: an 80-story run that dies at story 70 must not
-        # throw away the manifest for the 69 that succeeded.
-        merge_manifest({story["id"]: manifest_entry})
-        total_chars += chars_sent
-        total_files += files_written
+        with manifest_lock:
+            if args.lang != "en":
+                existing = dict(previous_manifest.get(story["id"]) or {})
+                languages = dict(existing.get("languages") or {})
+                languages[args.lang] = manifest_entry
+                existing["languages"] = languages
+                manifest_entry = existing
+            else:
+                existing_languages = (previous_manifest.get(story["id"]) or {}).get(
+                    "languages"
+                )
+                if existing_languages:
+                    manifest_entry["languages"] = existing_languages
+            new_manifest_entries[story["id"]] = manifest_entry
+            merge_manifest({story["id"]: manifest_entry})
+        return story["id"], manifest_entry, chars_sent, files_written
+
+    ordered_stories = sorted(stories, key=lambda s: s["id"])
+    workers = max(1, int(args.workers))
+    if workers == 1:
+        for story in ordered_stories:
+            _, _, chars_sent, files_written = process_one(story)
+            total_chars += chars_sent
+            total_files += files_written
+    else:
+        failed: list[tuple[str, Exception]] = []
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            futs = {pool.submit(process_one, s): s["id"] for s in ordered_stories}
+            for fut in as_completed(futs):
+                sid = futs[fut]
+                try:
+                    _, _, chars_sent, files_written = fut.result()
+                    total_chars += chars_sent
+                    total_files += files_written
+                except Exception as exc:
+                    print(f"ERROR in {sid}: {exc}", flush=True)
+                    failed.append((sid, exc))
+        if failed:
+            print(f"\n{len(failed)} story(ies) failed:")
+            for sid, exc in failed:
+                print(f"  - {sid}: {exc}")
+            raise SystemExit(1)
 
     merge_manifest(new_manifest_entries)
     print(
         f"\ndone: {len(new_manifest_entries)} stories, {total_files} new mp3s, "
-        f"{total_chars} chars sent to Cartesia (its cost driver; 0 chars = all "
+        f"{total_chars} chars sent to TTS (cost driver; 0 chars = all "
         f"clips already existed). Manifest: {MANIFEST_PATH.relative_to(REPO_ROOT)}"
     )
     if args.upload:
