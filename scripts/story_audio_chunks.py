@@ -32,9 +32,10 @@ from typing import Any
 # Cartesia warns that break tags segment generation and that several in
 # quick succession can make the model hallucinate — hence one per boundary
 # at most, and never after a very short exclamation.
-SENTENCE_FINAL = ".!?…।"
-SENTENCE_CLOSERS = "\"'”’)»"
-SENTENCE_OPENERS = "\"'“‘(«—¡¿"
+SENTENCE_FINAL = ".!?…।。！？"
+CJK_SENTENCE_FINAL = "。！？"
+SENTENCE_CLOSERS = "\"'”’)»」』"
+SENTENCE_OPENERS = "\"'“‘(«—¡¿„「『"
 # Don't mistake "Mr. Whiskers" for a sentence boundary.
 ABBREVIATIONS = {"mr", "mrs", "ms", "dr", "st", "prof", "sgt", "mt", "vs"}
 # Skip the pause after very short sentences ("Beep." / "Yes.") so a burst of
@@ -131,11 +132,12 @@ def to_transcript(
         next_start = after
         while next_start < length and chunk_text[next_start].isspace():
             next_start += 1
+        cjk_boundary = chunk_text[terminal_index] in CJK_SENTENCE_FINAL
         sentence_long_enough = (
-            after - segment_start >= MIN_SENTENCE_CHARS_FOR_PAUSE
+            after - segment_start >= (4 if cjk_boundary else MIN_SENTENCE_CHARS_FOR_PAUSE)
         )
         if (
-            next_start > after
+            (next_start > after or cjk_boundary)
             and next_start < length
             and _opens_sentence(chunk_text[next_start])
             and sentence_long_enough

@@ -74,11 +74,11 @@
         "fallbacks": [
           {
             "provider": "openrouter",
-            "model": "deepseek/deepseek-v3.2"
+            "model": "google/gemini-3.5-flash"
           },
           {
             "provider": "openrouter",
-            "model": "google/gemini-3.5-flash"
+            "model": "deepseek/deepseek-v3.2"
           }
         ]
       },
@@ -88,11 +88,11 @@
         "fallbacks": [
           {
             "provider": "openrouter",
-            "model": "deepseek/deepseek-v3.2"
+            "model": "google/gemini-3.5-flash"
           },
           {
             "provider": "openrouter",
-            "model": "google/gemini-3.5-flash"
+            "model": "deepseek/deepseek-v3.2"
           }
         ]
       },
@@ -143,11 +143,11 @@
         "fallbacks": [
           {
             "provider": "openrouter",
-            "model": "deepseek/deepseek-v3.2"
+            "model": "google/gemini-3.5-flash"
           },
           {
             "provider": "openrouter",
-            "model": "google/gemini-3.5-flash"
+            "model": "deepseek/deepseek-v3.2"
           }
         ]
       },
@@ -157,11 +157,11 @@
         "fallbacks": [
           {
             "provider": "openrouter",
-            "model": "deepseek/deepseek-v3.2"
+            "model": "google/gemini-3.5-flash"
           },
           {
             "provider": "openrouter",
-            "model": "google/gemini-3.5-flash"
+            "model": "deepseek/deepseek-v3.2"
           }
         ]
       },
@@ -201,6 +201,144 @@
         "ZERO ANGLICISMS OR LITERAL CALQUES: Restructure English phrasing into natural Spanish storybook syntax, use natural diminutives (-ito/-ita) sparingly and warmly for ages 3-4, and use natural Spanish dialogue punctuation.",
         "NATURAL QUANTIFIERS & IDIOMS: Use idiomatic Spanish quantifiers and expressions (un chorrito, una pizca, un par de, de pronto) instead of wooden literal translations.",
         "READ-ALOUD & TTS HYGIENE: Always use proper opening and closing punctuation (¡...! and ¿...?), never output markdown asterisks (*), and calibrate sentence length and vocabulary to the story's age band."
+      ]
+    },
+    "ja": {
+      "name": "Japanese (Children's Storybook Read-Aloud)",
+      "register": "Warm, vivid Japanese children's picture-book / read-aloud narration (です・ます調 for ages 3-8; crisp natural storybook style for ages 9-12)",
+      "translate": {
+        "provider": "vertex",
+        "model": "gemini-3.5-flash",
+        "fallbacks": [
+          {
+            "provider": "openrouter",
+            "model": "google/gemini-3.5-flash"
+          },
+          {
+            "provider": "openrouter",
+            "model": "deepseek/deepseek-v3.2"
+          }
+        ]
+      },
+      "revise": {
+        "provider": "vertex",
+        "model": "gemini-3.5-flash",
+        "fallbacks": [
+          {
+            "provider": "openrouter",
+            "model": "google/gemini-3.5-flash"
+          },
+          {
+            "provider": "openrouter",
+            "model": "deepseek/deepseek-v3.2"
+          }
+        ]
+      },
+      "character_names": {
+        "Bo": "ボー",
+        "Suki": "スキ",
+        "Felix": "フェリックス",
+        "Juno": "ジュノ",
+        "Rafi": "ラフィ",
+        "Tilly": "ティリー",
+        "Arlo": "アーロ",
+        "Noor": "ヌール",
+        "Dot": "ドット",
+        "Bracken": "ブラッケン",
+        "Mae": "メイ",
+        "Vee": "ヴィー",
+        "Hal": "ハル",
+        "Lu": "ルー",
+        "Hana": "ハナ",
+        "Marnie": "マーニー",
+        "Bel": "ベル",
+        "Oz": "オズ",
+        "Gus": "ガス",
+        "Zia": "ジア",
+        "Kip": "キップ",
+        "Fen": "フェン",
+        "Perdie": "パーディ",
+        "Ash": "アッシュ",
+        "Omi": "オミ",
+        "Chroma": "クロマ",
+        "Mum": "ママ",
+        "Papa": "パパ"
+      },
+      "style_rules": [
+        "NATURAL STORYBOOK REGISTER (絵本の読み聞かせ調): Use warm, gentle です・ます narration for ages 3-8 (with simple hiragana-rich phrasing and lively mimetics/onomatopoeia like ぽちゃん, ふわふわ, きらきら, ぐらぐら for ages 3-6) and crisp, engaging children's literature Japanese for ages 9-12. Avoid stiff literal translationese (翻訳調) and drop redundant pronouns (彼/彼女/それ) whenever context is clear.",
+        "COUNTERS (助数詞) & NATURAL PHRASING: Always use accurate Japanese counters (一羽, 一匹, 一本, 一枚, 一粒, 一回) and natural idiomatic verbs rather than literal English calques.",
+        "PARTICLE & {slot} INTERPOLATION PERFECTION: Every {slot_name} placeholder MUST connect smoothly with surrounding Japanese particles (を, が, で, と, の) for BOTH allowed variants. Adjust the Japanese template and slot_variants together so neither variant sounds clipped or ungrammatical when read aloud.",
+        "SPOKEN INTERACTIVE PROMPTS & CHOICES: Micro-interaction prompts, spoken_sentence options, reactions, and choice questions should sound like a warm narrator chatting directly with a child listening aloud. Translate ALL option labels, spoken_sentences, and match_keywords into natural Japanese (zero leftover English).",
+        "READ-ALOUD & TTS HYGIENE: Use standard Japanese punctuation (、。！？「」……), never include furigana parentheses like 漢字(かんじ) or markdown asterisks (*), and never leave raw English words unless katakana is strictly natural."
+      ]
+    },
+    "bg": {
+      "name": "Bulgarian (Children's Storybook)",
+      "register": "Warm, idiomatic modern Bulgarian children's storybook read-aloud style",
+      "translate": {
+        "provider": "vertex",
+        "model": "gemini-3.5-flash",
+        "fallbacks": [
+          {
+            "provider": "openrouter",
+            "model": "google/gemini-3.5-flash"
+          },
+          {
+            "provider": "openrouter",
+            "model": "deepseek/deepseek-v3.2"
+          }
+        ]
+      },
+      "revise": {
+        "provider": "vertex",
+        "model": "gemini-3.5-flash",
+        "fallbacks": [
+          {
+            "provider": "openrouter",
+            "model": "google/gemini-3.5-flash"
+          },
+          {
+            "provider": "openrouter",
+            "model": "deepseek/deepseek-v3.2"
+          }
+        ]
+      },
+      "character_names": {
+        "Bo": "Бо",
+        "Suki": "Суки",
+        "Felix": "Феликс",
+        "Juno": "Джуно",
+        "Rafi": "Рафи",
+        "Tilly": "Тили",
+        "Arlo": "Арло",
+        "Noor": "Нур",
+        "Dot": "Дот",
+        "Bracken": "Бракън",
+        "Mae": "Мей",
+        "Vee": "Вий",
+        "Hal": "Хал",
+        "Lu": "Лу",
+        "Hana": "Хана",
+        "Marnie": "Марни",
+        "Bel": "Бел",
+        "Oz": "Оз",
+        "Gus": "Гъс",
+        "Zia": "Зия",
+        "Kip": "Кип",
+        "Fen": "Фен",
+        "Perdie": "Пърди",
+        "Ash": "Аш",
+        "Omi": "Оми",
+        "Chroma": "Крома",
+        "Mum": "мама",
+        "Papa": "татко"
+      },
+      "style_rules": [
+        "NATURAL BULGARIAN STORYBOOK REGISTER: Write warm, vivid, idiomatic modern Bulgarian children's literature suitable for read-aloud (use warm informal 'ти' for the child listener). Avoid wooden English calques, avoid Russianisms, and use natural Bulgarian word order and aspectual verb pairs (свършен/несвършен вид).",
+        "DEFINITE ARTICLES, GENDER & NUMBER AGREEMENT: Verify exact Bulgarian postposed definite articles (-ът/-а, -та, -то, -те) and gender/number agreement across every sentence — especially around every {slot_name}. Ensure BOTH allowed slot variants produce 100% grammatical Bulgarian (adjust template framing or put agreement inside slot_variants).",
+        "AGE-BAND CALIBRATION: For ages 3-4, keep sentences short, rhythmic, playful, and cozy with natural Bulgarian diminutives (патенце, локвичка, камъче) and sound words (пляс, цоп, шур). For ages 7-12, write lively, crisp children's literary Bulgarian with natural kid banter and accurate science terms.",
+        "SPOKEN INTERACTIVE PROMPTS & CHOICES: Micro-interaction prompts, spoken_sentence options, reactions, and choice questions must sound like an engaging Bulgarian narrator speaking aloud. Translate ALL option labels, say_words, spoken_sentences, and match_keywords into Cyrillic Bulgarian (zero leftover English).",
+        "READ-ALOUD & TTS HYGIENE: Use clean Bulgarian Cyrillic script and standard Bulgarian punctuation (., !, ?, —, „…“), never output markdown asterisks (*), and never use slashes like 'сигурен/сигурна' (rephrase gender-neutrally for TTS)."
       ]
     }
   }

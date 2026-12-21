@@ -1,0 +1,1494 @@
+{
+  "id": "story.life_cycles.age7to8.d1.pregen.c5d446",
+  "title": "Chalk Marks at Dawn",
+  "age_band": "7-8",
+  "topics": {
+    "knowledge_domain": "knowledge_domain.life_cycles",
+    "sel_theme": null,
+    "value_lesson": null,
+    "story_element": null,
+    "secondary": []
+  },
+  "pattern": "mystery",
+  "teller": "named_hero",
+  "tone": {
+    "dominant": "curious_wonder",
+    "accent": "cozy"
+  },
+  "spine": "Tilly needs to see one dragonfly's first flight to earn her chalk mark, and following the clues from ghost to larva to flyer is the only way to be there when it happens.",
+  "shape": "single_branch",
+  "slots": {
+    "watching_spot": {
+      "role": "the safe watching place the child picks for the wind",
+      "kind": "playthrough",
+      "ask_child": false,
+      "default": "fork of the broken reed",
+      "allowed_values": [
+        "fork of the broken reed",
+        "hollow under the curled dock leaf"
+      ]
+    }
+  },
+  "start_segment": "s1",
+  "segments": [
+    {
+      "id": "s1",
+      "text": "The barn door was still dark when Tilly rubbed the chalk between her fingers, feeling it squeak. Every summer someone marked the door with white lines, one line for each brand-new dragonfly, and this year her grandfather had passed the chalk to her. \"You count one,\" he said, \"only if you see it take its very first flight.\"\n\nJuno was already on the jetty, lying flat on the warm boards with her nose over the edge. \"If we wait up here,\" she whispered, \"we will never see anything start.\"\n\nTilly knelt by the third loose plank, with the knothole underneath that only opened at dragonfly time. She poked two fingers in, felt the wood give like a trapdoor, and squeezed down through the gap with Juno scrambling after her.\n\nThey came out the size of tadpoles on the pond bed, where the water held them up like a second skin and the reeds stood tall as towers against the brightening sky. Everywhere was the sound of small things moving. Tilly looked around for a safe spot to wait. Ahead, two sheltered places stood out clearly.",
+      "next": {
+        "kind": "segment",
+        "id": "s2"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "Juno tugged Tilly's sleeve and pointed at a reed stem. Gripping it tight was a hollow clawed ghost, pale and empty, its back split open like a popped seam. \"What left that?\" Juno breathed. \"Look, look, look, it is still holding on.\"\n\nTilly touched nothing. She only watched. Then the water beside them stirred, and a squat six-legged larva, big as a dog to them now, jetted past wearing the ghost's own face. Tilly went very still. The creature squirted water from its back end and whooshed away into the green murk, leaving nothing but bubbles.\n\nJuno dropped to her knees and scratched in the mud with a stick, drawing the ghost and the live larva side by side. \"Same face,\" she said slowly. \"But one is a shell and one is swimming. Is it the same animal, or two?\"\n\nThe ghost stayed clamped to the reed, gripping hard though it was empty inside, while the question hung in the water between them.",
+      "next": {
+        "kind": "segment",
+        "id": "s3"
+      }
+    },
+    {
+      "id": "s3",
+      "text": "Dawn came up pink over the pond, and the water turned to gold. Right in front of them, a live larva climbed the reed, its legs scrabbling for a hold. Its back split open with a dry little crack, and a dragonfly pulled itself free, wings crumpled and soft as wet tissue paper.\n\nThen the wind rose hard, shaking the reed like a hand rattling a stick. Tilly stepped into the {watching_spot}. She wedged her feet in tight and held on, because one hard shake now might make the dragonfly fall before it could fly, and her count would stay zero. She did not touch it.\n\nThe dragonfly hung there, pumping its wings wider and wider while the sun began to dry them. The wind pushed. The reed bent. Tilly held on and waited, watching the soft wings slowly stretch out flat.",
+      "next": {
+        "kind": "choice",
+        "id": "c1"
+      }
+    },
+    {
+      "id": "s4a",
+      "text": "The wind dropped as suddenly as it had come. The dragonfly's wings stiffened, catching the light like clear crinkly wrapping, and it lifted off the reed into the air. Its first flight carried it right past Tilly's nose, wings humming, and then it was gone over the water.\n\nBack through the knothole they climbed, up to their proper size on the jetty. Tilly stood before the barn door, the chalk warm in her hand, and drew one tall white mark on the wood. Beside her, Juno smoothed the mud from her hands and finished her sketch on a piece of bark, showing the ghost, the larva, and the flyer all in a row.\n\n\"Same animal,\" Juno said softly. \"It starts underwater as a larva, where it grows. Then it climbs out and splits its skin, and the empty shell stays holding on. Then the new one pumps its wings wide and flies.\"\n\nTilly nodded, looking at the fresh chalk line standing alone on the dark door, the first mark of the summer.",
+      "next": null
+    },
+    {
+      "id": "s4b",
+      "text": "The gusts won. The reed gave one hard shake, and the dragonfly tumbled down to a broad dock leaf below, landing on its feet but unable to fly yet. Tilly let go of the {watching_spot} and climbed down after it.\n\nShe did not touch it. She only crouched beside the leaf and watched the dragonfly pump its wings in the shelter, slowly stretching them wide until the sun hardened them. Hours later, when she had gone back through the knothole for lunch, it took its first flight unseen.\n\nThe barn door stayed blank. But Juno pinned her finished mud sketch to the wood with a thorn, showing the ghost, the larva, and the flyer all joined together. \"The empty skin is called an exuvia,\" Juno said quietly, naming the shed skin. \"It just holds on and holds on.\"\n\nTilly slipped the chalk into her pocket for tomorrow's dawn, feeling it rattle against her hip as she walked home past the quiet pond.",
+      "next": null
+    }
+  ],
+  "choice_points": [
+    {
+      "id": "c1",
+      "rejoins": false,
+      "question": "Juno whispers: the wind is shaking everything and those wings are still soft. What should Tilly do? Say: \"Wait beside it and hold on until it flies.\" or \"Step back and watch it find shelter below.\"",
+      "options": [
+        {
+          "say_word": "Wait",
+          "spoken_sentence": "Wait beside it and hold on until it flies.",
+          "match_keywords": [
+            "wait",
+            "hold"
+          ],
+          "label": "Stay put and wait out the wind without touching",
+          "tone_lean": "gentle",
+          "curiosity_lean": "just_experience",
+          "next_segment": "s4a",
+          "sets_slots": {}
+        },
+        {
+          "say_word": "Move it",
+          "spoken_sentence": "Step back and watch it find shelter below.",
+          "match_keywords": [
+            "step",
+            "back",
+            "watch",
+            "shelter",
+            "below"
+          ],
+          "label": "Step back and watch it shelter below",
+          "tone_lean": "bold",
+          "curiosity_lean": "what_its_for",
+          "next_segment": "s4b",
+          "sets_slots": {}
+        }
+      ]
+    }
+  ],
+  "micro_interactions": [
+    {
+      "id": "m1",
+      "after_segment": "s1",
+      "kind": "functional_callback",
+      "prompt": "Tilly needs a safe place to watch from, small as she is. Which should she pick? Say: \"I think the fork of the broken reed.\" or \"I think the hollow under the curled dock leaf.\"",
+      "options": [
+        {
+          "spoken_sentence": "I think the fork of the broken reed.",
+          "match_keywords": [
+            "fork",
+            "reed"
+          ],
+          "label": "fork of the broken reed",
+          "sets_slots": {
+            "watching_spot": "fork of the broken reed"
+          },
+          "scout_signal": null,
+          "reaction": "Good choice. Tilly wedges into the fork of the broken reed, tight and steady, and keeps her eyes on the water."
+        },
+        {
+          "spoken_sentence": "I think the hollow under the curled dock leaf.",
+          "match_keywords": [
+            "hollow",
+            "leaf"
+          ],
+          "label": "hollow under the curled dock leaf",
+          "sets_slots": {
+            "watching_spot": "hollow under the curled dock leaf"
+          },
+          "scout_signal": null,
+          "reaction": "Good choice. Tilly tucks into the hollow under the curled dock leaf, hidden and steady, and keeps her eyes on the water."
+        }
+      ],
+      "prompt_draft": "Tilly needs a safe place to watch from, small as she is. Which should she pick? Say: \"I think the fork of the broken reed.\" or \"I think the hollow under the curled dock leaf.\""
+    },
+    {
+      "id": "m2",
+      "after_segment": "s2",
+      "kind": "science_prediction",
+      "prompt": "Look at that hollow ghost gripping the reed, with its back split open like a popped seam. What do you think happened? Say: \"I think something climbed out of the skin.\" or \"I think something broke the skin off.\"",
+      "options": [
+        {
+          "spoken_sentence": "I think something climbed out of the skin.",
+          "match_keywords": [
+            "climbed",
+            "out"
+          ],
+          "label": "something climbed out",
+          "sets_slots": {},
+          "scout_signal": null,
+          "reaction": "That is a sharp guess. Keep watching the reed at dawn and see what the split skin really means."
+        },
+        {
+          "spoken_sentence": "I think something broke the skin off.",
+          "match_keywords": [
+            "broke",
+            "off"
+          ],
+          "label": "something broke it off",
+          "sets_slots": {},
+          "scout_signal": null,
+          "reaction": "It could look that way. Keep watching the reed at dawn and see what the split skin really means."
+        }
+      ],
+      "prompt_draft": "Look at that hollow ghost gripping the reed, with its back split open like a popped seam. What do you think happened? Say: \"I think something climbed out of the skin.\" or \"I think something broke the skin off.\""
+    }
+  ],
+  "callback_sentences": [
+    {
+      "segment_id": "s3",
+      "slot": "watching_spot",
+      "template": "Tilly stepped into the {watching_spot}.",
+      "variants": {
+        "fork of the broken reed": "Tilly stepped into the fork of the broken reed.",
+        "hollow under the curled dock leaf": "Tilly stepped into the hollow under the curled dock leaf."
+      }
+    },
+    {
+      "segment_id": "s4b",
+      "slot": "watching_spot",
+      "template": "Tilly let go of the {watching_spot} and climbed down after it.",
+      "variants": {
+        "fork of the broken reed": "Tilly let go of the fork of the broken reed and climbed down after it.",
+        "hollow under the curled dock leaf": "Tilly let go of the hollow under the curled dock leaf and climbed down after it."
+      }
+    }
+  ],
+  "status": "draft",
+  "build_record": {
+    "request": {
+      "topic": "knowledge_domain.life_cycles",
+      "topic_tier": "curriculum",
+      "parent_topic": null,
+      "age_band": "7-8",
+      "age": 7,
+      "shape": "single_branch",
+      "include_micro_interactions": true,
+      "family_context": "none — library story for everyone",
+      "seed": 203
+    },
+    "prompt_version": "segment_writing_v3.5+plan_once_v7e",
+    "pattern_choice": {
+      "chosen": "mystery",
+      "why": "plan-once: A hollow ghost skin gripping a reed opens a gentle question, clues stack from ghost to larva to newly emerged adult, and the true answer satisfies: they are one animal's life cycle.",
+      "backup": "mystery",
+      "candidates": []
+    },
+    "tone_choice": {
+      "chosen": {
+        "dominant": "curious_wonder",
+        "accent": "cozy"
+      },
+      "accent_carrier": "The warm lamplit barn door with its rows of old chalk marks, waiting at the start and end.",
+      "why": "house world tone (curious_wonder)"
+    },
+    "teller_choice": {
+      "chosen": "named_hero",
+      "why": "chosen by the planner in the plan-once call, from the tellers the cast allows: ['named_hero']"
+    },
+    "value_decision": {
+      "included": false
+    },
+    "cast": [
+      {
+        "id": "tilly",
+        "role_in_story": "The lead; trusted with the chalk for the first time, she follows the clues and waits out the wind beside the emerging dragonfly.",
+        "want_here": "See one dragonfly's first flight so she can chalk the first mark herself.",
+        "function": "the_lead",
+        "enters_in": "s1"
+      },
+      {
+        "id": "juno",
+        "role_in_story": "The noticer; finds the ghost skin, sketches the sequence in the mud with a reed stick, and asks the choice question.",
+        "want_here": "Work out what left the hollow ghost gripping the reed, and be believed.",
+        "function": "asks_the_choice",
+        "enters_in": "s2"
+      }
+    ],
+    "materials": {
+      "selected": [
+        "A dragonfly begins life as a larva that lives underwater, a stage of the life cycle built for hunting and growing in the pond (moment: in s2 a squat six-legged larva jets past Tilly underwater, wearing the ghost's own face).",
+        "A dragonfly larva squirts water out of its back end to jet itself along (moment: in s2 Tilly watches the larva whoosh away in a squirt of water and Juno sketches the motion).",
+        "When the larva is ready, it climbs out of the water up a stem and its skin splits down the back so the adult dragonfly can pull free (moment: in s2 Juno finds the hollow ghost with its back split like a popped seam, and in s3 a live larva climbs a reed and splits before them).",
+        "The empty skin left behind, called an exuvia, keeps gripping the stem long after the dragonfly has gone (moment: in s2 the ghost is still clamped tight to the reed even though it is hollow).",
+        "A newly emerged dragonfly must pump its wings wide and let them harden before it can fly (moment: in s3 the dragonfly hangs with soft crumpled wings while Tilly waits through the wind for them to stretch and stiffen)."
+      ],
+      "gathered_but_unused": []
+    },
+    "safety_beat": "Tilly never touches the wild dragonfly; she shows she knows the rule by choosing to wedge in and wait instead of grabbing, and she keeps to the sheltered spot she picked.",
+    "motif": "The empty split skin left gripping the reed, holding the shape of what used to live inside.",
+    "shelf_at_build_time": [],
+    "authored_by": "generated by plan-once (one planning call) + the pipeline's prose stages (storytelling.generation.plan_once)",
+    "polish_pass": {
+      "applied": false,
+      "reason": "polish disabled in config",
+      "drafts_before_polish": {
+        "s1": "The barn door was still dark when Tilly rubbed the chalk between her fingers, feeling it squeak. Every summer someone marked the door with white lines, one line for each brand-new dragonfly, and this year her grandfather had passed the chalk to her. \"You count one,\" he said, \"only if you see it take its very first flight.\"\n\nJuno was already on the jetty, lying flat on the warm boards with her nose over the edge. \"If we wait up here,\" she whispered, \"we will never see anything start.\"\n\nTilly knelt by the third duckboard, the loose plank with the knothole underneath that only opened at dragonfly time. She poked two fingers in, felt the wood give like a trapdoor, and squeezed down through the gap with Juno scrambling after her.\n\nThey came out the size of tadpoles on the pond bed, where the water held them up like a second skin and the reeds stood tall as towers against the brightening sky. Everywhere was the sound of small things moving. Tilly looked around for a safe spot to wait. Ahead, two sheltered places stood out clearly.",
+        "s2": "Juno tugged Tilly's sleeve and pointed at a reed stem. Gripping it tight was a hollow clawed ghost, pale and empty, its back split open like a popped seam. \"What left that?\" Juno breathed. \"Look, look, look, it is still holding on.\"\n\nTilly touched nothing. She only watched. Then the water beside them stirred, and a squat six-legged larva, big as a dog to them now, jetted past wearing the ghost's own face. Tilly went very still. The creature squirted water from its back end and whooshed away into the green murk, leaving nothing but bubbles.\n\nJuno dropped to her knees and scratched in the mud with a stick, drawing the ghost and the live larva side by side. \"Same face,\" she said slowly. \"But one is a shell and one is swimming. Is it the same animal, or two?\"\n\nThe ghost stayed clamped to the reed, gripping hard though it was empty inside, while the question hung in the water between them.",
+        "s3": "Dawn came up pink over the pond, and the water turned to gold. Right in front of them, a live larva climbed the reed, its legs scrabbling for a hold. Its back split open with a dry little crack, and a dragonfly pulled itself free, wings crumpled and soft as wet tissue paper.\n\nThen the wind rose hard, shaking the reed like a hand rattling a stick. Tilly stepped into the {watching_spot}. She wedged her feet in tight and held on, because one hard shake now meant the dragonfly would fall and never fly, and her count would stay zero. She did not touch it.\n\nThe dragonfly hung there, pumping its wings wider and wider while the sun began to dry them. The wind pushed. The reed bent. Tilly held on and waited, watching the soft wings slowly stretch out flat.",
+        "s4a": "The wind dropped as suddenly as it had come. The dragonfly's wings stiffened, catching the light like cellophane, and it lifted off the reed into the air. Its first flight carried it right past Tilly's nose, wings humming, and then it was gone over the water.\n\nBack through the knothole they climbed, up to their proper size on the jetty. Tilly stood before the barn door, the chalk warm in her hand, and drew one tall white mark on the wood. Beside her, Juno smoothed the mud from her hands and finished her sketch on a piece of bark, showing the ghost, the larva, and the flyer all in a row.\n\n\"Same animal,\" Juno said softly. \"It starts underwater as a larva, that is the growing stage. Then it climbs out and splits its skin, and the empty shell stays holding on. Then the new one pumps its wings wide and flies.\"\n\nTilly nodded, looking at the fresh chalk line standing alone on the dark door, the first mark of the summer.",
+        "s4b": "The gusts won. The reed gave one hard shake, and the dragonfly tumbled down to a broad dock leaf below, landing on its feet but unable to fly yet. Tilly let go of the {watching_spot} and climbed down after it, her heart thumping.\n\nShe did not touch it. She only crouched beside the leaf and watched the dragonfly pump its wings in the shelter, slowly stretching them wide until the sun hardened them. Hours later, when she had gone back through the knothole for lunch, it took its first flight unseen.\n\nThe barn door stayed blank. But Juno pinned her finished mud sketch to the wood with a thorn, showing the ghost, the larva, and the flyer all joined together. \"The empty skin is called an exuvia,\" Juno said quietly. \"It just holds on and holds on.\"\n\nTilly slipped the chalk into her pocket for tomorrow's dawn, feeling it rattle against her hip as she walked home past the quiet pond."
+      }
+    },
+    "read_through": null,
+    "revision": {
+      "order": [
+        "facts",
+        "hard_words",
+        "sound"
+      ],
+      "not_in_story_before": [],
+      "uncommon_nominated": [
+        "squeak",
+        "knelt",
+        "duckboard",
+        "knothole",
+        "trapdoor",
+        "tadpoles",
+        "larva",
+        "whooshed",
+        "murk",
+        "crumpled",
+        "stiffened",
+        "cellophane",
+        "exuvia"
+      ],
+      "proper_nouns_nominated": [
+        "Tilly's",
+        "But Juno"
+      ],
+      "keep_names": [
+        "Juno",
+        "Tilly"
+      ],
+      "topic_words": [
+        "clamped",
+        "crumpled",
+        "dragonfly",
+        "exuvia",
+        "glimpse",
+        "harden",
+        "hollow",
+        "juno",
+        "larva",
+        "neighbours",
+        "pond",
+        "seam",
+        "squat",
+        "squirt",
+        "squirts",
+        "stiffen",
+        "underwater",
+        "whoosh"
+      ],
+      "before": {
+        "s1": "The barn door was still dark when Tilly rubbed the chalk between her fingers, feeling it squeak. Every summer someone marked the door with white lines, one line for each brand-new dragonfly, and this year her grandfather had passed the chalk to her. \"You count one,\" he said, \"only if you see it take its very first flight.\"\n\nJuno was already on the jetty, lying flat on the warm boards with her nose over the edge. \"If we wait up here,\" she whispered, \"we will never see anything start.\"\n\nTilly knelt by the third duckboard, the loose plank with the knothole underneath that only opened at dragonfly time. She poked two fingers in, felt the wood give like a trapdoor, and squeezed down through the gap with Juno scrambling after her.\n\nThey came out the size of tadpoles on the pond bed, where the water held them up like a second skin and the reeds stood tall as towers against the brightening sky. Everywhere was the sound of small things moving. Tilly looked around for a safe spot to wait. Ahead, two sheltered places stood out clearly.",
+        "s2": "Juno tugged Tilly's sleeve and pointed at a reed stem. Gripping it tight was a hollow clawed ghost, pale and empty, its back split open like a popped seam. \"What left that?\" Juno breathed. \"Look, look, look, it is still holding on.\"\n\nTilly touched nothing. She only watched. Then the water beside them stirred, and a squat six-legged larva, big as a dog to them now, jetted past wearing the ghost's own face. Tilly went very still. The creature squirted water from its back end and whooshed away into the green murk, leaving nothing but bubbles.\n\nJuno dropped to her knees and scratched in the mud with a stick, drawing the ghost and the live larva side by side. \"Same face,\" she said slowly. \"But one is a shell and one is swimming. Is it the same animal, or two?\"\n\nThe ghost stayed clamped to the reed, gripping hard though it was empty inside, while the question hung in the water between them.",
+        "s3": "Dawn came up pink over the pond, and the water turned to gold. Right in front of them, a live larva climbed the reed, its legs scrabbling for a hold. Its back split open with a dry little crack, and a dragonfly pulled itself free, wings crumpled and soft as wet tissue paper.\n\nThen the wind rose hard, shaking the reed like a hand rattling a stick. Tilly stepped into the {watching_spot}. She wedged her feet in tight and held on, because one hard shake now meant the dragonfly would fall and never fly, and her count would stay zero. She did not touch it.\n\nThe dragonfly hung there, pumping its wings wider and wider while the sun began to dry them. The wind pushed. The reed bent. Tilly held on and waited, watching the soft wings slowly stretch out flat.",
+        "s4a": "The wind dropped as suddenly as it had come. The dragonfly's wings stiffened, catching the light like cellophane, and it lifted off the reed into the air. Its first flight carried it right past Tilly's nose, wings humming, and then it was gone over the water.\n\nBack through the knothole they climbed, up to their proper size on the jetty. Tilly stood before the barn door, the chalk warm in her hand, and drew one tall white mark on the wood. Beside her, Juno smoothed the mud from her hands and finished her sketch on a piece of bark, showing the ghost, the larva, and the flyer all in a row.\n\n\"Same animal,\" Juno said softly. \"It starts underwater as a larva, that is the growing stage. Then it climbs out and splits its skin, and the empty shell stays holding on. Then the new one pumps its wings wide and flies.\"\n\nTilly nodded, looking at the fresh chalk line standing alone on the dark door, the first mark of the summer.",
+        "s4b": "The gusts won. The reed gave one hard shake, and the dragonfly tumbled down to a broad dock leaf below, landing on its feet but unable to fly yet. Tilly let go of the {watching_spot} and climbed down after it, her heart thumping.\n\nShe did not touch it. She only crouched beside the leaf and watched the dragonfly pump its wings in the shelter, slowly stretching them wide until the sun hardened them. Hours later, when she had gone back through the knothole for lunch, it took its first flight unseen.\n\nThe barn door stayed blank. But Juno pinned her finished mud sketch to the wood with a thorn, showing the ghost, the larva, and the flyer all joined together. \"The empty skin is called an exuvia,\" Juno said quietly. \"It just holds on and holds on.\"\n\nTilly slipped the chalk into her pocket for tomorrow's dawn, feeling it rattle against her hip as she walked home past the quiet pond.",
+        "c1": "Juno whispers: the wind is shaking everything and those wings are still soft. What should Tilly do? Say: \"Wait beside it and hold on until it flies.\" or \"Step back and watch it find shelter below.\"",
+        "m1_prompt": "Tilly needs a safe place to watch from, small as she is. Which should she pick? Say: \"I think the fork of the broken reed.\" or \"I think the hollow under the curled dock leaf.\"",
+        "m1_r0": "Good choice. Tilly wedges into the fork of the broken reed, tight and steady, and keeps her eyes on the water.",
+        "m1_r1": "Good choice. Tilly tucks into the hollow under the curled dock leaf, dry and hidden, and keeps her eyes on the water.",
+        "m2_prompt": "Look at that hollow ghost gripping the reed, with its back split open like a popped seam. What do you think happened? Say: \"I think something climbed out of the skin.\" or \"I think something broke the skin off.\"",
+        "m2_r0": "That is a sharp guess. Keep watching the reed at dawn and see what the split skin really means.",
+        "m2_r1": "It could look that way. Keep watching the reed at dawn and see what the split skin really means."
+      },
+      "facts": {
+        "fixes": [
+          {
+            "unit": "m1_r1",
+            "kind": "false",
+            "problem": "A hollow under a dock leaf underwater would not be dry.",
+            "find": "Good choice. Tilly tucks into the hollow under the curled dock leaf, dry and hidden, and keeps her eyes on the water.",
+            "replace": "Good choice. Tilly tucks into the hollow under the curled dock leaf, hidden and steady, and keeps her eyes on the water.",
+            "applied": true,
+            "paragraph_before": "Good choice. Tilly tucks into the hollow under the curled dock leaf, dry and hidden, and keeps her eyes on the water.",
+            "paragraph_after": "Good choice. Tilly tucks into the hollow under the curled dock leaf, hidden and steady, and keeps her eyes on the water."
+          },
+          {
+            "unit": "s3",
+            "kind": "false",
+            "problem": "The wind would not make the dragonfly never fly if it fell.",
+            "find": "She wedged her feet in tight and held on, because one hard shake now meant the dragonfly would fall and never fly, and her count would stay zero.",
+            "replace": "She wedged her feet in tight and held on, because one hard shake now might make the dragonfly fall before it could fly, and her count would stay zero.",
+            "applied": true,
+            "paragraph_before": "Then the wind rose hard, shaking the reed like a hand rattling a stick. Tilly stepped into the {watching_spot}. She wedged her feet in tight and held on, because one hard shake now meant the dragonfly would fall and never fly, and her count would stay zero. She did not touch it.",
+            "paragraph_after": "Then the wind rose hard, shaking the reed like a hand rattling a stick. Tilly stepped into the {watching_spot}. She wedged her feet in tight and held on, because one hard shake now might make the dragonfly fall before it could fly, and her count would stay zero. She did not touch it."
+          }
+        ],
+        "extra": {
+          "notes": []
+        },
+        "applied": 2,
+        "refused": 0
+      },
+      "hard_words": {
+        "fixes": [
+          {
+            "unit": "s1",
+            "kind": "unfamiliar_word",
+            "problem": "A seven-year-old may not know what a duckboard is.",
+            "find": "Tilly knelt by the third duckboard, the loose plank with the knothole underneath that only opened at dragonfly time.",
+            "replace": "Tilly knelt by the third loose plank, with the knothole underneath that only opened at dragonfly time.",
+            "applied": true,
+            "paragraph_before": "Tilly knelt by the third duckboard, the loose plank with the knothole underneath that only opened at dragonfly time. She poked two fingers in, felt the wood give like a trapdoor, and squeezed down through the gap with Juno scrambling after her.",
+            "paragraph_after": "Tilly knelt by the third loose plank, with the knothole underneath that only opened at dragonfly time. She poked two fingers in, felt the wood give like a trapdoor, and squeezed down through the gap with Juno scrambling after her."
+          },
+          {
+            "unit": "s4a",
+            "kind": "unfamiliar_word",
+            "problem": "A seven-year-old may not know cellophane.",
+            "find": "The dragonfly's wings stiffened, catching the light like cellophane, and it lifted off the reed into the air.",
+            "replace": "The dragonfly's wings stiffened, catching the light like clear crinkly wrapping, and it lifted off the reed into the air.",
+            "applied": true,
+            "paragraph_before": "The wind dropped as suddenly as it had come. The dragonfly's wings stiffened, catching the light like cellophane, and it lifted off the reed into the air. Its first flight carried it right past Tilly's nose, wings humming, and then it was gone over the water.",
+            "paragraph_after": "The wind dropped as suddenly as it had come. The dragonfly's wings stiffened, catching the light like clear crinkly wrapping, and it lifted off the reed into the air. Its first flight carried it right past Tilly's nose, wings humming, and then it was gone over the water."
+          },
+          {
+            "unit": "s4b",
+            "kind": "unfamiliar_word",
+            "problem": "Exuvia is an unfamiliar science word and needs a brief clue.",
+            "find": "The barn door stayed blank. But Juno pinned her finished mud sketch to the wood with a thorn, showing the ghost, the larva, and the flyer all joined together. \"The empty skin is called an exuvia,\" Juno said quietly.",
+            "replace": "The barn door stayed blank. But Juno pinned her finished mud sketch to the wood with a thorn, showing the ghost, the larva, and the flyer all joined together. \"The empty skin is called an exuvia,\" Juno said quietly, naming the shed skin.",
+            "applied": true,
+            "paragraph_before": "The barn door stayed blank. But Juno pinned her finished mud sketch to the wood with a thorn, showing the ghost, the larva, and the flyer all joined together. \"The empty skin is called an exuvia,\" Juno said quietly. \"It just holds on and holds on.\"",
+            "paragraph_after": "The barn door stayed blank. But Juno pinned her finished mud sketch to the wood with a thorn, showing the ghost, the larva, and the flyer all joined together. \"The empty skin is called an exuvia,\" Juno said quietly, naming the shed skin. \"It just holds on and holds on.\""
+          }
+        ],
+        "extra": {},
+        "applied": 3,
+        "refused": 0
+      },
+      "sound": {
+        "fixes": [
+          {
+            "unit": "s4a",
+            "kind": "sound",
+            "problem": "Line sounds like a textbook.",
+            "find": "\"Same animal,\" Juno said softly. \"It starts underwater as a larva, that is the growing stage.",
+            "replace": "\"Same animal,\" Juno said softly. \"It starts underwater as a larva, where it grows.",
+            "applied": true,
+            "paragraph_before": "\"Same animal,\" Juno said softly. \"It starts underwater as a larva, that is the growing stage. Then it climbs out and splits its skin, and the empty shell stays holding on. Then the new one pumps its wings wide and flies.\"",
+            "paragraph_after": "\"Same animal,\" Juno said softly. \"It starts underwater as a larva, where it grows. Then it climbs out and splits its skin, and the empty shell stays holding on. Then the new one pumps its wings wide and flies.\""
+          },
+          {
+            "unit": "s4b",
+            "kind": "sound",
+            "problem": "Unearned melodramatic tag.",
+            "find": "Tilly let go of the {watching_spot} and climbed down after it, her heart thumping.",
+            "replace": "Tilly let go of the {watching_spot} and climbed down after it.",
+            "applied": true,
+            "paragraph_before": "The gusts won. The reed gave one hard shake, and the dragonfly tumbled down to a broad dock leaf below, landing on its feet but unable to fly yet. Tilly let go of the {watching_spot} and climbed down after it, her heart thumping.",
+            "paragraph_after": "The gusts won. The reed gave one hard shake, and the dragonfly tumbled down to a broad dock leaf below, landing on its feet but unable to fly yet. Tilly let go of the {watching_spot} and climbed down after it."
+          },
+          {
+            "unit": "s4b",
+            "kind": "sound",
+            "problem": "Line sounds like a textbook.",
+            "find": "\"The empty skin is called an exuvia,\" Juno said quietly, naming the shed skin. \"It just holds on and holds on.\"",
+            "replace": "\"The empty skin is called an exuvia,\" Juno said quietly. \"It just holds on and holds on.\"",
+            "applied": false,
+            "why_not": "an earlier pass already rewrote this text"
+          }
+        ],
+        "extra": {},
+        "applied": 2,
+        "refused": 1
+      }
+    },
+    "choice_questions_written": {
+      "c1": "Juno whispers: the wind is shaking everything and those wings are still soft. What should Tilly do? Say: \"Wait beside it and hold on until it flies.\" or \"Step back and watch it find shelter below.\""
+    },
+    "endings_reask": {
+      "shared_before": 0,
+      "min_shared_trigger": 2,
+      "overlap_before": 0.044,
+      "max_4gram_overlap": 0.22,
+      "shared_after": null,
+      "overlap_after": null,
+      "taken": false
+    },
+    "length_reasks": [],
+    "plan_style": "short",
+    "plan_length": {
+      "words": {
+        "summary": 329,
+        "want": 80,
+        "tension": 82
+      },
+      "total_words": 491,
+      "over": [
+        "s1.summary (63 words, cap 32)",
+        "s1.want (17 words, cap 8)",
+        "s1.tension (19 words, cap 10)",
+        "s2.summary (67 words, cap 32)",
+        "s2.want (18 words, cap 8)",
+        "s2.tension (18 words, cap 10)",
+        "s3.summary (66 words, cap 32)",
+        "s3.want (15 words, cap 8)",
+        "s3.tension (21 words, cap 10)",
+        "s4a.summary (59 words, cap 32)",
+        "s4a.want (14 words, cap 8)",
+        "s4b.summary (74 words, cap 32)",
+        "s4b.want (16 words, cap 8)",
+        "s4b.tension (14 words, cap 10)"
+      ]
+    },
+    "plan_check": null,
+    "plan_tournament": null,
+    "outline": {
+      "pattern": "mystery",
+      "pattern_why": "A hollow ghost skin gripping a reed opens a gentle question, clues stack from ghost to larva to newly emerged adult, and the true answer satisfies: they are one animal's life cycle.",
+      "teller": "named_hero",
+      "tone": {
+        "dominant": "curious_wonder",
+        "accent": "cozy"
+      },
+      "title": "Chalk Marks at Dawn",
+      "opening_premise": "Every summer someone chalks the number of brand-new dragonflies on the barn door, and a dragonfly only counts if you see it take its very first flight. This year Tilly holds the chalk herself, and the knothole under the third duckboard of the jetty opens only at dragonfly time, ducking her and Juno down to tadpole size among the reeds.",
+      "spine": "Tilly needs to see one dragonfly's first flight to earn her chalk mark, and following the clues from ghost to larva to flyer is the only way to be there when it happens.",
+      "protagonist_want": "See a dragonfly take its first flight so she can chalk the first mark of the summer on the barn door.",
+      "stakes_beat": {
+        "segment": "s3",
+        "cost": "Wind rises just as the dragonfly pulls free with soft crumpled wings; one hard shake now means it never flies and Tilly's count stays zero, and she must not touch it.",
+        "undone_in": "s4a"
+      },
+      "motif": "The empty split skin left gripping the reed, holding the shape of what used to live inside.",
+      "accent_carrier": "The warm lamplit barn door with its rows of old chalk marks, waiting at the start and end.",
+      "cast": [
+        {
+          "id": "tilly",
+          "role_in_story": "The lead; trusted with the chalk for the first time, she follows the clues and waits out the wind beside the emerging dragonfly.",
+          "want_here": "See one dragonfly's first flight so she can chalk the first mark herself.",
+          "function": "the_lead",
+          "enters_in": "s1"
+        },
+        {
+          "id": "juno",
+          "role_in_story": "The noticer; finds the ghost skin, sketches the sequence in the mud with a reed stick, and asks the choice question.",
+          "want_here": "Work out what left the hollow ghost gripping the reed, and be believed.",
+          "function": "asks_the_choice",
+          "enters_in": "s2"
+        }
+      ],
+      "keepsake": null,
+      "soul": {
+        "theme": "scale",
+        "both_true": "The pond world is far bigger and stranger than it looks from the jetty, and every bit of it is there for Tilly to go and find.",
+        "how_it_lives": "In s2, down at tadpole size, Tilly stands very still as a dog-big larva whooshes past wearing the ghost's own face, and instead of fear she feels the world opening further than she has ever gone. It means the small girl with the chalk discovers there is always more to find just under the surface.",
+        "why_none": null
+      },
+      "slots": {
+        "watching_spot": {
+          "role": "the safe watching place the child picks for the wind",
+          "kind": "playthrough",
+          "ask_child": false,
+          "default": "fork of the broken reed",
+          "allowed_values": [
+            "fork of the broken reed",
+            "hollow under the curled dock leaf"
+          ]
+        }
+      },
+      "selected_materials": [
+        "A dragonfly begins life as a larva that lives underwater, a stage of the life cycle built for hunting and growing in the pond (moment: in s2 a squat six-legged larva jets past Tilly underwater, wearing the ghost's own face).",
+        "A dragonfly larva squirts water out of its back end to jet itself along (moment: in s2 Tilly watches the larva whoosh away in a squirt of water and Juno sketches the motion).",
+        "When the larva is ready, it climbs out of the water up a stem and its skin splits down the back so the adult dragonfly can pull free (moment: in s2 Juno finds the hollow ghost with its back split like a popped seam, and in s3 a live larva climbs a reed and splits before them).",
+        "The empty skin left behind, called an exuvia, keeps gripping the stem long after the dragonfly has gone (moment: in s2 the ghost is still clamped tight to the reed even though it is hollow).",
+        "A newly emerged dragonfly must pump its wings wide and let them harden before it can fly (moment: in s3 the dragonfly hangs with soft crumpled wings while Tilly waits through the wind for them to stretch and stiffen)."
+      ],
+      "segments": [
+        {
+          "id": "s1",
+          "summary": "Tilly holds the chalk for the first time, hears the rule that only a witnessed first flight counts, and ducks with Juno through the knothole under the third duckboard, coming out tadpole-sized where reeds stand like towers and pond water holds them up like a skin. The segment ends just before Tilly picks where to watch from, with two sheltered spots in view.",
+          "character_want": "Tilly wants to find where the new dragonflies come from so she can earn her chalk mark.",
+          "dramatic_tension": "She has the chalk and the rule, but no dragonfly yet and no idea where a first flight begins."
+        },
+        {
+          "id": "s2",
+          "summary": "Juno finds a hollow clawed ghost gripping a reed, its back split like a popped seam, and asks out loud what left it; then a squat six-legged larva jets past underwater wearing the ghost's own face, and Tilly goes very still until it whooshes off in a squirt. Juno sketches ghost and larva side by side in the mud, and the question sharpens: same animal, or two?",
+          "character_want": "Juno wants to know what left the ghost; Tilly wants the trail that leads to a first flight.",
+          "dramatic_tension": "The ghost's face and the live larva's face match, but nobody has seen how one becomes the other."
+        },
+        {
+          "id": "s3",
+          "summary": "At dawn a live larva climbs a reed right before them and its skin splits as the dragonfly pulls free, wings crumpled and soft as wet tissue, just as the wind rises hard. Tilly must not touch it, so she wedges into the {watching_spot}, holds on through the gusts, and simply waits while the dragonfly pumps its wings wide and the sun begins to harden them.",
+          "character_want": "Tilly wants to keep watching without touching, so the dragonfly survives to fly and count.",
+          "dramatic_tension": "The wings are still soft and the wind is still shaking the reed; first flight is close but not safe yet."
+        },
+        {
+          "id": "s4a",
+          "summary": "The wind drops, the wings stiffen, and the dragonfly lifts off the reed into its first flight right in front of Tilly's eyes. Back through the knothole she chalks one tall mark on the barn door while Juno finishes the mud sketch that proves ghost, larva, and flyer are one animal's life cycle, each stage with its own job.",
+          "character_want": "Tilly wants to wait for the true first flight and chalk the mark honestly.",
+          "dramatic_tension": "None; the count is earned and the mystery is answered."
+        },
+        {
+          "id": "s4b",
+          "summary": "The gusts win: the dragonfly tumbles to a lower leaf before its wings are ready, so Tilly gives up the mark for today and stays to watch it pump and harden its wings in the shelter below. Its first flight happens hours later unwitnessed, so the barn door stays blank, but Juno's finished mud sketch of ghost, larva, and flyer goes up on the door instead, and Tilly keeps the chalk for tomorrow's dawn.",
+          "character_want": "Tilly wants to protect the dragonfly's chance to fly, even at the cost of her mark.",
+          "dramatic_tension": "None; the mark is missed but the answer and the promise of tomorrow remain."
+        }
+      ],
+      "choice_points": [
+        {
+          "id": "c1",
+          "rejoins": false,
+          "asked_by": "juno",
+          "question": "Juno whispers: the wind is shaking everything and those wings are still soft. What should Tilly do? Say: \"Wait beside it and hold on until it flies.\" or \"Step back and watch it find shelter below.\"",
+          "options": [
+            {
+              "say_word": "Wait",
+              "spoken_sentence": "Wait beside it and hold on until it flies.",
+              "match_keywords": [
+                "wait",
+                "hold"
+              ],
+              "label": "Stay put and wait out the wind without touching",
+              "tone_lean": "gentle",
+              "curiosity_lean": "just_experience",
+              "next_segment": "s4a"
+            },
+            {
+              "say_word": "Move it",
+              "spoken_sentence": "Step back and watch it find shelter below.",
+              "match_keywords": [
+                "step",
+                "back",
+                "watch",
+                "shelter",
+                "below"
+              ],
+              "label": "Step back and watch it shelter below",
+              "tone_lean": "bold",
+              "curiosity_lean": "what_its_for",
+              "next_segment": "s4b"
+            }
+          ],
+          "question_draft": "Juno whispers: the wind is shaking everything and those wings are still soft. What should Tilly do? Say: \"Wait beside it and hold on until it flies.\" or \"Step back and watch it find shelter below.\""
+        }
+      ],
+      "micro_interactions": [
+        {
+          "id": "m1",
+          "after_segment": "s1",
+          "kind": "functional_callback",
+          "prompt": "Tilly needs a safe place to watch from, small as she is. Which should she pick? Say: \"I think the fork of the broken reed.\" or \"I think the hollow under the curled dock leaf.\"",
+          "options": [
+            {
+              "spoken_sentence": "I think the fork of the broken reed.",
+              "match_keywords": [
+                "fork",
+                "reed"
+              ],
+              "label": "fork of the broken reed",
+              "sets_slots": {
+                "watching_spot": "fork of the broken reed"
+              },
+              "scout_signal": null,
+              "reaction": "Good choice. Tilly wedges into the fork of the broken reed, tight and steady, and keeps her eyes on the water."
+            },
+            {
+              "spoken_sentence": "I think the hollow under the curled dock leaf.",
+              "match_keywords": [
+                "hollow",
+                "leaf"
+              ],
+              "label": "hollow under the curled dock leaf",
+              "sets_slots": {
+                "watching_spot": "hollow under the curled dock leaf"
+              },
+              "scout_signal": null,
+              "reaction": "Good choice. Tilly tucks into the hollow under the curled dock leaf, hidden and steady, and keeps her eyes on the water."
+            }
+          ],
+          "prompt_draft": "Tilly needs a safe place to watch from, small as she is. Which should she pick? Say: \"I think the fork of the broken reed.\" or \"I think the hollow under the curled dock leaf.\""
+        },
+        {
+          "id": "m2",
+          "after_segment": "s2",
+          "kind": "science_prediction",
+          "prompt": "Look at that hollow ghost gripping the reed, with its back split open like a popped seam. What do you think happened? Say: \"I think something climbed out of the skin.\" or \"I think something broke the skin off.\"",
+          "options": [
+            {
+              "spoken_sentence": "I think something climbed out of the skin.",
+              "match_keywords": [
+                "climbed",
+                "out"
+              ],
+              "label": "something climbed out",
+              "sets_slots": {},
+              "scout_signal": null,
+              "reaction": "That is a sharp guess. Keep watching the reed at dawn and see what the split skin really means."
+            },
+            {
+              "spoken_sentence": "I think something broke the skin off.",
+              "match_keywords": [
+                "broke",
+                "off"
+              ],
+              "label": "something broke it off",
+              "sets_slots": {},
+              "scout_signal": null,
+              "reaction": "It could look that way. Keep watching the reed at dawn and see what the split skin really means."
+            }
+          ],
+          "prompt_draft": "Look at that hollow ghost gripping the reed, with its back split open like a popped seam. What do you think happened? Say: \"I think something climbed out of the skin.\" or \"I think something broke the skin off.\""
+        }
+      ],
+      "safety_beat": "Tilly never touches the wild dragonfly; she shows she knows the rule by choosing to wedge in and wait instead of grabbing, and she keeps to the sheltered spot she picked.",
+      "cast_dropped": [],
+      "cast_left_out": [],
+      "plan_style": "short",
+      "story_mode": "wonder_leap",
+      "stakes_driver": "world_driven"
+    },
+    "protagonist_want": "See a dragonfly take its first flight so she can chalk the first mark of the summer on the barn door.",
+    "stakes_beat": {
+      "segment": "s3",
+      "cost": "Wind rises just as the dragonfly pulls free with soft crumpled wings; one hard shake now means it never flies and Tilly's count stays zero, and she must not touch it.",
+      "undone_in": "s4a"
+    },
+    "resolution": "late",
+    "story_mode": "wonder_leap",
+    "stakes_driver": "world_driven",
+    "story_energy": null,
+    "segment_word_ceiling": 341,
+    "pattern_candidates": [
+      "mystery",
+      "problem_and_fix",
+      "journey"
+    ],
+    "premise_first": true,
+    "premise_text": null,
+    "echo_context": {
+      "topic_id": "knowledge_domain.life_cycles",
+      "hops": 2,
+      "has_registry": true,
+      "neighbourhood_story_count": 9,
+      "near_names": [
+        "Mama",
+        "Mama Hen",
+        "Mama Duck",
+        "Grandma June",
+        "Grandma",
+        "Scout",
+        "Grandma Nell",
+        "Storyteller",
+        "Abuela Rosa",
+        "Monarch Waystation",
+        "Elena",
+        "Grandpa Milo"
+      ],
+      "near_props": [
+        "jar",
+        "map",
+        "what did you find",
+        "lantern",
+        "compass",
+        "clipboard"
+      ],
+      "near_titles": [
+        "Peep Peep, Follow Mama",
+        "The Great Puddle Bridge",
+        "Runway Lights for Bees",
+        "The Humming Road to the Hive",
+        "The Great Birdie Copycat",
+        "Grandma Nell and the Dawn Chorus",
+        "The Great-Grandchild's Map",
+        "The Meadow Behind Grandpa Milo's House",
+        "The Grand Bug Hotel"
+      ],
+      "near_openings": [
+        "You wake up in a soft grass nest.",
+        "The rain has stopped.",
+        "The festival tent smelled of grass and warm sugar, and in the middle stood a hive made of glass, so everyone could see the bees.",
+        "When I was nine, my Grandma June kept bees in wooden hives at the edge of a wildflower meadow, and she knew every one of them by name.",
+        "We are snuggled on the couch by {window_spot}.",
+        "Grandma Nell turns off the lamp beside her chair."
+      ],
+      "global_names": [
+        "Pip",
+        "Grandpa",
+        "Maya",
+        "Storyteller",
+        "Grandma",
+        "Okafor",
+        "Wren",
+        "Theo",
+        "Grandmother",
+        "Nico",
+        "Dr Okafor",
+        "Sam"
+      ],
+      "global_roles": [
+        "dr (19 stories)",
+        "grandma (18 stories)",
+        "grandpa (18 stories)",
+        "captain (8 stories)",
+        "storyteller (7 stories)",
+        "ranger (6 stories)"
+      ],
+      "global_props": [
+        "what did you find (55 stories)",
+        "map (39 stories)",
+        "notebook (31 stories)",
+        "jar (25 stories)",
+        "lantern (17 stories)",
+        "tin (15 stories)",
+        "magnifying glass (12 stories)",
+        "bucket (11 stories)",
+        "camera (11 stories)",
+        "radio (11 stories)",
+        "photograph (10 stories)",
+        "telescope (9 stories)"
+      ]
+    },
+    "material_sheet": null,
+    "topic_brief": "TOPIC: Life Cycles (knowledge_domain.life_cycles)\nAt this age the topic is: same animal, different stages — what changes at each step and why each stage has a job\nWords to use naturally: life cycle, stage, larva\nWider doors (neighbours a branch could glimpse): Animal Babies, Seeds and Plants, Insects",
+    "trace": [
+      {
+        "kind": "rules",
+        "stage": "topic_brief",
+        "label": "KG · topic brief (from the knowledge graph)",
+        "inputs": {
+          "topic_id": "knowledge_domain.life_cycles",
+          "age": 7,
+          "shape": "single_branch"
+        },
+        "decision": {
+          "brief": "TOPIC: Life Cycles (knowledge_domain.life_cycles)\nAt this age the topic is: same animal, different stages — what changes at each step and why each stage has a job\nWords to use naturally: life cycle, stage, larva\nWider doors (neighbours a branch could glimpse): Animal Babies, Seeds and Plants, Insects"
+        }
+      },
+      {
+        "kind": "rules",
+        "stage": "teller_rule",
+        "label": "3e · tellers this cast allows (rules, no model)",
+        "inputs": {
+          "cast": [
+            "tilly",
+            "juno"
+          ],
+          "storytellers_in_cast": []
+        },
+        "decision": {
+          "allowed": [
+            "named_hero"
+          ]
+        }
+      },
+      {
+        "kind": "rules",
+        "stage": "echo",
+        "label": "3c · anti-echo: what the 9 nearby stories used (rules, no model)",
+        "inputs": {
+          "hops": 2,
+          "neighbourhood_topics": [
+            "knowledge_domain.animal_babies",
+            "knowledge_domain.animal_homes",
+            "knowledge_domain.ants",
+            "knowledge_domain.bees",
+            "knowledge_domain.beetles",
+            "knowledge_domain.birds",
+            "knowledge_domain.butterflies",
+            "knowledge_domain.camouflage",
+            "knowledge_domain.crickets",
+            "knowledge_domain.dragonflies",
+            "knowledge_domain.fireflies",
+            "knowledge_domain.flowers_and_pollination",
+            "knowledge_domain.gardens_and_growing_food",
+            "knowledge_domain.insects",
+            "knowledge_domain.ladybugs",
+            "knowledge_domain.life_cycles",
+            "knowledge_domain.seeds_and_plants",
+            "knowledge_domain.trees"
+          ]
+        },
+        "decision": {
+          "near_names": [
+            "Mama",
+            "Mama Hen",
+            "Mama Duck",
+            "Grandma June",
+            "Grandma",
+            "Scout",
+            "Grandma Nell",
+            "Storyteller",
+            "Abuela Rosa",
+            "Monarch Waystation",
+            "Elena",
+            "Grandpa Milo"
+          ],
+          "near_props": [
+            "jar",
+            "map",
+            "what did you find",
+            "lantern",
+            "compass",
+            "clipboard"
+          ],
+          "near_titles": [
+            "Peep Peep, Follow Mama",
+            "The Great Puddle Bridge",
+            "Runway Lights for Bees",
+            "The Humming Road to the Hive",
+            "The Great Birdie Copycat",
+            "Grandma Nell and the Dawn Chorus",
+            "The Great-Grandchild's Map",
+            "The Meadow Behind Grandpa Milo's House",
+            "The Grand Bug Hotel"
+          ],
+          "near_openings": [
+            "You wake up in a soft grass nest.",
+            "The rain has stopped.",
+            "The festival tent smelled of grass and warm sugar, and in the middle stood a hive made of glass, so everyone could see the bees.",
+            "When I was nine, my Grandma June kept bees in wooden hives at the edge of a wildflower meadow, and she knew every one of them by name.",
+            "We are snuggled on the couch by {window_spot}.",
+            "Grandma Nell turns off the lamp beside her chair."
+          ],
+          "global_names": [
+            "Pip",
+            "Grandpa",
+            "Maya",
+            "Storyteller",
+            "Grandma",
+            "Okafor",
+            "Wren",
+            "Theo",
+            "Grandmother",
+            "Nico",
+            "Dr Okafor",
+            "Sam"
+          ],
+          "global_roles": [
+            "dr (19 stories)",
+            "grandma (18 stories)",
+            "grandpa (18 stories)",
+            "captain (8 stories)",
+            "storyteller (7 stories)",
+            "ranger (6 stories)"
+          ],
+          "global_props": [
+            "what did you find (55 stories)",
+            "map (39 stories)",
+            "notebook (31 stories)",
+            "jar (25 stories)",
+            "lantern (17 stories)",
+            "tin (15 stories)",
+            "magnifying glass (12 stories)",
+            "bucket (11 stories)",
+            "camera (11 stories)",
+            "radio (11 stories)",
+            "photograph (10 stories)",
+            "telescope (9 stories)"
+          ]
+        }
+      },
+      {
+        "kind": "model",
+        "stage": "outline",
+        "label": "1–4 · plan REUSED from catalog_250_plans/204_life_cycles_age7__planonce_hybrid_cast_soul_premise_tournament__k3_v9.json (no planning call)",
+        "model": "moonshotai/kimi-k3",
+        "prompt": "You are designing one single-branch children's story, then outlining it. Do not write prose yet.\n\nTOPIC: Life Cycles (knowledge_domain.life_cycles)\nAt this age the topic is: same animal, different stages — what changes at each step and why each stage has a job\nWords to use naturally: life cycle, stage, larva\nWider doors (neighbours a branch could glimpse): Animal Babies, Seeds and Plants, Insects\n\nAge: 7. Choice points: 1.\n\n--- WORLD & IMAGINATION (WONDER LEAP) ---\nThe world around these children is quietly porous. Put the lead physically INSIDE the topic's own world, scale, time, or phenomenon so the real rules of that place directly cause the trouble and wonder — never leave them outside viewing a replica, demo, or ordinary human-scale substitute.\nOPENING PREMISE & ENTRY BRIDGE (essential for audio listeners of 7): NEVER drop a 7-year-old cold into an extraordinary place with zero context. Open s1 with a crisp, playful 2–3 sentence orienting premise (no tedious commute) answering: (1) HOW or WHY the kids entered this place in one imaginative brushstroke, (2) any key world rule that governs what happens here, and (3) the lead's concrete goal — so the listening child immediately thinks 'Oh! That's what's happening!' No superpowers: once they arrive, real physics, real biology, and real human feelings hold, and the child solves the setback with their own wits and hands.\n\n--- 1. PATTERN ---\nPick the pattern this topic's material can best feed for a child of 7:\n  - mystery: A gentle question opens; clues accumulate; the answer satisfies.\n  - problem_and_fix: Something is wrong or blocked; try, fail differently, try again, solve it.\n  - journey: Being taken somewhere amazing; the movement itself is the plot.\nBeats in order (jobs to accomplish, not a script):\n  mystery: the odd thing the lead notices -> the question said out loud -> a first clue -> a second clue that changes the first -> the answer, true and satisfying -> warm landing\n  problem_and_fix: the ordinary thing the lead cares about -> the snag arrives -> a first try that charmingly does not work -> what the failure revealed -> the try that works, earned by that clue -> warm landing\n  journey: who the lead is and where they stand -> the way in -> a marvel that could only be here -> deeper, and stranger -> the place the whole trip was heading for -> warm landing, one discovery carried home\n\n--- 2. TRUE MATERIAL ---\nChoose 3 to 5 distinct, cool, age-right facts covering different aspects of this subject (not the same single fact repeated), clear of any avoid items in the topic brief. Spread them across different segments so a listener discovers several fascinating things naturally through action, sensory noticing, and curiosity — never as a stiff lecture or trivia dump, and never cram extra facts if fewer fit the story more naturally. Tie each fact to a concrete story moment: \"<fact> (moment: <what the lead sees, tries, asks, or is shown, and in which segment>)\". A grown-up may explain a fact when the lead asks, looks confused, or has tried first; facts never arrive as an unasked list.\n\n--- 3. TELLER ---\nTeller: named_hero — Third person about the lead. The narrator never addresses the listening child. A character in the scene asks the choice questions.\n\n--- 3b. WHO IS IN IT (the cast) ---\nThe cast is dealt, not invented. Stage the people below; the lead's want is the protagonist_want.\n--- THE CAST (these people, and no other named humans) ---\n\nTilly, 10 — the lead: MUST appear; the story is about what THEY want\n  who they are to the others: they live behind the barn by the river. In Juno's class a year above; Juno follows her round the barn.\n  temperament: To be trusted to do the job herself, not handed the bucket and told to watch.\n  but also: Frightened of dogs, the one animal everyone expects her to love; she goes very still when Pickle comes near.\n  personality expressions dealt for THIS story (pick whichever ONE fits this topic's world best; ignore the other):\n    - Blurting out the exact scientific word to correct a grown-up, then learning how to say it kindly\n    - Pushing to be trusted with a real animal-care job rather than handed the bucket and told to watch\n  voice: Matter-of-fact. Short sentences. Uses the proper word and waits for you to ask what it means.\n  never: handles a wild animal without an adult there\n  never: recites facts about an animal; she shows what to watch for\n\nJuno, 8 — available: also in the story if it needs them, with a want of their own\n  who they are to the others: The middle one;\n  temperament: To be the first to notice something real in living things or old places, and to be believed when she says so.\n  but also: When she really is right, she goes unexpectedly shy and quietly hands the credit to a younger kid.\n  personality expressions dealt for THIS story (pick whichever ONE fits this topic's world best; ignore the other):\n    - Sketching a pattern or creature behavior to work out what is really happening\n    - Backing down with red ears after an impulsive guess, then noticing the quieter true clue right beside it\n  voice: Fast. Questions come in threes. Stops herself and restarts.\n  never: recites what a creature is; she draws it, or watches it do something\n\nCast rules: the lead MUST appear and drives what happens; others are AVAILABLE only if needed. No new named humans (unnamed world people—cook, teacher, pilot—are welcome; animals/creatures may be named while keeping real biology). Never mention anyone from a card's 'who they are' line who has no card above. Grown-ups share knowledge when the child asks or tries first, never taking over or lecturing. Write each person's want_here fresh for THIS scene — every prop, creature, or activity must belong organically to this setting and be clearly introduced for a first-time listener.\n\nRecord in \"cast\" exactly the people from this block you stage, by registry id, each with role_in_story, want_here (one concrete thing they want in THIS story), a function (what the story needs them for) and the segment they first enter. A staged person is never a silent prop: if you cannot name their function, do not stage them. Every person from this block you do NOT stage goes in \"left_out\" with one plain reason.\n\n--- 3c. THE QUESTION UNDER THE STORY ---\nA story worth hearing twice stands between two things that are both true, and does not choose. Below are three such tensions. Choose ONE that this topic's material and this cast can carry, or none if none fits (say why). Write the two truths of THIS story in your own words (not a line from the list), joined by 'and', and how they live here in one moment the lead does or notices. Nobody in the story states the two truths or resolves them. Record it as \"soul\".\nThe soul is a quiet thread, not the plot. The plot is the lead's want and stakes; do not force the want, the setback, or the choices to fit the theme. A theme that lives only in a remark or in the last line does not count; it has to be in something that happens.\nIn this world-driven story, let the soul live through awe, noticing, persistence, care, or collaboration in a surprising world — NEVER manufacture an arrogant mistake or embarrassment just to carry the theme.\n  - id=\"scale\" (The big world): The world is bigger than I can see, and all of it is there for me to explore.\n      the question under it: The world is very big and I am small; how much of it can I go and find?\n      at this age it tends to live as: The lead explores further than ever before and finds the world keeps going, with more to find.\n      the trap: The big world is made frightening or lonely; or a number for how big takes the place of the feeling.\n  - id=\"emotions\" (Emotions): I was angry, and under the angry I was sad that nobody waited for me.\n      the question under it: What am I feeling and why, and what is the other person feeling?\n      at this age it tends to live as: The lead feels jealous, or glad at someone else's mistake, notices it, and finds out what is under it. They then see the same feeling in someone else.\n      the trap: A lesson listing feeling words, or a breathing exercise; the feeling is told off or fixed at once; or the narrator states the lesson.\n  - id=\"loss\" (Loss): Every living thing dies in the end, because that is how nature works, and I still miss it.\n      the question under it: What happens when something alive dies, and how do I go on?\n      at this age it tends to live as: A pet, or an animal the lead knew, dies. The story says plainly what happened and lets the lead be sad, and a grown-up explains that all living things die in the end.\n      the trap: The dead thing comes back, or a new one arrives at once, or someone says it is in a better place; or the death is frightening or described in detail.\n\n--- 4. OUTLINE ---\nCRAFT RULES THAT SHAPE THE OUTLINE:\n- The opening establishes who the story is about, where they are, and the pull that takes them in.\n- A character asks each choice question in their own voice.\n- The two options of a choice differ in kind, not in size of the same thing, and their say-words must not sound alike.\n- Both endings land cleanly and differ in what happens (a setback does not need to be completely undone; a keepsake is optional).\n- Third-person narration about the lead (no 'we/us/our' outside dialogue; inside a storyteller's tale, the storyteller says 'I').\n- Where the story visits a real place a child could stand in, a character shows once, lightly, that they know where to stand. Competence, never warning.\n\n\nTHE WANT, UNITY, AND COST:\n- ONE unifying situation & goal: build the whole story (s1 through s4) around ONE clear occasion/activity and ONE concrete, tangible thing the lead wants to reach, make, find, or experience — never an abstract goal ('understand', 'prove', 'explain'), never a pasted character-card tic, and never a scattered chain of props introduced in s1 and abandoned in s2. Every person, group, prop, and scale detail must be grounded clearly on first appearance for a first-time audio listener.\n- Real cost: one concrete setback, miss, wrong turn, or refusal lands in s2a/s2b/s3 (never the s1 opening) and is felt, never brushed off. Magic never fixes the setback — the child handles or adapts to it with their own wits, patience, and hands. No peril or menace.\n- Grown-ups have a small want of their own and never take over the child's activity.\nTHE SIZE OF THE COST: Pick an active physical, journey, or interpersonal cost that fits the chosen pattern — for example, a missed ferry/stop or wrong turn, a shy creature retreating, a thing tried or built failing, scrapping a proud plan, yielding a turn, or a companion refusing or losing interest. A spoken 'I was wrong' or an unfinished chart alone is rarely enough. Never humiliation, never scolding, never real danger.\n\nWHERE THE TURN LANDS: at the very END of the segment before the last. The final segment is the landing — what changed or stayed — not a new problem and not a summary. (For this story that means: end of s3.)\n\n--- ALREADY USED NEARBY — AVOID REPEATING ---\n9 nearby stories already exist. Choose a fresh title and fresh props:\nProps already used nearby: jar, map, lantern, compass, clipboard.\nTitles already taken nearby: “Peep Peep, Follow Mama”; “The Great Puddle Bridge”; “Runway Lights for Bees”; “The Humming Road to the Hive”; “The Great Birdie Copycat”; “Grandma Nell and the Dawn Chorus”; “The Great-Grandchild's Map”; “The Meadow Behind Grandpa Milo's House”; “The Grand Bug Hotel”.\nOverused props library-wide: map (39 stories), notebook (31 stories), jar (25 stories), lantern (17 stories), tin (15 stories), magnifying glass (12 stories), bucket (11 stories), camera (11 stories).\n\nThe story uses a SINGLE REAL BRANCH (no mid-story rejoin): s1 -> s2 -> s3 -> c1 (splits) -> s4a or s4b (two genuinely different endings). Segments s1, s2, and s3 form one unbroken rising story (opening hook -> exploration and real setback -> peak tension right before the climax). Then c1 invites the child to choose how the climax unfolds: s4a and s4b must differ in what HAPPENS (two genuinely distinct actions/resolutions — never identical openings that only swap a helper's prop), not only in mood. c1's question must address the child listener directly and model two natural full-sentence replies (`spoken_sentence`).\n\nHOW MUCH THE PLAN SAYS: a crisp blueprint, not a draft. A writer turns this plan into prose, so leave scene craft to them. For each segment write 1–2 tight blueprint sentences (~30–55 words) saying what turns and where things stand when the segment ends — no dialogue lines, no similes, no jokes, and no blow-by-blow choreography. Keep every causal link clear (never compress away why something happens or how the world works). Say each thing once: what is in opening_premise, protagonist_want, stakes_beat, keepsake, or selected_materials does not need to be repeated in segment lines. Everywhere else in the JSON, keep each field to one short plain sentence; selected_materials holds 3 to 5 distinct facts, each a plain statement a grown-up would agree is true. Use everyday words: the plan is read by the writer, and its words end up in a story for a child of 7.\n\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema:\n{\n  \"pattern\": \"<one of: mystery, problem_and_fix, journey>\",\n  \"pattern_why\": \"<one plain sentence>\",\n  \"teller\": \"<one of: named_hero>\",\n  \"title\": \"<2 to 5 vivid, warm, memorable words evoking the heart of this story; avoid putting a character's name in the title unless it truly cannot work without one (most titles should have NO character name), and avoid formulaic 'The X That Y', 'The X of/in/on the Y', or repetitive number-plus-noun patterns>\",\n  \"opening_premise\": \"<1-2 crisp sentences preserving HOW/WHY the lead enters this setting and any key world rule from the brainstorm, so a first-time audio listener immediately pictures what is happening>\",\n  \"spine\": \"<the one thread holding it together, one line>\",\n  \"protagonist_want\": \"<ONE concrete, tangible thing the LEAD is trying to get, make, reach, or do — never 'understand', 'explain', 'prove', 'finish a chart showing why', or a feeling-word>\",\n  \"stakes_beat\": {\"segment\": \"<s2 or s3 — where the cost lands, never the s1 opening snag>\", \"cost\": \"<what is lost, broken, missed, traded, or refused — concrete>\", \"undone_in\": \"<segment id where it is repaired or adapted to, or null if left open>\"},\n  \"motif\": \"<the single image grown through the story>\",\n  \"cast\": [{\"id\": \"<registry id from THE CAST block; the lead always>\", \"role_in_story\": \"<what they do in this story>\", \"want_here\": \"<one concrete thing they want in THIS story>\", \"function\": \"<one of: source_of_friction | keepsake_giver | knows_the_place | asks_the_choice | foil | carer | the_lead>\", \"enters_in\": \"<segment id where they first appear>\"}],\n  \"keepsake\": <null, unless the story itself produces a small thing that goes home; then {\"item\": \"<a thing the lead has already seen or handled earlier>\", \"from\": \"<'found', 'made', or the registry id of who gives it>\", \"why\": \"<one short phrase: what it has to do with what happened>\"}. Prefer a thing the lead finds or makes. Never a reward, a certificate or a token handed over to mark a lesson.>,\n  \"left_out\": [{\"id\": \"<a registry id from THE CAST block you did NOT stage>\", \"why\": \"<one plain sentence>\"}],\n  \"soul\": {\"theme\": \"<one of the dealt theme ids, or null>\", \"both_true\": \"<the two truths of THIS story, in your words, joined by 'and'>\", \"how_it_lives\": \"<two sentences: the moment that carries it (what the lead does or notices) and the segment it happens in; and what it means to the lead there>\", \"why_none\": \"<only if theme is null>\"},\n  \"slots\": {\"<slot_name>\": {\"role\": \"<what the child picked in playful_callback>\", \"kind\": \"playthrough\", \"ask_child\": false, \"default\": \"<option A value>\", \"allowed_values\": [\"<option A value>\", \"<option B value>\"]}},\n  \"selected_materials\": [\"<fact> (moment: <what the lead sees, tries, asks or is shown, and where>)\"],\n  \"segments\": [{\"id\": \"s1\", \"summary\": \"<1-2 crisp blueprint sentences (~30-55 words): what turns and where things stand when this segment ends — never a full prose paragraph>\", \"character_want\": \"<one crisp concrete pursuit>\", \"dramatic_tension\": \"<one crisp line: what is still open>\"}],\n  \"choice_points\": [{\"id\": \"c1\", \"rejoins\": false, \"asked_by\": \"<the person in the scene who asks>\", \"question\": \"<direct-to-child draft modeling both full-sentence options; prose writer writes the final spoken line>\", \"options\": [{\"say_word\": \"<1-2 words>\", \"spoken_sentence\": \"<short natural full sentence the child says back>\", \"match_keywords\": [\"<keyword>\"], \"label\": \"<what the child chooses>\", \"tone_lean\": \"bold|gentle\", \"curiosity_lean\": \"how_it_works|what_its_for|just_experience\", \"next_segment\": \"s4a\"}]}],\n  \"micro_interactions\": [{\"id\": \"m1\", \"after_segment\": \"s1\", \"kind\": \"functional_callback|science_prediction|perspective_read|clue_detective|developmental_probe\", \"developmental_domain\": \"<only for developmental_probe, else null>\", \"erikson_stage\": \"<only for developmental_probe, else null>\", \"prompt\": \"<direct-to-child spoken prompt modeling both full-sentence options>\", \"options\": [{\"spoken_sentence\": \"<full sentence the child says back>\", \"match_keywords\": [\"<keyword>\"], \"label\": \"<short label>\", \"sets_slots\": {\"<slot_name>\": \"<value>\"}, \"scout_signal\": \"<plain signal tag for developmental_probe, else null>\", \"reaction\": \"<1-3 warm spoken sentences flowing right back into the story>\"}]}],\n  \"safety_beat\": \"<where calm competence is shown, or 'not needed: setting is not a real place a child could stand in'>\"\n}\nInclude all five segments (s1, s2, s3, s4a, s4b) and the single climax choice point c1 (with exactly two options leading to s4a and s4b). Include every requested light micro-interaction with strictly two full-sentence A/B options.\n",
+        "response": "{\"pattern\": \"mystery\", \"pattern_why\": \"A hollow ghost skin gripping a reed opens a gentle question, clues stack from ghost to larva to newly emerged adult, and the true answer satisfies: they are one animal's life cycle.\", \"teller\": \"named_hero\", \"tone\": {\"dominant\": \"curious_wonder\", \"accent\": \"cozy\"}, \"title\": \"Chalk Marks at Dawn\", \"opening_premise\": \"Every summer someone chalks the number of brand-new dragonflies on the barn door, and a dragonfly only counts if you see it take its very first flight. This year Tilly holds the chalk herself, and the knothole under the third duckboard of the jetty opens only at dragonfly time, ducking her and Juno down to tadpole size among the reeds.\", \"spine\": \"Tilly needs to see one dragonfly's first flight to earn her chalk mark, and following the clues from ghost to larva to flyer is the only way to be there when it happens.\", \"protagonist_want\": \"See a dragonfly take its first flight so she can chalk the first mark of the summer on the barn door.\", \"stakes_beat\": {\"segment\": \"s3\", \"cost\": \"Wind rises just as the dragonfly pulls free with soft crumpled wings; one hard shake now means it never flies and Tilly's count stays zero, and she must not touch it.\", \"undone_in\": \"s4a\"}, \"motif\": \"The empty split skin left gripping the reed, holding the shape of what used to live inside.\", \"accent_carrier\": \"The warm lamplit barn door with its rows of old chalk marks, waiting at the start and end.\", \"cast\": [{\"id\": \"tilly\", \"role_in_story\": \"The lead; trusted with the chalk for the first time, she follows the clues and waits out the wind beside the emerging dragonfly.\", \"want_here\": \"See one dragonfly's first flight so she can chalk the first mark herself.\", \"function\": \"the_lead\", \"enters_in\": \"s1\"}, {\"id\": \"juno\", \"role_in_story\": \"The noticer; finds the ghost skin, sketches the sequence in the mud with a reed stick, and asks the choice question.\", \"want_here\": \"Work out what left the hollow ghost gripping the reed, and be believed.\", \"function\": \"asks_the_choice\", \"enters_in\": \"s2\"}], \"keepsake\": null, \"soul\": {\"theme\": \"scale\", \"both_true\": \"The pond world is far bigger and stranger than it looks from the jetty, and every bit of it is there for Tilly to go and find.\", \"how_it_lives\": \"In s2, down at tadpole size, Tilly stands very still as a dog-big larva whooshes past wearing the ghost's own face, and instead of fear she feels the world opening further than she has ever gone. It means the small girl with the chalk discovers there is always more to find just under the surface.\", \"why_none\": null}, \"slots\": {\"watching_spot\": {\"role\": \"the safe watching place the child picks for the wind\", \"kind\": \"playthrough\", \"ask_child\": false, \"default\": \"fork of the broken reed\", \"allowed_values\": [\"fork of the broken reed\", \"hollow under the curled dock leaf\"]}}, \"selected_materials\": [\"A dragonfly begins life as a larva that lives underwater, a stage of the life cycle built for hunting and growing in the pond (moment: in s2 a squat six-legged larva jets past Tilly underwater, wearing the ghost's own face).\", \"A dragonfly larva squirts water out of its back end to jet itself along (moment: in s2 Tilly watches the larva whoosh away in a squirt of water and Juno sketches the motion).\", \"When the larva is ready, it climbs out of the water up a stem and its skin splits down the back so the adult dragonfly can pull free (moment: in s2 Juno finds the hollow ghost with its back split like a popped seam, and in s3 a live larva climbs a reed and splits before them).\", \"The empty skin left behind, called an exuvia, keeps gripping the stem long after the dragonfly has gone (moment: in s2 the ghost is still clamped tight to the reed even though it is hollow).\", \"A newly emerged dragonfly must pump its wings wide and let them harden before it can fly (moment: in s3 the dragonfly hangs with soft crumpled wings while Tilly waits through the wind for them to stretch and stiffen).\"], \"segments\": [{\"id\": \"s1\", \"summary\": \"Tilly holds the chalk for the first time, hears the rule that only a witnessed first flight counts, and ducks with Juno through the knothole under the third duckboard, coming out tadpole-sized where reeds stand like towers and pond water holds them up like a skin. The segment ends just before Tilly picks where to watch from, with two sheltered spots in view.\", \"character_want\": \"Tilly wants to find where the new dragonflies come from so she can earn her chalk mark.\", \"dramatic_tension\": \"She has the chalk and the rule, but no dragonfly yet and no idea where a first flight begins.\"}, {\"id\": \"s2\", \"summary\": \"Juno finds a hollow clawed ghost gripping a reed, its back split like a popped seam, and asks out loud what left it; then a squat six-legged larva jets past underwater wearing the ghost's own face, and Tilly goes very still until it whooshes off in a squirt. Juno sketches ghost and larva side by side in the mud, and the question sharpens: same animal, or two?\", \"character_want\": \"Juno wants to know what left the ghost; Tilly wants the trail that leads to a first flight.\", \"dramatic_tension\": \"The ghost's face and the live larva's face match, but nobody has seen how one becomes the other.\"}, {\"id\": \"s3\", \"summary\": \"At dawn a live larva climbs a reed right before them and its skin splits as the dragonfly pulls free, wings crumpled and soft as wet tissue, just as the wind rises hard. Tilly must not touch it, so she wedges into the {watching_spot}, holds on through the gusts, and simply waits while the dragonfly pumps its wings wide and the sun begins to harden them.\", \"character_want\": \"Tilly wants to keep watching without touching, so the dragonfly survives to fly and count.\", \"dramatic_tension\": \"The wings are still soft and the wind is still shaking the reed; first flight is close but not safe yet.\"}, {\"id\": \"s4a\", \"summary\": \"The wind drops, the wings stiffen, and the dragonfly lifts off the reed into its first flight right in front of Tilly's eyes. Back through the knothole she chalks one tall mark on the barn door while Juno finishes the mud sketch that proves ghost, larva, and flyer are one animal's life cycle, each stage with its own job.\", \"character_want\": \"Tilly wants to wait for the true first flight and chalk the mark honestly.\", \"dramatic_tension\": \"None; the count is earned and the mystery is answered.\"}, {\"id\": \"s4b\", \"summary\": \"The gusts win: the dragonfly tumbles to a lower leaf before its wings are ready, so Tilly gives up the mark for today and stays to watch it pump and harden its wings in the shelter below. Its first flight happens hours later unwitnessed, so the barn door stays blank, but Juno's finished mud sketch of ghost, larva, and flyer goes up on the door instead, and Tilly keeps the chalk for tomorrow's dawn.\", \"character_want\": \"Tilly wants to protect the dragonfly's chance to fly, even at the cost of her mark.\", \"dramatic_tension\": \"None; the mark is missed but the answer and the promise of tomorrow remain.\"}], \"choice_points\": [{\"id\": \"c1\", \"rejoins\": false, \"asked_by\": \"juno\", \"question\": \"Juno whispers: the wind is shaking everything and those wings are still soft. What should Tilly do? Say: \\\"Wait beside it and hold on until it flies.\\\" or \\\"Step back and watch it find shelter below.\\\"\", \"options\": [{\"say_word\": \"Wait\", \"spoken_sentence\": \"Wait beside it and hold on until it flies.\", \"match_keywords\": [\"wait\", \"hold\"], \"label\": \"Stay put and wait out the wind without touching\", \"tone_lean\": \"gentle\", \"curiosity_lean\": \"just_experience\", \"next_segment\": \"s4a\"}, {\"say_word\": \"Move it\", \"spoken_sentence\": \"Step back and watch it find shelter below.\", \"match_keywords\": [\"step\", \"back\", \"watch\", \"shelter\", \"below\"], \"label\": \"Step back and watch it shelter below\", \"tone_lean\": \"bold\", \"curiosity_lean\": \"what_its_for\", \"next_segment\": \"s4b\"}]}], \"micro_interactions\": [{\"id\": \"m1\", \"after_segment\": \"s1\", \"kind\": \"functional_callback\", \"prompt\": \"Tilly needs a safe place to watch from, small as she is. Which should she pick? Say: \\\"I think the fork of the broken reed.\\\" or \\\"I think the hollow under the curled dock leaf.\\\"\", \"options\": [{\"spoken_sentence\": \"I think the fork of the broken reed.\", \"match_keywords\": [\"fork\", \"reed\"], \"label\": \"fork of the broken reed\", \"sets_slots\": {\"watching_spot\": \"fork of the broken reed\"}, \"scout_signal\": null, \"reaction\": \"Good choice. Tilly wedges into the fork of the broken reed, tight and steady, and keeps her eyes on the water.\"}, {\"spoken_sentence\": \"I think the hollow under the curled dock leaf.\", \"match_keywords\": [\"hollow\", \"leaf\"], \"label\": \"hollow under the curled dock leaf\", \"sets_slots\": {\"watching_spot\": \"hollow under the curled dock leaf\"}, \"scout_signal\": null, \"reaction\": \"Good choice. Tilly tucks into the hollow under the curled dock leaf, dry and hidden, and keeps her eyes on the water.\"}]}, {\"id\": \"m2\", \"after_segment\": \"s2\", \"kind\": \"science_prediction\", \"prompt\": \"Look at that hollow ghost gripping the reed, with its back split open like a popped seam. What do you think happened? Say: \\\"I think something climbed out of the skin.\\\" or \\\"I think something broke the skin off.\\\"\", \"options\": [{\"spoken_sentence\": \"I think something climbed out of the skin.\", \"match_keywords\": [\"climbed\", \"out\"], \"label\": \"something climbed out\", \"sets_slots\": {}, \"scout_signal\": null, \"reaction\": \"That is a sharp guess. Keep watching the reed at dawn and see what the split skin really means.\"}, {\"spoken_sentence\": \"I think something broke the skin off.\", \"match_keywords\": [\"broke\", \"off\"], \"label\": \"something broke it off\", \"sets_slots\": {}, \"scout_signal\": null, \"reaction\": \"It could look that way. Keep watching the reed at dawn and see what the split skin really means.\"}]}], \"safety_beat\": \"Tilly never touches the wild dragonfly; she shows she knows the rule by choosing to wedge in and wait instead of grabbing, and she keeps to the sheltered spot she picked.\", \"cast_dropped\": [], \"cast_left_out\": [], \"plan_style\": \"short\", \"story_mode\": \"wonder_leap\", \"stakes_driver\": \"world_driven\"}",
+        "attempts": 0,
+        "elapsed_seconds": 0.0,
+        "error": null,
+        "reused": true
+      },
+      {
+        "kind": "model",
+        "stage": "prose",
+        "label": "5 · prose — all segments",
+        "model": "moonshotai/kimi-k3",
+        "prompt": "Write the complete prose for a children's story that will be HEARD aloud, not read. Write all segments in this one reply so the voice, controlling image, and facts stay consistent from start to finish.\n\n# Segment Writing Guide\n\nWrite a children's story meant to be **heard aloud**, not read silently. Every sentence should make a child of the given age lean in rather than drift.\n\n## Voice, rhythm, and age register\n- Tell the story in the **third person** about the lead. Never use \"we\", \"us\", \"our\", or \"let's\" in the narration. Characters may say \"we\" inside spoken dialogue. (The only exception is a storyteller's tale, where the storyteller says \"I\".)\n- **Vary sentence length and rhythm.** Build a picture with a longer sentence, then land the moment with a short one. Never write a string of flat, same-length sentences (such as four-word sentences stacked in a row).\n- **Match register to the listener's age.** Younger children (3–6) enjoy crisp action, short and medium sentences, and occasional playful repetition. Older children (9–12) need fuller syntax, real ideas, and quieter beats—never talk down to them with primer-level sentences or childish decoration.\n- Use everyday words the listener knows. When a topic word or real name is unfamiliar, show or briefly explain what it means in the same sentence or the next.\n\n## Craft, specificity, and character\n- **Let dialogue and physical action carry the scene.** Avoid flat summary narration (\"he looked at X, he looked at Y, he thought hard\"). Show what people do, notice, and say.\n- **Use concrete, fresh sensory details** drawn from a child's everyday world—what a thing feels like, weighs, sounds like, or looks like. Never repeat the same simile, joke, or character tic across segments; keep each beat fresh and particular to this story.\n- **Make characters sound like themselves.** Use their habits and voice naturally when the moment invites it, not as a mechanical tag repeated in every scene.\n- **Introduce grown-ups briefly** the first time they appear (who they are or what they are doing at their place), so a child starting with this story can follow. Children need no introduction.\n- **Grown-ups speak in complete sentences** a child can follow. They answer when the child asks, help after the child has tried, and share why a thing is interesting—never explaining before the child has looked or tried, never delivering the whole answer in a long speech, and never restating what the child has already worked out.\n- Do not refer to a character's habit or history unless the sentence makes sense on its own to a first-time listener.\n\n## Story tension, facts, and safety\n- The plan fixes only where each segment ends. Invent the small incidents, dialogue, and sensory details along the way.\n- **Let the topic arrive through doing, trying, and noticing.** The child works out the discovery through action rather than having a grown-up hand it over or announce facts out of nowhere.\n- **No morals or takeaways anywhere.** Neither the narrator nor any character may state what the story or a mistake \"teaches\" (in dialogue or narration, at any point in the story—not only in the final paragraph). Do not repeat the same catchphrase or refrain across segments.\n- **Make the cost felt.** When something goes wrong, misses, or is refused, let it land in the character's body and in what they do next—do not brush it off in the next sentence.\n- Keep every physical and topic fact **true and consistent** (the same colours, numbers, times, and objects throughout).\n- Stay completely clear of the topic's avoid list. No injury detail, peril, menace, or scolding. In a real place a child could stand in, show calm, matter-of-fact competence once without fear or warning.\n- Feelings are mostly shown through what people do and say. If the story's underlying theme is about an emotion, name the feeling plainly once or twice beside what the body does.\n- Never use developmental evaluation words: assessment, mastery, milestone, delayed, gifted, grade level.\n\n## Choices and endings\n- When asked to write a choice question, write it as the last spoken line of the scene, by a character present, naming both options in words the child can say back. Do not repeat the question inside the segment.\n- Before the final paragraph of an ending, make clear how the lead's want turned out. End on a plain physical detail or action—never on a lesson, moral, or realisation. If an object goes home, it must have appeared earlier.\n- The two endings must differ in what happens and share no sentences.\n\n## Audio format\n- Break each segment into **several short paragraphs** (one beat or spoken line per paragraph), separated by a blank line. Never return one unbroken block.\n- Use plain spellings for text-to-speech: no markdown, no asterisks, no parentheses or stage directions, no stretched spellings, no word repeated three times, and no invented sound-words.\n\n\n--- THIS STORY ---\nTOPIC: Life Cycles (knowledge_domain.life_cycles)\nAt this age the topic is: same animal, different stages — what changes at each step and why each stage has a job\nWords to use naturally: life cycle, stage, larva\nWider doors (neighbours a branch could glimpse): Animal Babies, Seeds and Plants, Insects\nPattern: mystery. Teller: named_hero. Tone: curious_wonder + cozy. Age: 7.\nTitle: Chalk Marks at Dawn\nOpening premise & world entry (ground this cleanly in s1 so a first-time audio listener immediately gets it): Every summer someone chalks the number of brand-new dragonflies on the barn door, and a dragonfly only counts if you see it take its very first flight. This year Tilly holds the chalk herself, and the knothole under the third duckboard of the jetty opens only at dragonfly time, ducking her and Juno down to tadpole size among the reeds.\nMotif to grow: The empty split skin left gripping the reed, holding the shape of what used to live inside.\nWhat the lead wants: See a dragonfly take its first flight so she can chalk the first mark of the summer on the barn door.\nWhat it costs: lands in s3: Wind rises just as the dragonfly pulls free with soft crumpled wings; one hard shake now means it never flies and Tilly's count stays zero, and she must not touch it. (repaired in s4a)\nWHERE THE TURN LANDS: at the very END of the segment before the last. The final segment is the landing — what changed or stayed — not a new problem and not a summary.\nAccent carried by: The warm lamplit barn door with its rows of old chalk marks, waiting at the start and end.\nSlots available (use as {slot_name} placeholders): {\"watching_spot\": {\"role\": \"the safe watching place the child picks for the wind\", \"kind\": \"playthrough\", \"ask_child\": false, \"default\": \"fork of the broken reed\", \"allowed_values\": [\"fork of the broken reed\", \"hollow under the curled dock leaf\"], \"usable_only_after\": \"s1\", \"never_use_in\": \"s1\"}}\nSafety / competence beat (weave lightly in action, never lecture): Tilly never touches the wild dragonfly; she shows she knows the rule by choosing to wedge in and wait instead of grabbing, and she keeps to the sheltered spot she picked.\nTwo things are true at once in this story, and the story does not choose between them: The pond world is far bigger and stranger than it looks from the jetty, and every bit of it is there for Tilly to go and find.\n  How it lives here: In s2, down at tadpole size, Tilly stands very still as a dog-big larva whooshes past wearing the ghost's own face, and instead of fear she feels the world opening further than she has ever gone. It means the small girl with the chalk discovers there is always more to find just under the surface.\n  Rules: nobody says either truth and nobody resolves them; no grown-up explains; a child may say one half in their own words once, and nobody answers with the other half. It shows in what the lead does and what it costs.\n  The trap to avoid: The big world is made frightening or lonely; or a number for how big takes the place of the feeling.\n\n--- PLANNED SUBJECT DISCOVERIES (weave naturally through action, zero lecturing) ---\n- A dragonfly begins life as a larva that lives underwater, a stage of the life cycle built for hunting and growing in the pond (moment: in s2 a squat six-legged larva jets past Tilly underwater, wearing the ghost's own face).\n- A dragonfly larva squirts water out of its back end to jet itself along (moment: in s2 Tilly watches the larva whoosh away in a squirt of water and Juno sketches the motion).\n- When the larva is ready, it climbs out of the water up a stem and its skin splits down the back so the adult dragonfly can pull free (moment: in s2 Juno finds the hollow ghost with its back split like a popped seam, and in s3 a live larva climbs a reed and splits before them).\n- The empty skin left behind, called an exuvia, keeps gripping the stem long after the dragonfly has gone (moment: in s2 the ghost is still clamped tight to the reed even though it is hollow).\n- A newly emerged dragonfly must pump its wings wide and let them harden before it can fly (moment: in s3 the dragonfly hangs with soft crumpled wings while Tilly waits through the wind for them to stretch and stiffen).\n\n--- THE CAST (these people, and no other named humans) ---\n\nTilly, 10 — the lead\n  temperament: To be trusted to do the job herself, not handed the bucket and told to watch.\n  wants in THIS story: See one dragonfly's first flight so she can chalk the first mark herself.\n  flaw: Corrects grown-ups out loud, with the right word, in front of everyone.\n  but also: Frightened of dogs, the one animal everyone expects her to love; she goes very still when Pickle comes near.\n  voice: Matter-of-fact. Short sentences. Uses the proper word and waits for you to ask what it means.\n  at 7-8: Corrects the grown-up, is right, and still has to learn to say it kindly.\n  never: handles a wild animal without an adult there\n  never: recites facts about an animal; she shows what to watch for\n\nJuno, 8 — companion\n  temperament: To be the first to notice something real in living things or old places, and to be believed when she says so.\n  wants in THIS story: Work out what left the hollow ghost gripping the reed, and be believed.\n  flaw: Calls out a discovery before checking twice, then hates having to take it back.\n  but also: When she really is right, she goes unexpectedly shy and quietly hands the credit to a younger kid.\n  voice: Fast. Questions come in threes. Stops herself and restarts.\n  at 7-8: Calls it before she's checked, and has to take it back.\n  never: recites what a creature is; she draws it, or watches it do something\n\nCast rules: use only the named humans above (unnamed world people are fine; named animals must keep real biology). Never mention anyone without a card above. Write fresh, natural dialogue true to each person's temperament without repeating mechanical catchphrases or describing looks. Introduce any prop, grown-up, or group naturally on first mention so a first-time audio listener immediately pictures the scene. Use a person's name at most once per paragraph, follow each grown-up's sharing manner, and give the child their own paragraph to act or answer.\n\n--- STRUCTURE ---\nFive segments and one climax choice question: s1 -> s2 -> s3 -> c1 -> ONE of s4a or s4b. s1, s2, and s3 are one unbroken path; c1 splits into two genuinely different endings (s4a and s4b) that share no sentences.\n\n--- THE PLAN ---\nThe plan below fixes only where each segment ends. What happens on the way, what is said, and which objects appear are yours to invent.\ns1: by the end: Tilly holds the chalk for the first time, hears the rule that only a witnessed first flight counts, and ducks with Juno through the knothole under the third duckboard, coming out tadpole-sized where reeds stand like towers and pond water holds them up like a skin. The segment ends just before Tilly picks where to watch from, with two sheltered spots in view.\n  what the lead is after: Tilly wants to find where the new dragonflies come from so she can earn her chalk mark.\n  what is still open: She has the chalk and the rule, but no dragonfly yet and no idea where a first flight begins.\nMICRO-INTERACTION PROMPT AFTER s1 (\"m1_prompt\", kind: functional_callback): Write the narrator's lead-in in warm, lively voice anchored in the exact action, expression, sound, or joke you just wrote in s1 — NEVER use stock phrasing like '<name> has gone very quiet. What do you think is going on inside <name>?' Keep it crisp (34 words at most), address the child directly, avoid nested double quotes, and end with the exact verbatim options: Say: \"I think the fork of the broken reed.\" or \"I think the hollow under the curled dock leaf.\". Plan draft for meaning only (revoice warmly from the scene you just wrote): Tilly needs a safe place to watch from, small as she is. Which should she pick? Say: \"I think the fork of the broken reed.\" or \"I think the hollow under the curled dock leaf.\"\nAFTER s1, this light micro-interaction plays to the child: Tilly needs a safe place to watch from, small as she is. Which should she pick? Say: \"I think the fork of the broken reed.\" or \"I think the hollow under the curled dock leaf.\" — end s1 cleanly on the scene action so that moment flows naturally, and do NOT repeat, ask, or paraphrase that prompt sentence inside s1.\ns2: by the end: Juno finds a hollow clawed ghost gripping a reed, its back split like a popped seam, and asks out loud what left it; then a squat six-legged larva jets past underwater wearing the ghost's own face, and Tilly goes very still until it whooshes off in a squirt. Juno sketches ghost and larva side by side in the mud, and the question sharpens: same animal, or two?\n  what the lead is after: Juno wants to know what left the ghost; Tilly wants the trail that leads to a first flight.\n  what is still open: The ghost's face and the live larva's face match, but nobody has seen how one becomes the other.\nMICRO-INTERACTION PROMPT AFTER s2 (\"m2_prompt\", kind: science_prediction): Write the narrator's lead-in in warm, lively voice anchored in the exact action, expression, sound, or joke you just wrote in s2 — NEVER use stock phrasing like '<name> has gone very quiet. What do you think is going on inside <name>?' Keep it crisp (34 words at most), address the child directly, avoid nested double quotes, and end with the exact verbatim options: Say: \"I think something climbed out of the skin.\" or \"I think something broke the skin off.\". Plan draft for meaning only (revoice warmly from the scene you just wrote): Look at that hollow ghost gripping the reed, with its back split open like a popped seam. What do you think happened? Say: \"I think something climbed out of the skin.\" or \"I think something broke the skin off.\"\nCALLBACK CONTINUITY for s2: NEVER hardcode either literal choice ('fork of the broken reed' or 'hollow under the curled dock leaf') in prose — either refer to it neutrally (e.g., 'her signal' or 'the sound they picked') OR use `{watching_spot}` in its own standalone sentence so the text never contradicts what the child chose.\nAFTER s2, this light micro-interaction plays to the child: Look at that hollow ghost gripping the reed, with its back split open like a popped seam. What do you think happened? Say: \"I think something climbed out of the skin.\" or \"I think something broke the skin off.\" — end s2 cleanly on the scene action so that moment flows naturally, and do NOT repeat, ask, or paraphrase that prompt sentence inside s2. IMPORTANT: End s2 right BEFORE the test/reveal happens so this prediction question is not already answered inside s2; save the actual reveal for the start of the NEXT segment.\ns3: by the end: At dawn a live larva climbs a reed right before them and its skin splits as the dragonfly pulls free, wings crumpled and soft as wet tissue, just as the wind rises hard. Tilly must not touch it, so she wedges into the {watching_spot}, holds on through the gusts, and simply waits while the dragonfly pumps its wings wide and the sun begins to harden them.\n  what the lead is after: Tilly wants to keep watching without touching, so the dragonfly survives to fly and count.\n  what is still open: The wings are still soft and the wind is still shaking the reed; first flight is close but not safe yet.\nTHE CHOICE AFTER THIS UNIT (c1). The child chooses next. Write the question as \"c1_question\": either pure narrator voice addressing the child listener directly, OR a brief in-character line from juno (closed cleanly in quotes, e.g. '\"...,\" says juno.') FOLLOWED OUTSIDE the quotes by the narrator asking the child directly and modeling both full-sentence options (e.g., 'What should <lead> do? Say: \"...\" or \"...\"'). NEVER put 'What should ... do? Say: \"...\"' inside a character's quotation marks, never nest double quotes, and never invent or borrow another character's name. Keep it crisp (38 words at most). The options: spoken_sentence \"Wait beside it and hold on until it flies.\" (label: Stay put and wait out the wind without touching); spoken_sentence \"Step back and watch it find shelter below.\" (label: Step back and watch it shelter below). The plan's draft, for meaning only: Juno whispers: the wind is shaking everything and those wings are still soft. What should Tilly do? Say: \"Wait beside it and hold on until it flies.\" or \"Step back and watch it find shelter below.\". End the segment's prose so this cue comes naturally next; do not repeat the question inside the segment. The question is separate from the segment: it does not make the segment any longer, and the segment keeps to its word target.\nCALLBACK REQUIREMENT for s3: naturally call back the child's earlier pick using the exact placeholder `{watching_spot}` (bare spoken values: 'fork of the broken reed' or 'hollow under the curled dock leaf') in ONE standalone sentence that reads smoothly and physically makes sense when you silently test-read the sentence with BOTH values substituted (never put 'the'/'a' before a verb phrase or shout, never use a verb like 'snatched up' if one option is a body part or sound, and put quotation marks around spoken calls). Keep at most ONE `{slot}` per sentence. NEVER use `{watching_spot}` in s1 (before the child picks it), and NEVER hardcode either literal option ('fork of the broken reed' or 'hollow under the curled dock leaf') anywhere outside `{watching_spot}`.\ns4a: by the end: The wind drops, the wings stiffen, and the dragonfly lifts off the reed into its first flight right in front of Tilly's eyes. Back through the knothole she chalks one tall mark on the barn door while Juno finishes the mud sketch that proves ghost, larva, and flyer are one animal's life cycle, each stage with its own job.\n  what the lead is after: Tilly wants to wait for the true first flight and chalk the mark honestly.\n  what is still open: None; the count is earned and the mystery is answered.\nCALLBACK CONTINUITY for s4a: NEVER hardcode either literal choice ('fork of the broken reed' or 'hollow under the curled dock leaf') in prose — either refer to it neutrally (e.g., 'her signal' or 'the sound they picked') OR use `{watching_spot}` in its own standalone sentence so the text never contradicts what the child chose.\ns4b: by the end: The gusts win: the dragonfly tumbles to a lower leaf before its wings are ready, so Tilly gives up the mark for today and stays to watch it pump and harden its wings in the shelter below. Its first flight happens hours later unwitnessed, so the barn door stays blank, but Juno's finished mud sketch of ghost, larva, and flyer goes up on the door instead, and Tilly keeps the chalk for tomorrow's dawn.\n  what the lead is after: Tilly wants to protect the dragonfly's chance to fly, even at the cost of her mark.\n  what is still open: None; the mark is missed but the answer and the promise of tomorrow remain.\nCALLBACK CONTINUITY for s4b: NEVER hardcode either literal choice ('fork of the broken reed' or 'hollow under the curled dock leaf') in prose — either refer to it neutrally (e.g., 'her signal' or 'the sound they picked') OR use `{watching_spot}` in its own standalone sentence so the text never contradicts what the child chose.\n\nTHE LAST BEAT (this unit contains the ending): end the final paragraph on a plain physical detail, sound, or ordinary action—never on what anyone felt, learned, understood, or realised. No sentence in the final paragraph may contain: realised, realized, knew then, understood, learned that, remembered that, after all, meant that, that was enough, didn't matter, didn't need to.\nTHE ENDING MUST BE FOLLOWABLE by a child who has heard only this story: (1) before the last paragraph, show how the lead's want turned out (got, not got, or changed); (2) rest the last paragraph on something the listener has already seen earlier; (3) if something goes home, the listener already knows where it came from and nobody hands it over with a speech.\n\nLength: aim for about 225 words per segment. 341 is a HARD CEILING per segment — a single word past it fails the story, so land near the target with room to spare. If a segment's beat is done in fewer words, stop there; padding is a failure.\nClarity aloud: if you use an unfamiliar term, historical/science noun, or real place name a child of 7 might not know, slip a natural 3–6 word clue right beside it in narration on first mention — NEVER stuff a dictionary gloss inside a professional announcement or urgent character quote.\nAudio-first imageability & opening hook: this story has NO illustrations, and listening alone carries heavy mental load for young children. Open s1 inside a vivid sound, physical movement, or intriguing moment within the first 1–2 sentences (slipping plain grounding context right alongside it — avoid generic \"On a Saturday morning...\" throat-clearing). Make every beat effortlessly imageable with eyes closed: translate visual charts, logs, sketches, or silent noticing into concrete sounds, textures, physical actions, and lively dialogue. When a goal or ticking clock from s1 returns after a full segment, anchor it in 2–4 plain words (\"Mum's wildlife van\" rather than bare \"the van\"). Do not repeat the same incidental setting image three times unless it is the story's motif, and skip tacked-on melodramatic emotion clauses (\"her hand only shook a little\") unless the moment truly earned it.\nEqual-joy endings: when writing sibling endings (s4a and s4b), make BOTH feel equally satisfying, earned, and emotionally vivid — never make one branch feel like a lesser consolation prize — and vary the closing image beyond \"pockets a keepsake and walks home\" whenever a fresher physical or sensory landing fits.\nFormat: break every segment into 2–5 short spoken paragraphs separated by a blank line (two newline characters in the JSON string) — never write a whole segment as one wall of text — and ALWAYS wrap every spoken character line in double quotation marks (\"...\", escaped properly in JSON).\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"s1\": \"<the prose>\", \"s2\": \"<the prose>\", \"s3\": \"<the prose>\", \"c1_question\": \"<the direct-to-child choice prompt (no nested quotes)>\", \"s4a\": \"<the prose>\", \"s4b\": \"<the prose>\", \"m1_prompt\": \"<fresh narrator micro-interaction prompt after s1 (keep Say: options verbatim)>\", \"m2_prompt\": \"<fresh narrator micro-interaction prompt after s2 (keep Say: options verbatim)>\"}\n",
+        "response": "{\"s1\": \"The barn door was still dark when Tilly rubbed the chalk between her fingers, feeling it squeak. Every summer someone marked the door with white lines, one line for each brand-new dragonfly, and this year her grandfather had passed the chalk to her. \\\"You count one,\\\" he said, \\\"only if you see it take its very first flight.\\\"\\n\\nJuno was already on the jetty, lying flat on the warm boards with her nose over the edge. \\\"If we wait up here,\\\" she whispered, \\\"we will never see anything start.\\\"\\n\\nTilly knelt by the third duckboard, the loose plank with the knothole underneath that only opened at dragonfly time. She poked two fingers in, felt the wood give like a trapdoor, and squeezed down through the gap with Juno scrambling after her.\\n\\nThey came out the size of tadpoles on the pond bed, where the water held them up like a second skin and the reeds stood tall as towers against the brightening sky. Everywhere was the sound of small things moving. Tilly looked around for a safe spot to wait. Ahead, two sheltered places stood out clearly.\", \"s2\": \"Juno tugged Tilly's sleeve and pointed at a reed stem. Gripping it tight was a hollow clawed ghost, pale and empty, its back split open like a popped seam. \\\"What left that?\\\" Juno breathed. \\\"Look, look, look, it is still holding on.\\\"\\n\\nTilly touched nothing. She only watched. Then the water beside them stirred, and a squat six-legged larva, big as a dog to them now, jetted past wearing the ghost's own face. Tilly went very still. The creature squirted water from its back end and whooshed away into the green murk, leaving nothing but bubbles.\\n\\nJuno dropped to her knees and scratched in the mud with a stick, drawing the ghost and the live larva side by side. \\\"Same face,\\\" she said slowly. \\\"But one is a shell and one is swimming. Is it the same animal, or two?\\\"\\n\\nThe ghost stayed clamped to the reed, gripping hard though it was empty inside, while the question hung in the water between them.\", \"s3\": \"Dawn came up pink over the pond, and the water turned to gold. Right in front of them, a live larva climbed the reed, its legs scrabbling for a hold. Its back split open with a dry little crack, and a dragonfly pulled itself free, wings crumpled and soft as wet tissue paper.\\n\\nThen the wind rose hard, shaking the reed like a hand rattling a stick. Tilly stepped into the {watching_spot}. She wedged her feet in tight and held on, because one hard shake now meant the dragonfly would fall and never fly, and her count would stay zero. She did not touch it.\\n\\nThe dragonfly hung there, pumping its wings wider and wider while the sun began to dry them. The wind pushed. The reed bent. Tilly held on and waited, watching the soft wings slowly stretch out flat.\", \"c1_question\": \"Juno whispers: the wind is shaking everything and those wings are still soft. What should Tilly do? Say: \\\"Wait beside it and hold on until it flies.\\\" or \\\"Step back and watch it find shelter below.\\\"\", \"s4a\": \"The wind dropped as suddenly as it had come. The dragonfly's wings stiffened, catching the light like cellophane, and it lifted off the reed into the air. Its first flight carried it right past Tilly's nose, wings humming, and then it was gone over the water.\\n\\nBack through the knothole they climbed, up to their proper size on the jetty. Tilly stood before the barn door, the chalk warm in her hand, and drew one tall white mark on the wood. Beside her, Juno smoothed the mud from her hands and finished her sketch on a piece of bark, showing the ghost, the larva, and the flyer all in a row.\\n\\n\\\"Same animal,\\\" Juno said softly. \\\"It starts underwater as a larva, that is the growing stage. Then it climbs out and splits its skin, and the empty shell stays holding on. Then the new one pumps its wings wide and flies.\\\"\\n\\nTilly nodded, looking at the fresh chalk line standing alone on the dark door, the first mark of the summer.\", \"s4b\": \"The gusts won. The reed gave one hard shake, and the dragonfly tumbled down to a broad dock leaf below, landing on its feet but unable to fly yet. Tilly let go of the {watching_spot} and climbed down after it, her heart thumping.\\n\\nShe did not touch it. She only crouched beside the leaf and watched the dragonfly pump its wings in the shelter, slowly stretching them wide until the sun hardened them. Hours later, when she had gone back through the knothole for lunch, it took its first flight unseen.\\n\\nThe barn door stayed blank. But Juno pinned her finished mud sketch to the wood with a thorn, showing the ghost, the larva, and the flyer all joined together. \\\"The empty skin is called an exuvia,\\\" Juno said quietly. \\\"It just holds on and holds on.\\\"\\n\\nTilly slipped the chalk into her pocket for tomorrow's dawn, feeling it rattle against her hip as she walked home past the quiet pond.\", \"m1_prompt\": \"Tilly needs a safe place to watch from, small as she is. Which should she pick? Say: \\\"I think the fork of the broken reed.\\\" or \\\"I think the hollow under the curled dock leaf.\\\"\", \"m2_prompt\": \"Look at that hollow ghost gripping the reed, with its back split open like a popped seam. What do you think happened? Say: \\\"I think something climbed out of the skin.\\\" or \\\"I think something broke the skin off.\\\"\"}",
+        "attempts": 1,
+        "elapsed_seconds": 5.5,
+        "error": null
+      },
+      {
+        "kind": "model",
+        "stage": "revise_facts",
+        "label": "5c · revise — facts",
+        "model": "openai/gpt-5.6-terra",
+        "prompt": "You are one of several careful readers who check a children's story before it is recorded. It will be HEARD by a child of 7. Your job in this pass, and your only job, is: the facts and prompt alignment. Find every sentence that says something plainly FALSE about the topic or the physical world (including physical similes that get material properties backwards), OR any micro-interaction/choice prompt that contradicts what just happened in the prose, and fix it with the smallest true change.\n\nKinds of fault:\n- false: not true about the real world (a magnet sticking to a wooden wall; a small earthquake far away cracking a floor; OR a physical simile that gets real material properties backwards, such as 'the wood felt soft, like old bread' when old bread goes hard/stale — swap to a true material like 'damp sponge').\n- inconsistent_fact: the story states two incompatible facts. Fix the sentence that is WRONG, and keep the true, specific one (if a story says 'ice floats because it is lighter than water' and later has ice sink, fix the sinking, not the true sentence).\n- prompt_drift: a micro-interaction prompt/reaction (m1_prompt, m2_prompt, m1_r0, ...) or choice question (c1, c2) contradicts what actually happened in the segment right before it (e.g., asking to 'watch Bracken quietly' right after s2 ends with 'Bracken was gone', or blaming 'Felix's big voice' when s2 says his shoulder bumped lunch), OR an ending segment (s4a/s4b) contradicts the option the child just picked in c1 (e.g., c1 promises 'Blink it brighter' for s4a, yet s4a opens by dimming the lamp). Fix ONLY the mismatched choice/prompt line (or the contradicting opening sentence of s4a/s4b) so the choice and its branch agree cleanly while keeping both quoted Say: \"...\" options clear, distinct, and speakable.\nSomething that is only simplified, said with confidence, or still argued about by scientists is NOT a fault for this pass: a children's story may say it plainly. Do not soften it, and never replace a specific true fact with a vaguer one. If you think such a claim is a real problem, list it in \"notes\" and change nothing.\nDo not remove a grown-up's explanation because it is an explanation; only fix what is wrong in it. Keep the science in the story.\n\nWhat is NOT a fault, and must be left alone (2026-11-23: an earlier version of this pass flattened stories):\n- play, pretend and a child's imagination: a three-year-old's stomp that makes the ground boom, a child who says her stomp is too high up to be loud;\n- a child's wrong guess or wrong idea that the story is about (the story may correct it later, or leave it);\n- playful personification ('the marble thinks about it') and models or analogies a character uses, as long as the physical properties in a simile are not backwards and the story does not say the model IS the real thing;\n- small exaggeration in how something feels or sounds.\nFix only a sentence that would leave a child believing something false about the real world, a backwards physical simile, or a prompt/reaction that disagrees with the prose. Make the smallest change that makes it true, in the story's own voice. Never add hedging such as 'not really, but' or 'it would seem to'; if a sentence needs that, rewrite it plainly or leave it.\n\nA fix must leave the story consistent around it (2026-11-24):\n- If correcting a sentence makes the sentences after it wrong (they explain or react to the thing you changed), correct them in the same fix, up to three neighbouring sentences. If more than that would have to change, make no fix and list the problem in \"notes\".\n- When the true answer is that nobody knows, the person who says it says so briefly, in their own voice and the way they talk everywhere else in the story. Never in textbook wording, and never longer than what it replaces.\n- Keep every person, object and event. A fix changes what is claimed, not who is there or what happens.\n\nTOPIC: Life Cycles (knowledge_domain.life_cycles)\nAt this age the topic is: same animal, different stages — what changes at each step and why each stage has a job\nWords to use naturally: life cycle, stage, larva\nWider doors (neighbours a branch could glimpse): Animal Babies, Seeds and Plants, Insects\n\nThe facts the plan meant to use: A dragonfly begins life as a larva that lives underwater, a stage of the life cycle built for hunting and growing in the pond (moment: in s2 a squat six-legged larva jets past Tilly underwater, wearing the ghost's own face).; A dragonfly larva squirts water out of its back end to jet itself along (moment: in s2 Tilly watches the larva whoosh away in a squirt of water and Juno sketches the motion).; When the larva is ready, it climbs out of the water up a stem and its skin splits down the back so the adult dragonfly can pull free (moment: in s2 Juno finds the hollow ghost with its back split like a popped seam, and in s3 a live larva climbs a reed and splits before them).; The empty skin left behind, called an exuvia, keeps gripping the stem long after the dragonfly has gone (moment: in s2 the ghost is still clamped tight to the reed even though it is hollow).; A newly emerged dragonfly must pump its wings wide and let them harden before it can fly (moment: in s3 the dragonfly hangs with soft crumpled wings while Tilly waits through the wind for them to stretch and stiffen).\nHow the story is heard: s1, s2, s3, then the question c1, then ONE of s4a or s4b.\n\n--- THE STORY ---\n[s1]\nThe barn door was still dark when Tilly rubbed the chalk between her fingers, feeling it squeak. Every summer someone marked the door with white lines, one line for each brand-new dragonfly, and this year her grandfather had passed the chalk to her. \"You count one,\" he said, \"only if you see it take its very first flight.\"\n\nJuno was already on the jetty, lying flat on the warm boards with her nose over the edge. \"If we wait up here,\" she whispered, \"we will never see anything start.\"\n\nTilly knelt by the third duckboard, the loose plank with the knothole underneath that only opened at dragonfly time. She poked two fingers in, felt the wood give like a trapdoor, and squeezed down through the gap with Juno scrambling after her.\n\nThey came out the size of tadpoles on the pond bed, where the water held them up like a second skin and the reeds stood tall as towers against the brightening sky. Everywhere was the sound of small things moving. Tilly looked around for a safe spot to wait. Ahead, two sheltered places stood out clearly.\n\n[m1_prompt] (micro-interaction after s1)\nTilly needs a safe place to watch from, small as she is. Which should she pick? Say: \"I think the fork of the broken reed.\" or \"I think the hollow under the curled dock leaf.\"\n\n[m1_r0] (reaction to option 1 of m1)\nGood choice. Tilly wedges into the fork of the broken reed, tight and steady, and keeps her eyes on the water.\n\n[m1_r1] (reaction to option 2 of m1)\nGood choice. Tilly tucks into the hollow under the curled dock leaf, dry and hidden, and keeps her eyes on the water.\n\n[s2]\nJuno tugged Tilly's sleeve and pointed at a reed stem. Gripping it tight was a hollow clawed ghost, pale and empty, its back split open like a popped seam. \"What left that?\" Juno breathed. \"Look, look, look, it is still holding on.\"\n\nTilly touched nothing. She only watched. Then the water beside them stirred, and a squat six-legged larva, big as a dog to them now, jetted past wearing the ghost's own face. Tilly went very still. The creature squirted water from its back end and whooshed away into the green murk, leaving nothing but bubbles.\n\nJuno dropped to her knees and scratched in the mud with a stick, drawing the ghost and the live larva side by side. \"Same face,\" she said slowly. \"But one is a shell and one is swimming. Is it the same animal, or two?\"\n\nThe ghost stayed clamped to the reed, gripping hard though it was empty inside, while the question hung in the water between them.\n\n[m2_prompt] (micro-interaction after s2)\nLook at that hollow ghost gripping the reed, with its back split open like a popped seam. What do you think happened? Say: \"I think something climbed out of the skin.\" or \"I think something broke the skin off.\"\n\n[m2_r0] (reaction to option 1 of m2)\nThat is a sharp guess. Keep watching the reed at dawn and see what the split skin really means.\n\n[m2_r1] (reaction to option 2 of m2)\nIt could look that way. Keep watching the reed at dawn and see what the split skin really means.\n\n[s3]\nDawn came up pink over the pond, and the water turned to gold. Right in front of them, a live larva climbed the reed, its legs scrabbling for a hold. Its back split open with a dry little crack, and a dragonfly pulled itself free, wings crumpled and soft as wet tissue paper.\n\nThen the wind rose hard, shaking the reed like a hand rattling a stick. Tilly stepped into the {watching_spot}. She wedged her feet in tight and held on, because one hard shake now meant the dragonfly would fall and never fly, and her count would stay zero. She did not touch it.\n\nThe dragonfly hung there, pumping its wings wider and wider while the sun began to dry them. The wind pushed. The reed bent. Tilly held on and waited, watching the soft wings slowly stretch out flat.\n\n[c1] (the choice question after s3)\nJuno whispers: the wind is shaking everything and those wings are still soft. What should Tilly do? Say: \"Wait beside it and hold on until it flies.\" or \"Step back and watch it find shelter below.\"\n\n[s4a]\nThe wind dropped as suddenly as it had come. The dragonfly's wings stiffened, catching the light like cellophane, and it lifted off the reed into the air. Its first flight carried it right past Tilly's nose, wings humming, and then it was gone over the water.\n\nBack through the knothole they climbed, up to their proper size on the jetty. Tilly stood before the barn door, the chalk warm in her hand, and drew one tall white mark on the wood. Beside her, Juno smoothed the mud from her hands and finished her sketch on a piece of bark, showing the ghost, the larva, and the flyer all in a row.\n\n\"Same animal,\" Juno said softly. \"It starts underwater as a larva, that is the growing stage. Then it climbs out and splits its skin, and the empty shell stays holding on. Then the new one pumps its wings wide and flies.\"\n\nTilly nodded, looking at the fresh chalk line standing alone on the dark door, the first mark of the summer.\n\n[s4b]\nThe gusts won. The reed gave one hard shake, and the dragonfly tumbled down to a broad dock leaf below, landing on its feet but unable to fly yet. Tilly let go of the {watching_spot} and climbed down after it, her heart thumping.\n\nShe did not touch it. She only crouched beside the leaf and watched the dragonfly pump its wings in the shelter, slowly stretching them wide until the sun hardened them. Hours later, when she had gone back through the knothole for lunch, it took its first flight unseen.\n\nThe barn door stayed blank. But Juno pinned her finished mud sketch to the wood with a thorn, showing the ghost, the larva, and the flyer all joined together. \"The empty skin is called an exuvia,\" Juno said quietly. \"It just holds on and holds on.\"\n\nTilly slipped the chalk into her pocket for tomorrow's dawn, feeling it rattle against her hip as she walked home past the quiet pond.\n\nRules for every fix:\n- \"find\" is copied EXACTLY from the story, character for character: one whole sentence, or two or three neighbouring sentences in the same paragraph. It must appear only once in its unit. A unit is a segment id (s1, s2a, ...), a choice question (c1, c2), or a micro-interaction unit (m1_prompt, m1_r0, m1_r1, ...).\n- \"replace\" is what goes in its place, in the same voice, about the same length, never more than 14 words longer. Do not add events, people or explanations of what the story means.\n- At most 8 fixes. Change only what is wrong for the reason this pass exists. If nothing is wrong, return an empty list: that is the most common and the best answer.\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"fixes\": [{\"unit\": \"<s1|s2a|...|c1|c2|m1_prompt|m1_r0|...>\", \"kind\": \"false|inconsistent_fact|prompt_drift\", \"problem\": \"<one plain sentence>\", \"find\": \"<exact text>\", \"replace\": \"<the corrected text>\"}], \"notes\": [\"<a simplified or contested claim worth a human look, quoted; never edited>\"]}\n",
+        "response": "{\"fixes\":[{\"unit\":\"m1_r1\",\"kind\":\"false\",\"problem\":\"A hollow under a dock leaf underwater would not be dry.\",\"find\":\"Good choice. Tilly tucks into the hollow under the curled dock leaf, dry and hidden, and keeps her eyes on the water.\",\"replace\":\"Good choice. Tilly tucks into the hollow under the curled dock leaf, hidden and steady, and keeps her eyes on the water.\"},{\"unit\":\"s3\",\"kind\":\"false\",\"problem\":\"The wind would not make the dragonfly never fly if it fell.\",\"find\":\"She wedged her feet in tight and held on, because one hard shake now meant the dragonfly would fall and never fly, and her count would stay zero.\",\"replace\":\"She wedged her feet in tight and held on, because one hard shake now might make the dragonfly fall before it could fly, and her count would stay zero.\"}],\"notes\":[]}",
+        "attempts": 1,
+        "elapsed_seconds": 2.0,
+        "error": null
+      },
+      {
+        "kind": "model",
+        "stage": "revise_hard_words",
+        "label": "5c · revise — hard_words",
+        "model": "openai/gpt-5.6-terra",
+        "prompt": "You are one of several careful readers who check a children's story before it is recorded. It will be HEARD by a child of 7. Your job in this pass, and your only job, is: unfamiliar words, jargon, or place names. Find any difficult noun, scientific/historical term, or real place/group name that a child of {age} listening aloud would not immediately understand, and either swap it for a plainer everyday word or slip in a brief 3–6 word natural clue on its first appearance.\n\nKinds of fault:\n- unfamiliar_word: a rare vocabulary word, technical/science term, or historical noun (such as 'dirham', 'knarr', 'hyphae', 'polyalphabetic', 'fulcrum') that a child of 7 would not know AND that the surrounding sentences neither show nor explain. If it is not important to the topic, swap it for a simpler everyday word. If it is a cool topic or historical word worth keeping, KEEP the word and add a natural 3–6 word spoken clue right beside its first mention (e.g., 'a dirham, an old silver coin', 'a knarr, a wide wooden cargo boat').\n- unfamiliar_place_or_name: an unfamiliar real place name, cultural festival, or historical group/machine (such as 'Bletchley', 'Wren', 'Baghdad', 'Enigma', 'Songkran') that is NOT one of the story's characters and is never briefly explained. KEEP the name and add a natural 3–6 word spoken clue on its first mention (e.g., 'a Wren, one of the young women running the code machines').\n\nWhat is NOT a fault, and must be left alone:\n- any word or name the scene ALREADY explains or paraphrases in the same sentence or an adjacent sentence (for example, 'a narrow arm of sea walled in by steep dark hills — a fjord' ALREADY defines 'fjord' — NEVER tack on a duplicate gloss like '— a fjord, a sea valley between hills');\n- everyday words children of 7 hear at home, vivid sensory verbs/adjectives, and playful sound words;\n- the story's own characters (listed below — never alter or remove a character's name);\n- second or later appearances of a word already clear from its first appearance.\n\nRules for every gloss:\n- Never delete a topic word or historical/place name; clarify it in place.\n- For non-topic everyday modifiers or regional nouns (like 'wellies', 'burly', 'fluted', 'gravel', 'footlights'), simply SWAP cleanly for the plain word ('red rain boots', 'big, strong baker', 'stage lights') instead of stuffing a choppy comma-gloss inside a noun phrase (NEVER write 'a real brass, yellow metal, knob' or 'red wellies, rain boots, all morning').\n- NEVER splice a comma-gloss into the middle of a compound noun (NEVER write 'the hangar, a big spacecraft building, attendant' or 'bathhouse, a public bathing place, roof tile') — rephrase smoothly after the compound noun or leave it plain.\n- For ages 9–12, skip widely known places and everyday objects ('Rome', 'Paris', 'crater', 'mold', 'marigold') and words whose meaning is already vivid in action ('bellows' puffing air) — reserve glosses for genuinely unfamiliar terms.\n- Reserve inline glosses for genuine topic, science, historical, or place words, and place the 3–6 word clue smoothly at the end of a clause ('Geminid night—the shooting-star shower', 'orbiting, going round and round').\n- NEVER stuff a dictionary appositive INSIDE any character's spoken dialogue where that speaker would never stop to define the word (not in a PA announcement like '\"seed tube loose in the hydroponics bay, where plants grow in water\"', not in a historical/trader quote like '\"I traded it for a whetstone, a stone for sharpening blades\"', and not in casual speech). Instead, either place the brief clue in narration right before or after the quote, or swap a non-topic word cleanly ('a sharpening stone').\n- Keep the storyteller's warm spoken voice — never sound like a dictionary or textbook.\n- Keep every person, object, fact, and event unchanged.\n\nStory characters (never alter or remove these names): Juno, Tilly.\nTopic words (never delete these; clarify with a brief 3-6 word gloss if unfamiliar): clamped, crumpled, dragonfly, exuvia, glimpse, harden, hollow, juno, larva, neighbours, pond, seam, squat, squirt, squirts, stiffen, underwater, whoosh.\nUncommon words nominated for age 7 (most are fine if the scene already makes them clear): squeak, knelt, duckboard, knothole, trapdoor, tadpoles, larva, whooshed, murk, crumpled, stiffened, cellophane, exuvia.\nProper nouns / place or historical names in the prose (outside the cast): Tilly's, But Juno.\nHow the story is heard: s1, s2, s3, then the question c1, then ONE of s4a or s4b.\n\n--- THE STORY ---\n[s1]\nThe barn door was still dark when Tilly rubbed the chalk between her fingers, feeling it squeak. Every summer someone marked the door with white lines, one line for each brand-new dragonfly, and this year her grandfather had passed the chalk to her. \"You count one,\" he said, \"only if you see it take its very first flight.\"\n\nJuno was already on the jetty, lying flat on the warm boards with her nose over the edge. \"If we wait up here,\" she whispered, \"we will never see anything start.\"\n\nTilly knelt by the third duckboard, the loose plank with the knothole underneath that only opened at dragonfly time. She poked two fingers in, felt the wood give like a trapdoor, and squeezed down through the gap with Juno scrambling after her.\n\nThey came out the size of tadpoles on the pond bed, where the water held them up like a second skin and the reeds stood tall as towers against the brightening sky. Everywhere was the sound of small things moving. Tilly looked around for a safe spot to wait. Ahead, two sheltered places stood out clearly.\n\n[m1_prompt] (micro-interaction after s1)\nTilly needs a safe place to watch from, small as she is. Which should she pick? Say: \"I think the fork of the broken reed.\" or \"I think the hollow under the curled dock leaf.\"\n\n[m1_r0] (reaction to option 1 of m1)\nGood choice. Tilly wedges into the fork of the broken reed, tight and steady, and keeps her eyes on the water.\n\n[m1_r1] (reaction to option 2 of m1)\nGood choice. Tilly tucks into the hollow under the curled dock leaf, hidden and steady, and keeps her eyes on the water.\n\n[s2]\nJuno tugged Tilly's sleeve and pointed at a reed stem. Gripping it tight was a hollow clawed ghost, pale and empty, its back split open like a popped seam. \"What left that?\" Juno breathed. \"Look, look, look, it is still holding on.\"\n\nTilly touched nothing. She only watched. Then the water beside them stirred, and a squat six-legged larva, big as a dog to them now, jetted past wearing the ghost's own face. Tilly went very still. The creature squirted water from its back end and whooshed away into the green murk, leaving nothing but bubbles.\n\nJuno dropped to her knees and scratched in the mud with a stick, drawing the ghost and the live larva side by side. \"Same face,\" she said slowly. \"But one is a shell and one is swimming. Is it the same animal, or two?\"\n\nThe ghost stayed clamped to the reed, gripping hard though it was empty inside, while the question hung in the water between them.\n\n[m2_prompt] (micro-interaction after s2)\nLook at that hollow ghost gripping the reed, with its back split open like a popped seam. What do you think happened? Say: \"I think something climbed out of the skin.\" or \"I think something broke the skin off.\"\n\n[m2_r0] (reaction to option 1 of m2)\nThat is a sharp guess. Keep watching the reed at dawn and see what the split skin really means.\n\n[m2_r1] (reaction to option 2 of m2)\nIt could look that way. Keep watching the reed at dawn and see what the split skin really means.\n\n[s3]\nDawn came up pink over the pond, and the water turned to gold. Right in front of them, a live larva climbed the reed, its legs scrabbling for a hold. Its back split open with a dry little crack, and a dragonfly pulled itself free, wings crumpled and soft as wet tissue paper.\n\nThen the wind rose hard, shaking the reed like a hand rattling a stick. Tilly stepped into the {watching_spot}. She wedged her feet in tight and held on, because one hard shake now might make the dragonfly fall before it could fly, and her count would stay zero. She did not touch it.\n\nThe dragonfly hung there, pumping its wings wider and wider while the sun began to dry them. The wind pushed. The reed bent. Tilly held on and waited, watching the soft wings slowly stretch out flat.\n\n[c1] (the choice question after s3)\nJuno whispers: the wind is shaking everything and those wings are still soft. What should Tilly do? Say: \"Wait beside it and hold on until it flies.\" or \"Step back and watch it find shelter below.\"\n\n[s4a]\nThe wind dropped as suddenly as it had come. The dragonfly's wings stiffened, catching the light like cellophane, and it lifted off the reed into the air. Its first flight carried it right past Tilly's nose, wings humming, and then it was gone over the water.\n\nBack through the knothole they climbed, up to their proper size on the jetty. Tilly stood before the barn door, the chalk warm in her hand, and drew one tall white mark on the wood. Beside her, Juno smoothed the mud from her hands and finished her sketch on a piece of bark, showing the ghost, the larva, and the flyer all in a row.\n\n\"Same animal,\" Juno said softly. \"It starts underwater as a larva, that is the growing stage. Then it climbs out and splits its skin, and the empty shell stays holding on. Then the new one pumps its wings wide and flies.\"\n\nTilly nodded, looking at the fresh chalk line standing alone on the dark door, the first mark of the summer.\n\n[s4b]\nThe gusts won. The reed gave one hard shake, and the dragonfly tumbled down to a broad dock leaf below, landing on its feet but unable to fly yet. Tilly let go of the {watching_spot} and climbed down after it, her heart thumping.\n\nShe did not touch it. She only crouched beside the leaf and watched the dragonfly pump its wings in the shelter, slowly stretching them wide until the sun hardened them. Hours later, when she had gone back through the knothole for lunch, it took its first flight unseen.\n\nThe barn door stayed blank. But Juno pinned her finished mud sketch to the wood with a thorn, showing the ghost, the larva, and the flyer all joined together. \"The empty skin is called an exuvia,\" Juno said quietly. \"It just holds on and holds on.\"\n\nTilly slipped the chalk into her pocket for tomorrow's dawn, feeling it rattle against her hip as she walked home past the quiet pond.\n\nRules for every fix:\n- \"find\" is copied EXACTLY from the story, character for character: one whole sentence, or two or three neighbouring sentences in the same paragraph. It must appear only once in its unit. A unit is a segment id (s1, s2a, ...), a choice question (c1, c2), or a micro-interaction unit (m1_prompt, m1_r0, m1_r1, ...).\n- \"replace\" is what goes in its place, in the same voice, about the same length, never more than 12 words longer. Do not add events, people or explanations of what the story means.\n- At most 5 fixes. Change only what is wrong for the reason this pass exists. If nothing is wrong, return an empty list: that is the most common and the best answer.\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"fixes\": [{\"unit\": \"<s1|s2a|...|c1|c2|m1_prompt|m1_r0|...>\", \"kind\": \"unfamiliar_word|unfamiliar_place_or_name\", \"problem\": \"<one plain sentence>\", \"find\": \"<exact text>\", \"replace\": \"<the corrected text>\"}]}\n",
+        "response": "{\"fixes\":[{\"unit\":\"s1\",\"kind\":\"unfamiliar_word\",\"problem\":\"A seven-year-old may not know what a duckboard is.\",\"find\":\"Tilly knelt by the third duckboard, the loose plank with the knothole underneath that only opened at dragonfly time.\",\"replace\":\"Tilly knelt by the third loose plank, with the knothole underneath that only opened at dragonfly time.\"},{\"unit\":\"s4a\",\"kind\":\"unfamiliar_word\",\"problem\":\"A seven-year-old may not know cellophane.\",\"find\":\"The dragonfly's wings stiffened, catching the light like cellophane, and it lifted off the reed into the air.\",\"replace\":\"The dragonfly's wings stiffened, catching the light like clear crinkly wrapping, and it lifted off the reed into the air.\"},{\"unit\":\"s4b\",\"kind\":\"unfamiliar_word\",\"problem\":\"Exuvia is an unfamiliar science word and needs a brief clue.\",\"find\":\"The barn door stayed blank. But Juno pinned her finished mud sketch to the wood with a thorn, showing the ghost, the larva, and the flyer all joined together. \\\"The empty skin is called an exuvia,\\\" Juno said quietly.\",\"replace\":\"The barn door stayed blank. But Juno pinned her finished mud sketch to the wood with a thorn, showing the ghost, the larva, and the flyer all joined together. \\\"The empty skin is called an exuvia,\\\" Juno said quietly, naming the shed skin.\"}]}",
+        "attempts": 1,
+        "elapsed_seconds": 3.0,
+        "error": null
+      },
+      {
+        "kind": "model",
+        "stage": "revise_sound",
+        "label": "5c · revise — sound",
+        "model": "gemini-3.1-pro-preview",
+        "prompt": "You are one of several careful readers who check a children's story before it is recorded. It will be HEARD by a child of 7. Your job in this pass, and your only job, is: how it sounds read aloud. Find the few sentences that read worst aloud (a tongue-twister, a run-on, a line that sounds like a textbook, a sentence a parent would stumble on, an incidental setting image repeated three times with the same wording, or a tacked-on physical-emotion cliché that the scene did not earn) and rewrite only those.\n\nRules for this pass:\n- A rewrite is the same length or shorter, keeps the same meaning and every fact, and keeps the speaker's voice; a child's speech stays a child's speech.\n- No new similes or metaphors unless one replaces a weaker one. No sound-words. No word repeated three times.\n- Leave a sentence alone if it is merely plain. Plain is good. Change only what a parent reading aloud would trip on, an obviously recycled incidental detail, or an unearned melodramatic tag ('her hand only shook a little').\n\nThe listener is 7. Plain sentences are good; only fix what a parent would trip on.\nHow the story is heard: s1, s2, s3, then the question c1, then ONE of s4a or s4b.\n\n--- THE STORY ---\n[s1]\nThe barn door was still dark when Tilly rubbed the chalk between her fingers, feeling it squeak. Every summer someone marked the door with white lines, one line for each brand-new dragonfly, and this year her grandfather had passed the chalk to her. \"You count one,\" he said, \"only if you see it take its very first flight.\"\n\nJuno was already on the jetty, lying flat on the warm boards with her nose over the edge. \"If we wait up here,\" she whispered, \"we will never see anything start.\"\n\nTilly knelt by the third loose plank, with the knothole underneath that only opened at dragonfly time. She poked two fingers in, felt the wood give like a trapdoor, and squeezed down through the gap with Juno scrambling after her.\n\nThey came out the size of tadpoles on the pond bed, where the water held them up like a second skin and the reeds stood tall as towers against the brightening sky. Everywhere was the sound of small things moving. Tilly looked around for a safe spot to wait. Ahead, two sheltered places stood out clearly.\n\n[m1_prompt] (micro-interaction after s1)\nTilly needs a safe place to watch from, small as she is. Which should she pick? Say: \"I think the fork of the broken reed.\" or \"I think the hollow under the curled dock leaf.\"\n\n[m1_r0] (reaction to option 1 of m1)\nGood choice. Tilly wedges into the fork of the broken reed, tight and steady, and keeps her eyes on the water.\n\n[m1_r1] (reaction to option 2 of m1)\nGood choice. Tilly tucks into the hollow under the curled dock leaf, hidden and steady, and keeps her eyes on the water.\n\n[s2]\nJuno tugged Tilly's sleeve and pointed at a reed stem. Gripping it tight was a hollow clawed ghost, pale and empty, its back split open like a popped seam. \"What left that?\" Juno breathed. \"Look, look, look, it is still holding on.\"\n\nTilly touched nothing. She only watched. Then the water beside them stirred, and a squat six-legged larva, big as a dog to them now, jetted past wearing the ghost's own face. Tilly went very still. The creature squirted water from its back end and whooshed away into the green murk, leaving nothing but bubbles.\n\nJuno dropped to her knees and scratched in the mud with a stick, drawing the ghost and the live larva side by side. \"Same face,\" she said slowly. \"But one is a shell and one is swimming. Is it the same animal, or two?\"\n\nThe ghost stayed clamped to the reed, gripping hard though it was empty inside, while the question hung in the water between them.\n\n[m2_prompt] (micro-interaction after s2)\nLook at that hollow ghost gripping the reed, with its back split open like a popped seam. What do you think happened? Say: \"I think something climbed out of the skin.\" or \"I think something broke the skin off.\"\n\n[m2_r0] (reaction to option 1 of m2)\nThat is a sharp guess. Keep watching the reed at dawn and see what the split skin really means.\n\n[m2_r1] (reaction to option 2 of m2)\nIt could look that way. Keep watching the reed at dawn and see what the split skin really means.\n\n[s3]\nDawn came up pink over the pond, and the water turned to gold. Right in front of them, a live larva climbed the reed, its legs scrabbling for a hold. Its back split open with a dry little crack, and a dragonfly pulled itself free, wings crumpled and soft as wet tissue paper.\n\nThen the wind rose hard, shaking the reed like a hand rattling a stick. Tilly stepped into the {watching_spot}. She wedged her feet in tight and held on, because one hard shake now might make the dragonfly fall before it could fly, and her count would stay zero. She did not touch it.\n\nThe dragonfly hung there, pumping its wings wider and wider while the sun began to dry them. The wind pushed. The reed bent. Tilly held on and waited, watching the soft wings slowly stretch out flat.\n\n[c1] (the choice question after s3)\nJuno whispers: the wind is shaking everything and those wings are still soft. What should Tilly do? Say: \"Wait beside it and hold on until it flies.\" or \"Step back and watch it find shelter below.\"\n\n[s4a]\nThe wind dropped as suddenly as it had come. The dragonfly's wings stiffened, catching the light like clear crinkly wrapping, and it lifted off the reed into the air. Its first flight carried it right past Tilly's nose, wings humming, and then it was gone over the water.\n\nBack through the knothole they climbed, up to their proper size on the jetty. Tilly stood before the barn door, the chalk warm in her hand, and drew one tall white mark on the wood. Beside her, Juno smoothed the mud from her hands and finished her sketch on a piece of bark, showing the ghost, the larva, and the flyer all in a row.\n\n\"Same animal,\" Juno said softly. \"It starts underwater as a larva, that is the growing stage. Then it climbs out and splits its skin, and the empty shell stays holding on. Then the new one pumps its wings wide and flies.\"\n\nTilly nodded, looking at the fresh chalk line standing alone on the dark door, the first mark of the summer.\n\n[s4b]\nThe gusts won. The reed gave one hard shake, and the dragonfly tumbled down to a broad dock leaf below, landing on its feet but unable to fly yet. Tilly let go of the {watching_spot} and climbed down after it, her heart thumping.\n\nShe did not touch it. She only crouched beside the leaf and watched the dragonfly pump its wings in the shelter, slowly stretching them wide until the sun hardened them. Hours later, when she had gone back through the knothole for lunch, it took its first flight unseen.\n\nThe barn door stayed blank. But Juno pinned her finished mud sketch to the wood with a thorn, showing the ghost, the larva, and the flyer all joined together. \"The empty skin is called an exuvia,\" Juno said quietly, naming the shed skin. \"It just holds on and holds on.\"\n\nTilly slipped the chalk into her pocket for tomorrow's dawn, feeling it rattle against her hip as she walked home past the quiet pond.\n\nRules for every fix:\n- \"find\" is copied EXACTLY from the story, character for character: one whole sentence, or two or three neighbouring sentences in the same paragraph. It must appear only once in its unit. A unit is a segment id (s1, s2a, ...), a choice question (c1, c2), or a micro-interaction unit (m1_prompt, m1_r0, m1_r1, ...).\n- \"replace\" is what goes in its place, in the same voice, about the same length, never longer than the original. Do not add events, people or explanations of what the story means.\n- At most 3 fixes. Change only what is wrong for the reason this pass exists. If nothing is wrong, return an empty list: that is the most common and the best answer.\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"fixes\": [{\"unit\": \"<s1|s2a|...|c1|c2|m1_prompt|m1_r0|...>\", \"kind\": \"sound\", \"problem\": \"<one plain sentence>\", \"find\": \"<exact text>\", \"replace\": \"<the corrected text>\"}]}\n",
+        "response": "{\n  \"fixes\": [\n    {\n      \"unit\": \"s4a\",\n      \"kind\": \"sound\",\n      \"problem\": \"Line sounds like a textbook.\",\n      \"find\": \"\\\"Same animal,\\\" Juno said softly. \\\"It starts underwater as a larva, that is the growing stage.\",\n      \"replace\": \"\\\"Same animal,\\\" Juno said softly. \\\"It starts underwater as a larva, where it grows.\"\n    },\n    {\n      \"unit\": \"s4b\",\n      \"kind\": \"sound\",\n      \"problem\": \"Unearned melodramatic tag.\",\n      \"find\": \"Tilly let go of the {watching_spot} and climbed down after it, her heart thumping.\",\n      \"replace\": \"Tilly let go of the {watching_spot} and climbed down after it.\"\n    },\n    {\n      \"unit\": \"s4b\",\n      \"kind\": \"sound\",\n      \"problem\": \"Line sounds like a textbook.\",\n      \"find\": \"\\\"The empty skin is called an exuvia,\\\" Juno said quietly, naming the shed skin. \\\"It just holds on and holds on.\\\"\",\n      \"replace\": \"\\\"The empty skin is called an exuvia,\\\" Juno said quietly. \\\"It just holds on and holds on.\\\"\"\n    }\n  ]\n}",
+        "attempts": 1,
+        "elapsed_seconds": 121.9,
+        "error": null
+      }
+    ],
+    "plan_reused_from": "catalog_250_plans/204_life_cycles_age7__planonce_hybrid_cast_soul_premise_tournament__k3_v9.json",
+    "soul": {
+      "id": "scale",
+      "theme_question": "The world is very big and I am small; how much of it can I go and find?",
+      "both_true": "The pond world is far bigger and stranger than it looks from the jetty, and every bit of it is there for Tilly to go and find.",
+      "how_it_lives": "In s2, down at tadpole size, Tilly stands very still as a dog-big larva whooshes past wearing the ghost's own face, and instead of fear she feels the world opening further than she has ever gone. It means the small girl with the chalk discovers there is always more to find just under the surface.",
+      "why_none": "",
+      "candidates": [
+        "scale",
+        "emotions",
+        "loss"
+      ]
+    },
+    "cast_ids": [
+      "tilly",
+      "juno"
+    ],
+    "cast_dealt": [
+      "tilly",
+      "juno"
+    ],
+    "cast_lead": "tilly",
+    "cast_rules": {
+      "seed_key": "cast|knowledge_domain.life_cycles|7|203",
+      "band": "7-8",
+      "region": "plants_and_life",
+      "topic_labels": [
+        "life_cycles"
+      ],
+      "field_match": {
+        "juno": "topic",
+        "bo": "region",
+        "suki": "region",
+        "noor": "region",
+        "hana": "region",
+        "tilly": "topic"
+      },
+      "lead": {
+        "roll_child": 0.715,
+        "p_child": 1.0,
+        "want_child": true,
+        "min_age_offset": -1,
+        "max_age_offset": 3,
+        "max_age_gap": null,
+        "candidates": {
+          "juno": 5.0,
+          "rafi": 1.0,
+          "felix": 0.8,
+          "tilly": 3.0
+        },
+        "chosen": "tilly",
+        "shelf_excluded": []
+      },
+      "second": {
+        "roll": 0.021,
+        "candidates": {
+          "arlo": 3.0,
+          "juno": 10.0,
+          "bo": 1.2,
+          "rafi": 1.0,
+          "suki": 0.8,
+          "felix": 0.8,
+          "noor": 1.0,
+          "mae": 1.0,
+          "hal": 1.0,
+          "dot": 1.0,
+          "lu": 0.3,
+          "vee": 0.3,
+          "hana": 0.3
+        },
+        "chosen": "juno"
+      },
+      "local": {
+        "roll": 0.648,
+        "region_locals": [
+          "omi"
+        ],
+        "interest_locals": [],
+        "chosen": null
+      },
+      "fixture": {
+        "roll": 0.116,
+        "chosen": null
+      },
+      "reused_from_saved_plan": true
+    },
+    "cast_dropped": [],
+    "cast_left_out": [],
+    "keepsake": null,
+    "fixed_names": true,
+    "gates": [
+      {
+        "gate": "whole-story read of every path",
+        "result": "pass",
+        "notes": "0 blocking, 6 warning. [s1] no punch sentence: no short landing sentence; [s1] narration heavy: only 36% of sentences carry speech or action; [s2] read-aloud device: tripled or stretched word, read badly by the synthetic voice: Look, look, look; [s3] no voices: segment carries no spoken line; [story] uncommon words: 12 word(s) uncommon for 7-8; check each is shown or explained: squeak, knelt, knothole, trapdoor, tadpoles, larva, whooshed, murk, crumpled, stiffened, crinkly, exuvia; [m1] indirect micro-interaction prompt: prompt may not unmistakably address the child listener directly"
+      }
+    ],
+    "writers_notes": [
+      "[c1] question written with the prose",
+      "[m1] prompt voiced with the prose",
+      "[m2] prompt voiced with the prose",
+      "[s1] no punch sentence: no short landing sentence",
+      "[s1] narration heavy: only 36% of sentences carry speech or action",
+      "[s2] read-aloud device: tripled or stretched word, read badly by the synthetic voice: Look, look, look",
+      "[s3] no voices: segment carries no spoken line",
+      "revise facts: 2 fix(es) applied, 0 refused",
+      "revise hard_words: 3 fix(es) applied, 0 refused",
+      "revise sound: 2 fix(es) applied, 1 refused",
+      "[s1] no punch sentence: no short landing sentence",
+      "[s1] narration heavy: only 36% of sentences carry speech or action",
+      "[s2] read-aloud device: tripled or stretched word, read badly by the synthetic voice: Look, look, look",
+      "[s3] no voices: segment carries no spoken line",
+      "[story] uncommon words: 12 word(s) uncommon for 7-8; check each is shown or explained: squeak, knelt, knothole, trapdoor, tadpoles, larva, whooshed, murk, crumpled, stiffened, crinkly, exuvia",
+      "[m1] indirect micro-interaction prompt: prompt may not unmistakably address the child listener directly"
+    ],
+    "library_ingest": {
+      "provenance": "pregen_batch",
+      "generator": "kimi-k3",
+      "source_run": "catalog_250_prose",
+      "source_file": "204_life_cycles_age7__planonce_hybrid_cast_soul_premise_tournament__k3_v9.json",
+      "depth": 1,
+      "ingested_at": "2026-12-17T05:51:48Z"
+    }
+  },
+  "depth": 1,
+  "narration": {
+    "zh": {
+      "title": "黎明粉笔印",
+      "spine": "蒂莉需要亲眼见证一只蜻蜓的首次飞行，才能在大门上画下属于她的粉笔印。而紧跟线索，从空壳到幼虫再到飞虫，是见证这一奇迹时刻的唯一办法。",
+      "slots": {
+        "watching_spot": "折断的芦苇岔口"
+      },
+      "slot_variants": {
+        "watching_spot": {
+          "fork of the broken reed": "折断的芦苇岔口",
+          "hollow under the curled dock leaf": "卷曲酸模叶下的凹槽"
+        }
+      },
+      "segments": {
+        "s1": "谷仓大门还隐在黑暗中，蒂莉用手指揉搓着粉笔，听它吱吱作响。每年夏天，总有人在门上画下一道道白线，每一道都代表一只新诞生的蜻蜓。今年，外公把粉笔传给了她。“只有亲眼看着它第一次飞起来，”外公说，“你才能记下一道。”\n\n朱诺早就到了码头上，正趴在温热的木板上，把鼻子凑到边缘往下瞧。“要是我们一直在上面等，”她小声说，“就什么也瞧不见啦。”\n\n蒂莉在第三块松动的木板旁跪下，木板下藏着一个树瘤孔，只有在蜻蜓破壳的季节才会打开。她伸进两根手指，感觉木板像活板门一样松动了，便一侧身从缝隙里挤了下去，朱诺也手忙脚乱地跟了下去。\n\n她们落到池塘底，身体变得只有蝌蚪那么大。池水像第二层皮肤一样轻柔地托着她们，一根根芦苇在渐渐亮起的天空下像高塔般耸立。四周到处都是细微的动静。蒂莉环顾四周，想找个安全的地方等候。前方，有两个避风的去处格外显眼。",
+        "s2": "朱诺拽了拽蒂莉的衣袖，指向一根芦苇秆。上面紧紧抓着一副长着爪子的空壳“幽灵”，苍白而透明，后背裂开了一道缝，就像崩开的衣缝。“这是什么留下的？”朱诺屏住呼吸，“快看，快看，它还抓得牢牢的呢。”\n\n蒂莉什么也没碰，只是静静看着。突然，身旁的水流晃动起来，一只矮胖的六足幼虫——在现在的她们眼里，这家伙简直像只大狗——顶着和那“幽灵”一模一样的脸，嗖地一下冲了过去。蒂莉一动也不敢动。那小东西尾部一喷水，便猛地钻进绿莹莹的浑水里，只留下一串气泡。\n\n朱诺蹲下身，用小木棍在泥地里画画，把“幽灵”和活幼虫并排画在一起。“长得一模一样，”她慢吞吞地说，“可一个是空壳，一个还在游水。它们是同一个小家伙，还是两个不同的呀？”\n\n那个空壳“幽灵”依然死死抠着芦苇，虽然体内早已空无一物，却抓得无比坚定。这个谜题，也像水草一样悬在她们心头。",
+        "s3": "晨曦给池塘抹上了一层粉红，池水渐渐染成了金色。就在她们眼前，一只活生生的幼虫顺着芦苇往上爬，几条腿拼命抓着秆子。只听咔嚓一声细微的脆响，它的背部裂开了，一只蜻蜓挣扎着抽出身来，翅膀皱巴巴的，像湿透的纸巾一样软塌塌的。\n\n突然，一阵狂风大作，把芦苇吹得剧烈摇晃，就像有人在用力摇晃一根木棍。蒂莉赶紧躲进{watching_spot}。她把双脚踩实，牢牢抓紧，因为现在只要一下猛烈的摇晃，蜻蜓就可能在飞起来前摔下去，那她的记录就只能是零了。她没有去碰它。\n\n蜻蜓挂在半空，不断鼓胀翅膀，让它们一点点舒展开来，阳光也开始晒干翅膀上的水分。风在吹，芦苇在弯。蒂莉紧紧抓着，耐心等待着，看着那对柔软的翅膀慢慢伸展得平平整整。",
+        "s4a": "风突然停了。蜻蜓的翅膀变硬了，在阳光下闪闪发亮，像一层亮晶晶的透明薄膜。它松开芦苇，轻盈地飞向空中。它的第一次飞行正好擦着蒂莉的鼻尖掠过，翅膀发出细微的嗡嗡声，转眼就消失在粼粼水波之上。\n\n她们顺着树瘤孔爬了回去，在码头上变回了原本的大小。蒂莉站在谷仓大门前，手里的粉笔还带着体温。她在木门上郑重地画下了一道长长的白线。身旁的朱诺拍掉手上的泥巴，在一块树皮上完成了她的画：空壳“幽灵”、水里的幼虫、飞翔的蜻蜓，挨个排成一排。\n\n“是同一个小家伙，”朱诺轻声说，“它小时候是水里的幼虫，在水底下长大。然后它爬出水面，蜕掉外皮，空壳就一直抓在植物上。接着，重获新生的蜻蜓展开翅膀，飞向天空。”\n\n蒂莉点了点头。看着深色木门上那道孤零零的粉笔线，这是今年夏天的第一个记号。",
+        "s4b": "风还是赢了。芦苇猛地一晃，蜻蜓一下子跌落到下方宽大的酸模叶上。虽然它稳稳地用脚落了地，但现在还飞不起来。蒂莉放开{watching_spot}，跟着爬了下去。\n\n她没有去碰它，只是蹲在叶子旁，静静看着蜻蜓在避风处鼓胀翅膀。直到阳光把翅膀晒得坚硬，它才慢慢把翅膀完全张开。几个小时后，当蒂莉钻回树瘤孔回家吃午饭时，它在没人看见的地方，悄悄飞上了天空。\n\n谷仓大门上依然空空如也。不过，朱诺用一根荆棘刺，把她画好的树皮画钉在了木门上。画里，空壳“幽灵”、幼虫和飞翔的蜻蜓紧紧连在一起。“这层空壳叫作‘蜕’，”朱诺轻声说出了这个科学名词，“它会一直抓在那里，很久很久都不松手。”\n\n蒂莉把粉笔揣进兜里，留着明天黎明再用。在走回家的路上，路过宁静的池塘，粉笔在口袋里随着脚步轻轻敲着她的腿侧。"
+      },
+      "choice_points": {
+        "c1": "朱诺小声说：“风刮得太厉害了，它的翅膀还软着呢。”蒂莉该怎么办？你说：“守在它身边，一直等到它飞起来。”或者说：“往后退一步，看着它去下面找地方避风。”"
+      },
+      "choice_options": {
+        "c1": [
+          {
+            "say_word": "守在身边",
+            "spoken_sentence": "守在它身边，一直等到它飞起来。",
+            "match_keywords": [
+              "守在",
+              "身边",
+              "等",
+              "飞"
+            ],
+            "label": "留在原地，等风停"
+          },
+          {
+            "say_word": "往后退",
+            "spoken_sentence": "往后退一步，看着它去下面找地方避风。",
+            "match_keywords": [
+              "后退",
+              "退一步",
+              "避风",
+              "下面"
+            ],
+            "label": "退后一步，看着它去下面避风"
+          }
+        ]
+      },
+      "micro_interactions": {
+        "m1": {
+          "prompt": "蒂莉现在变得这么小，需要找个安全的地方观察。她该选哪里呢？你说：“选折断的芦苇岔口吧。”或者说：“选卷曲酸模叶下的凹槽吧。”",
+          "options": [
+            {
+              "spoken_sentence": "选折断的芦苇岔口吧。",
+              "match_keywords": [
+                "折断",
+                "芦苇",
+                "岔口"
+              ],
+              "label": "折断的芦苇岔口",
+              "reaction": "真是个好选择。蒂莉稳稳地躲进折断的芦苇岔口，目不转睛地盯着水面。"
+            },
+            {
+              "spoken_sentence": "选卷曲酸模叶下的凹槽吧。",
+              "match_keywords": [
+                "卷曲",
+                "酸模",
+                "叶子",
+                "凹槽"
+              ],
+              "label": "卷曲酸模叶下的凹槽",
+              "reaction": "真是个好选择。蒂莉稳稳地躲进卷曲酸模叶下的凹槽，目不转睛地盯着水面。"
+            }
+          ]
+        },
+        "m2": {
+          "prompt": "瞧那个紧紧抓着芦苇的空壳“幽灵”，它的背部裂开了一道缝，就像崩开的衣缝。你觉得发生过什么事？你说：“我觉得有什么东西从皮里爬出来了。”或者说：“我觉得有什么东西把皮弄破了。”",
+          "options": [
+            {
+              "spoken_sentence": "我觉得有什么东西从皮里爬出来了。",
+              "match_keywords": [
+                "爬出来",
+                "钻出来",
+                "爬出"
+              ],
+              "label": "有东西爬出来了",
+              "reaction": "猜得真准！继续盯着黎明时的芦苇，看看这道裂开的缝到底意味着什么吧。"
+            },
+            {
+              "spoken_sentence": "我觉得有什么东西把皮弄破了。",
+              "match_keywords": [
+                "弄破",
+                "弄坏",
+                "破了"
+              ],
+              "label": "有东西把皮弄破了",
+              "reaction": "看起来是挺像的。继续盯着黎明时的芦苇，看看这道裂开的缝到底意味着什么吧。"
+            }
+          ]
+        }
+      },
+      "callback_sentences": [
+        {
+          "segment_id": "s3",
+          "slot": "watching_spot",
+          "template": "突然，一阵狂风大作，把芦苇吹得剧烈摇晃，就像有人在用力摇晃一根木棍。蒂莉赶紧躲进{watching_spot}。她把双脚踩实，牢牢抓紧，因为现在只要一下猛烈的摇晃，蜻蜓就可能在飞起来前摔下去，那她的记录就只能是零了。她没有去碰它。",
+          "variants": {
+            "fork of the broken reed": "突然，一阵狂风大作，把芦苇吹得剧烈摇晃，就像有人在用力摇晃一根木棍。蒂莉赶紧躲进折断的芦苇岔口。她把双脚踩实，牢牢抓紧，因为现在只要一下猛烈的摇晃，蜻蜓就可能在飞起来前摔下去，那她的记录就只能是零了。她没有去碰它。",
+            "hollow under the curled dock leaf": "突然，一阵狂风大作，把芦苇吹得剧烈摇晃，就像有人在用力摇晃一根木棍。蒂莉赶紧躲进卷曲酸模叶下的凹槽。她把双脚踩实，牢牢抓紧，因为现在只要一下猛烈的摇晃，蜻蜓就可能在飞起来前摔下去，那她的记录就只能是零了。她没有去碰它。"
+          }
+        },
+        {
+          "segment_id": "s4b",
+          "slot": "watching_spot",
+          "template": "风还是赢了。芦苇猛地一晃，蜻蜓一下子跌落到下方宽大的酸模叶上。虽然它稳稳地用脚落了地，但现在还飞不起来。蒂莉放开{watching_spot}，跟着爬了下去。",
+          "variants": {
+            "fork of the broken reed": "风还是赢了。芦苇猛地一晃，蜻蜓一下子跌落到下方宽大的酸模叶上。虽然它稳稳地用脚落了地，但现在还飞不起来。蒂莉放开折断的芦苇岔口，跟着爬了下去。",
+            "hollow under the curled dock leaf": "风还是赢了。芦苇猛地一晃，蜻蜓一下子跌落到下方宽大的酸模叶上。虽然它稳稳地用脚落了地，但现在还飞不起来。蒂莉放开卷曲酸模叶下的凹槽，跟着爬了下去。"
+          }
+        }
+      ],
+      "translator": "translate=vertex/gemini-3.5-flash, revise=openrouter/deepseek/deepseek-v3.2, date=2026-12-17, fixes=33",
+      "revision_meta": {
+        "date": "2026-12-17",
+        "translate_model": "vertex/gemini-3.5-flash",
+        "revise_model": "openrouter/deepseek/deepseek-v3.2",
+        "issues_fixed": 33
+      }
+    },
+    "hi": {
+      "title": "सुबह की चॉक",
+      "spine": "टिली को दरवाज़े पर चॉक से लकीर खींचने के लिए एक ड्रैगनफ्लाई की सबसे पहली उड़ान देखनी है। इसके लिए उसे केंचुल से लेकर लार्वा और फिर उड़ते हुए जीव तक के सुरागों का पीछा करना होगा।",
+      "slots": {
+        "watching_spot": "टूटे हुए सरकंडे की फांक"
+      },
+      "slot_variants": {
+        "watching_spot": {
+          "fork of the broken reed": "टूटे हुए सरकंडे की फांक",
+          "hollow under the curled dock leaf": "मुड़े हुए चौड़े पत्ते के नीचे की खोखली जगह"
+        }
+      },
+      "segments": {
+        "s1": "खलिहान के दरवाज़े पर अभी अंधेरा ही छाया हुआ था जब टिली ने अपनी उँगलियों के बीच चॉक को रगड़ा। चॉक से हल्की-सी चीं-चीं की आवाज़ हुई। हर साल गर्मियों में कोई न कोई इस दरवाज़े पर सफ़ेद लकीरें खींचता था—हर नए-नवेले ड्रैगनफ्लाई के लिए एक लकीर। इस साल उसके दादाजी ने वह चॉक उसे सौंप दी थी। \"तुम एक तभी गिनना,\" उन्होंने कहा था, \"जब तुम उसे अपनी सबसे पहली उड़ान भरते हुए खुद देख लो।\"\n\nजूनो पहले से ही जेटी पर थी, वह गर्म तख्तों पर पेट के बल लेटी हुई थी और उसकी नाक किनारे से नीचे की तरफ़ झुकी थी। \"अगर हम यहाँ ऊपर ही इंतज़ार करते रहे,\" उसने फुसफुसाकर कहा, \"तो हम कभी किसी चीज़ की शुरुआत नहीं देख पाएँगे।\"\n\nटिली तीसरे ढीले तख्ते के पास घुटनों के बल बैठ गई, जिसके नीचे लकड़ी में एक ऐसा छेद था जो सिर्फ़ ड्रैगनफ्लाई के मौसम में ही खुलता था। उसने अपनी दो उँगलियाँ अंदर डालीं, महसूस किया कि लकड़ी किसी गुप्त दरवाज़े की तरह नीचे की ओर झुक गई, और वह उस दरार से नीचे की तरफ़ सरक गई, और जूनो भी उसके पीछे-पीछे जल्दी से नीचे आ गई।\n\nतालाब की तलहटी पर पहुँचते ही वे नन्हे टैडपोल जितनी छोटी हो गईं। वहाँ पानी ने उन्हें किसी दूसरी त्वचा की तरह सहारा दे रखा था और साफ़ होते आसमान के सामने सरकंडे ऊंचे मीनारों की तरह खड़े थे। हर तरफ़ छोटी-छोटी चीज़ों के सरसराने की आवाज़ें आ रही थीं। टिली ने इंतज़ार करने के लिए किसी सुरक्षित जगह की तलाश में चारों ओर देखा। आगे, दो सुरक्षित जगहें साफ़ दिखाई दे रही थीं।",
+        "s2": "जूनो ने टिली की आस्तीन खींची और सरकंडे के एक तने की तरफ़ इशारा किया। उसे कसकर पकड़े हुए एक खोखला, पंजों वाला भूत जैसा ढांचा था—पीला और एकदम खाली, जिसकी पीठ किसी खुली हुई सिलाई की तरह फटी हुई थी। \"इसे कौन छोड़ गया?\" जूनो ने फुसफुसाते हुए कहा। \"देखो, देखो, देखो, यह अभी भी तने को पकड़े हुए है।\"\n\nटिली ने किसी चीज़ को नहीं छुआ। वह बस देखती रही। तभी उनके पास का पानी हिला, और छह पैरों वाला एक छोटा, मोटा लार्वा उनके पास से तेज़ी से निकला। अब उनके लिए वह लार्वा किसी कुत्ते जितना बड़ा था, और उसका चेहरा बिल्कुल उसी भूत जैसे ढांचे जैसा था। टिली एकदम थम गई। उस जीव ने अपने पिछले हिस्से से पानी की बौछार छोड़ी और हरे रंग के धुंधले पानी में तेज़ी से ओझल हो गया, पीछे बस बुलबुले छोड़ गया।\n\nजूनो घुटनों के बल बैठ गई और एक डंडी से कीचड़ को कुरेदकर चित्र बनाने लगी। उसने उस भूत जैसे ढांचे और ज़िंदा लार्वा को अगल-बगल बनाया। \"एक जैसा चेहरा,\" उसने धीरे से कहा। \"लेकिन एक सिर्फ़ खाली खोल है और दूसरा तैर रहा है। क्या ये दोनों एक ही जीव हैं, या दो अलग-अलग?\"\n\nवह भूत जैसा ढांचा सरकंडे से चिपका रहा, अंदर से एकदम खाली होने के बावजूद वह कसकर पकड़े रहा, और उनका यह सवाल पानी में तैरता रह गया।",
+        "s3": "तालाब के ऊपर सुबह की गुलाबी लाली छा गई और पानी सोने जैसा चमकने लगा। ठीक उनके सामने, एक ज़िंदा लार्वा सरकंडे पर चढ़ने लगा, उसके पैर पकड़ बनाने के लिए हाथ-पैर मार रहे थे। एक हल्की-सी सूखी आवाज़ के साथ उसकी पीठ फट गई, और एक ड्रैगनफ्लाई खुद को बाहर खींच लाया। उसके पंख अभी सिकुड़े हुए थे और गीले कागज़ की तरह बेहद कोमल थे।\n\nतभी तेज़ हवा चलने लगी, जिससे सरकंडा ऐसे हिलने लगा जैसे कोई हाथ से डंडी को ज़ोर-ज़ोर से हिला रहा हो। टिली {watching_spot} में चली गई। उसने अपने पैरों को कसकर जमा लिया और खुद को संभाल लिया, क्योंकि हवा का एक भी तेज़ झोंका ड्रैगनफ्लाई को उड़ने से पहले ही नीचे गिरा सकता था, और उसकी गिनती शून्य ही रह जाती। उसने उसे छुआ नहीं।\n\nड्रैगनफ्लाई वहीं लटका रहा, अपने पंखों को फैलाता रहा, जबकि सूरज की धूप उन्हें सुखाने लगी थी। हवा धक्का दे रही थी। सरकंडा झुक रहा था। टिली वहीं डटी रही और इंतज़ार करती रही, और उन कोमल पंखों को धीरे-धीरे सीधे और चपटे होते हुए देखती रही।",
+        "s4a": "हवा उतनी ही अचानक थम गई जितनी अचानक आई थी। ड्रैगनफ्लाई के पंख अब कड़े हो चुके थे, जो साफ़ और चमकदार पन्नी की तरह रोशनी में चमक रहे थे। उसने सरकंडे से हवा में उड़ान भरी। उसकी पहली उड़ान उसे सीधे टिली की नाक के पास से ले गई, उसके पंख गुनगुना रहे थे, और फिर वह पानी के ऊपर उड़ते हुए ओझल हो गया।\n\nवे वापस उस लकड़ी के छेद से होकर ऊपर आईं और जेटी पर अपने असली आकार में आ गईं। टिली खलिहान के दरवाज़े के सामने खड़ी हो गई, चॉक उसकी हथेली में गर्म महसूस हो रहा था। उसने लकड़ी पर एक लंबी सफ़ेद लकीर खींच दी। उसके पास ही, जूनो ने अपने हाथों से कीचड़ साफ़ किया और पेड़ की छाल के टुकड़े पर अपना चित्र पूरा किया, जिसमें उसने उस भूत जैसे ढांचे, लार्वा और उड़ने वाले ड्रैगनफ्लाई को एक कतार में दिखाया था।\n\n\"एक ही जीव है,\" जूनो ने धीरे से कहा। \"यह पानी के नीचे एक लार्वा के रूप में शुरू होता है, जहाँ यह बड़ा होता है। फिर यह बाहर आता है और अपनी केंचुल को फाड़ देता है, और वह खाली खोल वहीं चिपका रहता है। फिर नया जीव अपने पंखों को फैलाता है और उड़ जाता है।\"\n\nटिली ने सिर हिलाया और अंधेरे दरवाज़े पर अकेली खिंची उस ताज़ा चॉक की लकीर को देखा—इस गर्मी का पहला निशान।",
+        "s4b": "हवा के झोंके जीत गए। सरकंडे को एक ज़ोरदार झटका लगा, और ड्रैगनफ्लाई नीचे एक चौड़े पत्ते पर गिर पड़ा। वह अपने पैरों के बल तो उतरा, पर अभी उड़ने के काबिल नहीं था। टिली ने {watching_spot} को छोड़ दिया और उसके पीछे नीचे उतर आई।\n\nउसने उसे छुआ नहीं। वह बस उस पत्ते के पास दुबक कर बैठ गई और ड्रैगनफ्लाई को उस सुरक्षित जगह पर अपने पंख फैलाते हुए देखती रही। वह धीरे-धीरे उन्हें फैलाता रहा जब तक कि धूप ने उन्हें कड़ा नहीं कर दिया। घंटों बाद, जब वह दोपहर के खाने के लिए वापस छेद से ऊपर आ चुकी थी, तब ड्रैगनफ्लाई ने अपनी पहली उड़ान भरी, जिसे कोई देख नहीं पाया।\n\nखलिहान का दरवाज़ा खाली ही रहा। लेकिन जूनो ने कीचड़ से बने अपने चित्र को एक कांटे की मदद से लकड़ी पर टांग दिया, जिसमें उसने उस भूत जैसे ढांचे, लार्वा और उड़ने वाले जीव को एक साथ जुड़े हुए दिखाया था। \"इस खाली केंचुल को 'एक्सुविया' कहते हैं,\" जूनो ने छोड़ी हुई त्वचा का नाम लेते हुए शांति से कहा। \"यह बस वहीं टिकी रहती है, हमेशा के लिए।\"\n\nटिली ने कल सुबह के लिए चॉक को अपनी जेब में डाल लिया। जब वह शांत तालाब के पास से गुज़रते हुए घर जा रही थी, तो उसे अपनी कमर के पास चॉक के खटकने की आवाज़ महसूस हो रही थी।"
+      },
+      "choice_points": {
+        "c1": "जूनो फुसफुसाती है: हवा सब कुछ हिला रही है और उसके पंख अभी भी बहुत कोमल हैं। टिली को क्या करना चाहिए? कहो: \"उसके पास इंतज़ार करो और उड़ने तक डटे रहो।\" या \"पीछे हट जाओ और उसे नीचे पनाह लेते हुए देखो।\""
+      },
+      "choice_options": {
+        "c1": [
+          {
+            "say_word": "इंतज़ार करो",
+            "spoken_sentence": "उसके पास इंतज़ार करो और उड़ने तक डटे रहो।",
+            "match_keywords": [
+              "इंतज़ार",
+              "डटे"
+            ],
+            "label": "वहीं रुककर बिना छुए हवा के थमने का इंतज़ार करें"
+          },
+          {
+            "say_word": "पीछे हटो",
+            "spoken_sentence": "पीछे हट जाओ और उसे नीचे पनाह लेते हुए देखो।",
+            "match_keywords": [
+              "पीछे",
+              "हट",
+              "पनाह",
+              "नीचे"
+            ],
+            "label": "पीछे हटकर उसे नीचे पनाह लेते हुए देखें"
+          }
+        ]
+      },
+      "micro_interactions": {
+        "m1": {
+          "prompt": "टिली इतनी छोटी है कि उसे देखने के लिए एक सुरक्षित जगह की ज़रूरत है। उसे कौन सी जगह चुननी चाहिए? कहो: \"मुझे लगता है टूटे हुए सरकंडे की फांक को।\" या \"मुझे लगता है मुड़े हुए चौड़े पत्ते के नीचे की खोखली जगह को।\"",
+          "options": [
+            {
+              "spoken_sentence": "मुझे लगता है टूटे हुए सरकंडे की फांक को।",
+              "match_keywords": [
+                "सरकंडे",
+                "फांक"
+              ],
+              "label": "टूटे हुए सरकंडे की फांक",
+              "reaction": "अच्छा चुनाव है। टिली टूटे हुए सरकंडे की फांक में समा गई, एकदम सुरक्षित और स्थिर, और अपनी आँखें पानी पर टिकाए रखीं।"
+            },
+            {
+              "spoken_sentence": "मुझे लगता है मुड़े हुए चौड़े पत्ते के नीचे की खोखली जगह को।",
+              "match_keywords": [
+                "पत्ते",
+                "खोखली",
+                "जगह"
+              ],
+              "label": "मुड़े हुए चौड़े पत्ते के नीचे की खोखली जगह",
+              "reaction": "अच्छा चुनाव है। टिली मुड़े हुए चौड़े पत्ते के नीचे की खोखली जगह में दुबक गई, छिपी हुई और स्थिर, और अपनी आँखें पानी पर टिकाए रखीं।"
+            }
+          ]
+        },
+        "m2": {
+          "prompt": "सरकंडे को पकड़े हुए उस खोखले भूत जैसे ढांचे को देखो, जिसकी पीठ किसी खुली हुई सिलाई की तरह फटी हुई है। तुम्हें क्या लगता है क्या हुआ होगा? कहो: \"मुझे लगता है कि कोई जीव इस केंचुल से बाहर निकल आया।\" या \"मुझे लगता है कि किसी चीज़ ने इस केंचुल को तोड़ दिया।\"",
+          "options": [
+            {
+              "spoken_sentence": "मुझे लगता है कि कोई जीव इस केंचुल से बाहर निकल आया।",
+              "match_keywords": [
+                "बाहर",
+                "निकल"
+              ],
+              "label": "कोई जीव बाहर निकल आया",
+              "reaction": "यह बहुत बढ़िया अंदाज़ा है। सुबह के समय सरकंडे को देखते रहो और देखो कि इस फटी हुई केंचुल का असली मतलब क्या है।"
+            },
+            {
+              "spoken_sentence": "मुझे लगता है कि किसी चीज़ ने इस केंचुल को तोड़ दिया।",
+              "match_keywords": [
+                "तोड़",
+                "दिया"
+              ],
+              "label": "किसी चीज़ ने इसे तोड़ दिया",
+              "reaction": "ऐसा भी लग सकता है। सुबह के समय सरकंडे को देखते रहो और देखो कि इस फटी हुई केंचुल का असली मतलब क्या है।"
+            }
+          ]
+        }
+      },
+      "callback_sentences": [
+        {
+          "segment_id": "s3",
+          "slot": "watching_spot",
+          "template": "तभी तेज़ हवा चलने लगी, जिससे सरकंडा ऐसे हिलने लगा जैसे कोई हाथ से डंडी को ज़ोर-ज़ोर से हिला रहा हो। टिली {watching_spot} में चली गई। उसने अपने पैरों को कसकर जमा लिया और खुद को संभाल लिया, क्योंकि हवा का एक भी तेज़ झोंका ड्रैगनफ्लाई को उड़ने से पहले ही नीचे गिरा सकता था, और उसकी गिनती शून्य ही रह जाती। उसने उसे छुआ नहीं।",
+          "variants": {
+            "fork of the broken reed": "तभी तेज़ हवा चलने लगी, जिससे सरकंडा ऐसे हिलने लगा जैसे कोई हाथ से डंडी को ज़ोर-ज़ोर से हिला रहा हो। टिली टूटे हुए सरकंडे की फांक में चली गई। उसने अपने पैरों को कसकर जमा लिया और खुद को संभाल लिया, क्योंकि हवा का एक भी तेज़ झोंका ड्रैगनफ्लाई को उड़ने से पहले ही नीचे गिरा सकता था, और उसकी गिनती शून्य ही रह जाती। उसने उसे छुआ नहीं।",
+            "hollow under the curled dock leaf": "तभी तेज़ हवा चलने लगी, जिससे सरकंडा ऐसे हिलने लगा जैसे कोई हाथ से डंडी को ज़ोर-ज़ोर से हिला रहा हो। टिली मुड़े हुए चौड़े पत्ते के नीचे की खोखली जगह में चली गई। उसने अपने पैरों को कसकर जमा लिया और खुद को संभाल लिया, क्योंकि हवा का एक भी तेज़ झोंका ड्रैगनफ्लाई को उड़ने से पहले ही नीचे गिरा सकता था, और उसकी गिनती शून्य ही रह जाती। उसने उसे छुआ नहीं।"
+          }
+        },
+        {
+          "segment_id": "s4b",
+          "slot": "watching_spot",
+          "template": "हवा के झोंके जीत गए। सरकंडे को एक ज़ोरदार झटका लगा, और ड्रैगनफ्लाई नीचे एक चौड़े पत्ते पर गिर पड़ा। वह अपने पैरों के बल तो उतरा, पर अभी उड़ने के काबिल नहीं था। टिली ने {watching_spot} को छोड़ दिया और उसके पीछे नीचे उतर आई।",
+          "variants": {
+            "fork of the broken reed": "हवा के झोंके जीत गए। सरकंडे को एक ज़ोरदार झटका लगा, और ड्रैगनफ्लाई नीचे एक चौड़े पत्ते पर गिर पड़ा। वह अपने पैरों के बल तो उतरा, पर अभी उड़ने के काबिल नहीं था। टिली ने टूटे हुए सरकंडे की फांक को छोड़ दिया और उसके पीछे नीचे उतर आई।",
+            "hollow under the curled dock leaf": "हवा के झोंके जीत गए। सरकंडे को एक ज़ोरदार झटका लगा, और ड्रैगनफ्लाई नीचे एक चौड़े पत्ते पर गिर पड़ा। वह अपने पैरों के बल तो उतरा, पर अभी उड़ने के काबिल नहीं था। टिली ने मुड़े हुए चौड़े पत्ते के नीचे की खोखली जगह को छोड़ दिया और उसके पीछे नीचे उतर आई।"
+          }
+        }
+      ],
+      "translator": "translate=vertex/gemini-3.5-flash, revise=vertex/gemini-3.5-flash, date=2026-12-18, fixes=15",
+      "revision_meta": {
+        "date": "2026-12-18",
+        "translate_model": "vertex/gemini-3.5-flash",
+        "revise_model": "vertex/gemini-3.5-flash",
+        "issues_fixed": 15
+      }
+    },
+    "es": {
+      "title": "Marcas de tiza al amanecer",
+      "spine": "Tilly necesita ver el primer vuelo de una libélula para ganarse su marca de tiza, y seguir las pistas desde el fantasma hasta la larva y el insecto volador es la única manera de estar allí cuando suceda.",
+      "slots": {
+        "watching_spot": "la horquilla de la caña rota"
+      },
+      "slot_variants": {
+        "watching_spot": {
+          "fork of the broken reed": "la horquilla de la caña rota",
+          "hollow under the curled dock leaf": "el hueco bajo la hoja de acedera enrollada"
+        }
+      },
+      "segments": {
+        "s1": "La puerta del granero aún estaba a oscuras cuando Tilly frotó la tiza entre sus dedos y sintió cómo rechinaba. Cada verano, alguien marcaba la puerta con líneas blancas, una línea por cada libélula recién nacida, y este año su abuelo le había entregado la tiza. —Solo puedes contar una —le dijo— si la ves emprender su primerísimo vuelo.\n\nJuno ya estaba en el muelle, acostada boca abajo sobre las tablas tibias, asomando la nariz por el borde. —Si nos quedamos aquí arriba esperando —susurró—, nunca veremos empezar nada.\n\nTilly se arrodilló junto a la tercera tabla suelta, la que tenía abajo el agujero de un nudo que solo se abría en la época de las libélulas. Metió dos dedos, sintió que la madera cedía como una trampilla y se deslizó por la abertura, con Juno bajando a toda prisa detrás de ella.\n\nAparecieron en el fondo del estanque, del tamaño de dos renacuajos, donde el agua las sostenía como una segunda piel y las cañas se alzaban altas como torres contra el cielo que empezaba a aclararse. Por todas partes se escuchaba el rumor de cosas diminutas en movimiento. Tilly buscó a su alrededor un lugar seguro para esperar. Al frente, se distinguían claramente dos rincones protegidos.",
+        "s2": "Juno le tiró de la manga a Tilly y señaló el tallo de una caña. Aferrado con fuerza a él había un fantasma hueco con garras, pálido y vacío, con la espalda abierta como una costura rota. —¿Qué habrá dejado eso? —susurró Juno—. ¡Mira, mira, mira, todavía sigue agarrado!\n\nTilly no tocó nada. Solo observó. De pronto, el agua a su lado se agitó, y una larva regordeta de seis patas, que ahora les parecía del tamaño de un perro, pasó como un cohete con la misma cara que el fantasma. Tilly se quedó inmóvil. La criatura expulsó un chorro de agua por detrás y salió disparada hacia la penumbra verde, dejando solo un rastro de burbujas.\n\nJuno se arrodilló y rascó el lodo con una ramita, dibujando al fantasma y a la larva viva uno al lado del otro. —Tienen la misma cara —dijo despacio—. Pero uno es un caparazón vacío y la otra está nadando. ¿Será el mismo animal, o son dos?\n\nEl fantasma siguió sujeto a la caña, aferrándose con fuerza a pesar de estar vacío por dentro, mientras la pregunta flotaba en el agua entre ellas.",
+        "s3": "El amanecer tiñó de rosa el estanque y el agua se volvió dorada. Justo frente a ellas, una larva viva trepó por la caña, buscando de dónde agarrarse con sus patitas. Su espalda se abrió con un crujido seco y una libélula se liberó poco a poco, con las alas arrugadas y tan suaves como papel de seda mojado.\n\nEntonces sopló un viento fuerte que sacudió la caña como una mano agitando una vara. Tilly se acomodó en {watching_spot}. Afirmó bien los pies y se sostuvo con fuerza, porque una sacudida violenta en ese momento podría hacer caer a la libélula antes de que pudiera volar, y su cuenta se quedaría en cero. No la tocó.\n\nLa libélula se quedó allí colgada, extendiendo sus alas cada vez más mientras el sol empezaba a secarlas. El viento soplaba. La caña se doblaba. Tilly se sostuvo y esperó, observando cómo las alas suaves se estiraban lentamente hasta quedar planas.",
+        "s4a": "El viento amainó tan de repente como había llegado. Las alas de la libélula se endurecieron, brillando bajo la luz como papel celofán transparente y crujiente, y se elevó de la caña hacia el aire. Su primer vuelo la llevó justo por delante de la nariz de Tilly, con las alas zumbando, y luego se perdió sobre el agua.\n\nVolvieron a subir por el agujero de la madera, recuperando su tamaño normal en el muelle. Tilly se paró ante la puerta del granero, con la tiza tibia en la mano, y trazó una línea blanca y alta en la madera. A su lado, Juno se limpió el lodo de las manos y terminó su dibujo en un trozo de corteza, mostrando al fantasma, a la larva y a la libélula voladora, todos en fila.\n\n—Es el mismo animal —dijo Juno en voz baja—. Empieza bajo el agua como una larva, donde crece. Luego sale, se le abre la piel y el caparazón vacío se queda ahí agarrado. Después, la nueva libélula extiende bien las alas y vuela.\n\nTilly asintió, contemplando la línea de tiza fresca que destacaba sola en la puerta oscura, la primera marca del verano.",
+        "s4b": "El viento ganó. La caña dio una fuerte sacudida y la libélula cayó sobre una gran hoja de acedera que estaba abajo; aterrizó sobre sus patas, pero aún no podía volar. Tilly dejó {watching_spot} y bajó tras ella.\n\nNo la tocó. Solo se agachó junto a la hoja y observó cómo la libélula extendía sus alas al abrigo del viento, estirándolas despacio hasta que el sol las endureció. Horas más tarde, cuando Tilly ya había vuelto por el agujero para almorzar, la libélula emprendió su primer vuelo sin que nadie la viera.\n\nLa puerta del granero se quedó vacía. Pero Juno sujetó con una espina su dibujo de lodo terminado en la madera, mostrando al fantasma, a la larva y a la libélula voladora, todos unidos. —La piel vacía se llama exuvia —dijo Juno en voz baja, nombrando la piel mudada—. Simplemente se queda ahí agarrada, pase lo que pase.\n\nTilly se guardó la tiza en el bolsillo para el amanecer de mañana, sintiendo cómo tintineaba contra su cadera mientras caminaba a casa pasando junto al estanque silencioso."
+      },
+      "choice_points": {
+        "c1": "Juno susurra: «El viento lo está sacudiendo todo y esas alas todavía están blandas». ¿Qué debería hacer Tilly? Di: «Espera a su lado y sostente hasta que vuele» o «Retrocede y mira cómo busca refugio abajo»."
+      },
+      "choice_options": {
+        "c1": [
+          {
+            "say_word": "Espera",
+            "spoken_sentence": "Espera a su lado y sostente hasta que vuele.",
+            "match_keywords": [
+              "espera",
+              "sostente",
+              "lado"
+            ],
+            "label": "Quedarse allí y esperar a que pase el viento sin tocarla"
+          },
+          {
+            "say_word": "Retrocede",
+            "spoken_sentence": "Retrocede y mira cómo busca refugio abajo.",
+            "match_keywords": [
+              "retrocede",
+              "mira",
+              "refugio",
+              "abajo"
+            ],
+            "label": "Retroceder y ver cómo se refugia abajo"
+          }
+        ]
+      },
+      "micro_interactions": {
+        "m1": {
+          "prompt": "Tilly necesita un lugar seguro desde donde mirar, ahora que es tan pequeña. ¿Cuál debería elegir? Di: «Creo que la horquilla de la caña rota» o «Creo que el hueco bajo la hoja de acedera enrollada».",
+          "options": [
+            {
+              "spoken_sentence": "Creo que la horquilla de la caña rota.",
+              "match_keywords": [
+                "horquilla",
+                "caña",
+                "rota"
+              ],
+              "label": "la horquilla de la caña rota",
+              "reaction": "¡Buena elección! Tilly se acomoda en la horquilla de la caña rota, bien sujeta y firme, y no aparta los ojos del agua."
+            },
+            {
+              "spoken_sentence": "Creo que el hueco bajo la hoja de acedera enrollada.",
+              "match_keywords": [
+                "hueco",
+                "hoja",
+                "acedera",
+                "enrollada"
+              ],
+              "label": "el hueco bajo la hoja de acedera enrollada",
+              "reaction": "¡Buena elección! Tilly se resguarda en el hueco bajo la hoja de acedera enrollada, escondida y firme, y no aparta los ojos del agua."
+            }
+          ]
+        },
+        "m2": {
+          "prompt": "¡Mira ese fantasma hueco agarrado a la caña, con la espalda abierta como una costura rota! ¿Qué crees que pasó? Di: «Creo que algo salió de esa piel» o «Creo que algo rompió la piel».",
+          "options": [
+            {
+              "spoken_sentence": "Creo que algo salió de esa piel.",
+              "match_keywords": [
+                "salió",
+                "piel"
+              ],
+              "label": "algo salió de allí",
+              "reaction": "¡Es una gran sospecha! Sigue observando la caña al amanecer para ver qué significa realmente esa piel abierta."
+            },
+            {
+              "spoken_sentence": "Creo que algo rompió la piel.",
+              "match_keywords": [
+                "rompió",
+                "piel"
+              ],
+              "label": "algo la rompió",
+              "reaction": "¡Podría parecer eso! Sigue observando la caña al amanecer para ver qué significa realmente esa piel abierta."
+            }
+          ]
+        }
+      },
+      "callback_sentences": [
+        {
+          "segment_id": "s3",
+          "slot": "watching_spot",
+          "template": "Entonces sopló un viento fuerte que sacudió la caña como una mano agitando una vara. Tilly se acomodó en {watching_spot}. Afirmó bien los pies y se sostuvo con fuerza, porque una sacudida violenta en ese momento podría hacer caer a la libélula antes de que pudiera volar, y su cuenta se quedaría en cero. No la tocó.",
+          "variants": {
+            "fork of the broken reed": "Entonces sopló un viento fuerte que sacudió la caña como una mano agitando una vara. Tilly se acomodó en la horquilla de la caña rota. Afirmó bien los pies y se sostuvo con fuerza, porque una sacudida violenta en ese momento podría hacer caer a la libélula antes de que pudiera volar, y su cuenta se quedaría en cero. No la tocó.",
+            "hollow under the curled dock leaf": "Entonces sopló un viento fuerte que sacudió la caña como una mano agitando una vara. Tilly se acomodó en el hueco bajo la hoja de acedera enrollada. Afirmó bien los pies y se sostuvo con fuerza, porque una sacudida violenta en ese momento podría hacer caer a la libélula antes de que pudiera volar, y su cuenta se quedaría en cero. No la tocó."
+          }
+        },
+        {
+          "segment_id": "s4b",
+          "slot": "watching_spot",
+          "template": "El viento ganó. La caña dio una fuerte sacudida y la libélula cayó sobre una gran hoja de acedera que estaba abajo; aterrizó sobre sus patas, pero aún no podía volar. Tilly dejó {watching_spot} y bajó tras ella.",
+          "variants": {
+            "fork of the broken reed": "El viento ganó. La caña dio una fuerte sacudida y la libélula cayó sobre una gran hoja de acedera que estaba abajo; aterrizó sobre sus patas, pero aún no podía volar. Tilly dejó la horquilla de la caña rota y bajó tras ella.",
+            "hollow under the curled dock leaf": "El viento ganó. La caña dio una fuerte sacudida y la libélula cayó sobre una gran hoja de acedera que estaba abajo; aterrizó sobre sus patas, pero aún no podía volar. Tilly dejó el hueco bajo la hoja de acedera enrollada y bajó tras ella."
+          }
+        }
+      ],
+      "translator": "translate=vertex/gemini-3.5-flash, revise=vertex/gemini-3.5-flash, date=2026-12-18, fixes=17",
+      "revision_meta": {
+        "date": "2026-12-18",
+        "translate_model": "vertex/gemini-3.5-flash",
+        "revise_model": "vertex/gemini-3.5-flash",
+        "issues_fixed": 17
+      }
+    }
+  },
+  "cover_direction": {
+    "scene": "A newly emerged adult dragonfly with delicate, translucent wings resting on a single vertical green reed directly above its split, hollow nymph shell.",
+    "mood": "Curious, bright, and full of wonder; warm and soft, focusing on the gentle miracle of growth without any scary or cluttered elements.",
+    "topic_only": true,
+    "derived_by": "gemini-3.5-flash-plan-topic-first"
+  }
+}

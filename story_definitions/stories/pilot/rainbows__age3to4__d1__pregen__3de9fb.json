@@ -1114,6 +1114,196 @@
         "revise_model": "openrouter/deepseek/deepseek-v3.2",
         "issues_fixed": 19
       }
+    },
+    "hi": {
+      "title": "सबसे छोटा इंद्रधनुष",
+      "spine": "आसमान का एक फीका पड़ता इंद्रधनुष, घर पर की गई तीन कोशिशें, और आखिरकार एक छोटा सा इंद्रधनुष जो वहीं ठहर गया जहाँ सुकी के अपने हाथों ने उसे बनाया था।",
+      "slots": {
+        "wait_tactic": "धीरे-धीरे गिनती"
+      },
+      "slot_variants": {
+        "wait_tactic": {
+          "slow counting": "धीरे-धीरे गिनती",
+          "puddle watching": "पानी के गड्ढों को निहारना"
+        }
+      },
+      "segments": {
+        "s1": "टप, टप, टप। बाज़ार के चौक पर सुबह की बारिश अभी-अभी थमी थी। चार साल की सुकी, जो किताबों की दुकान के ऊपर रहती थी, दुकान की सीढ़ियों पर खड़ी होकर ऊपर देखने लगी। वहाँ आसमान में एक असली इंद्रधनुष था—छतों के ऊपर झुका हुआ! लाल, संतरी, पीला, हरा, नीला और बैंगनी। \"इसे बारिश की बूंदों और सूरज की रोशनी ने बनाया है,\" सुकी ने बिल्कुल धीरे से कहा।\n\nफिर, धीरे-धीरे वह इंद्रधनुष फीका पड़कर गायब हो गया। सुकी ने अपने होंठ भींच लिए। \"कोई बात नहीं,\" उसने कहा। \"मैं एक छोटा सा इंद्रधनुष बनाऊँगी। यहीं नीचे।\"\n\nवह नाली के पास वाले गहरे गड्ढे से बचकर निकली और बिना फिसलन वाले पत्थरों पर ही पैर रखे। किताबों की दुकान के बाहर पौधों वाले गमले में उसे पानी डालने का एक बड़ा डब्बा और एक छोटी फुहार वाली बोतल मिल गई। ऊपर आसमान में, सूरज एक बादल के पीछे छिपा, और फिर बाहर झाँकने लगा।",
+        "s2": "सबसे पहले, सुकी ने पानी के डब्बे से कोशिश की। मोटी-मोटी बूंदें पत्थरों पर टप-टप-टप गिरीं और गायब हो गईं। कोई रंग नहीं दिखा। एक भी नहीं।\n\nसुकी उकड़ूँ बैठकर ज़मीन पर फैले गीले धब्बे को देखने लगी। \"सारे रंग नीचे गिर गए,\" उसने कहा। \"बहुत भारी थे ना!\" बड़ी बूंदें सीधे नीचे गिर जाती हैं। वे छोटी बूंदों की तरह हवा में तैरती नहीं हैं।\n\nइसलिए उसने दोनों हाथों से फुहार वाली बोतल उठाई और उसे दबाया। फुस्स! नन्हीं-नन्हीं बूंदों का एक बादल हवा में तैरने लगा और वहीं ठहर गया, बिल्कुल हल्की सी साँस की तरह। \"तुम वहाँ हो,\" सुकी धीरे से बुदबुदाई।\n\nऔर ठीक उसी समय एक बादल सूरज के सामने आ गया। पूरा चौक सलेटी हो गया। वह नन्हीं फुहार धुंधली हवा में लटकी रही। न लाल रंग दिखा, न कुछ और। सुकी चुपचाप खड़ी होकर सलेटी आसमान को ताकने लगी।",
+        "s3": "आसमान सलेटी ही रहा। सलेटी ही रहा। इंतज़ार करते हुए सुकी {wait_tactic} करने लगी, और उसका एक हाथ अब भी फुहार वाली बोतल के बटन पर ही था।\n\nतभी—सूरज अचानक बाहर निकल आया। गीले पत्थर फिर से चमक उठे। सुकी ने बोतल उठाई और रोशनी की तरफ एक हल्की सी फुहार छोड़ी। नन्हीं बूंदें हवा में तैरने लगीं। चमक झिलमिला उठी। लेकिन कोई इंद्रधनुष नहीं बना। चमक के सिवा कुछ भी नहीं।\n\n\"अरे, अब बन भी जाओ!\" सुकी ने कहा।\n\nउसने ज़ोर से मुँह बना लिया। पत्थरों पर उसके ठीक सामने उसकी अपनी लंबी, काली परछाईं फैली हुई थी, और यह तो हद ही हो गई। सुकी अपनी ही परछाईं पर पैर पटकने के लिए गोल घूमी—धप, धप! और उसकी फुहार उसके पीछे हवा में चुपचाप तैरती रही।",
+        "s4": "सुकी के पीछे कुछ चमक उठा। हवा में तैरती फुहार जगमगा उठी थी—लाल, संतरी, पीला, हरा, नीला और बैंगनी। एक पूरा का पूरा छोटा सा इंद्रधनुष हवा में लटका हुआ था। सूरज उसकी पीठ के पीछे था, और नन्हीं बूंदें उसके ठीक सामने थीं।\n\n\"अरे वाह!\" सुकी ने धीरे से कहा। \"नमस्ते, छोटे इंद्रधनुष।\"\n\nउसने धीरे से एक कदम बढ़ाया। रंग वहीं रहे। एक और कदम। वे अब भी वहीं थे, उसके पास ही हवा में तैरते हुए।\n\nफिर वह फुहार पत्थरों पर बैठ गई, और वह छोटा सा इंद्रधनुष एक प्यारी सी उबासी की तरह धीरे से सिमट गया। सुकी को बुरा नहीं लगा। अब उसके हाथों को तरीका मालूम हो गया था—फुहार छोड़ो, घूमो, और सूरज को अपनी पीठ के पीछे रखो।\n\nउसने फिर से फुहार वाली बोतल उठाई और {wait_tactic} करने लगी, और आसमान में धूप का अगला टुकड़ा ढूँढने लगी।"
+      },
+      "choice_points": {},
+      "choice_options": {},
+      "micro_interactions": {
+        "m1": {
+          "prompt": "सूरज बार-बार उन तैरते बादलों के पीछे छिप रहा है, और सुकी के दोनों हाथों में चीज़ें हैं पर उसे समझ नहीं आ रहा कि उन्हें कहाँ चलाए। इंतज़ार करते हुए उसे क्या करना चाहिए? कहिए: \"धीरे-धीरे दस तक गिनो।\" या \"पानी के गड्ढों को निहारो।\"",
+          "options": [
+            {
+              "spoken_sentence": "धीरे-धीरे दस तक गिनो।",
+              "match_keywords": [
+                "गिनो",
+                "दस"
+              ],
+              "label": "धीरे-धीरे गिनना",
+              "reaction": "धीरे-धीरे गिनती करना—सुकी इसमें बहुत अच्छी है। वह अपनी पहली कोशिश के लिए पानी का बड़ा डब्बा उठाती है।"
+            },
+            {
+              "spoken_sentence": "पानी के गड्ढों को निहारो।",
+              "match_keywords": [
+                "गड्ढों",
+                "निहारो"
+              ],
+              "label": "पानी के गड्ढे देखना",
+              "reaction": "बहुत बढ़िया तरकीब—जैसे ही सूरज चमकता है, पानी के गड्ढे भी चमक उठते हैं। सुकी अपनी पहली कोशिश के लिए पानी का बड़ा डब्बा उठाती है।"
+            }
+          ]
+        },
+        "m2": {
+          "prompt": "सुकी ने ज़ोर से मुँह बना रखा है और वह पत्थरों पर अपनी ही परछाईं पर पैर पटक रही है। उसे कैसा लग रहा है? कहिए: \"वह बहुत चिढ़ गई है।\" या \"वह हार नहीं मानेगी।\"",
+          "options": [
+            {
+              "spoken_sentence": "वह बहुत चिढ़ गई है।",
+              "match_keywords": [
+                "चिढ़",
+                "गुस्सा"
+              ],
+              "label": "नाराज़",
+              "reaction": "हाँ—दो बार कोशिश करने पर भी इंद्रधनुष न बने, तो कोई भी चिढ़ जाएगा। लेकिन देखो, उसके गोल घूमने से उसके पीछे वाली फुहार का क्या हुआ!"
+            },
+            {
+              "spoken_sentence": "वह हार नहीं मानेगी।",
+              "match_keywords": [
+                "हार",
+                "मानेगी"
+              ],
+              "label": "पक्का इरादा",
+              "reaction": "बिल्कुल सही—चिढ़ने के बाद भी, उसके हाथ में फुहार वाली बोतल अब भी है। और देखो, उसके गोल घूमने से उसके पीछे वाली फुहार का क्या हुआ!"
+            }
+          ]
+        }
+      },
+      "callback_sentences": [
+        {
+          "segment_id": "s3",
+          "slot": "wait_tactic",
+          "template": "आसमान सलेटी ही रहा। सलेटी ही रहा। इंतज़ार करते हुए सुकी {wait_tactic} करने लगी, और उसका एक हाथ अब भी फुहार वाली बोतल के बटन पर ही था।",
+          "variants": {
+            "slow counting": "आसमान सलेटी ही रहा। सलेटी ही रहा। इंतज़ार करते हुए सुकी धीरे-धीरे गिनती करने लगी, और उसका एक हाथ अब भी फुहार वाली बोतल के बटन पर ही था।",
+            "puddle watching": "आसमान सलेटी ही रहा। सलेटी ही रहा। इंतज़ार करते हुए सुकी पानी के गड्ढों को निहारना करने लगी, और उसका एक हाथ अब भी फुहार वाली बोतल के बटन पर ही था।"
+          }
+        },
+        {
+          "segment_id": "s4",
+          "slot": "wait_tactic",
+          "template": "उसने फिर से फुहार वाली बोतल उठाई और {wait_tactic} करने लगी, और आसमान में धूप का अगला टुकड़ा ढूँढने लगी।",
+          "variants": {
+            "slow counting": "उसने फिर से फुहार वाली बोतल उठाई और धीरे-धीरे गिनती करने लगी, और आसमान में धूप का अगला टुकड़ा ढूँढने लगी।",
+            "puddle watching": "उसने फिर से फुहार वाली बोतल उठाई और पानी के गड्ढों को निहारना करने लगी, और आसमान में धूप का अगला टुकड़ा ढूँढने लगी।"
+          }
+        }
+      ],
+      "translator": "translate=vertex/gemini-3.5-flash, revise=vertex/gemini-3.5-flash, date=2026-12-18, fixes=11",
+      "revision_meta": {
+        "date": "2026-12-18",
+        "translate_model": "vertex/gemini-3.5-flash",
+        "revise_model": "vertex/gemini-3.5-flash",
+        "issues_fixed": 11
+      }
+    },
+    "es": {
+      "title": "El arcoíris más pequeñito",
+      "spine": "Un arcoíris desteñido en el cielo, tres intentos con sus propias manos y un pequeño arcoíris que por fin flota justo donde Suki lo creó.",
+      "slots": {
+        "wait_tactic": "juego de contar despacio"
+      },
+      "slot_variants": {
+        "wait_tactic": {
+          "slow counting": "juego de contar despacio",
+          "puddle watching": "juego de mirar charcos"
+        }
+      },
+      "segments": {
+        "s1": "Plip, plip, plip. La lluvia de la mañana acababa de parar sobre la plaza del mercado. Suki, que tenía cuatro años y vivía arriba de la librería, se paró en los escalones de la entrada y miró hacia arriba. Allí estaba: un arcoíris de verdad que cruzaba los techos, rojo, naranja, amarillo, verde, azul y morado. —Las gotitas de lluvia y la luz del sol hicieron eso —dijo Suki, muy bajito.\n\nLuego, poco a poco, el arcoíris se fue borrando hasta desaparecer. Suki apretó los labios. —Bueno —dijo—. Haré uno pequeñito. Aquí abajo.\n\nEsquivó el charco profundo que estaba junto al desagüe y caminó pisando solo los adoquines que no resbalaban. En la jardinera de la entrada de la librería encontró una regadera grande y un rociador de flores pequeñito. Allá arriba, el sol se escondió detrás de una nube y luego volvió a asomarse.",
+        "s2": "Primero, Suki probó con la regadera. Gotas gordas repicaron sobre los adoquines —¡ploc, ploc, ploc!— y desaparecieron. No salió ningún color. Ni uno solo.\n\nSuki se agachó y miró el manchón mojado. —Los colores se cayeron —dijo—. Pesan mucho. Las gotas grandes caen directo hacia abajo. No flotan como las gotitas de lluvia.\n\nAsí que tomó el rociador de flores con las dos manos y lo apretó. ¡Puf! Una nube de gotitas diminutas flotó en el aire, suave como un suspiro. —Ahí estás —susurró Suki.\n\nY justo en ese momento, una nube tapó el sol. Toda la plaza se volvió gris. La pequeña neblina flotaba en el aire gris. Nada de rojo. Nada de nada. Suki se quedó muy quieta y miró el cielo gris.",
+        "s3": "El cielo gris seguía ahí. Y seguía ahí. Suki se entretuvo con el {wait_tactic} mientras esperaba, con una mano todavía en el gatillo del rociador.\n\nDe pronto... ¡el sol volvió a asomarse! Los adoquines mojados brillaron de nuevo. Suki levantó el rociador y lanzó una suave nube hacia la luz. Las gotitas diminutas flotaron. Los destellos brillaron. Pero no apareció ningún arcoíris. Nada más que destellos.\n\n—¡Ay, vamos! —dijo Suki.\n\nHizo un gran puchero. Su propia sombra larga se estiraba, oscura, sobre los adoquines frente a ella, ¡y eso ya era demasiado! Suki dio media vuelta para pisotearla —¡pisotón, pisotón!— mientras la neblina flotaba en silencio en el aire, detrás de ella.",
+        "s4": "Detrás de Suki, algo brilló. La neblina que flotaba se había iluminado: rojo, naranja, amarillo, verde, azul y morado. Un arcoíris entero y pequeñito, flotando en el aire. El sol estaba a su espalda y las gotitas diminutas estaban frente a ella.\n\n—¡Oh! —susurró Suki—. Hola, pequeño arcoíris.\n\nDio un paso despacito. Los colores se quedaron ahí. Otro paso. Seguían allí, flotando a su lado.\n\nLuego, la neblina se posó sobre los adoquines y el pequeño arcoíris se guardó, tan suave como un bostezo. A Suki no le importó. Sus manos ya sabían el camino: ¡puf!, dar la vuelta y el sol a la espalda.\n\nTomó el rociador otra vez y se entretuvo con el {wait_tactic}, mirando el cielo en busca de otro rayito de sol."
+      },
+      "choice_points": {},
+      "choice_options": {},
+      "micro_interactions": {
+        "m1": {
+          "prompt": "El sol se sigue escondiendo detrás de esas nubes viajeras, Suki tiene las manos llenas y no sabe a dónde apuntar. ¡Ayudémosla a esperar! Di: \"Contar despacio hasta diez\" o \"Mirar los charcos para ver el sol\".",
+          "options": [
+            {
+              "spoken_sentence": "Contar despacio hasta diez.",
+              "match_keywords": [
+                "contar",
+                "diez"
+              ],
+              "label": "contar despacito",
+              "reaction": "¡A contar despacio! A Suki se le da muy bien eso. Toma la regadera grande para su primer intento."
+            },
+            {
+              "spoken_sentence": "Mirar los charcos para ver el sol.",
+              "match_keywords": [
+                "mirar",
+                "charcos"
+              ],
+              "label": "mirar los charcos",
+              "reaction": "¡Qué gran idea! Los charcos brillan en cuanto sale el sol. Suki toma la regadera grande para su primer intento."
+            }
+          ]
+        },
+        "m2": {
+          "prompt": "Suki está haciendo un gran puchero y pisotea su propia sombra en los adoquines. ¿Qué estará sintiendo? Di: \"Está muy enojada\" o \"No se va a rendir\".",
+          "options": [
+            {
+              "spoken_sentence": "Está muy enojada.",
+              "match_keywords": [
+                "enojada"
+              ],
+              "label": "enojada",
+              "reaction": "¡Sí! Dos intentos y todavía sin arcoíris... ¡cualquiera se enojaría! Pero mira lo que pasó cuando dio la vuelta. ¡Mira la neblina que dejó atrás!"
+            },
+            {
+              "spoken_sentence": "No se va a rendir.",
+              "match_keywords": [
+                "rendir"
+              ],
+              "label": "decidida",
+              "reaction": "¡Así es! Aunque esté enojada, no suelta su rociador. Y mira lo que pasó cuando dio la vuelta. ¡Mira la neblina que dejó atrás!"
+            }
+          ]
+        }
+      },
+      "callback_sentences": [
+        {
+          "segment_id": "s3",
+          "slot": "wait_tactic",
+          "template": "El cielo gris seguía ahí. Y seguía ahí. Suki se entretuvo con el {wait_tactic} mientras esperaba, con una mano todavía en el gatillo del rociador.",
+          "variants": {
+            "slow counting": "El cielo gris seguía ahí. Y seguía ahí. Suki se entretuvo con el juego de contar despacio mientras esperaba, con una mano todavía en el gatillo del rociador.",
+            "puddle watching": "El cielo gris seguía ahí. Y seguía ahí. Suki se entretuvo con el juego de mirar charcos mientras esperaba, con una mano todavía en el gatillo del rociador."
+          }
+        },
+        {
+          "segment_id": "s4",
+          "slot": "wait_tactic",
+          "template": "Tomó el rociador otra vez y se entretuvo con el {wait_tactic}, mirando el cielo en busca de otro rayito de sol.",
+          "variants": {
+            "slow counting": "Tomó el rociador otra vez y se entretuvo con el juego de contar despacio, mirando el cielo en busca de otro rayito de sol.",
+            "puddle watching": "Tomó el rociador otra vez y se entretuvo con el juego de mirar charcos, mirando el cielo en busca de otro rayito de sol."
+          }
+        }
+      ],
+      "translator": "translate=vertex/gemini-3.5-flash, revise=vertex/gemini-3.5-flash, date=2026-12-18, fixes=17",
+      "revision_meta": {
+        "date": "2026-12-18",
+        "translate_model": "vertex/gemini-3.5-flash",
+        "revise_model": "vertex/gemini-3.5-flash",
+        "issues_fixed": 17
+      }
     }
   },
   "cover_direction": {

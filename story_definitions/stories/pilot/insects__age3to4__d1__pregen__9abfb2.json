@@ -1087,6 +1087,199 @@
         "revise_model": "openrouter/deepseek/deepseek-v3.2",
         "issues_fixed": 23
       }
+    },
+    "hi": {
+      "title": "मुट्ठी भर मद्धम रोशनी",
+      "spine": "बो अपनी हथेलियों में जुगनू की चमक को कैद करना चाहता है, और सीखता है कि रोशनी को थामने का एकमात्र तरीका उसका पीछा छोड़ना और इतना शांत हो जाना है कि वह उस पर भरोसा कर सके।",
+      "slots": {
+        "still_signal": "हल्की-सी गुनगुनाहट करता है"
+      },
+      "slot_variants": {
+        "still_signal": {
+          "one soft hum": "हल्की-सी गुनगुनाहट करता है",
+          "three slow breaths": "तीन बार धीरे-धीरे साँस लेता है"
+        }
+      },
+      "segments": {
+        "s1": "बो बारिश के पानी के एक छोटे-से गड्ढे के पास घुटनों के बल बैठ जाता है। उसकी ठुड्डी पानी को बस छूने ही वाली है। वह चमकदार खोल वाले एक कीड़े को कीचड़ में धीरे-धीरे रेंगते देख रहा है। ऊपर सूखी ज़मीन पर, उसकी बड़ी बहन जूनो किनारे से थोड़ा पीछे बैठकर पहले-पहल चमकने वाले जुगनुओं को गिन रही है। \"एक बार चमका... दो बार चमका...\"\n\nपानी के पौधे यानी जलीय घास, सोडा की तरह सनसना रहे हैं। बो सिकुड़कर मटर के दाने जितना छोटा हो जाता है। वह छोटा-सा गड्ढा एक बड़ी, गहरी और अंधेरी झील बन जाता है, और घास के तिनके पेड़ों जितने ऊँचे हो जाते हैं।\n\nउसके ठीक ऊपर एक हरी-सुनहरी रोशनी धीरे से टिमटिमाती है। फिर दूर से कोई दूसरी रोशनी उसे जवाब देती है। बो अपनी हथेलियों की कटोरी बना लेता है। \"मैं भी एक रोशनी पकड़ना चाहता हूँ।\" जूनो की प्यारी आवाज़ तैरती हुई आती है, \"बो, देखो! ये रोशनियाँ एक-दूसरे को जवाब दे रही हैं!\"",
+        "s2": "बो से अब और इंतज़ार नहीं होता। वह सबसे पास वाली चमकती रोशनी पर झपटता है, पर हाथ में सिर्फ हवा आती है। तभी सारी रोशनियाँ एक साथ बुझ जाती हैं। नन्हे-नन्हे जुगनू घास में नीचे गिर जाते हैं। पूरे मैदान में अंधेरा छा जाता है, और बो बिल्कुल अकेला खड़ा रह जाता है।\n\n\"वे बातें कर रहे हैं,\" जूनो किनारे से धीरे से कहती है। \"टिम, टिम-टिम। जैसे छोटे-छोटे 'नमस्ते' कह रहे हों।\"\n\nबो ठंडी-ठंडी काई पर घुटनों के बल बैठ जाता है। वह अपनी हथेलियों की खाली और खुली कटोरी आगे बढ़ा देता है, और अंधेरे में इंतज़ार करने लगता है।",
+        "s3": "धीरे-धीरे, एक रोशनी वापस आती है। फिर दूसरी। बो के पैर के पास, घास के एक तिनके पर बैठा एक जुगनू अपने पंखों के कड़े खोल को छोटे दरवाजों की तरह उठाता है, अपने कोमल पंख फैलाता है, और ऊपर उड़ जाता है।\n\nबो {still_signal}। एक शांत जुगनू धीरे-से नीचे आकर उसकी खुली हथेलियों में बैठ जाता है। वह रोशनी वहीं टिकी रहती है, हरी-सुनहरी चमकती हुई, और वह ज़रा भी गर्म नहीं लगती।\n\nतभी एक छोटा-सा जुगनू लड़खड़ाता हुआ उसके पैरों के पास गिरता है। वह बहुत जल्दी-जल्दी टिमटिमा रहा है, बिल्कुल अकेला और सबसे अलग ताल में।",
+        "s4": "बो पत्थर की तरह बिल्कुल शांत रहता है। वह {still_signal} और उसकी खुली हथेलियाँ एक छोटे से लाइटहाउस की तरह शांत और प्यारी रोशनी से जगमगा उठती हैं।\n\nवह छोटा-सा जुगनू रेंगकर उसकी उंगली पर चढ़ जाता है। उसका तेज़-तेज़ टिमटिमाना अब धीमा होने लगता है। धीमा... और धीमा... जब तक कि वह मैदान की बाकी शांत रोशनियों से ताल नहीं मिला लेता। फिर वह उड़ जाता है, जवाब देने वाली दूसरी रोशनियों की तरफ।\n\nपानी के पौधे फिर से सनसनाने लगते हैं। बो फिर से बड़ा होकर जूनो के पास आ जाता है। एक असली जुगनू उसकी उंगली पर बैठा है। वह आखिरी बार धीरे से टिमटमाता है, और फिर गर्मियों की सुहानी अंधेरी रात में उड़ जाता है।"
+      },
+      "choice_points": {},
+      "choice_options": {},
+      "micro_interactions": {
+        "m1": {
+          "prompt": "जुगनू बहुत धीरे-धीरे टिमटिमा रहे हैं, और बो चाहता है कि वे उसके पास सुरक्षित महसूस करें। बो को यह दिखाने के लिए क्या करना चाहिए कि वह एक शांत और अच्छा दोस्त है? कहो: \"चलो हल्की-सी गुनगुनाहट करें।\" या \"चलो तीन बार धीरे-धीरे साँस लें।\"",
+          "options": [
+            {
+              "spoken_sentence": "चलो हल्की-सी गुनगुनाहट करें।",
+              "match_keywords": [
+                "गुनगुनाहट",
+                "हल्की"
+              ],
+              "label": "एक हल्की-सी गुनगुनाहट",
+              "reaction": "हल्की-सी गुनगुनाहट, धीमी और मद्धम। सबसे पास वाली रोशनी थोड़ी देर और चमकती रहती है, जैसे वह सुन रही हो।"
+            },
+            {
+              "spoken_sentence": "चलो तीन बार धीरे-धीरे साँस लें।",
+              "match_keywords": [
+                "साँस",
+                "तीन"
+              ],
+              "label": "तीन धीमी साँसें",
+              "reaction": "तीन बार धीरे-धीरे साँसें, अंदर और बाहर। घास का हिलना-डुलना बंद हो जाता है, और सबसे पास वाली रोशनी थोड़ी देर और चमकती रहती है।"
+            }
+          ]
+        },
+        "m2": {
+          "prompt": "बो ने जुगनुओं को पकड़ना चाहा, पर सभी जुगनुओं ने अपनी रोशनियाँ बुझा दीं और वे घास में नीचे गिर गए। तुम्हें क्या लगता है उन्होंने ऐसा क्यों किया? कहो: \"वे डर गए और छिप गए।\" या \"वे छुपन-छुपाई खेल रहे हैं।\"",
+          "options": [
+            {
+              "spoken_sentence": "वे डर गए और छिप गए।",
+              "match_keywords": [
+                "डर",
+                "छिप"
+              ],
+              "label": "डरकर छिप गई है",
+              "reaction": "हाँ, जब तुम बहुत छोटे और चमकने वाले हो, तो किसी बड़ी-सी चीज़ का झपटना डरावना लगता है। घास में छिपकर वे तब तक सुरक्षित रहते हैं जब तक कि सब कुछ फिर से शांत नहीं हो जाता।"
+            },
+            {
+              "spoken_sentence": "वे छुपन-छुपाई खेल रहे हैं।",
+              "match_keywords": [
+                "छुपन",
+                "छुपाई"
+              ],
+              "label": "लुका-छिपी खेल रही है",
+              "reaction": "यह सचमुच छुपन-छुपाई जैसा ही लगता है, जब सारी रोशनियाँ एक साथ बुझ जाती हैं! नीचे अंधेरी घास में वे बीजों की तरह बिल्कुल शांत बैठकर इंतज़ार करते हैं, जब तक कि मैदान में फिर से शांति नहीं छा जाती।"
+            }
+          ]
+        }
+      },
+      "callback_sentences": [
+        {
+          "segment_id": "s3",
+          "slot": "still_signal",
+          "template": "बो {still_signal}। एक शांत जुगनू धीरे-से नीचे आकर उसकी खुली हथेलियों में बैठ जाता है। वह रोशनी वहीं टिकी रहती है, हरी-सुनहरी चमकती हुई, और वह ज़रा भी गर्म नहीं लगती।",
+          "variants": {
+            "one soft hum": "बो हल्की-सी गुनगुनाहट करता है। एक शांत जुगनू धीरे-से नीचे आकर उसकी खुली हथेलियों में बैठ जाता है। वह रोशनी वहीं टिकी रहती है, हरी-सुनहरी चमकती हुई, और वह ज़रा भी गर्म नहीं लगती।",
+            "three slow breaths": "बो तीन बार धीरे-धीरे साँस लेता है। एक शांत जुगनू धीरे-से नीचे आकर उसकी खुली हथेलियों में बैठ जाता है। वह रोशनी वहीं टिकी रहती है, हरी-सुनहरी चमकती हुई, और वह ज़रा भी गर्म नहीं लगती।"
+          }
+        },
+        {
+          "segment_id": "s4",
+          "slot": "still_signal",
+          "template": "बो पत्थर की तरह बिल्कुल शांत रहता है। वह {still_signal} और उसकी खुली हथेलियाँ एक छोटे से लाइटहाउस की तरह शांत और प्यारी रोशनी से जगमगा उठती हैं।",
+          "variants": {
+            "one soft hum": "बो पत्थर की तरह बिल्कुल शांत रहता है। वह हल्की-सी गुनगुनाहट करता है और उसकी खुली हथेलियाँ एक छोटे से लाइटहाउस की तरह शांत और प्यारी रोशनी से जगमगा उठती हैं।",
+            "three slow breaths": "बो पत्थर की तरह बिल्कुल शांत रहता है। वह तीन बार धीरे-धीरे साँस लेता है और उसकी खुली हथेलियाँ एक छोटे से लाइटहाउस की तरह शांत और प्यारी रोशनी से जगमगा उठती हैं।"
+          }
+        }
+      ],
+      "translator": "translate=vertex/gemini-3.5-flash, revise=vertex/gemini-3.5-flash, date=2026-12-18, fixes=9",
+      "revision_meta": {
+        "date": "2026-12-18",
+        "translate_model": "vertex/gemini-3.5-flash",
+        "revise_model": "vertex/gemini-3.5-flash",
+        "issues_fixed": 9
+      }
+    },
+    "es": {
+      "title": "Un puñado de luz lenta",
+      "spine": "Bo quiere atrapar el destello de una luciérnaga en sus manos, y aprende que la única manera de cuidar su luz es dejar de perseguirla y quedarse muy, muy quieto para ganarse su confianza.",
+      "slots": {
+        "still_signal": "un suave tarareo"
+      },
+      "slot_variants": {
+        "still_signal": {
+          "one soft hum": "un suave tarareo",
+          "three slow breaths": "tres respiraciones lentas"
+        }
+      },
+      "segments": {
+        "s1": "Bo se arrodilla junto al charco de lluvia, con la barbilla casi tocando el agua, para ver a un escarabajo arrastrar su caparazón brillante por el lodo. Arriba, en la orilla, su hermana mayor, Juno, se arrodilla un poco más atrás para contar las primeras luciérnagas. \"Un destello... dos destellos...\"\n\nLas plantas del estanque, que crecen bajo el agua, burbujean como un refresco. Bo se encoge hasta quedar del tamaño de un chícharo. El charco se convierte en un gran lago oscuro, y las hierbas crecen altas como árboles.\n\nUna luz verde dorada parpadea sobre él. Despacio. Luego, otra le responde a lo lejos. Bo junta sus manos en forma de cuenco. \"Quiero atrapar una\". La voz de Juno flota, muy suave: \"¡Bo, las luces se están contestando!\"",
+        "s2": "Bo no puede esperar. Se lanza hacia el destello más cercano, con las manos abiertas. ¡Pero solo atrapa aire! De repente, todas las luces se apagan a la vez. Las luciérnagas se dejan caer sobre la hierba. Todo el prado se queda a oscuras y Bo se queda solito.\n\n\"Están hablando\", dice Juno con voz suave desde la orilla. \"Destello, destello-destello. Como si se dijeran hola\".\n\nBo se arrodilla en el musgo fresco. Extiende sus manos como un cuenco, vacías y abiertas, y espera en la oscuridad.",
+        "s3": "Poco a poco, una luz regresa. Luego otra. Cerca del pie de Bo, una luciérnaga posada en una ramita de hierba levanta sus alitas duras como si fueran puertecitas, abre sus alas suaves y se eleva flotando.\n\nBo hace {still_signal}. Una luciérnaga baja flotando y se posa en sus manos en forma de cuenco. La luz se queda allí, brillando de color verde dorado, y no está nada caliente.\n\nDe pronto, una luciérnaga pequeñita cae dando tumbos cerca de sus pies, parpadeando rápido-rápido-rápido, solita y a destiempo.",
+        "s4": "Bo se queda quieto como una roca. Hace {still_signal}, y sus manos brillan con una luz suave y constante, como un faro pequeñito.\n\nLa luciérnaga pequeñita se sube a su dedo. Su parpadeo rápido se va haciendo más lento. Despacio... despacio... hasta que brilla al mismo ritmo que las tranquilas luces del prado. Luego vuela alto, hacia las luces que le responden.\n\nLas plantas del estanque vuelven a burbujear. Bo vuelve a ser grande junto a Juno. Una luciérnaga de verdad descansa en su nudillo. Brilla una última vez, despacio, y se va flotando en la suave oscuridad del verano."
+      },
+      "choice_points": {},
+      "choice_options": {},
+      "micro_interactions": {
+        "m1": {
+          "prompt": "Las luciérnagas parpadean muy despacio y Bo quiere que se sientan seguras a su lado. ¿Qué puede hacer Bo para demostrar que es un amigo tranquilo y silencioso? Di: \"Hagamos un suave tarareo\" o \"Respiremos tres veces despacio\".",
+          "options": [
+            {
+              "spoken_sentence": "Hagamos un suave tarareo.",
+              "match_keywords": [
+                "tarareo",
+                "suave"
+              ],
+              "label": "un suave tarareo",
+              "reaction": "Un suave tarareo, bajito y lento. El destello más cercano se queda encendido un poco más de tiempo, como si estuviera escuchando."
+            },
+            {
+              "spoken_sentence": "Respiremos tres veces despacio.",
+              "match_keywords": [
+                "respiremos",
+                "tres",
+                "despacio"
+              ],
+              "label": "tres respiraciones lentas",
+              "reaction": "Tres respiraciones lentas, hacia adentro y hacia afuera. La hierba deja de moverse y el destello más cercano se queda encendido un poco más de tiempo."
+            }
+          ]
+        },
+        "m2": {
+          "prompt": "Bo intentó atraparlas, y todas las luciérnagas apagaron sus luces y se dejaron caer en la hierba. ¿Por qué crees que hicieron eso? Di: \"Se asustaron y se escondieron\" o \"Están jugando a las escondidas\".",
+          "options": [
+            {
+              "spoken_sentence": "Se asustaron y se escondieron.",
+              "match_keywords": [
+                "asustaron",
+                "escondieron"
+              ],
+              "label": "asustadas y escondidas",
+              "reaction": "Sí, una sombra grande que se mueve rápido da mucho miedo cuando eres pequeñito y brillante. Esconderse en la hierba las mantiene a salvo hasta que todo vuelve a estar en calma."
+            },
+            {
+              "spoken_sentence": "Están jugando a las escondidas.",
+              "match_keywords": [
+                "jugando",
+                "escondidas"
+              ],
+              "label": "a las escondidas",
+              "reaction": "¡De verdad parece que juegan a las escondidas con tantas luces apagándose a la vez! Esperan abajo, en la hierba oscura, tan quietas como semillitas, hasta que el prado se siente tranquilo otra vez."
+            }
+          ]
+        }
+      },
+      "callback_sentences": [
+        {
+          "segment_id": "s3",
+          "slot": "still_signal",
+          "template": "Bo hace {still_signal}. Una luciérnaga baja flotando y se posa en sus manos en forma de cuenco. La luz se queda allí, brillando de color verde dorado, y no está nada caliente.",
+          "variants": {
+            "one soft hum": "Bo hace un suave tarareo. Una luciérnaga baja flotando y se posa en sus manos en forma de cuenco. La luz se queda allí, brillando de color verde dorado, y no está nada caliente.",
+            "three slow breaths": "Bo hace tres respiraciones lentas. Una luciérnaga baja flotando y se posa en sus manos en forma de cuenco. La luz se queda allí, brillando de color verde dorado, y no está nada caliente."
+          }
+        },
+        {
+          "segment_id": "s4",
+          "slot": "still_signal",
+          "template": "Bo se queda quieto como una roca. Hace {still_signal}, y sus manos brillan con una luz suave y constante, como un faro pequeñito.",
+          "variants": {
+            "one soft hum": "Bo se queda quieto como una roca. Hace un suave tarareo, y sus manos brillan con una luz suave y constante, como un faro pequeñito.",
+            "three slow breaths": "Bo se queda quieto como una roca. Hace tres respiraciones lentas, y sus manos brillan con una luz suave y constante, como un faro pequeñito."
+          }
+        }
+      ],
+      "translator": "translate=vertex/gemini-3.5-flash, revise=vertex/gemini-3.5-flash, date=2026-12-18, fixes=12",
+      "revision_meta": {
+        "date": "2026-12-18",
+        "translate_model": "vertex/gemini-3.5-flash",
+        "revise_model": "vertex/gemini-3.5-flash",
+        "issues_fixed": 12
+      }
     }
   },
   "cover_direction": {

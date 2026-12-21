@@ -116,7 +116,7 @@ def mp3_format(bit_rate: int) -> dict[str, Any]:
 # of a new language would train you to ignore this warning, which is worse
 # than not having it. Add a language once you have a few hundred clips to
 # take a median from.
-EXPECTED_BYTES_PER_CHAR = {"en": 850, "es": 900, "hi": 1250}
+EXPECTED_BYTES_PER_CHAR = {"en": 850, "es": 900, "bg": 950, "hi": 1250, "ja": 2600}
 SILENT_TAIL_RATIO = 1.8
 # Short clips carry proportionally more mp3 header, so the ratio is only
 # meaningful once there is real speech in the file.

@@ -1,0 +1,1468 @@
+{
+  "id": "story.planets.age5to6.d1.pregen.1f1721",
+  "title": "Saturn's Bell",
+  "age_band": "5-6",
+  "topics": {
+    "knowledge_domain": "knowledge_domain.planets",
+    "sel_theme": null,
+    "value_lesson": null,
+    "story_element": null,
+    "secondary": []
+  },
+  "pattern": "journey",
+  "teller": "named_hero",
+  "tone": {
+    "dominant": "curious_wonder",
+    "accent": "big_adventure"
+  },
+  "spine": "A parcel ride to Saturn's rings becomes the story of one perfect piece of ice Bo longs to keep and must give back.",
+  "shape": "single_branch",
+  "slots": {
+    "ring_sound": {
+      "role": "the sound Bo decides to listen for to find his special piece of ring ice",
+      "kind": "playthrough",
+      "ask_child": false,
+      "default": "deep bong",
+      "allowed_values": [
+        "deep bong",
+        "bright ting"
+      ]
+    }
+  },
+  "start_segment": "s1",
+  "segments": [
+    {
+      "id": "s1",
+      "text": "In the garden, the evening sky made a little cracking sound, like a sticker peeling off a page. Bo looked up from the grass. A corner of the dark blue sky was lifting, curling back, and behind it shone a deep, starry black.\n\nDown floated a small, round star, no bigger than a wheelbarrow, humming as it came. It had a flat top, and strapped on the top was a brown paper parcel. \"Parcel for Saturn's rings,\" the star said, in a windy little voice. \"Hop on. We must get there before the icy seal melts. Quick!\"\n\nBo grabbed his wooden spoon from the grass and climbed aboard. The star felt warm and buzzy under his feet. \"Wait for me!\" called Hal, who had been fixing the garden gate, and he scrambled up behind just as the star lifted.\n\nThey whooshed up past the roof, past the pale round Moon. Wind rushed in Bo's ears. He held his spoon up high, ready. Somewhere out in that big quiet sky was a sound with his name on it. \"I'm going to find it,\" he said. \"And I'm keeping it.\"",
+      "next": {
+        "kind": "segment",
+        "id": "s2"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "The star tipped and whooshed. Past rusty little Mars, the red planet, they went, a small red dot of a world. Past enormous Jupiter, striped like a humbug, so big that Bo tipped his head right back to see the top of it.\n\n\"Where will we land on Saturn?\" Bo asked.\n\n\"Nowhere,\" Hal said slowly. \"There's no hard ground on Saturn. It's so light for its size it would float in a bathtub, like your duck.\"\n\nBo's eyes went round. A bath-toy planet! But the star was going too slowly for him. He lifted his spoon and drummed a hurry-up rhythm on the star's shell. Tap-a-tap-a-tap! The star shuddered. It tilted. The parcel's strap slipped loose, and the parcel slid toward the edge.\n\nHal froze. His route plan was broken, and he just stood there, staring, stuck.\n\nBo didn't stop. He stretched out his spoon, hooked the strap with the handle, and pulled. The parcel bumped back safe. Ahead of them, gleaming, rose the wide, shining rings of Saturn.",
+      "next": {
+        "kind": "segment",
+        "id": "s3"
+      }
+    },
+    {
+      "id": "s3",
+      "text": "The star settled at the edge of the rings. Above them the stars smeared into long streaks, because Saturn was spinning so fast. One whole day there lasted only about ten hours, and Bo could feel the star turning with Saturn's rings, quick and dizzy.\n\nUp close, the shining band was not one smooth thing at all. It was millions and millions of chunks of ice, tumbling and bumping and bouncing off each other. Bo leaned out and tapped them with his spoon. Clink. Clonk. Ting.\n\nThen one round, smooth piece answered his tap with a {ring_sound}. It was the most wonderful sound Bo had ever heard. \"Mine,\" he whispered. Quick as anything, he slipped the round piece into his pocket.\n\nThe ring near them sagged. Chunks of ice scattered and drifted apart, like beads off a broken string. The deep note of the ring went thin and wobbly. Hal stared at the gap. \"Look at that sag,\" he said quietly, and he could not move.",
+      "next": {
+        "kind": "choice",
+        "id": "c1"
+      }
+    },
+    {
+      "id": "s4a",
+      "text": "Bo put his hand in his pocket. The piece of ice was heavy and cold. He pulled it out and held it near the gap, and he listened to the chunks beside the hole. Clink. Clonk. They were jagged, with flat sides and corners. He turned his piece round and round in his fingers until its edges matched theirs.\n\nThen, with his own hands, he slid the piece home into the gap. The spinning ring gave a gentle pull, and the moving chunks tucked it tight, snug as a tooth back in a mouth. The sag lifted. The beads were back on their string.\n\nOut over the rings rolled the sound they had picked. Deep and round and whole again. Hal let out a long, slow breath. \"Deliver the parcel,\" Bo said, and the star set it gently on the ring's edge, its icy seal still holding.\n\nAll the way home, the sky sealed up behind them. In the garden, Bo tapped the gate with his spoon. Clonk. A loose sound. He tapped the gatepost. Tok. A held-together sound. He stood listening to the two of them, one after the other, in the dark.",
+      "next": null
+    },
+    {
+      "id": "s4b",
+      "text": "The gap was drifting, sliding slowly out of reach. Bo pulled the cold, heavy piece from his pocket. He opened his fingers wide and gave it back to the moving ring.\n\nThe piece bumped off one chunk of ice. It bounced off another. Bo held his breath. Then the spinning stream of ice gathered the piece up and carried it along, round and round, until it settled snugly into the gap. The sag lifted. The ring pulled itself tight, all without a drop of glue or a bit of string.\n\nThe sound they had picked mended and rolled out over the rings, whole again. Hal let out a long, slow breath. \"Off it goes,\" Bo said, and the star set the parcel gently on the ring's edge, its icy seal still holding.\n\nAll the way home, the sky sealed up behind them. Bo tapped the star's round shell with his spoon. Bom. A spinning sound, a held-together sound. He tapped it once more and listened to it hum under his hand all the way down to the garden.",
+      "next": null
+    }
+  ],
+  "choice_points": [
+    {
+      "id": "c1",
+      "rejoins": false,
+      "question": "Hal crouches by the wobbling ring and says, slow, \"The piece has to go back. How, do you think?\" Should Bo fit the ice into the gap himself? Say: \"Bo should fit it into the gap.\" Or let the moving ring carry it home? Say: \"Bo should let the ring take it.\"",
+      "options": [
+        {
+          "say_word": "Fit it",
+          "spoken_sentence": "Bo should fit it into the gap.",
+          "match_keywords": [
+            "fit",
+            "gap"
+          ],
+          "label": "Bo places the ice back into the gap himself",
+          "tone_lean": "bold",
+          "curiosity_lean": "how_it_works",
+          "next_segment": "s4a",
+          "sets_slots": {}
+        },
+        {
+          "say_word": "Let go",
+          "spoken_sentence": "Bo should let the ring take it.",
+          "match_keywords": [
+            "let",
+            "ring"
+          ],
+          "label": "Bo releases the ice into the moving ring",
+          "tone_lean": "gentle",
+          "curiosity_lean": "just_experience",
+          "next_segment": "s4b",
+          "sets_slots": {}
+        }
+      ]
+    }
+  ],
+  "micro_interactions": [
+    {
+      "id": "m1",
+      "after_segment": "s1",
+      "kind": "functional_callback",
+      "prompt": "Bo's spoon is lifted high, the wind is rushing, and the whole big sky is quiet and waiting. What sound should he listen for out there? Say: \"Bo should listen for a deep bong.\" or \"Bo should listen for a bright ting.\"",
+      "options": [
+        {
+          "spoken_sentence": "Bo should listen for a deep bong.",
+          "match_keywords": [
+            "deep",
+            "bong"
+          ],
+          "label": "a deep bong",
+          "sets_slots": {
+            "ring_sound": "deep bong"
+          },
+          "scout_signal": null,
+          "reaction": "'A deep bong,' Bo whispers. Somewhere out there, something round and cold is waiting to answer."
+        },
+        {
+          "spoken_sentence": "Bo should listen for a bright ting.",
+          "match_keywords": [
+            "bright",
+            "ting"
+          ],
+          "label": "a bright ting",
+          "sets_slots": {
+            "ring_sound": "bright ting"
+          },
+          "scout_signal": null,
+          "reaction": "'A bright ting!' Bo decides. Somewhere out there, something small and shiny is waiting to answer."
+        }
+      ],
+      "prompt_draft": "Bo's spoon is lifted, ready for the big quiet sky. What sound should he listen for out here? Say: 'Bo should listen for a deep bong.' or 'Bo should listen for a bright ting.'"
+    },
+    {
+      "id": "m2",
+      "after_segment": "s2",
+      "kind": "developmental_probe",
+      "prompt": "The parcel is safe, but the wobble started with Bo's hurry-up drumming, and now there's a funny little knot in his belly. What should Bo do? Say: \"Bo should say his drumming did it.\" or \"Bo should sit quiet and hold his spoon.\"",
+      "options": [
+        {
+          "spoken_sentence": "Bo should say his drumming did it.",
+          "match_keywords": [
+            "drumming",
+            "say"
+          ],
+          "label": "Bo owns up out loud",
+          "sets_slots": {},
+          "scout_signal": "owns the mistake aloud",
+          "reaction": "Bo's voice comes out small: 'My drumming did that.' Hal just nods once, and the knot in Bo's belly loosens."
+        },
+        {
+          "spoken_sentence": "Bo should sit quiet and hold his spoon.",
+          "match_keywords": [
+            "quiet",
+            "spoon"
+          ],
+          "label": "Bo goes quiet for now",
+          "sets_slots": {},
+          "scout_signal": "goes quiet after the mistake",
+          "reaction": "Bo holds his spoon tight and says nothing yet. Hal's hand rests warm on his shoulder, and the quiet feels all right for now."
+        }
+      ],
+      "developmental_domain": "mistake_repair",
+      "erikson_stage": "initiative_vs_guilt",
+      "prompt_draft": "The parcel is safe, but the wobble started with Bo's hurry-up drumming, and Bo has a funny little knot in his belly. What should Bo do now? Say: 'Bo should say his drumming did it.' or 'Bo should sit quiet and hold his spoon.'"
+    }
+  ],
+  "callback_sentences": [
+    {
+      "segment_id": "s3",
+      "slot": "ring_sound",
+      "template": "Then one round, smooth piece answered his tap with a {ring_sound}.",
+      "variants": {
+        "deep bong": "Then one round, smooth piece answered his tap with a deep bong.",
+        "bright ting": "Then one round, smooth piece answered his tap with a bright ting."
+      }
+    }
+  ],
+  "status": "draft",
+  "build_record": {
+    "request": {
+      "topic": "knowledge_domain.planets",
+      "topic_tier": "curriculum",
+      "parent_topic": null,
+      "age_band": "5-6",
+      "age": 5,
+      "shape": "single_branch",
+      "include_micro_interactions": true,
+      "family_context": "none — library story for everyone",
+      "seed": 96
+    },
+    "prompt_version": "segment_writing_v3.5+plan_once_v7e",
+    "pattern_choice": {
+      "chosen": "journey",
+      "why": "plan-once: A delivery ride from the garden to Saturn lets the movement itself be the plot, with each passing planet a stranger marvel on the way.",
+      "backup": "journey",
+      "candidates": []
+    },
+    "tone_choice": {
+      "chosen": {
+        "dominant": "curious_wonder",
+        "accent": "big_adventure"
+      },
+      "accent_carrier": "the little delivery star, all whoosh and wind and tilting speed between the planets",
+      "why": "house world tone (curious_wonder)"
+    },
+    "teller_choice": {
+      "chosen": "named_hero",
+      "why": "chosen by the planner in the plan-once call, from the tellers the cast allows: ['named_hero']"
+    },
+    "value_decision": {
+      "included": false
+    },
+    "cast": [
+      {
+        "id": "bo",
+        "role_in_story": "The lead: climbs onto the delivery star with his wooden spoon, taps everything he passes, and pockets the piece of ring ice he cannot resist.",
+        "want_here": "To find the best sound in the sky and keep the round bell-piece of ring ice for his own pocket.",
+        "function": "the_lead",
+        "enters_in": "s1"
+      },
+      {
+        "id": "hal",
+        "role_in_story": "Bo's father: scrambles aboard to keep Bo safe, carries the delivery route plan, freezes when plans break, and asks the question at the climax.",
+        "want_here": "To get the parcel delivered to Saturn's rings exactly on route, before the orbit turns too far.",
+        "function": "asks_the_choice",
+        "enters_in": "s1"
+      }
+    ],
+    "materials": {
+      "selected": [
+        "Saturn is so light for its size that it would float in water, if a bathtub big enough existed (moment: s2 — as Saturn rises ahead, Bo asks where the star will land, and Hal explains there is no hard ground, the planet would bob like a bath toy).",
+        "Saturn's rings are made of millions of chunks of ice that bump and bounce against each other (moment: s3 — the star settles at the ring's edge and Bo sees the shining band is really countless tumbling pieces, and taps them with his spoon).",
+        "Saturn spins so fast that one day there lasts only about ten hours (moment: s3 — as the stars smear into dizzy streaks above the ring, Bo feels how quickly Saturn turns beneath them).",
+        "The rings stay up without glue or string because everything in them pulls gently and spins together (moment: s4a/s4b — when the piece goes back, Bo watches the moving ring tuck it tight and the sag lift)."
+      ],
+      "gathered_but_unused": []
+    },
+    "safety_beat": "not needed: setting is not a real place a child could stand in",
+    "motif": "a tap, and the note that answers back",
+    "shelf_at_build_time": [
+      {
+        "story_id": "story.planets.age5to6.d1.authored.77f8a6",
+        "title": "The Night the Telescope Opened",
+        "pattern": "journey",
+        "teller": "we_adventure",
+        "tone_dominant": "curious_wonder",
+        "tone_accent": null,
+        "cast": [],
+        "soul": null
+      },
+      {
+        "story_id": "story.planets.age7to8.d1.pregen.b0fff9",
+        "title": "The Sun-Far Express",
+        "pattern": "journey",
+        "teller": "named_hero",
+        "tone_dominant": "cozy",
+        "tone_accent": null,
+        "cast": [],
+        "soul": null
+      },
+      {
+        "story_id": "story.planets.age9to10.d1.pregen.c6d86b",
+        "title": "The Long Way to Neptune",
+        "pattern": "journey",
+        "teller": "named_hero",
+        "tone_dominant": "cozy",
+        "tone_accent": null,
+        "cast": [],
+        "soul": null
+      }
+    ],
+    "authored_by": "generated by plan-once (one planning call) + the pipeline's prose stages (storytelling.generation.plan_once)",
+    "polish_pass": {
+      "applied": false,
+      "reason": "polish disabled in config",
+      "drafts_before_polish": {
+        "s1": "In the garden, the evening sky made a little cracking sound, like a sticker peeling off a page. Bo looked up from the grass. A corner of the dark blue sky was lifting, curling back, and behind it shone a deep, starry black.\n\nDown floated a small, round star, no bigger than a wheelbarrow, humming as it came. It had a flat top, and strapped on the top was a brown paper parcel. \"Parcel for Saturn's rings,\" the star said, in a windy little voice. \"Hop on. We must get there before the icy seal melts. Quick!\"\n\nBo grabbed his wooden spoon from the grass and climbed aboard. The star felt warm and buzzy under his feet. \"Wait for me!\" called Hal, who had been fixing the garden gate, and he scrambled up behind just as the star lifted.\n\nThey whooshed up past the roof, past the pale round Moon. Wind rushed in Bo's ears. He held his spoon up high, ready. Somewhere out in that big quiet sky was a sound with his name on it. \"I'm going to find it,\" he said. \"And I'm keeping it.\"",
+        "s2": "The star tipped and whooshed. Past rusty little Mars they went, a small red dot of a world. Past enormous Jupiter, striped like a humbug, so big that Bo tipped his head right back to see the top of it.\n\n\"Where will we land on Saturn?\" Bo asked.\n\n\"Nowhere,\" Hal said slowly. \"There's no hard ground on Saturn. It's so light for its size it would float in a bathtub, like your duck.\"\n\nBo's eyes went round. A bath-toy planet! But the star was going too slowly for him. He lifted his spoon and drummed a hurry-up rhythm on the star's shell. Tap-a-tap-a-tap! The star shuddered. It tilted. The parcel's strap slipped loose, and the parcel slid toward the edge.\n\nHal froze. His route plan was broken, and he just stood there, staring, stuck.\n\nBo didn't stop. He stretched out his spoon, hooked the strap with the handle, and pulled. The parcel bumped back safe. Ahead of them, gleaming, rose the wide, shining rings of Saturn.",
+        "s3": "The star settled at the edge of the rings. Above them the stars smeared into long streaks, because Saturn was spinning so fast. One whole day there lasted only about ten hours, and Bo could feel the great planet turning under his feet, quick and dizzy.\n\nUp close, the shining band was not one smooth thing at all. It was millions and millions of chunks of ice, tumbling and bumping and bouncing off each other. Bo leaned out and tapped them with his spoon. Clink. Clonk. Ting.\n\nThen one round, smooth piece answered his tap with a {ring_sound}. It was the most wonderful sound Bo had ever heard. \"Mine,\" he whispered. Quick as anything, he slipped the round piece into his pocket.\n\nThe ring near them sagged. Chunks of ice scattered and drifted apart, like beads off a broken string. The deep note of the ring went thin and wobbly. Hal stared at the gap. \"Look at that lean,\" he said quietly, and he could not move.",
+        "s4a": "Bo put his hand in his pocket. The piece of ice was heavy and cold. He pulled it out and held it near the gap, and he listened to the chunks beside the hole. Clink. Clonk. They were jagged, with flat sides and corners. He turned his piece round and round in his fingers until its edges matched theirs.\n\nThen, with his own hands, he slid the piece home into the gap. The spinning ring gave a gentle pull, and the moving chunks tucked it tight, snug as a tooth back in a mouth. The sag lifted. The beads were back on their string.\n\nOut over the rings rolled the sound they had picked. Deep and round and whole again. Hal let out a long, slow breath. \"Deliver the parcel,\" Bo said, and the star set it gently on the ring's edge, its icy seal still holding.\n\nAll the way home, the sky sealed up behind them. In the garden, Bo tapped the gate with his spoon. Clonk. A loose sound. He tapped the gatepost. Tok. A held-together sound. He stood listening to the two of them, one after the other, in the dark.",
+        "s4b": "The gap was drifting, sliding slowly out of reach. Bo pulled the cold, heavy piece from his pocket. He opened his fingers wide and gave it back to the moving ring.\n\nThe piece bumped off one chunk of ice. It bounced off another. Bo held his breath. Then the spinning stream of ice gathered the piece up and carried it along, round and round, until it settled snugly into the gap. The sag lifted. The ring pulled itself tight, all without a drop of glue or a bit of string.\n\nThe note mended and rolled out over the rings, the sound they had picked, whole again. Hal let out a long, slow breath. \"Off it goes,\" Bo said, and the star set the parcel gently on the ring's edge, its icy seal still holding.\n\nAll the way home, the sky sealed up behind them. Bo tapped the star's round shell with his spoon. Bom. A spinning sound, a held-together sound. He tapped it once more and listened to it hum under his hand all the way down to the garden."
+      }
+    },
+    "read_through": null,
+    "revision": {
+      "order": [
+        "facts",
+        "hard_words",
+        "sound"
+      ],
+      "not_in_story_before": [],
+      "uncommon_nominated": [
+        "starry",
+        "wheelbarrow",
+        "buzzy",
+        "whooshed",
+        "humbug",
+        "shuddered",
+        "gleaming",
+        "clink",
+        "wobbly",
+        "jagged",
+        "snug",
+        "gatepost",
+        "tok",
+        "snugly"
+      ],
+      "proper_nouns_nominated": [
+        "Saturn's",
+        "Bo's",
+        "And I'm",
+        "Mars",
+        "Jupiter",
+        "Saturn",
+        "Clonk"
+      ],
+      "keep_names": [
+        "Bo",
+        "Hal"
+      ],
+      "topic_words": [
+        "bathtub",
+        "bump",
+        "chunks",
+        "constellations",
+        "countless",
+        "dizzy",
+        "float",
+        "glimpse",
+        "glue",
+        "jupiter",
+        "neighbours",
+        "neptune",
+        "saturn",
+        "saturn's",
+        "smear",
+        "spoon",
+        "tuck",
+        "tumbling",
+        "venus"
+      ],
+      "before": {
+        "s1": "In the garden, the evening sky made a little cracking sound, like a sticker peeling off a page. Bo looked up from the grass. A corner of the dark blue sky was lifting, curling back, and behind it shone a deep, starry black.\n\nDown floated a small, round star, no bigger than a wheelbarrow, humming as it came. It had a flat top, and strapped on the top was a brown paper parcel. \"Parcel for Saturn's rings,\" the star said, in a windy little voice. \"Hop on. We must get there before the icy seal melts. Quick!\"\n\nBo grabbed his wooden spoon from the grass and climbed aboard. The star felt warm and buzzy under his feet. \"Wait for me!\" called Hal, who had been fixing the garden gate, and he scrambled up behind just as the star lifted.\n\nThey whooshed up past the roof, past the pale round Moon. Wind rushed in Bo's ears. He held his spoon up high, ready. Somewhere out in that big quiet sky was a sound with his name on it. \"I'm going to find it,\" he said. \"And I'm keeping it.\"",
+        "s2": "The star tipped and whooshed. Past rusty little Mars they went, a small red dot of a world. Past enormous Jupiter, striped like a humbug, so big that Bo tipped his head right back to see the top of it.\n\n\"Where will we land on Saturn?\" Bo asked.\n\n\"Nowhere,\" Hal said slowly. \"There's no hard ground on Saturn. It's so light for its size it would float in a bathtub, like your duck.\"\n\nBo's eyes went round. A bath-toy planet! But the star was going too slowly for him. He lifted his spoon and drummed a hurry-up rhythm on the star's shell. Tap-a-tap-a-tap! The star shuddered. It tilted. The parcel's strap slipped loose, and the parcel slid toward the edge.\n\nHal froze. His route plan was broken, and he just stood there, staring, stuck.\n\nBo didn't stop. He stretched out his spoon, hooked the strap with the handle, and pulled. The parcel bumped back safe. Ahead of them, gleaming, rose the wide, shining rings of Saturn.",
+        "s3": "The star settled at the edge of the rings. Above them the stars smeared into long streaks, because Saturn was spinning so fast. One whole day there lasted only about ten hours, and Bo could feel the great planet turning under his feet, quick and dizzy.\n\nUp close, the shining band was not one smooth thing at all. It was millions and millions of chunks of ice, tumbling and bumping and bouncing off each other. Bo leaned out and tapped them with his spoon. Clink. Clonk. Ting.\n\nThen one round, smooth piece answered his tap with a {ring_sound}. It was the most wonderful sound Bo had ever heard. \"Mine,\" he whispered. Quick as anything, he slipped the round piece into his pocket.\n\nThe ring near them sagged. Chunks of ice scattered and drifted apart, like beads off a broken string. The deep note of the ring went thin and wobbly. Hal stared at the gap. \"Look at that lean,\" he said quietly, and he could not move.",
+        "s4a": "Bo put his hand in his pocket. The piece of ice was heavy and cold. He pulled it out and held it near the gap, and he listened to the chunks beside the hole. Clink. Clonk. They were jagged, with flat sides and corners. He turned his piece round and round in his fingers until its edges matched theirs.\n\nThen, with his own hands, he slid the piece home into the gap. The spinning ring gave a gentle pull, and the moving chunks tucked it tight, snug as a tooth back in a mouth. The sag lifted. The beads were back on their string.\n\nOut over the rings rolled the sound they had picked. Deep and round and whole again. Hal let out a long, slow breath. \"Deliver the parcel,\" Bo said, and the star set it gently on the ring's edge, its icy seal still holding.\n\nAll the way home, the sky sealed up behind them. In the garden, Bo tapped the gate with his spoon. Clonk. A loose sound. He tapped the gatepost. Tok. A held-together sound. He stood listening to the two of them, one after the other, in the dark.",
+        "s4b": "The gap was drifting, sliding slowly out of reach. Bo pulled the cold, heavy piece from his pocket. He opened his fingers wide and gave it back to the moving ring.\n\nThe piece bumped off one chunk of ice. It bounced off another. Bo held his breath. Then the spinning stream of ice gathered the piece up and carried it along, round and round, until it settled snugly into the gap. The sag lifted. The ring pulled itself tight, all without a drop of glue or a bit of string.\n\nThe note mended and rolled out over the rings, the sound they had picked, whole again. Hal let out a long, slow breath. \"Off it goes,\" Bo said, and the star set the parcel gently on the ring's edge, its icy seal still holding.\n\nAll the way home, the sky sealed up behind them. Bo tapped the star's round shell with his spoon. Bom. A spinning sound, a held-together sound. He tapped it once more and listened to it hum under his hand all the way down to the garden.",
+        "c1": "Hal crouches by the wobbling ring and says, slow, \"The piece has to go back. How, do you think?\" Should Bo fit the ice into the gap himself? Say: \"Bo should fit it into the gap.\" Or let the moving ring carry it home? Say: \"Bo should let the ring take it.\"",
+        "m1_prompt": "Bo's spoon is lifted high, the wind is rushing, and the whole big sky is quiet and waiting. What sound should he listen for out there? Say: \"Bo should listen for a deep bong.\" or \"Bo should listen for a bright ting.\"",
+        "m1_r0": "'A deep bong,' Bo whispers. Somewhere out there, something round and cold is waiting to answer.",
+        "m1_r1": "'A bright ting!' Bo decides. Somewhere out there, something small and shiny is waiting to answer.",
+        "m2_prompt": "The parcel is safe, but the wobble started with Bo's hurry-up drumming, and now there's a funny little knot in his belly. What should Bo do? Say: \"Bo should say his drumming did it.\" or \"Bo should sit quiet and hold his spoon.\"",
+        "m2_r0": "Bo's voice comes out small: 'My drumming did that.' Hal just nods once, and the knot in Bo's belly loosens.",
+        "m2_r1": "Bo holds his spoon tight and says nothing yet. Hal's hand rests warm on his shoulder, and the quiet feels all right for now."
+      },
+      "facts": {
+        "fixes": [
+          {
+            "unit": "s3",
+            "kind": "false",
+            "problem": "Saturn does not have a solid surface beneath the rings for Bo to stand on.",
+            "find": "One whole day there lasted only about ten hours, and Bo could feel the great planet turning under his feet, quick and dizzy.",
+            "replace": "One whole day there lasted only about ten hours, and Bo could feel the star turning with Saturn's rings, quick and dizzy.",
+            "applied": true,
+            "paragraph_before": "The star settled at the edge of the rings. Above them the stars smeared into long streaks, because Saturn was spinning so fast. One whole day there lasted only about ten hours, and Bo could feel the great planet turning under his feet, quick and dizzy.",
+            "paragraph_after": "The star settled at the edge of the rings. Above them the stars smeared into long streaks, because Saturn was spinning so fast. One whole day there lasted only about ten hours, and Bo could feel the star turning with Saturn's rings, quick and dizzy."
+          }
+        ],
+        "extra": {
+          "notes": []
+        },
+        "applied": 1,
+        "refused": 0
+      },
+      "hard_words": {
+        "fixes": [
+          {
+            "unit": "s2",
+            "kind": "unfamiliar_place_or_name",
+            "problem": "Mars is a real planet name that needs a quick clue for a young listener.",
+            "find": "The star tipped and whooshed. Past rusty little Mars they went, a small red dot of a world.",
+            "replace": "The star tipped and whooshed. Past rusty little Mars, the red planet, they went, a small red dot of a world.",
+            "applied": true,
+            "paragraph_before": "The star tipped and whooshed. Past rusty little Mars they went, a small red dot of a world. Past enormous Jupiter, striped like a humbug, so big that Bo tipped his head right back to see the top of it.",
+            "paragraph_after": "The star tipped and whooshed. Past rusty little Mars, the red planet, they went, a small red dot of a world. Past enormous Jupiter, striped like a humbug, so big that Bo tipped his head right back to see the top of it."
+          }
+        ],
+        "extra": {},
+        "applied": 1,
+        "refused": 0
+      },
+      "sound": {
+        "fixes": [
+          {
+            "unit": "s2",
+            "kind": "sound",
+            "problem": "Too many appositives and the repetition of 'red' disrupt the rhythm, making the sentence clunky to read aloud.",
+            "find": "Past rusty little Mars, the red planet, they went, a small red dot of a world.",
+            "replace": "Past rusty little Mars they went, a small red dot of a world.",
+            "applied": false,
+            "why_not": "an earlier pass already rewrote this text"
+          },
+          {
+            "unit": "s3",
+            "kind": "sound",
+            "problem": "Using 'lean' as a noun in this context is awkward and likely to cause a parent to stumble.",
+            "find": "\"Look at that lean,\" he said quietly, and he could not move.",
+            "replace": "\"Look at that sag,\" he said quietly, and he could not move.",
+            "applied": true,
+            "paragraph_before": "The ring near them sagged. Chunks of ice scattered and drifted apart, like beads off a broken string. The deep note of the ring went thin and wobbly. Hal stared at the gap. \"Look at that lean,\" he said quietly, and he could not move.",
+            "paragraph_after": "The ring near them sagged. Chunks of ice scattered and drifted apart, like beads off a broken string. The deep note of the ring went thin and wobbly. Hal stared at the gap. \"Look at that sag,\" he said quietly, and he could not move."
+          },
+          {
+            "unit": "s4b",
+            "kind": "sound",
+            "problem": "The double commas create a disjointed, stumbling rhythm for reading aloud.",
+            "find": "The note mended and rolled out over the rings, the sound they had picked, whole again.",
+            "replace": "The sound they had picked mended and rolled out over the rings, whole again.",
+            "applied": true,
+            "paragraph_before": "The note mended and rolled out over the rings, the sound they had picked, whole again. Hal let out a long, slow breath. \"Off it goes,\" Bo said, and the star set the parcel gently on the ring's edge, its icy seal still holding.",
+            "paragraph_after": "The sound they had picked mended and rolled out over the rings, whole again. Hal let out a long, slow breath. \"Off it goes,\" Bo said, and the star set the parcel gently on the ring's edge, its icy seal still holding."
+          }
+        ],
+        "extra": {},
+        "applied": 2,
+        "refused": 1
+      }
+    },
+    "choice_questions_written": {
+      "c1": "Hal crouches by the wobbling ring and says, slow, \"The piece has to go back. How, do you think?\" Should Bo fit the ice into the gap himself? Say: \"Bo should fit it into the gap.\" Or let the moving ring carry it home? Say: \"Bo should let the ring take it.\""
+    },
+    "endings_reask": {
+      "shared_before": 2,
+      "min_shared_trigger": 4,
+      "shared_after": null,
+      "taken": false
+    },
+    "length_reasks": [],
+    "plan_style": "short",
+    "plan_length": {
+      "words": {
+        "summary": 331,
+        "want": 67,
+        "tension": 86
+      },
+      "total_words": 484,
+      "over": [
+        "s1.summary (57 words, cap 32)",
+        "s1.want (13 words, cap 8)",
+        "s1.tension (13 words, cap 10)",
+        "s2.summary (72 words, cap 32)",
+        "s2.tension (16 words, cap 10)",
+        "s3.summary (69 words, cap 32)",
+        "s3.want (13 words, cap 8)",
+        "s3.tension (22 words, cap 10)",
+        "s4a.summary (64 words, cap 32)",
+        "s4a.want (16 words, cap 8)",
+        "s4a.tension (18 words, cap 10)",
+        "s4b.summary (69 words, cap 32)",
+        "s4b.want (15 words, cap 8)",
+        "s4b.tension (17 words, cap 10)"
+      ]
+    },
+    "plan_check": null,
+    "plan_tournament": null,
+    "outline": {
+      "pattern": "journey",
+      "pattern_why": "A delivery ride from the garden to Saturn lets the movement itself be the plot, with each passing planet a stranger marvel on the way.",
+      "teller": "named_hero",
+      "tone": {
+        "dominant": "curious_wonder",
+        "accent": "big_adventure"
+      },
+      "title": "Saturn's Bell",
+      "opening_premise": "One summer evening the sky peels back like a sticker above the garden, and Bo climbs onto a small fallen star whose job is ferrying parcels between the planets; Hal scrambles aboard after him. The rule of the ride: the star must deliver its package to Saturn's rings before the turning orbit carries them out of reach.",
+      "spine": "A parcel ride to Saturn's rings becomes the story of one perfect piece of ice Bo longs to keep and must give back.",
+      "protagonist_want": "Bo wants to find the most wonderful sound in the sky with his wooden spoon and keep the thing that makes it — a smooth, round piece of Saturn's ring ice — in his pocket forever.",
+      "stakes_beat": {
+        "segment": "s3",
+        "cost": "Bo pockets the round piece of ring ice, and the ring near them sags and scatters like beads off a string, its deep note gone thin — a piece of Saturn coming apart because of him.",
+        "undone_in": "s4a and s4b"
+      },
+      "motif": "a tap, and the note that answers back",
+      "accent_carrier": "the little delivery star, all whoosh and wind and tilting speed between the planets",
+      "cast": [
+        {
+          "id": "bo",
+          "role_in_story": "The lead: climbs onto the delivery star with his wooden spoon, taps everything he passes, and pockets the piece of ring ice he cannot resist.",
+          "want_here": "To find the best sound in the sky and keep the round bell-piece of ring ice for his own pocket.",
+          "function": "the_lead",
+          "enters_in": "s1"
+        },
+        {
+          "id": "hal",
+          "role_in_story": "Bo's father: scrambles aboard to keep Bo safe, carries the delivery route plan, freezes when plans break, and asks the question at the climax.",
+          "want_here": "To get the parcel delivered to Saturn's rings exactly on route, before the orbit turns too far.",
+          "function": "asks_the_choice",
+          "enters_in": "s1"
+        }
+      ],
+      "keepsake": null,
+      "soul": {
+        "theme": "solitude",
+        "both_true": "Bo hears the world in a way nobody else does, and Hal sees it in a way that is his own too.",
+        "how_it_lives": "In s3, when the ring sags, Hal names what his bridge-eyes see — a gap, a lean — while Bo names what his ears hear: the ring's note gone thin. Bo realizes his sound-way of knowing is real and needed, and that Hal's seeing-way is a different thing of Hal's own.",
+        "why_none": null
+      },
+      "slots": {
+        "ring_sound": {
+          "role": "the sound Bo decides to listen for to find his special piece of ring ice",
+          "kind": "playthrough",
+          "ask_child": false,
+          "default": "deep bong",
+          "allowed_values": [
+            "deep bong",
+            "bright ting"
+          ]
+        }
+      },
+      "selected_materials": [
+        "Saturn is so light for its size that it would float in water, if a bathtub big enough existed (moment: s2 — as Saturn rises ahead, Bo asks where the star will land, and Hal explains there is no hard ground, the planet would bob like a bath toy).",
+        "Saturn's rings are made of millions of chunks of ice that bump and bounce against each other (moment: s3 — the star settles at the ring's edge and Bo sees the shining band is really countless tumbling pieces, and taps them with his spoon).",
+        "Saturn spins so fast that one day there lasts only about ten hours (moment: s3 — as the stars smear into dizzy streaks above the ring, Bo feels how quickly Saturn turns beneath them).",
+        "The rings stay up without glue or string because everything in them pulls gently and spins together (moment: s4a/s4b — when the piece goes back, Bo watches the moving ring tuck it tight and the sag lift)."
+      ],
+      "segments": [
+        {
+          "id": "s1",
+          "summary": "The sky peels open one summer evening and Bo climbs onto a small delivery star carrying a parcel for Saturn's rings; Hal scrambles aboard to keep him safe. The star warns they must arrive before the parcel's icy seal melts, and rising past the pale Moon, Bo lifts his spoon, choosing what sound his sky-treasure will make.",
+          "character_want": "Bo wants to ride the star and discover what sound the sky makes.",
+          "dramatic_tension": "The parcel's icy seal is already warming, and the delivery cannot be late."
+        },
+        {
+          "id": "s2",
+          "summary": "The star whooshes past rusty little Mars and huge striped Jupiter, and Bo asks where they will land on Saturn — nowhere, Hal says, the planet would float like a bath toy. Impatient, Bo drums a hurry-up rhythm on the star's shell; the star shudders, the parcel strap slips, Hal's route plan breaks and he freezes, and Bo hooks the strap back with his spoon handle as the rings rise gleaming ahead.",
+          "character_want": "Bo wants the star to hurry up and reach Saturn.",
+          "dramatic_tension": "The wobble was Bo's doing, and Hal is standing stuck and quiet beside the rescued parcel."
+        },
+        {
+          "id": "s3",
+          "summary": "At the ring's edge the stars streak overhead as Saturn spins through its short ten-hour day, and the shining band turns out to be millions of ice chunks bumping and bouncing. One round, smooth piece answers Bo's tap with a {ring_sound}; he slips it into his pocket, and the ring near them sags and scatters, its deep note gone thin, while Hal stares at the gap and cannot move.",
+          "character_want": "Bo wants to keep the round bell-piece of ice in his pocket forever.",
+          "dramatic_tension": "The ring is coming apart because of the heavy cold piece in Bo's pocket, and nobody knows how to fix a ring."
+        },
+        {
+          "id": "s4a",
+          "summary": "Bo listens to the chunks beside the gap, turns his piece until its shape matches theirs, and slides it home with his own hands; the spinning ring's gentle pull tucks it tight and the deep note returns. The parcel is delivered, and riding home under the sealing sky Bo taps the garden gate and hears the difference between things held together and things loose.",
+          "character_want": "Bo wants to fit the ice back exactly where it belongs before the ring scatters further.",
+          "dramatic_tension": "The ring is whole again and Bo's pocket is empty; what remains is the long listening ride home."
+        },
+        {
+          "id": "s4b",
+          "summary": "The gap is drifting out of reach, so Bo opens his fingers and gives the piece back to the moving ring; it bumps off one chunk, bounces off another, and the spinning stream gathers it into place until the sag settles tight and the note mends. The parcel is delivered, and on the ride home Bo taps the star's shell and listens to how spinning things hold themselves together.",
+          "character_want": "Bo wants to give the piece back to the moving ring before the sag spreads.",
+          "dramatic_tension": "Bo's pocket stays empty, but the ring's note is whole and the sky is sealing behind them."
+        }
+      ],
+      "choice_points": [
+        {
+          "id": "c1",
+          "rejoins": false,
+          "asked_by": "hal",
+          "question": "Hal crouches by the wobbling ring and says, slow, \"The piece has to go back. How, do you think?\" Should Bo fit the ice into the gap himself? Say: \"Bo should fit it into the gap.\" Or let the moving ring carry it home? Say: \"Bo should let the ring take it.\"",
+          "options": [
+            {
+              "say_word": "Fit it",
+              "spoken_sentence": "Bo should fit it into the gap.",
+              "match_keywords": [
+                "fit",
+                "gap"
+              ],
+              "label": "Bo places the ice back into the gap himself",
+              "tone_lean": "bold",
+              "curiosity_lean": "how_it_works",
+              "next_segment": "s4a"
+            },
+            {
+              "say_word": "Let go",
+              "spoken_sentence": "Bo should let the ring take it.",
+              "match_keywords": [
+                "let",
+                "ring"
+              ],
+              "label": "Bo releases the ice into the moving ring",
+              "tone_lean": "gentle",
+              "curiosity_lean": "just_experience",
+              "next_segment": "s4b"
+            }
+          ],
+          "question_draft": "Hal crouches by the wobbling ring and asks, slow: 'The piece has to go back. How, do you think?' Should Bo fit the ice into the gap with his own hands? Say: 'Bo should fit it into the gap.' Or should he give it back to the moving ring and let the spinning carry it home? Say: 'Bo should let the ring take it.'"
+        }
+      ],
+      "micro_interactions": [
+        {
+          "id": "m1",
+          "after_segment": "s1",
+          "kind": "functional_callback",
+          "prompt": "Bo's spoon is lifted high, the wind is rushing, and the whole big sky is quiet and waiting. What sound should he listen for out there? Say: \"Bo should listen for a deep bong.\" or \"Bo should listen for a bright ting.\"",
+          "options": [
+            {
+              "spoken_sentence": "Bo should listen for a deep bong.",
+              "match_keywords": [
+                "deep",
+                "bong"
+              ],
+              "label": "a deep bong",
+              "sets_slots": {
+                "ring_sound": "deep bong"
+              },
+              "scout_signal": null,
+              "reaction": "'A deep bong,' Bo whispers. Somewhere out there, something round and cold is waiting to answer."
+            },
+            {
+              "spoken_sentence": "Bo should listen for a bright ting.",
+              "match_keywords": [
+                "bright",
+                "ting"
+              ],
+              "label": "a bright ting",
+              "sets_slots": {
+                "ring_sound": "bright ting"
+              },
+              "scout_signal": null,
+              "reaction": "'A bright ting!' Bo decides. Somewhere out there, something small and shiny is waiting to answer."
+            }
+          ],
+          "prompt_draft": "Bo's spoon is lifted, ready for the big quiet sky. What sound should he listen for out here? Say: 'Bo should listen for a deep bong.' or 'Bo should listen for a bright ting.'"
+        },
+        {
+          "id": "m2",
+          "after_segment": "s2",
+          "kind": "developmental_probe",
+          "prompt": "The parcel is safe, but the wobble started with Bo's hurry-up drumming, and now there's a funny little knot in his belly. What should Bo do? Say: \"Bo should say his drumming did it.\" or \"Bo should sit quiet and hold his spoon.\"",
+          "options": [
+            {
+              "spoken_sentence": "Bo should say his drumming did it.",
+              "match_keywords": [
+                "drumming",
+                "say"
+              ],
+              "label": "Bo owns up out loud",
+              "sets_slots": {},
+              "scout_signal": "owns the mistake aloud",
+              "reaction": "Bo's voice comes out small: 'My drumming did that.' Hal just nods once, and the knot in Bo's belly loosens."
+            },
+            {
+              "spoken_sentence": "Bo should sit quiet and hold his spoon.",
+              "match_keywords": [
+                "quiet",
+                "spoon"
+              ],
+              "label": "Bo goes quiet for now",
+              "sets_slots": {},
+              "scout_signal": "goes quiet after the mistake",
+              "reaction": "Bo holds his spoon tight and says nothing yet. Hal's hand rests warm on his shoulder, and the quiet feels all right for now."
+            }
+          ],
+          "developmental_domain": "mistake_repair",
+          "erikson_stage": "initiative_vs_guilt",
+          "prompt_draft": "The parcel is safe, but the wobble started with Bo's hurry-up drumming, and Bo has a funny little knot in his belly. What should Bo do now? Say: 'Bo should say his drumming did it.' or 'Bo should sit quiet and hold his spoon.'"
+        }
+      ],
+      "safety_beat": "not needed: setting is not a real place a child could stand in",
+      "cast_dropped": [],
+      "cast_left_out": [],
+      "plan_style": "short",
+      "story_mode": "wonder_leap",
+      "stakes_driver": "flaw_driven"
+    },
+    "protagonist_want": "Bo wants to find the most wonderful sound in the sky with his wooden spoon and keep the thing that makes it — a smooth, round piece of Saturn's ring ice — in his pocket forever.",
+    "stakes_beat": {
+      "segment": "s3",
+      "cost": "Bo pockets the round piece of ring ice, and the ring near them sags and scatters like beads off a string, its deep note gone thin — a piece of Saturn coming apart because of him.",
+      "undone_in": "s4a and s4b"
+    },
+    "resolution": "final",
+    "story_mode": "wonder_leap",
+    "stakes_driver": "flaw_driven",
+    "story_energy": null,
+    "segment_word_ceiling": 238,
+    "pattern_candidates": [
+      "quiet_hour",
+      "mystery",
+      "journey"
+    ],
+    "premise_first": true,
+    "premise_text": null,
+    "echo_context": {
+      "topic_id": "knowledge_domain.planets",
+      "hops": 2,
+      "has_registry": true,
+      "neighbourhood_story_count": 39,
+      "near_names": [
+        "Pip",
+        "Maya",
+        "Wren",
+        "Dr Okafor",
+        "Zorp",
+        "Bea",
+        "Theo",
+        "The Moon",
+        "Grandpa",
+        "Storyteller",
+        "Old Mr Fen",
+        "Dr Loom"
+      ],
+      "near_props": [
+        "notebook",
+        "lantern",
+        "what did you find",
+        "map",
+        "telescope",
+        "jar",
+        "magnifying glass",
+        "photograph",
+        "camera",
+        "radio",
+        "tin",
+        "backpack"
+      ],
+      "near_titles": [
+        "The Grey Snow Summer",
+        "Rafi's Shooting Star Show",
+        "The Great Reef Repair & The All-Night Cafe",
+        "The Great Spinning Breakfast",
+        "Rhythm at the Bottom",
+        "Ravi and the Blue Marble Ride",
+        "The Meadow Behind Grandpa Milo's House",
+        "The Puddle That Kept a Secret",
+        "The Ground That Breathes",
+        "The Moon That Kept Missing",
+        "The Moon That Never Quite Falls",
+        "The Pull That Carried Us"
+      ],
+      "near_openings": [
+        "The summer I turned nine, the sky over Grandma Basil's village snowed grey.",
+        "Rafi had the plan drawn on the back of a seed packet before breakfast was even cold.",
+        "\"Perfect,\" says Kit, spitting out the snorkel mouthpiece.",
+        "Maya is eating {breakfast_food} at the kitchen table, and I am sitting right beside her, because that is where I always sit when something smells this good.",
+        "The pool car park smelled of wet road surface and chlorine, and Marnie's wildlife van was sitting in it with its lift-gate stuck halfway down, humming a tired l",
+        "\"Ravi!"
+      ],
+      "global_names": [
+        "Pip",
+        "Grandpa",
+        "Maya",
+        "Storyteller",
+        "Grandma",
+        "Okafor",
+        "Wren",
+        "Theo",
+        "Grandmother",
+        "Nico",
+        "Dr Okafor",
+        "Sam"
+      ],
+      "global_roles": [
+        "dr (19 stories)",
+        "grandma (18 stories)",
+        "grandpa (18 stories)",
+        "captain (8 stories)",
+        "storyteller (7 stories)",
+        "ranger (6 stories)"
+      ],
+      "global_props": [
+        "what did you find (55 stories)",
+        "map (39 stories)",
+        "notebook (31 stories)",
+        "jar (25 stories)",
+        "lantern (17 stories)",
+        "tin (15 stories)",
+        "magnifying glass (12 stories)",
+        "bucket (11 stories)",
+        "radio (11 stories)",
+        "camera (11 stories)",
+        "photograph (10 stories)",
+        "telescope (9 stories)"
+      ]
+    },
+    "material_sheet": null,
+    "topic_brief": "TOPIC: Planets (knowledge_domain.planets)\nAt this age the topic is: there are other worlds in the sky; some big, some small, some with rings\nWords to use naturally: planet, rings, sky\nDeeper doors (same topic, closer up): Earth From Space, Jupiter, Mars, Mercury, Moons, Neptune, Saturn, Venus\nWider doors (neighbours a branch could glimpse): The Sun, Stars and Constellations",
+    "trace": [
+      {
+        "kind": "rules",
+        "stage": "topic_brief",
+        "label": "KG · topic brief (from the knowledge graph)",
+        "inputs": {
+          "topic_id": "knowledge_domain.planets",
+          "age": 5,
+          "shape": "single_branch"
+        },
+        "decision": {
+          "brief": "TOPIC: Planets (knowledge_domain.planets)\nAt this age the topic is: there are other worlds in the sky; some big, some small, some with rings\nWords to use naturally: planet, rings, sky\nDeeper doors (same topic, closer up): Earth From Space, Jupiter, Mars, Mercury, Moons, Neptune, Saturn, Venus\nWider doors (neighbours a branch could glimpse): The Sun, Stars and Constellations"
+        }
+      },
+      {
+        "kind": "rules",
+        "stage": "teller_rule",
+        "label": "3e · tellers this cast allows (rules, no model)",
+        "inputs": {
+          "cast": [
+            "bo",
+            "hal"
+          ],
+          "storytellers_in_cast": []
+        },
+        "decision": {
+          "allowed": [
+            "named_hero"
+          ]
+        }
+      },
+      {
+        "kind": "rules",
+        "stage": "echo",
+        "label": "3c · anti-echo: what the 39 nearby stories used (rules, no model)",
+        "inputs": {
+          "hops": 2,
+          "neighbourhood_topics": [
+            "knowledge_domain.ash_clouds",
+            "knowledge_domain.comets_and_meteors",
+            "knowledge_domain.coral_reefs",
+            "knowledge_domain.day_and_night",
+            "knowledge_domain.deep_sea_fish",
+            "knowledge_domain.earth_from_space",
+            "knowledge_domain.fireflies",
+            "knowledge_domain.geysers",
+            "knowledge_domain.gravity",
+            "knowledge_domain.jupiter",
+            "knowledge_domain.ladybugs",
+            "knowledge_domain.lava",
+            "knowledge_domain.maps_and_globes",
+            "knowledge_domain.mars",
+            "knowledge_domain.mercury",
+            "knowledge_domain.moons",
+            "knowledge_domain.neptune",
+            "knowledge_domain.planets",
+            "knowledge_domain.saturn",
+            "knowledge_domain.stars_and_constellations",
+            "knowledge_domain.the_moon",
+            "knowledge_domain.the_solar_system",
+            "knowledge_domain.the_sun",
+            "knowledge_domain.venus",
+            "knowledge_domain.volcanic_islands",
+            "knowledge_domain.volcanic_rocks",
+            "knowledge_domain.weather"
+          ]
+        },
+        "decision": {
+          "near_names": [
+            "Pip",
+            "Maya",
+            "Wren",
+            "Dr Okafor",
+            "Zorp",
+            "Bea",
+            "Theo",
+            "The Moon",
+            "Grandpa",
+            "Storyteller",
+            "Old Mr Fen",
+            "Dr Loom"
+          ],
+          "near_props": [
+            "notebook",
+            "lantern",
+            "what did you find",
+            "map",
+            "telescope",
+            "jar",
+            "magnifying glass",
+            "photograph",
+            "camera",
+            "radio",
+            "tin",
+            "backpack"
+          ],
+          "near_titles": [
+            "The Grey Snow Summer",
+            "Rafi's Shooting Star Show",
+            "The Great Reef Repair & The All-Night Cafe",
+            "The Great Spinning Breakfast",
+            "Rhythm at the Bottom",
+            "Ravi and the Blue Marble Ride",
+            "The Meadow Behind Grandpa Milo's House",
+            "The Puddle That Kept a Secret",
+            "The Ground That Breathes",
+            "The Moon That Kept Missing",
+            "The Moon That Never Quite Falls",
+            "The Pull That Carried Us"
+          ],
+          "near_openings": [
+            "The summer I turned nine, the sky over Grandma Basil's village snowed grey.",
+            "Rafi had the plan drawn on the back of a seed packet before breakfast was even cold.",
+            "\"Perfect,\" says Kit, spitting out the snorkel mouthpiece.",
+            "Maya is eating {breakfast_food} at the kitchen table, and I am sitting right beside her, because that is where I always sit when something smells this good.",
+            "The pool car park smelled of wet road surface and chlorine, and Marnie's wildlife van was sitting in it with its lift-gate stuck halfway down, humming a tired l",
+            "\"Ravi!"
+          ],
+          "global_names": [
+            "Pip",
+            "Grandpa",
+            "Maya",
+            "Storyteller",
+            "Grandma",
+            "Okafor",
+            "Wren",
+            "Theo",
+            "Grandmother",
+            "Nico",
+            "Dr Okafor",
+            "Sam"
+          ],
+          "global_roles": [
+            "dr (19 stories)",
+            "grandma (18 stories)",
+            "grandpa (18 stories)",
+            "captain (8 stories)",
+            "storyteller (7 stories)",
+            "ranger (6 stories)"
+          ],
+          "global_props": [
+            "what did you find (55 stories)",
+            "map (39 stories)",
+            "notebook (31 stories)",
+            "jar (25 stories)",
+            "lantern (17 stories)",
+            "tin (15 stories)",
+            "magnifying glass (12 stories)",
+            "bucket (11 stories)",
+            "radio (11 stories)",
+            "camera (11 stories)",
+            "photograph (10 stories)",
+            "telescope (9 stories)"
+          ]
+        }
+      },
+      {
+        "kind": "model",
+        "stage": "outline",
+        "label": "1–4 · plan REUSED from catalog_250_plans/97_planets_age5__planonce_hybrid_cast_soul_premise_tournament__k3_v9.json (no planning call)",
+        "model": "moonshotai/kimi-k3",
+        "prompt": "You are designing one single-branch children's story, then outlining it. Do not write prose yet.\n\nTOPIC: Planets (knowledge_domain.planets)\nAt this age the topic is: there are other worlds in the sky; some big, some small, some with rings\nWords to use naturally: planet, rings, sky\nDeeper doors (same topic, closer up): Earth From Space, Jupiter, Mars, Mercury, Moons, Neptune, Saturn, Venus\nWider doors (neighbours a branch could glimpse): The Sun, Stars and Constellations\n\nAge: 5. Choice points: 1.\n\n--- WORLD & IMAGINATION (WONDER LEAP) ---\nThe world around these children is quietly porous. Put the lead physically INSIDE the topic's own world, scale, time, or phenomenon so the real rules of that place directly cause the trouble and wonder — never leave them outside viewing a replica, demo, or ordinary human-scale substitute.\nOPENING PREMISE & ENTRY BRIDGE (essential for audio listeners of 5): NEVER drop a 5-year-old cold into an extraordinary place with zero context. Open s1 with a crisp, playful 2–3 sentence orienting premise (no tedious commute) answering: (1) HOW or WHY the kids entered this place in one imaginative brushstroke, (2) any key world rule that governs what happens here, and (3) the lead's concrete goal — so the listening child immediately thinks 'Oh! That's what's happening!' No superpowers: once they arrive, real physics, real biology, and real human feelings hold, and the child solves the setback with their own wits and hands.\n\n--- 1. PATTERN ---\nPick the pattern this topic's material can best feed for a child of 5:\n  - quiet_hour: Almost nothing happens, beautifully. A mood, a small encounter, a warm glow.\n  - mystery: A gentle question opens; clues accumulate; the answer satisfies.\n  - journey: Being taken somewhere amazing; the movement itself is the plot.\nBeats in order (jobs to accomplish, not a script):\n  quiet_hour: the lead settled somewhere, with one small thing to wait for -> the waiting, made pleasurable -> the first sign -> the small wonder itself -> it passes, gently -> warm landing\n  mystery: the odd thing the lead notices -> the question said out loud -> a first clue -> a second clue that changes the first -> the answer, true and satisfying -> warm landing\n  journey: who the lead is and where they stand -> the way in -> a marvel that could only be here -> deeper, and stranger -> the place the whole trip was heading for -> warm landing, one discovery carried home\n\n--- 2. TRUE MATERIAL ---\nChoose 3 to 4 distinct, cool, age-right facts covering different aspects of this subject (not the same single fact repeated), clear of any avoid items in the topic brief. Spread them across different segments so a listener discovers several fascinating things naturally through action, sensory noticing, and curiosity — never as a stiff lecture or trivia dump, and never cram extra facts if fewer fit the story more naturally. Tie each fact to a concrete story moment: \"<fact> (moment: <what the lead sees, tries, asks, or is shown, and in which segment>)\". A grown-up may explain a fact when the lead asks, looks confused, or has tried first; facts never arrive as an unasked list.\n\n--- 3. TELLER ---\nTeller: named_hero — Third person about the lead. The narrator never addresses the listening child. A character in the scene asks the choice questions.\n\n--- 3b. WHO IS IN IT (the cast) ---\nThe cast is dealt, not invented. Stage the people below; the lead's want is the protagonist_want.\n--- THE CAST (these people, and no other named humans) ---\n\nBo, 5 — the lead: MUST appear; the story is about what THEY want\n  who they are to the others: The youngest;\n  temperament: To hold onto a wonderful thing he finds and explore it up close.\n  flaw: Fiercely possessive of exciting finds and acts on five-year-old impulse before thinking twice.\n  but also: Gives away the thing he loves most, at once, to whoever is sad or stuck.\n  personality expressions dealt for THIS story (pick whichever ONE fits this topic's world best; ignore the other):\n    - Treating an object, animal, or natural thing with hilarious five-year-old literalness and asking the question that stops everyone\n    - Testing the world through rhythm, tapping, splashing, or poking mud — sometimes with the wooden spoon he brings from home — until he hears or feels a surprise\n  voice: In his SPEECH only (never in the narration about him): natural five-year-old talk — sometimes rambling, sometimes blunt and short. Takes everything literally. Asks the question that stops the grown-ups. Changes his mind out loud.\n  at 5-6: Mine, and then yours — the whole story can be that one turn.\n  never: is comic relief or the mascot; what he notices is what the planners in the room missed\n\nHal, adult, forties — available: also in the story if it needs them, with a want of their own\n  who they are to the others: father of the three; the two grandparents are polite with each other and not close.\n  knows about: Not from work. He fixes everything in the house — the gate, the pram wheel, the kite — and has taken every one of them apart first. Bread taught him weighing and halving; the bridges he photographs on holidays taught him what holds things up.\n  how they share it: Thinks aloud and gets stuck. Hands the tool over, lets the cut go crooked, and looks at it with the child (\"Look at the gap. Where did the blade wander?\"). He fixes nothing himself until the child has had two goes. When his plan breaks he stands there, and someone small spots the thing he dropped.\n  temperament: To do the thing exactly right, once — a loaf, a hinge, a kite that flies first go.\n  flaw: Overplans. Can't improvise. When a plan breaks he stops and stands there.\n  but also: The funniest person in the house when he is tired; the one Bo goes to in the night.\n  voice: Slow. Few words. Answers a question with a question, and means it.\n  at 5-6: Makes a plan; the plan breaks; he is stuck; someone small helps.\n  never: gives the answer before the child has had a go; when a guess is wrong he says what was right about it first\n\nCast rules: the lead MUST appear and drives what happens; others are AVAILABLE only if needed. No new named humans (unnamed world people—cook, teacher, pilot—are welcome; animals/creatures may be named while keeping real biology). Never mention anyone from a card's 'who they are' line who has no card above. Grown-ups share knowledge when the child asks or tries first, never taking over or lecturing. Write each person's want_here fresh for THIS scene — every prop, creature, or activity must belong organically to this setting and be clearly introduced for a first-time listener.\n\nRecord in \"cast\" exactly the people from this block you stage, by registry id, each with role_in_story, want_here (one concrete thing they want in THIS story), a function (what the story needs them for) and the segment they first enter. A staged person is never a silent prop: if you cannot name their function, do not stage them. Every person from this block you do NOT stage goes in \"left_out\" with one plain reason.\n\n--- 3c. THE QUESTION UNDER THE STORY ---\nA story worth hearing twice stands between two things that are both true, and does not choose. Below are three such tensions. Choose ONE that this topic's material and this cast can carry, or none if none fits (say why). Write the two truths of THIS story in your own words (not a line from the list), joined by 'and', and how they live here in one moment the lead does or notices. Nobody in the story states the two truths or resolves them. Record it as \"soul\".\nThe soul is a quiet thread, not the plot. The plot is the lead's want and stakes; do not force the want, the setback, or the choices to fit the theme. A theme that lives only in a remark or in the last line does not count; it has to be in something that happens.\n  - id=\"solitude\" (Thinking differently): I thought something nobody else thought, and everyone has thoughts like that.\n      the question under it: What if I think something nobody else thinks?\n      at this age it tends to live as: The lead likes or thinks something the others do not, and goes quiet about it. The feeling is shown and allowed. Then the lead finds out that someone else has a different thing of their own.\n      the trap: The feeling is waved away ('don't be silly'); or the child changes to fit in; or a grown-up gives a speech about being special.\n  - id=\"courage\" (Daring to try): I was a bit scared to try it, and I tried it anyway, in the safe way.\n      the question under it: Do I dare to try the thing I want to do, and can I still try after someone tells me I did it wrong?\n      at this age it tends to live as: The lead wants to do something new (the climbing frame, the cold water, saying hello to a new child) and does it a little way, in a safe place, with someone near.\n      the trap: Ignoring a safety rule is called brave; or the correction is shown as unfair; or going ahead is praised as brave afterwards.\n  - id=\"time\" (Waiting): I wanted it right now, and it was better because I waited.\n      the question under it: Why is waiting so hard, and what happens when I wait?\n      at this age it tends to live as: The lead wants something now (the cake out of the oven, the seed to come up, a turn on the swing) and has to wait. They find something to do with their hands while they wait.\n      the trap: The wait is skipped, or the reward comes early as a surprise, or someone says good things come to those who wait.\n\n--- 4. OUTLINE ---\nCRAFT RULES THAT SHAPE THE OUTLINE:\n- The opening establishes who the story is about, where they are, and the pull that takes them in.\n- A character asks each choice question in their own voice.\n- The two options of a choice differ in kind, not in size of the same thing, and their say-words must not sound alike.\n- Both endings land cleanly and differ in what happens (a setback does not need to be completely undone; a keepsake is optional).\n- Third-person narration about the lead (no 'we/us/our' outside dialogue; inside a storyteller's tale, the storyteller says 'I').\n- Where the story visits a real place a child could stand in, a character shows once, lightly, that they know where to stand. Competence, never warning.\n\n\nTHE WANT, UNITY, AND COST:\n- ONE unifying situation & goal: build the whole story (s1 through s4) around ONE clear occasion/activity and ONE concrete, tangible thing the lead wants to reach, make, find, or experience — never an abstract goal ('understand', 'prove', 'explain'), never a pasted character-card tic, and never a scattered chain of props introduced in s1 and abandoned in s2. Every person, group, prop, and scale detail must be grounded clearly on first appearance for a first-time audio listener.\n- Real cost: one concrete setback, miss, wrong turn, or refusal lands in s2a/s2b/s3 (never the s1 opening) and is felt, never brushed off. Magic never fixes the setback — the child handles or adapts to it with their own wits, patience, and hands. No peril or menace.\n- Grown-ups have a small want of their own and never take over the child's activity.\nTHE SIZE OF THE COST: At this age a cost is active and concrete: missing the first chance (a train stop, a creature hiding, a slippery grab), a wrong turn or guess that yields the next turn, a trade or wait, or a build/rescue that slips. Never shame, never a telling-off, never a loss bigger than the afternoon.\n\nWHERE THE TURN LANDS: in the FINAL segment. The cost is still unrepaired when the segment before it ends; the last segment earns the repair, adaptation, or landing. Do not resolve early. (For this story that means: s4a and s4b.)\n\n--- ALREADY USED NEARBY — AVOID REPEATING ---\n39 nearby stories already exist. Choose a fresh title and fresh props:\nProps already used nearby: notebook, lantern, map, telescope, jar, magnifying glass, photograph, camera, radio, tin, backpack.\nTitles already taken nearby: “The Grey Snow Summer”; “Rafi's Shooting Star Show”; “The Great Reef Repair & The All-Night Cafe”; “The Great Spinning Breakfast”; “Rhythm at the Bottom”; “Ravi and the Blue Marble Ride”; “The Meadow Behind Grandpa Milo's House”; “The Puddle That Kept a Secret”; “The Ground That Breathes”; “The Moon That Kept Missing”; “The Moon That Never Quite Falls”; “The Pull That Carried Us”.\nOverused props library-wide: map (39 stories), notebook (31 stories), jar (25 stories), lantern (17 stories), tin (15 stories), magnifying glass (12 stories), bucket (11 stories), radio (11 stories).\n\nThe story uses a SINGLE REAL BRANCH (no mid-story rejoin): s1 -> s2 -> s3 -> c1 (splits) -> s4a or s4b (two genuinely different endings). Segments s1, s2, and s3 form one unbroken rising story (opening hook -> exploration and real setback -> peak tension right before the climax). Then c1 invites the child to choose how the climax unfolds: s4a and s4b must differ in what HAPPENS (two genuinely distinct actions/resolutions — never identical openings that only swap a helper's prop), not only in mood. c1's question must address the child listener directly and model two natural full-sentence replies (`spoken_sentence`).\n\nHOW MUCH THE PLAN SAYS: a crisp blueprint, not a draft. A writer turns this plan into prose, so leave scene craft to them. For each segment write 1–2 tight blueprint sentences (~30–55 words) saying what turns and where things stand when the segment ends — no dialogue lines, no similes, no jokes, and no blow-by-blow choreography. Keep every causal link clear (never compress away why something happens or how the world works). Say each thing once: what is in opening_premise, protagonist_want, stakes_beat, keepsake, or selected_materials does not need to be repeated in segment lines. Everywhere else in the JSON, keep each field to one short plain sentence; selected_materials holds 3 to 4 distinct facts, each a plain statement a grown-up would agree is true. Use everyday words: the plan is read by the writer, and its words end up in a story for a child of 5.\n\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema:\n{\n  \"pattern\": \"<one of: quiet_hour, mystery, journey>\",\n  \"pattern_why\": \"<one plain sentence>\",\n  \"teller\": \"<one of: named_hero>\",\n  \"title\": \"<2 to 5 vivid, warm, memorable words evoking the heart of this story; avoid putting a character's name in the title unless it truly cannot work without one (most titles should have NO character name), and avoid formulaic 'The X That Y', 'The X of/in/on the Y', or repetitive number-plus-noun patterns>\",\n  \"opening_premise\": \"<1-2 crisp sentences preserving HOW/WHY the lead enters this setting and any key world rule from the brainstorm, so a first-time audio listener immediately pictures what is happening>\",\n  \"spine\": \"<the one thread holding it together, one line>\",\n  \"protagonist_want\": \"<ONE concrete, tangible thing the LEAD is trying to get, make, reach, or do — never 'understand', 'explain', 'prove', 'finish a chart showing why', or a feeling-word>\",\n  \"stakes_beat\": {\"segment\": \"<s2 or s3 — where the cost lands, never the s1 opening snag>\", \"cost\": \"<what is lost, broken, missed, traded, or refused — concrete>\", \"undone_in\": \"<segment id where it is repaired or adapted to, or null if left open>\"},\n  \"motif\": \"<the single image grown through the story>\",\n  \"cast\": [{\"id\": \"<registry id from THE CAST block; the lead always>\", \"role_in_story\": \"<what they do in this story>\", \"want_here\": \"<one concrete thing they want in THIS story>\", \"function\": \"<one of: source_of_friction | keepsake_giver | knows_the_place | asks_the_choice | foil | carer | the_lead>\", \"enters_in\": \"<segment id where they first appear>\"}],\n  \"keepsake\": <null, unless the story itself produces a small thing that goes home; then {\"item\": \"<a thing the lead has already seen or handled earlier>\", \"from\": \"<'found', 'made', or the registry id of who gives it>\", \"why\": \"<one short phrase: what it has to do with what happened>\"}. Prefer a thing the lead finds or makes. Never a reward, a certificate or a token handed over to mark a lesson.>,\n  \"left_out\": [{\"id\": \"<a registry id from THE CAST block you did NOT stage>\", \"why\": \"<one plain sentence>\"}],\n  \"soul\": {\"theme\": \"<one of the dealt theme ids, or null>\", \"both_true\": \"<the two truths of THIS story, in your words, joined by 'and'>\", \"how_it_lives\": \"<two sentences: the moment that carries it (what the lead does or notices) and the segment it happens in; and what it means to the lead there>\", \"why_none\": \"<only if theme is null>\"},\n  \"slots\": {\"<slot_name>\": {\"role\": \"<what the child picked in playful_callback>\", \"kind\": \"playthrough\", \"ask_child\": false, \"default\": \"<option A value>\", \"allowed_values\": [\"<option A value>\", \"<option B value>\"]}},\n  \"selected_materials\": [\"<fact> (moment: <what the lead sees, tries, asks or is shown, and where>)\"],\n  \"segments\": [{\"id\": \"s1\", \"summary\": \"<1-2 crisp blueprint sentences (~30-55 words): what turns and where things stand when this segment ends — never a full prose paragraph>\", \"character_want\": \"<one crisp concrete pursuit>\", \"dramatic_tension\": \"<one crisp line: what is still open>\"}],\n  \"choice_points\": [{\"id\": \"c1\", \"rejoins\": false, \"asked_by\": \"<the person in the scene who asks>\", \"question\": \"<direct-to-child draft modeling both full-sentence options; prose writer writes the final spoken line>\", \"options\": [{\"say_word\": \"<1-2 words>\", \"spoken_sentence\": \"<short natural full sentence the child says back>\", \"match_keywords\": [\"<keyword>\"], \"label\": \"<what the child chooses>\", \"tone_lean\": \"bold|gentle\", \"curiosity_lean\": \"how_it_works|what_its_for|just_experience\", \"next_segment\": \"s4a\"}]}],\n  \"micro_interactions\": [{\"id\": \"m1\", \"after_segment\": \"s1\", \"kind\": \"functional_callback|science_prediction|perspective_read|clue_detective|developmental_probe\", \"developmental_domain\": \"<only for developmental_probe, else null>\", \"erikson_stage\": \"<only for developmental_probe, else null>\", \"prompt\": \"<direct-to-child spoken prompt modeling both full-sentence options>\", \"options\": [{\"spoken_sentence\": \"<full sentence the child says back>\", \"match_keywords\": [\"<keyword>\"], \"label\": \"<short label>\", \"sets_slots\": {\"<slot_name>\": \"<value>\"}, \"scout_signal\": \"<plain signal tag for developmental_probe, else null>\", \"reaction\": \"<1-3 warm spoken sentences flowing right back into the story>\"}]}],\n  \"safety_beat\": \"<where calm competence is shown, or 'not needed: setting is not a real place a child could stand in'>\"\n}\nInclude all five segments (s1, s2, s3, s4a, s4b) and the single climax choice point c1 (with exactly two options leading to s4a and s4b). Include every requested light micro-interaction with strictly two full-sentence A/B options.\n",
+        "response": "{\"pattern\": \"journey\", \"pattern_why\": \"A delivery ride from the garden to Saturn lets the movement itself be the plot, with each passing planet a stranger marvel on the way.\", \"teller\": \"named_hero\", \"tone\": {\"dominant\": \"curious_wonder\", \"accent\": \"big_adventure\"}, \"title\": \"Saturn's Bell\", \"opening_premise\": \"One summer evening the sky peels back like a sticker above the garden, and Bo climbs onto a small fallen star whose job is ferrying parcels between the planets; Hal scrambles aboard after him. The rule of the ride: the star must deliver its package to Saturn's rings before the turning orbit carries them out of reach.\", \"spine\": \"A parcel ride to Saturn's rings becomes the story of one perfect piece of ice Bo longs to keep and must give back.\", \"protagonist_want\": \"Bo wants to find the most wonderful sound in the sky with his wooden spoon and keep the thing that makes it — a smooth, round piece of Saturn's ring ice — in his pocket forever.\", \"stakes_beat\": {\"segment\": \"s3\", \"cost\": \"Bo pockets the round piece of ring ice, and the ring near them sags and scatters like beads off a string, its deep note gone thin — a piece of Saturn coming apart because of him.\", \"undone_in\": \"s4a and s4b\"}, \"motif\": \"a tap, and the note that answers back\", \"accent_carrier\": \"the little delivery star, all whoosh and wind and tilting speed between the planets\", \"cast\": [{\"id\": \"bo\", \"role_in_story\": \"The lead: climbs onto the delivery star with his wooden spoon, taps everything he passes, and pockets the piece of ring ice he cannot resist.\", \"want_here\": \"To find the best sound in the sky and keep the round bell-piece of ring ice for his own pocket.\", \"function\": \"the_lead\", \"enters_in\": \"s1\"}, {\"id\": \"hal\", \"role_in_story\": \"Bo's father: scrambles aboard to keep Bo safe, carries the delivery route plan, freezes when plans break, and asks the question at the climax.\", \"want_here\": \"To get the parcel delivered to Saturn's rings exactly on route, before the orbit turns too far.\", \"function\": \"asks_the_choice\", \"enters_in\": \"s1\"}], \"keepsake\": null, \"soul\": {\"theme\": \"solitude\", \"both_true\": \"Bo hears the world in a way nobody else does, and Hal sees it in a way that is his own too.\", \"how_it_lives\": \"In s3, when the ring sags, Hal names what his bridge-eyes see — a gap, a lean — while Bo names what his ears hear: the ring's note gone thin. Bo realizes his sound-way of knowing is real and needed, and that Hal's seeing-way is a different thing of Hal's own.\", \"why_none\": null}, \"slots\": {\"ring_sound\": {\"role\": \"the sound Bo decides to listen for to find his special piece of ring ice\", \"kind\": \"playthrough\", \"ask_child\": false, \"default\": \"deep bong\", \"allowed_values\": [\"deep bong\", \"bright ting\"]}}, \"selected_materials\": [\"Saturn is so light for its size that it would float in water, if a bathtub big enough existed (moment: s2 — as Saturn rises ahead, Bo asks where the star will land, and Hal explains there is no hard ground, the planet would bob like a bath toy).\", \"Saturn's rings are made of millions of chunks of ice that bump and bounce against each other (moment: s3 — the star settles at the ring's edge and Bo sees the shining band is really countless tumbling pieces, and taps them with his spoon).\", \"Saturn spins so fast that one day there lasts only about ten hours (moment: s3 — as the stars smear into dizzy streaks above the ring, Bo feels how quickly Saturn turns beneath them).\", \"The rings stay up without glue or string because everything in them pulls gently and spins together (moment: s4a/s4b — when the piece goes back, Bo watches the moving ring tuck it tight and the sag lift).\"], \"segments\": [{\"id\": \"s1\", \"summary\": \"The sky peels open one summer evening and Bo climbs onto a small delivery star carrying a parcel for Saturn's rings; Hal scrambles aboard to keep him safe. The star warns they must arrive before the parcel's icy seal melts, and rising past the pale Moon, Bo lifts his spoon, choosing what sound his sky-treasure will make.\", \"character_want\": \"Bo wants to ride the star and discover what sound the sky makes.\", \"dramatic_tension\": \"The parcel's icy seal is already warming, and the delivery cannot be late.\"}, {\"id\": \"s2\", \"summary\": \"The star whooshes past rusty little Mars and huge striped Jupiter, and Bo asks where they will land on Saturn — nowhere, Hal says, the planet would float like a bath toy. Impatient, Bo drums a hurry-up rhythm on the star's shell; the star shudders, the parcel strap slips, Hal's route plan breaks and he freezes, and Bo hooks the strap back with his spoon handle as the rings rise gleaming ahead.\", \"character_want\": \"Bo wants the star to hurry up and reach Saturn.\", \"dramatic_tension\": \"The wobble was Bo's doing, and Hal is standing stuck and quiet beside the rescued parcel.\"}, {\"id\": \"s3\", \"summary\": \"At the ring's edge the stars streak overhead as Saturn spins through its short ten-hour day, and the shining band turns out to be millions of ice chunks bumping and bouncing. One round, smooth piece answers Bo's tap with a {ring_sound}; he slips it into his pocket, and the ring near them sags and scatters, its deep note gone thin, while Hal stares at the gap and cannot move.\", \"character_want\": \"Bo wants to keep the round bell-piece of ice in his pocket forever.\", \"dramatic_tension\": \"The ring is coming apart because of the heavy cold piece in Bo's pocket, and nobody knows how to fix a ring.\"}, {\"id\": \"s4a\", \"summary\": \"Bo listens to the chunks beside the gap, turns his piece until its shape matches theirs, and slides it home with his own hands; the spinning ring's gentle pull tucks it tight and the deep note returns. The parcel is delivered, and riding home under the sealing sky Bo taps the garden gate and hears the difference between things held together and things loose.\", \"character_want\": \"Bo wants to fit the ice back exactly where it belongs before the ring scatters further.\", \"dramatic_tension\": \"The ring is whole again and Bo's pocket is empty; what remains is the long listening ride home.\"}, {\"id\": \"s4b\", \"summary\": \"The gap is drifting out of reach, so Bo opens his fingers and gives the piece back to the moving ring; it bumps off one chunk, bounces off another, and the spinning stream gathers it into place until the sag settles tight and the note mends. The parcel is delivered, and on the ride home Bo taps the star's shell and listens to how spinning things hold themselves together.\", \"character_want\": \"Bo wants to give the piece back to the moving ring before the sag spreads.\", \"dramatic_tension\": \"Bo's pocket stays empty, but the ring's note is whole and the sky is sealing behind them.\"}], \"choice_points\": [{\"id\": \"c1\", \"rejoins\": false, \"asked_by\": \"hal\", \"question\": \"Hal crouches by the wobbling ring and asks, slow: 'The piece has to go back. How, do you think?' Should Bo fit the ice into the gap with his own hands? Say: 'Bo should fit it into the gap.' Or should he give it back to the moving ring and let the spinning carry it home? Say: 'Bo should let the ring take it.'\", \"options\": [{\"say_word\": \"Fit it\", \"spoken_sentence\": \"Bo should fit it into the gap.\", \"match_keywords\": [\"fit\", \"gap\"], \"label\": \"Bo places the ice back into the gap himself\", \"tone_lean\": \"bold\", \"curiosity_lean\": \"how_it_works\", \"next_segment\": \"s4a\"}, {\"say_word\": \"Let go\", \"spoken_sentence\": \"Bo should let the ring take it.\", \"match_keywords\": [\"let\", \"ring\"], \"label\": \"Bo releases the ice into the moving ring\", \"tone_lean\": \"gentle\", \"curiosity_lean\": \"just_experience\", \"next_segment\": \"s4b\"}]}], \"micro_interactions\": [{\"id\": \"m1\", \"after_segment\": \"s1\", \"kind\": \"functional_callback\", \"prompt\": \"Bo's spoon is lifted, ready for the big quiet sky. What sound should he listen for out here? Say: 'Bo should listen for a deep bong.' or 'Bo should listen for a bright ting.'\", \"options\": [{\"spoken_sentence\": \"Bo should listen for a deep bong.\", \"match_keywords\": [\"deep\", \"bong\"], \"label\": \"a deep bong\", \"sets_slots\": {\"ring_sound\": \"deep bong\"}, \"scout_signal\": null, \"reaction\": \"'A deep bong,' Bo whispers. Somewhere out there, something round and cold is waiting to answer.\"}, {\"spoken_sentence\": \"Bo should listen for a bright ting.\", \"match_keywords\": [\"bright\", \"ting\"], \"label\": \"a bright ting\", \"sets_slots\": {\"ring_sound\": \"bright ting\"}, \"scout_signal\": null, \"reaction\": \"'A bright ting!' Bo decides. Somewhere out there, something small and shiny is waiting to answer.\"}]}, {\"id\": \"m2\", \"after_segment\": \"s2\", \"kind\": \"developmental_probe\", \"prompt\": \"The parcel is safe, but the wobble started with Bo's hurry-up drumming, and Bo has a funny little knot in his belly. What should Bo do now? Say: 'Bo should say his drumming did it.' or 'Bo should sit quiet and hold his spoon.'\", \"options\": [{\"spoken_sentence\": \"Bo should say his drumming did it.\", \"match_keywords\": [\"drumming\", \"say\"], \"label\": \"Bo owns up out loud\", \"sets_slots\": {}, \"scout_signal\": \"owns the mistake aloud\", \"reaction\": \"Bo's voice comes out small: 'My drumming did that.' Hal just nods once, and the knot in Bo's belly loosens.\"}, {\"spoken_sentence\": \"Bo should sit quiet and hold his spoon.\", \"match_keywords\": [\"quiet\", \"spoon\"], \"label\": \"Bo goes quiet for now\", \"sets_slots\": {}, \"scout_signal\": \"goes quiet after the mistake\", \"reaction\": \"Bo holds his spoon tight and says nothing yet. Hal's hand rests warm on his shoulder, and the quiet feels all right for now.\"}], \"developmental_domain\": \"mistake_repair\", \"erikson_stage\": \"initiative_vs_guilt\"}], \"safety_beat\": \"not needed: setting is not a real place a child could stand in\", \"cast_dropped\": [], \"cast_left_out\": [], \"plan_style\": \"short\", \"story_mode\": \"wonder_leap\", \"stakes_driver\": \"flaw_driven\"}",
+        "attempts": 0,
+        "elapsed_seconds": 0.0,
+        "error": null,
+        "reused": true
+      },
+      {
+        "kind": "model",
+        "stage": "prose",
+        "label": "5 · prose — all segments",
+        "model": "moonshotai/kimi-k3",
+        "prompt": "Write the complete prose for a children's story that will be HEARD aloud, not read. Write all segments in this one reply so the voice, controlling image, and facts stay consistent from start to finish.\n\n# Segment Writing Guide\n\nWrite a children's story meant to be **heard aloud**, not read silently. Every sentence should make a child of the given age lean in rather than drift.\n\n## Voice, rhythm, and age register\n- Tell the story in the **third person** about the lead. Never use \"we\", \"us\", \"our\", or \"let's\" in the narration. Characters may say \"we\" inside spoken dialogue. (The only exception is a storyteller's tale, where the storyteller says \"I\".)\n- **Vary sentence length and rhythm.** Build a picture with a longer sentence, then land the moment with a short one. Never write a string of flat, same-length sentences (such as four-word sentences stacked in a row).\n- **Match register to the listener's age.** Younger children (3–6) enjoy crisp action, short and medium sentences, and occasional playful repetition. Older children (9–12) need fuller syntax, real ideas, and quieter beats—never talk down to them with primer-level sentences or childish decoration.\n- Use everyday words the listener knows. When a topic word or real name is unfamiliar, show or briefly explain what it means in the same sentence or the next.\n\n## Craft, specificity, and character\n- **Let dialogue and physical action carry the scene.** Avoid flat summary narration (\"he looked at X, he looked at Y, he thought hard\"). Show what people do, notice, and say.\n- **Use concrete, fresh sensory details** drawn from a child's everyday world—what a thing feels like, weighs, sounds like, or looks like. Never repeat the same simile, joke, or character tic across segments; keep each beat fresh and particular to this story.\n- **Make characters sound like themselves.** Use their habits and voice naturally when the moment invites it, not as a mechanical tag repeated in every scene.\n- **Introduce grown-ups briefly** the first time they appear (who they are or what they are doing at their place), so a child starting with this story can follow. Children need no introduction.\n- **Grown-ups speak in complete sentences** a child can follow. They answer when the child asks, help after the child has tried, and share why a thing is interesting—never explaining before the child has looked or tried, never delivering the whole answer in a long speech, and never restating what the child has already worked out.\n- Do not refer to a character's habit or history unless the sentence makes sense on its own to a first-time listener.\n\n## Story tension, facts, and safety\n- The plan fixes only where each segment ends. Invent the small incidents, dialogue, and sensory details along the way.\n- **Let the topic arrive through doing, trying, and noticing.** The child works out the discovery through action rather than having a grown-up hand it over or announce facts out of nowhere.\n- **No morals or takeaways anywhere.** Neither the narrator nor any character may state what the story or a mistake \"teaches\" (in dialogue or narration, at any point in the story—not only in the final paragraph). Do not repeat the same catchphrase or refrain across segments.\n- **Make the cost felt.** When something goes wrong, misses, or is refused, let it land in the character's body and in what they do next—do not brush it off in the next sentence.\n- Keep every physical and topic fact **true and consistent** (the same colours, numbers, times, and objects throughout).\n- Stay completely clear of the topic's avoid list. No injury detail, peril, menace, or scolding. In a real place a child could stand in, show calm, matter-of-fact competence once without fear or warning.\n- Feelings are mostly shown through what people do and say. If the story's underlying theme is about an emotion, name the feeling plainly once or twice beside what the body does.\n- Never use developmental evaluation words: assessment, mastery, milestone, delayed, gifted, grade level.\n\n## Choices and endings\n- When asked to write a choice question, write it as the last spoken line of the scene, by a character present, naming both options in words the child can say back. Do not repeat the question inside the segment.\n- Before the final paragraph of an ending, make clear how the lead's want turned out. End on a plain physical detail or action—never on a lesson, moral, or realisation. If an object goes home, it must have appeared earlier.\n- The two endings must differ in what happens and share no sentences.\n\n## Audio format\n- Break each segment into **several short paragraphs** (one beat or spoken line per paragraph), separated by a blank line. Never return one unbroken block.\n- Use plain spellings for text-to-speech: no markdown, no asterisks, no parentheses or stage directions, no stretched spellings, no word repeated three times, and no invented sound-words.\n\n\n--- THIS STORY ---\nTOPIC: Planets (knowledge_domain.planets)\nAt this age the topic is: there are other worlds in the sky; some big, some small, some with rings\nWords to use naturally: planet, rings, sky\nDeeper doors (same topic, closer up): Earth From Space, Jupiter, Mars, Mercury, Moons, Neptune, Saturn, Venus\nWider doors (neighbours a branch could glimpse): The Sun, Stars and Constellations\nPattern: journey. Teller: named_hero. Tone: curious_wonder + big_adventure. Age: 5.\nTitle: Saturn's Bell\nOpening premise & world entry (ground this cleanly in s1 so a first-time audio listener immediately gets it): One summer evening the sky peels back like a sticker above the garden, and Bo climbs onto a small fallen star whose job is ferrying parcels between the planets; Hal scrambles aboard after him. The rule of the ride: the star must deliver its package to Saturn's rings before the turning orbit carries them out of reach.\nMotif to grow: a tap, and the note that answers back\nWhat the lead wants: Bo wants to find the most wonderful sound in the sky with his wooden spoon and keep the thing that makes it — a smooth, round piece of Saturn's ring ice — in his pocket forever.\nWhat it costs: lands in s3: Bo pockets the round piece of ring ice, and the ring near them sags and scatters like beads off a string, its deep note gone thin — a piece of Saturn coming apart because of him. (repaired in s4a and s4b)\nWHERE THE TURN LANDS: in the FINAL segment. The cost is still unrepaired when the segment before it ends; the last segment earns the repair, adaptation, or landing. Do not resolve early.\nAccent carried by: the little delivery star, all whoosh and wind and tilting speed between the planets\nSlots available (use as {slot_name} placeholders): {\"ring_sound\": {\"role\": \"the sound Bo decides to listen for to find his special piece of ring ice\", \"kind\": \"playthrough\", \"ask_child\": false, \"default\": \"deep bong\", \"allowed_values\": [\"deep bong\", \"bright ting\"]}}\nTwo things are true at once in this story, and the story does not choose between them: Bo hears the world in a way nobody else does, and Hal sees it in a way that is his own too.\n  How it lives here: In s3, when the ring sags, Hal names what his bridge-eyes see — a gap, a lean — while Bo names what his ears hear: the ring's note gone thin. Bo realizes his sound-way of knowing is real and needed, and that Hal's seeing-way is a different thing of Hal's own.\n  Rules: nobody says either truth and nobody resolves them; no grown-up explains; a child may say one half in their own words once, and nobody answers with the other half. It shows in what the lead does and what it costs.\n  The trap to avoid: The feeling is waved away ('don't be silly'); or the child changes to fit in; or a grown-up gives a speech about being special.\n\n--- PLANNED SUBJECT DISCOVERIES (weave naturally through action, zero lecturing) ---\n- Saturn is so light for its size that it would float in water, if a bathtub big enough existed (moment: s2 — as Saturn rises ahead, Bo asks where the star will land, and Hal explains there is no hard ground, the planet would bob like a bath toy).\n- Saturn's rings are made of millions of chunks of ice that bump and bounce against each other (moment: s3 — the star settles at the ring's edge and Bo sees the shining band is really countless tumbling pieces, and taps them with his spoon).\n- Saturn spins so fast that one day there lasts only about ten hours (moment: s3 — as the stars smear into dizzy streaks above the ring, Bo feels how quickly Saturn turns beneath them).\n- The rings stay up without glue or string because everything in them pulls gently and spins together (moment: s4a/s4b — when the piece goes back, Bo watches the moving ring tuck it tight and the sag lift).\n\n--- THE CAST (these people, and no other named humans) ---\n\nBo, 5 — the lead\n  temperament: To hold onto a wonderful thing he finds and explore it up close.\n  wants in THIS story: To find the best sound in the sky and keep the round bell-piece of ring ice for his own pocket.\n  flaw: Fiercely possessive of exciting finds and acts on five-year-old impulse before thinking twice.\n  but also: Gives away the thing he loves most, at once, to whoever is sad or stuck.\n  voice: In his SPEECH only (never in the narration about him): natural five-year-old talk — sometimes rambling, sometimes blunt and short. Takes everything literally. Asks the question that stops the grown-ups. Changes his mind out loud.\n  at 5-6: Mine, and then yours — the whole story can be that one turn.\n  never: is comic relief or the mascot; what he notices is what the planners in the room missed\n\nHal, adult, forties — companion\n  Starts at the bakery at four in the morning; home by lunch, asleep by eight.\n  knows about: Not from work. He fixes everything in the house — the gate, the pram wheel, the kite — and has taken every one of them apart first. Bread taught him weighing and halving; the bridges he photographs on holidays taught him what holds things up.\n  how they share it: Thinks aloud and gets stuck. Hands the tool over, lets the cut go crooked, and looks at it with the child (\"Look at the gap. Where did the blade wander?\"). He fixes nothing himself until the child has had two goes. When his plan breaks he stands there, and someone small spots the thing he dropped.\n  temperament: To do the thing exactly right, once — a loaf, a hinge, a kite that flies first go.\n  wants in THIS story: To get the parcel delivered to Saturn's rings exactly on route, before the orbit turns too far.\n  flaw: Overplans. Can't improvise. When a plan breaks he stops and stands there.\n  but also: The funniest person in the house when he is tired; the one Bo goes to in the night.\n  voice: Slow. Few words. Answers a question with a question, and means it.\n  at 5-6: Makes a plan; the plan breaks; he is stuck; someone small helps.\n  never: gives the answer before the child has had a go; when a guess is wrong he says what was right about it first\n\nCast rules: use only the named humans above (unnamed world people are fine; named animals must keep real biology). Never mention anyone without a card above. Write fresh, natural dialogue true to each person's temperament without repeating mechanical catchphrases or describing looks. Introduce any prop, grown-up, or group naturally on first mention so a first-time audio listener immediately pictures the scene. Use a person's name at most once per paragraph, follow each grown-up's sharing manner, and give the child their own paragraph to act or answer.\n\n--- STRUCTURE ---\nFive segments and one climax choice question: s1 -> s2 -> s3 -> c1 -> ONE of s4a or s4b. s1, s2, and s3 are one unbroken path; c1 splits into two genuinely different endings (s4a and s4b) that share no sentences.\n\n--- THE PLAN ---\nThe plan below fixes only where each segment ends. What happens on the way, what is said, and which objects appear are yours to invent.\ns1: by the end: The sky peels open one summer evening and Bo climbs onto a small delivery star carrying a parcel for Saturn's rings; Hal scrambles aboard to keep him safe. The star warns they must arrive before the parcel's icy seal melts, and rising past the pale Moon, Bo lifts his spoon, choosing what sound his sky-treasure will make.\n  what the lead is after: Bo wants to ride the star and discover what sound the sky makes.\n  what is still open: The parcel's icy seal is already warming, and the delivery cannot be late.\nMICRO-INTERACTION PROMPT AFTER s1 (\"m1_prompt\", kind: functional_callback): Write the narrator's lead-in in warm, lively voice anchored in the exact action, expression, sound, or joke you just wrote in s1 — NEVER use stock phrasing like '<name> has gone very quiet. What do you think is going on inside <name>?' Keep it crisp (34 words at most), address the child directly, avoid nested double quotes, and end with the exact verbatim options: Say: \"Bo should listen for a deep bong.\" or \"Bo should listen for a bright ting.\". Plan draft for meaning only (revoice warmly from the scene you just wrote): Bo's spoon is lifted, ready for the big quiet sky. What sound should he listen for out here? Say: 'Bo should listen for a deep bong.' or 'Bo should listen for a bright ting.'\nAFTER s1, this light micro-interaction plays to the child: Bo's spoon is lifted, ready for the big quiet sky. What sound should he listen for out here? Say: 'Bo should listen for a deep bong.' or 'Bo should listen for a bright ting.' — end s1 cleanly on the scene action so that moment flows naturally, and do NOT repeat, ask, or paraphrase that prompt sentence inside s1.\ns2: by the end: The star whooshes past rusty little Mars and huge striped Jupiter, and Bo asks where they will land on Saturn — nowhere, Hal says, the planet would float like a bath toy. Impatient, Bo drums a hurry-up rhythm on the star's shell; the star shudders, the parcel strap slips, Hal's route plan breaks and he freezes, and Bo hooks the strap back with his spoon handle as the rings rise gleaming ahead.\n  what the lead is after: Bo wants the star to hurry up and reach Saturn.\n  what is still open: The wobble was Bo's doing, and Hal is standing stuck and quiet beside the rescued parcel.\nMICRO-INTERACTION PROMPT AFTER s2 (\"m2_prompt\", kind: developmental_probe): Write the narrator's lead-in in warm, lively voice anchored in the exact action, expression, sound, or joke you just wrote in s2 — NEVER use stock phrasing like '<name> has gone very quiet. What do you think is going on inside <name>?' Keep it crisp (34 words at most), address the child directly, avoid nested double quotes, and end with the exact verbatim options: Say: \"Bo should say his drumming did it.\" or \"Bo should sit quiet and hold his spoon.\". Plan draft for meaning only (revoice warmly from the scene you just wrote): The parcel is safe, but the wobble started with Bo's hurry-up drumming, and Bo has a funny little knot in his belly. What should Bo do now? Say: 'Bo should say his drumming did it.' or 'Bo should sit quiet and hold his spoon.'\nCALLBACK CONTINUITY for s2: NEVER hardcode either literal choice ('deep bong' or 'bright ting') in prose — either refer to it neutrally (e.g., 'her signal' or 'the sound they picked') OR use `{ring_sound}` in its own standalone sentence so the text never contradicts what the child chose.\nAFTER s2, this light micro-interaction plays to the child: The parcel is safe, but the wobble started with Bo's hurry-up drumming, and Bo has a funny little knot in his belly. What should Bo do now? Say: 'Bo should say his drumming did it.' or 'Bo should sit quiet and hold his spoon.' — end s2 cleanly on the scene action so that moment flows naturally, and do NOT repeat, ask, or paraphrase that prompt sentence inside s2.\ns3: by the end: At the ring's edge the stars streak overhead as Saturn spins through its short ten-hour day, and the shining band turns out to be millions of ice chunks bumping and bouncing. One round, smooth piece answers Bo's tap with a {ring_sound}; he slips it into his pocket, and the ring near them sags and scatters, its deep note gone thin, while Hal stares at the gap and cannot move.\n  what the lead is after: Bo wants to keep the round bell-piece of ice in his pocket forever.\n  what is still open: The ring is coming apart because of the heavy cold piece in Bo's pocket, and nobody knows how to fix a ring.\nTHE CHOICE AFTER THIS UNIT (c1). The child chooses next. Write the question as \"c1_question\": either pure narrator voice addressing the child listener directly, OR a brief in-character line from hal (closed cleanly in quotes, e.g. '\"...,\" says hal.') FOLLOWED OUTSIDE the quotes by the narrator asking the child directly and modeling both full-sentence options (e.g., 'What should <lead> do? Say: \"...\" or \"...\"'). NEVER put 'What should ... do? Say: \"...\"' inside a character's quotation marks, never nest double quotes, and never invent or borrow another character's name. Keep it crisp (38 words at most). The options: spoken_sentence \"Bo should fit it into the gap.\" (label: Bo places the ice back into the gap himself); spoken_sentence \"Bo should let the ring take it.\" (label: Bo releases the ice into the moving ring). The plan's draft, for meaning only: Hal crouches by the wobbling ring and asks, slow: 'The piece has to go back. How, do you think?' Should Bo fit the ice into the gap with his own hands? Say: 'Bo should fit it into the gap.' Or should he give it back to the moving ring and let the spinning carry it home? Say: 'Bo should let the ring take it.'. End the segment's prose so this cue comes naturally next; do not repeat the question inside the segment. The question is separate from the segment: it does not make the segment any longer, and the segment keeps to its word target.\nCALLBACK REQUIREMENT for s3: naturally call back the child's earlier pick using the exact placeholder `{ring_sound}` (bare spoken values: 'deep bong' or 'bright ting') in ONE standalone sentence that reads smoothly with either value (include 'the' or 'a' before the placeholder when grammar needs an article, since bare slot values omit leading articles) and contains NO other `{slot}` placeholders (so audio pre-renders cleanly as 2 clips). NEVER hardcode either literal option ('deep bong' or 'bright ting') anywhere outside `{ring_sound}`.\ns4a: by the end: Bo listens to the chunks beside the gap, turns his piece until its shape matches theirs, and slides it home with his own hands; the spinning ring's gentle pull tucks it tight and the deep note returns. The parcel is delivered, and riding home under the sealing sky Bo taps the garden gate and hears the difference between things held together and things loose.\n  what the lead is after: Bo wants to fit the ice back exactly where it belongs before the ring scatters further.\n  what is still open: The ring is whole again and Bo's pocket is empty; what remains is the long listening ride home.\nCALLBACK CONTINUITY for s4a: NEVER hardcode either literal choice ('deep bong' or 'bright ting') in prose — either refer to it neutrally (e.g., 'her signal' or 'the sound they picked') OR use `{ring_sound}` in its own standalone sentence so the text never contradicts what the child chose.\ns4b: by the end: The gap is drifting out of reach, so Bo opens his fingers and gives the piece back to the moving ring; it bumps off one chunk, bounces off another, and the spinning stream gathers it into place until the sag settles tight and the note mends. The parcel is delivered, and on the ride home Bo taps the star's shell and listens to how spinning things hold themselves together.\n  what the lead is after: Bo wants to give the piece back to the moving ring before the sag spreads.\n  what is still open: Bo's pocket stays empty, but the ring's note is whole and the sky is sealing behind them.\nCALLBACK CONTINUITY for s4b: NEVER hardcode either literal choice ('deep bong' or 'bright ting') in prose — either refer to it neutrally (e.g., 'her signal' or 'the sound they picked') OR use `{ring_sound}` in its own standalone sentence so the text never contradicts what the child chose.\n\nTHE LAST BEAT (this unit contains the ending): end the final paragraph on a plain physical detail, sound, or ordinary action—never on what anyone felt, learned, understood, or realised. No sentence in the final paragraph may contain: realised, realized, knew then, understood, learned that, remembered that, after all, meant that, that was enough, didn't matter, didn't need to.\nTHE ENDING MUST BE FOLLOWABLE by a child who has heard only this story: (1) before the last paragraph, show how the lead's want turned out (got, not got, or changed); (2) rest the last paragraph on something the listener has already seen earlier; (3) if something goes home, the listener already knows where it came from and nobody hands it over with a speech.\n\nLength: aim for about 157 words per segment. 238 is a HARD CEILING per segment — a single word past it fails the story, so land near the target with room to spare. If a segment's beat is done in fewer words, stop there; padding is a failure.\nClarity aloud: if you use an unfamiliar term, historical/science noun, or real place name a child of 5 might not know, slip a natural 3–6 word clue right beside it in narration on first mention — NEVER stuff a dictionary gloss inside a professional announcement or urgent character quote.\nAudio-first imageability & opening hook: this story has NO illustrations, and listening alone carries heavy mental load for young children. Open s1 inside a vivid sound, physical movement, or intriguing moment within the first 1–2 sentences (slipping plain grounding context right alongside it — avoid generic \"On a Saturday morning...\" throat-clearing). Make every beat effortlessly imageable with eyes closed: translate visual charts, logs, sketches, or silent noticing into concrete sounds, textures, physical actions, and lively dialogue. When a goal or ticking clock from s1 returns after a full segment, anchor it in 2–4 plain words (\"Mum's wildlife van\" rather than bare \"the van\"). Do not repeat the same incidental setting image three times unless it is the story's motif, and skip tacked-on melodramatic emotion clauses (\"her hand only shook a little\") unless the moment truly earned it.\nEqual-joy endings: when writing sibling endings (s4a and s4b), make BOTH feel equally satisfying, earned, and emotionally vivid — never make one branch feel like a lesser consolation prize — and vary the closing image beyond \"pockets a keepsake and walks home\" whenever a fresher physical or sensory landing fits.\nFormat: break every segment into 2–5 short spoken paragraphs separated by a blank line (two newline characters in the JSON string) — never write a whole segment as one wall of text — and ALWAYS wrap every spoken character line in double quotation marks (\"...\", escaped properly in JSON).\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"s1\": \"<the prose>\", \"s2\": \"<the prose>\", \"s3\": \"<the prose>\", \"c1_question\": \"<the direct-to-child choice prompt (no nested quotes)>\", \"s4a\": \"<the prose>\", \"s4b\": \"<the prose>\", \"m1_prompt\": \"<fresh narrator micro-interaction prompt after s1 (keep Say: options verbatim)>\", \"m2_prompt\": \"<fresh narrator micro-interaction prompt after s2 (keep Say: options verbatim)>\"}\n",
+        "response": "{\n  \"s1\": \"In the garden, the evening sky made a little cracking sound, like a sticker peeling off a page. Bo looked up from the grass. A corner of the dark blue sky was lifting, curling back, and behind it shone a deep, starry black.\\n\\nDown floated a small, round star, no bigger than a wheelbarrow, humming as it came. It had a flat top, and strapped on the top was a brown paper parcel. \\\"Parcel for Saturn's rings,\\\" the star said, in a windy little voice. \\\"Hop on. We must get there before the icy seal melts. Quick!\\\"\\n\\nBo grabbed his wooden spoon from the grass and climbed aboard. The star felt warm and buzzy under his feet. \\\"Wait for me!\\\" called Hal, who had been fixing the garden gate, and he scrambled up behind just as the star lifted.\\n\\nThey whooshed up past the roof, past the pale round Moon. Wind rushed in Bo's ears. He held his spoon up high, ready. Somewhere out in that big quiet sky was a sound with his name on it. \\\"I'm going to find it,\\\" he said. \\\"And I'm keeping it.\\\"\",\n  \"s2\": \"The star tipped and whooshed. Past rusty little Mars they went, a small red dot of a world. Past enormous Jupiter, striped like a humbug, so big that Bo tipped his head right back to see the top of it.\\n\\n\\\"Where will we land on Saturn?\\\" Bo asked.\\n\\n\\\"Nowhere,\\\" Hal said slowly. \\\"There's no hard ground on Saturn. It's so light for its size it would float in a bathtub, like your duck.\\\"\\n\\nBo's eyes went round. A bath-toy planet! But the star was going too slowly for him. He lifted his spoon and drummed a hurry-up rhythm on the star's shell. Tap-a-tap-a-tap! The star shuddered. It tilted. The parcel's strap slipped loose, and the parcel slid toward the edge.\\n\\nHal froze. His route plan was broken, and he just stood there, staring, stuck.\\n\\nBo didn't stop. He stretched out his spoon, hooked the strap with the handle, and pulled. The parcel bumped back safe. Ahead of them, gleaming, rose the wide, shining rings of Saturn.\",\n  \"s3\": \"The star settled at the edge of the rings. Above them the stars smeared into long streaks, because Saturn was spinning so fast. One whole day there lasted only about ten hours, and Bo could feel the great planet turning under his feet, quick and dizzy.\\n\\nUp close, the shining band was not one smooth thing at all. It was millions and millions of chunks of ice, tumbling and bumping and bouncing off each other. Bo leaned out and tapped them with his spoon. Clink. Clonk. Ting.\\n\\nThen one round, smooth piece answered his tap with a {ring_sound}. It was the most wonderful sound Bo had ever heard. \\\"Mine,\\\" he whispered. Quick as anything, he slipped the round piece into his pocket.\\n\\nThe ring near them sagged. Chunks of ice scattered and drifted apart, like beads off a broken string. The deep note of the ring went thin and wobbly. Hal stared at the gap. \\\"Look at that lean,\\\" he said quietly, and he could not move.\",\n  \"c1_question\": \"Hal crouches by the wobbling ring and says, slow, \\\"The piece has to go back. How, do you think?\\\" Should Bo fit the ice into the gap himself? Say: \\\"Bo should fit it into the gap.\\\" Or let the moving ring carry it home? Say: \\\"Bo should let the ring take it.\\\"\",\n  \"s4a\": \"Bo put his hand in his pocket. The piece of ice was heavy and cold. He pulled it out and held it near the gap, and he listened to the chunks beside the hole. Clink. Clonk. They were jagged, with flat sides and corners. He turned his piece round and round in his fingers until its edges matched theirs.\\n\\nThen, with his own hands, he slid the piece home into the gap. The spinning ring gave a gentle pull, and the moving chunks tucked it tight, snug as a tooth back in a mouth. The sag lifted. The beads were back on their string.\\n\\nOut over the rings rolled the sound they had picked. Deep and round and whole again. Hal let out a long, slow breath. \\\"Deliver the parcel,\\\" Bo said, and the star set it gently on the ring's edge, its icy seal still holding.\\n\\nAll the way home, the sky sealed up behind them. In the garden, Bo tapped the gate with his spoon. Clonk. A loose sound. He tapped the gatepost. Tok. A held-together sound. He stood listening to the two of them, one after the other, in the dark.\",\n  \"s4b\": \"The gap was drifting, sliding slowly out of reach. Bo pulled the cold, heavy piece from his pocket. He opened his fingers wide and gave it back to the moving ring.\\n\\nThe piece bumped off one chunk of ice. It bounced off another. Bo held his breath. Then the spinning stream of ice gathered the piece up and carried it along, round and round, until it settled snugly into the gap. The sag lifted. The ring pulled itself tight, all without a drop of glue or a bit of string.\\n\\nThe note mended and rolled out over the rings, the sound they had picked, whole again. Hal let out a long, slow breath. \\\"Off it goes,\\\" Bo said, and the star set the parcel gently on the ring's edge, its icy seal still holding.\\n\\nAll the way home, the sky sealed up behind them. Bo tapped the star's round shell with his spoon. Bom. A spinning sound, a held-together sound. He tapped it once more and listened to it hum under his hand all the way down to the garden.\",\n  \"m1_prompt\": \"Bo's spoon is lifted high, the wind is rushing, and the whole big sky is quiet and waiting. What sound should he listen for out there? Say: \\\"Bo should listen for a deep bong.\\\" or \\\"Bo should listen for a bright ting.\\\"\",\n  \"m2_prompt\": \"The parcel is safe, but the wobble started with Bo's hurry-up drumming, and now there's a funny little knot in his belly. What should Bo do? Say: \\\"Bo should say his drumming did it.\\\" or \\\"Bo should sit quiet and hold his spoon.\\\"\"\n}",
+        "attempts": 1,
+        "elapsed_seconds": 12.3,
+        "error": null
+      },
+      {
+        "kind": "model",
+        "stage": "revise_facts",
+        "label": "5c · revise — facts",
+        "model": "openai/gpt-5.6-terra",
+        "prompt": "You are one of several careful readers who check a children's story before it is recorded. It will be HEARD by a child of 5. Your job in this pass, and your only job, is: the facts and prompt alignment. Find every sentence that says something plainly FALSE about the topic or the physical world (including physical similes that get material properties backwards), OR any micro-interaction/choice prompt that contradicts what just happened in the prose, and fix it with the smallest true change.\n\nKinds of fault:\n- false: not true about the real world (a magnet sticking to a wooden wall; a small earthquake far away cracking a floor; OR a physical simile that gets real material properties backwards, such as 'the wood felt soft, like old bread' when old bread goes hard/stale — swap to a true material like 'damp sponge').\n- inconsistent_fact: the story states two incompatible facts. Fix the sentence that is WRONG, and keep the true, specific one (if a story says 'ice floats because it is lighter than water' and later has ice sink, fix the sinking, not the true sentence).\n- prompt_drift: a micro-interaction prompt/reaction (m1_prompt, m2_prompt, m1_r0, ...) or choice question (c1, c2) contradicts what actually happened in the segment right before it (e.g., asking to 'watch Bracken quietly' right after s2 ends with 'Bracken was gone', or blaming 'Felix's big voice' when s2 says his shoulder bumped lunch), OR an ending segment (s4a/s4b) contradicts the option the child just picked in c1 (e.g., c1 promises 'Blink it brighter' for s4a, yet s4a opens by dimming the lamp). Fix ONLY the mismatched choice/prompt line (or the contradicting opening sentence of s4a/s4b) so the choice and its branch agree cleanly while keeping both quoted Say: \"...\" options clear, distinct, and speakable.\nSomething that is only simplified, said with confidence, or still argued about by scientists is NOT a fault for this pass: a children's story may say it plainly. Do not soften it, and never replace a specific true fact with a vaguer one. If you think such a claim is a real problem, list it in \"notes\" and change nothing.\nDo not remove a grown-up's explanation because it is an explanation; only fix what is wrong in it. Keep the science in the story.\n\nWhat is NOT a fault, and must be left alone (2026-11-23: an earlier version of this pass flattened stories):\n- play, pretend and a child's imagination: a three-year-old's stomp that makes the ground boom, a child who says her stomp is too high up to be loud;\n- a child's wrong guess or wrong idea that the story is about (the story may correct it later, or leave it);\n- playful personification ('the marble thinks about it') and models or analogies a character uses, as long as the physical properties in a simile are not backwards and the story does not say the model IS the real thing;\n- small exaggeration in how something feels or sounds.\nFix only a sentence that would leave a child believing something false about the real world, a backwards physical simile, or a prompt/reaction that disagrees with the prose. Make the smallest change that makes it true, in the story's own voice. Never add hedging such as 'not really, but' or 'it would seem to'; if a sentence needs that, rewrite it plainly or leave it.\n\nA fix must leave the story consistent around it (2026-11-24):\n- If correcting a sentence makes the sentences after it wrong (they explain or react to the thing you changed), correct them in the same fix, up to three neighbouring sentences. If more than that would have to change, make no fix and list the problem in \"notes\".\n- When the true answer is that nobody knows, the person who says it says so briefly, in their own voice and the way they talk everywhere else in the story. Never in textbook wording, and never longer than what it replaces.\n- Keep every person, object and event. A fix changes what is claimed, not who is there or what happens.\n\nTOPIC: Planets (knowledge_domain.planets)\nAt this age the topic is: there are other worlds in the sky; some big, some small, some with rings\nWords to use naturally: planet, rings, sky\nDeeper doors (same topic, closer up): Earth From Space, Jupiter, Mars, Mercury, Moons, Neptune, Saturn, Venus\nWider doors (neighbours a branch could glimpse): The Sun, Stars and Constellations\n\nThe facts the plan meant to use: Saturn is so light for its size that it would float in water, if a bathtub big enough existed (moment: s2 — as Saturn rises ahead, Bo asks where the star will land, and Hal explains there is no hard ground, the planet would bob like a bath toy).; Saturn's rings are made of millions of chunks of ice that bump and bounce against each other (moment: s3 — the star settles at the ring's edge and Bo sees the shining band is really countless tumbling pieces, and taps them with his spoon).; Saturn spins so fast that one day there lasts only about ten hours (moment: s3 — as the stars smear into dizzy streaks above the ring, Bo feels how quickly Saturn turns beneath them).; The rings stay up without glue or string because everything in them pulls gently and spins together (moment: s4a/s4b — when the piece goes back, Bo watches the moving ring tuck it tight and the sag lift).\nHow the story is heard: s1, s2, s3, then the question c1, then ONE of s4a or s4b.\n\n--- THE STORY ---\n[s1]\nIn the garden, the evening sky made a little cracking sound, like a sticker peeling off a page. Bo looked up from the grass. A corner of the dark blue sky was lifting, curling back, and behind it shone a deep, starry black.\n\nDown floated a small, round star, no bigger than a wheelbarrow, humming as it came. It had a flat top, and strapped on the top was a brown paper parcel. \"Parcel for Saturn's rings,\" the star said, in a windy little voice. \"Hop on. We must get there before the icy seal melts. Quick!\"\n\nBo grabbed his wooden spoon from the grass and climbed aboard. The star felt warm and buzzy under his feet. \"Wait for me!\" called Hal, who had been fixing the garden gate, and he scrambled up behind just as the star lifted.\n\nThey whooshed up past the roof, past the pale round Moon. Wind rushed in Bo's ears. He held his spoon up high, ready. Somewhere out in that big quiet sky was a sound with his name on it. \"I'm going to find it,\" he said. \"And I'm keeping it.\"\n\n[m1_prompt] (micro-interaction after s1)\nBo's spoon is lifted high, the wind is rushing, and the whole big sky is quiet and waiting. What sound should he listen for out there? Say: \"Bo should listen for a deep bong.\" or \"Bo should listen for a bright ting.\"\n\n[m1_r0] (reaction to option 1 of m1)\n'A deep bong,' Bo whispers. Somewhere out there, something round and cold is waiting to answer.\n\n[m1_r1] (reaction to option 2 of m1)\n'A bright ting!' Bo decides. Somewhere out there, something small and shiny is waiting to answer.\n\n[s2]\nThe star tipped and whooshed. Past rusty little Mars they went, a small red dot of a world. Past enormous Jupiter, striped like a humbug, so big that Bo tipped his head right back to see the top of it.\n\n\"Where will we land on Saturn?\" Bo asked.\n\n\"Nowhere,\" Hal said slowly. \"There's no hard ground on Saturn. It's so light for its size it would float in a bathtub, like your duck.\"\n\nBo's eyes went round. A bath-toy planet! But the star was going too slowly for him. He lifted his spoon and drummed a hurry-up rhythm on the star's shell. Tap-a-tap-a-tap! The star shuddered. It tilted. The parcel's strap slipped loose, and the parcel slid toward the edge.\n\nHal froze. His route plan was broken, and he just stood there, staring, stuck.\n\nBo didn't stop. He stretched out his spoon, hooked the strap with the handle, and pulled. The parcel bumped back safe. Ahead of them, gleaming, rose the wide, shining rings of Saturn.\n\n[m2_prompt] (micro-interaction after s2)\nThe parcel is safe, but the wobble started with Bo's hurry-up drumming, and now there's a funny little knot in his belly. What should Bo do? Say: \"Bo should say his drumming did it.\" or \"Bo should sit quiet and hold his spoon.\"\n\n[m2_r0] (reaction to option 1 of m2)\nBo's voice comes out small: 'My drumming did that.' Hal just nods once, and the knot in Bo's belly loosens.\n\n[m2_r1] (reaction to option 2 of m2)\nBo holds his spoon tight and says nothing yet. Hal's hand rests warm on his shoulder, and the quiet feels all right for now.\n\n[s3]\nThe star settled at the edge of the rings. Above them the stars smeared into long streaks, because Saturn was spinning so fast. One whole day there lasted only about ten hours, and Bo could feel the great planet turning under his feet, quick and dizzy.\n\nUp close, the shining band was not one smooth thing at all. It was millions and millions of chunks of ice, tumbling and bumping and bouncing off each other. Bo leaned out and tapped them with his spoon. Clink. Clonk. Ting.\n\nThen one round, smooth piece answered his tap with a {ring_sound}. It was the most wonderful sound Bo had ever heard. \"Mine,\" he whispered. Quick as anything, he slipped the round piece into his pocket.\n\nThe ring near them sagged. Chunks of ice scattered and drifted apart, like beads off a broken string. The deep note of the ring went thin and wobbly. Hal stared at the gap. \"Look at that lean,\" he said quietly, and he could not move.\n\n[c1] (the choice question after s3)\nHal crouches by the wobbling ring and says, slow, \"The piece has to go back. How, do you think?\" Should Bo fit the ice into the gap himself? Say: \"Bo should fit it into the gap.\" Or let the moving ring carry it home? Say: \"Bo should let the ring take it.\"\n\n[s4a]\nBo put his hand in his pocket. The piece of ice was heavy and cold. He pulled it out and held it near the gap, and he listened to the chunks beside the hole. Clink. Clonk. They were jagged, with flat sides and corners. He turned his piece round and round in his fingers until its edges matched theirs.\n\nThen, with his own hands, he slid the piece home into the gap. The spinning ring gave a gentle pull, and the moving chunks tucked it tight, snug as a tooth back in a mouth. The sag lifted. The beads were back on their string.\n\nOut over the rings rolled the sound they had picked. Deep and round and whole again. Hal let out a long, slow breath. \"Deliver the parcel,\" Bo said, and the star set it gently on the ring's edge, its icy seal still holding.\n\nAll the way home, the sky sealed up behind them. In the garden, Bo tapped the gate with his spoon. Clonk. A loose sound. He tapped the gatepost. Tok. A held-together sound. He stood listening to the two of them, one after the other, in the dark.\n\n[s4b]\nThe gap was drifting, sliding slowly out of reach. Bo pulled the cold, heavy piece from his pocket. He opened his fingers wide and gave it back to the moving ring.\n\nThe piece bumped off one chunk of ice. It bounced off another. Bo held his breath. Then the spinning stream of ice gathered the piece up and carried it along, round and round, until it settled snugly into the gap. The sag lifted. The ring pulled itself tight, all without a drop of glue or a bit of string.\n\nThe note mended and rolled out over the rings, the sound they had picked, whole again. Hal let out a long, slow breath. \"Off it goes,\" Bo said, and the star set the parcel gently on the ring's edge, its icy seal still holding.\n\nAll the way home, the sky sealed up behind them. Bo tapped the star's round shell with his spoon. Bom. A spinning sound, a held-together sound. He tapped it once more and listened to it hum under his hand all the way down to the garden.\n\nRules for every fix:\n- \"find\" is copied EXACTLY from the story, character for character: one whole sentence, or two or three neighbouring sentences in the same paragraph. It must appear only once in its unit. A unit is a segment id (s1, s2a, ...), a choice question (c1, c2), or a micro-interaction unit (m1_prompt, m1_r0, m1_r1, ...).\n- \"replace\" is what goes in its place, in the same voice, about the same length, never more than 14 words longer. Do not add events, people or explanations of what the story means.\n- At most 8 fixes. Change only what is wrong for the reason this pass exists. If nothing is wrong, return an empty list: that is the most common and the best answer.\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"fixes\": [{\"unit\": \"<s1|s2a|...|c1|c2|m1_prompt|m1_r0|...>\", \"kind\": \"false|inconsistent_fact|prompt_drift\", \"problem\": \"<one plain sentence>\", \"find\": \"<exact text>\", \"replace\": \"<the corrected text>\"}], \"notes\": [\"<a simplified or contested claim worth a human look, quoted; never edited>\"]}\n",
+        "response": "{\"fixes\":[{\"unit\":\"s3\",\"kind\":\"false\",\"problem\":\"Saturn does not have a solid surface beneath the rings for Bo to stand on.\",\"find\":\"One whole day there lasted only about ten hours, and Bo could feel the great planet turning under his feet, quick and dizzy.\",\"replace\":\"One whole day there lasted only about ten hours, and Bo could feel the star turning with Saturn's rings, quick and dizzy.\"}],\"notes\":[]}",
+        "attempts": 1,
+        "elapsed_seconds": 2.0,
+        "error": null
+      },
+      {
+        "kind": "model",
+        "stage": "revise_hard_words",
+        "label": "5c · revise — hard_words",
+        "model": "openai/gpt-5.6-terra",
+        "prompt": "You are one of several careful readers who check a children's story before it is recorded. It will be HEARD by a child of 5. Your job in this pass, and your only job, is: unfamiliar words, jargon, or place names. Find any difficult noun, scientific/historical term, or real place/group name that a child of {age} listening aloud would not immediately understand, and either swap it for a plainer everyday word or slip in a brief 3–6 word natural clue on its first appearance.\n\nKinds of fault:\n- unfamiliar_word: a rare vocabulary word, technical/science term, or historical noun (such as 'dirham', 'knarr', 'hyphae', 'polyalphabetic', 'fulcrum') that a child of 5 would not know AND that the surrounding sentences neither show nor explain. If it is not important to the topic, swap it for a simpler everyday word. If it is a cool topic or historical word worth keeping, KEEP the word and add a natural 3–6 word spoken clue right beside its first mention (e.g., 'a dirham, an old silver coin', 'a knarr, a wide wooden cargo boat').\n- unfamiliar_place_or_name: an unfamiliar real place name, cultural festival, or historical group/machine (such as 'Bletchley', 'Wren', 'Baghdad', 'Enigma', 'Songkran') that is NOT one of the story's characters and is never briefly explained. KEEP the name and add a natural 3–6 word spoken clue on its first mention (e.g., 'a Wren, one of the young women running the code machines').\n\nWhat is NOT a fault, and must be left alone:\n- any word or name the scene ALREADY explains or paraphrases in the same sentence or an adjacent sentence (for example, 'a narrow arm of sea walled in by steep dark hills — a fjord' ALREADY defines 'fjord' — NEVER tack on a duplicate gloss like '— a fjord, a sea valley between hills');\n- everyday words children of 5 hear at home, vivid sensory verbs/adjectives, and playful sound words;\n- the story's own characters (listed below — never alter or remove a character's name);\n- second or later appearances of a word already clear from its first appearance.\n\nRules for every gloss:\n- Never delete a topic word or historical/place name; clarify it in place.\n- For non-topic everyday modifiers or regional nouns (like 'wellies', 'burly', 'fluted', 'gravel', 'footlights'), simply SWAP cleanly for the plain word ('red rain boots', 'big, strong baker', 'stage lights') instead of stuffing a choppy comma-gloss inside a noun phrase (NEVER write 'a real brass, yellow metal, knob' or 'red wellies, rain boots, all morning').\n- Reserve inline glosses for genuine topic, science, historical, or place words, and place the 3–6 word clue smoothly at the end of a clause ('Geminid night—the shooting-star shower', 'orbiting, going round and round').\n- NEVER stuff a dictionary appositive INSIDE any character's spoken dialogue where that speaker would never stop to define the word (not in a PA announcement like '\"seed tube loose in the hydroponics bay, where plants grow in water\"', not in a historical/trader quote like '\"I traded it for a whetstone, a stone for sharpening blades\"', and not in casual speech). Instead, either place the brief clue in narration right before or after the quote, or swap a non-topic word cleanly ('a sharpening stone').\n- Keep the storyteller's warm spoken voice — never sound like a dictionary or textbook.\n- Keep every person, object, fact, and event unchanged.\n\nStory characters (never alter or remove these names): Bo, Hal.\nTopic words (never delete these; clarify with a brief 3-6 word gloss if unfamiliar): bathtub, bump, chunks, constellations, countless, dizzy, float, glimpse, glue, jupiter, neighbours, neptune, saturn, saturn's, smear, spoon, tuck, tumbling, venus.\nUncommon words nominated for age 5 (most are fine if the scene already makes them clear): starry, wheelbarrow, buzzy, whooshed, humbug, shuddered, gleaming, clink, wobbly, jagged, snug, gatepost, tok, snugly.\nProper nouns / place or historical names in the prose (outside the cast): Saturn's, Bo's, And I'm, Mars, Jupiter, Saturn, Clonk.\nHow the story is heard: s1, s2, s3, then the question c1, then ONE of s4a or s4b.\n\n--- THE STORY ---\n[s1]\nIn the garden, the evening sky made a little cracking sound, like a sticker peeling off a page. Bo looked up from the grass. A corner of the dark blue sky was lifting, curling back, and behind it shone a deep, starry black.\n\nDown floated a small, round star, no bigger than a wheelbarrow, humming as it came. It had a flat top, and strapped on the top was a brown paper parcel. \"Parcel for Saturn's rings,\" the star said, in a windy little voice. \"Hop on. We must get there before the icy seal melts. Quick!\"\n\nBo grabbed his wooden spoon from the grass and climbed aboard. The star felt warm and buzzy under his feet. \"Wait for me!\" called Hal, who had been fixing the garden gate, and he scrambled up behind just as the star lifted.\n\nThey whooshed up past the roof, past the pale round Moon. Wind rushed in Bo's ears. He held his spoon up high, ready. Somewhere out in that big quiet sky was a sound with his name on it. \"I'm going to find it,\" he said. \"And I'm keeping it.\"\n\n[m1_prompt] (micro-interaction after s1)\nBo's spoon is lifted high, the wind is rushing, and the whole big sky is quiet and waiting. What sound should he listen for out there? Say: \"Bo should listen for a deep bong.\" or \"Bo should listen for a bright ting.\"\n\n[m1_r0] (reaction to option 1 of m1)\n'A deep bong,' Bo whispers. Somewhere out there, something round and cold is waiting to answer.\n\n[m1_r1] (reaction to option 2 of m1)\n'A bright ting!' Bo decides. Somewhere out there, something small and shiny is waiting to answer.\n\n[s2]\nThe star tipped and whooshed. Past rusty little Mars they went, a small red dot of a world. Past enormous Jupiter, striped like a humbug, so big that Bo tipped his head right back to see the top of it.\n\n\"Where will we land on Saturn?\" Bo asked.\n\n\"Nowhere,\" Hal said slowly. \"There's no hard ground on Saturn. It's so light for its size it would float in a bathtub, like your duck.\"\n\nBo's eyes went round. A bath-toy planet! But the star was going too slowly for him. He lifted his spoon and drummed a hurry-up rhythm on the star's shell. Tap-a-tap-a-tap! The star shuddered. It tilted. The parcel's strap slipped loose, and the parcel slid toward the edge.\n\nHal froze. His route plan was broken, and he just stood there, staring, stuck.\n\nBo didn't stop. He stretched out his spoon, hooked the strap with the handle, and pulled. The parcel bumped back safe. Ahead of them, gleaming, rose the wide, shining rings of Saturn.\n\n[m2_prompt] (micro-interaction after s2)\nThe parcel is safe, but the wobble started with Bo's hurry-up drumming, and now there's a funny little knot in his belly. What should Bo do? Say: \"Bo should say his drumming did it.\" or \"Bo should sit quiet and hold his spoon.\"\n\n[m2_r0] (reaction to option 1 of m2)\nBo's voice comes out small: 'My drumming did that.' Hal just nods once, and the knot in Bo's belly loosens.\n\n[m2_r1] (reaction to option 2 of m2)\nBo holds his spoon tight and says nothing yet. Hal's hand rests warm on his shoulder, and the quiet feels all right for now.\n\n[s3]\nThe star settled at the edge of the rings. Above them the stars smeared into long streaks, because Saturn was spinning so fast. One whole day there lasted only about ten hours, and Bo could feel the star turning with Saturn's rings, quick and dizzy.\n\nUp close, the shining band was not one smooth thing at all. It was millions and millions of chunks of ice, tumbling and bumping and bouncing off each other. Bo leaned out and tapped them with his spoon. Clink. Clonk. Ting.\n\nThen one round, smooth piece answered his tap with a {ring_sound}. It was the most wonderful sound Bo had ever heard. \"Mine,\" he whispered. Quick as anything, he slipped the round piece into his pocket.\n\nThe ring near them sagged. Chunks of ice scattered and drifted apart, like beads off a broken string. The deep note of the ring went thin and wobbly. Hal stared at the gap. \"Look at that lean,\" he said quietly, and he could not move.\n\n[c1] (the choice question after s3)\nHal crouches by the wobbling ring and says, slow, \"The piece has to go back. How, do you think?\" Should Bo fit the ice into the gap himself? Say: \"Bo should fit it into the gap.\" Or let the moving ring carry it home? Say: \"Bo should let the ring take it.\"\n\n[s4a]\nBo put his hand in his pocket. The piece of ice was heavy and cold. He pulled it out and held it near the gap, and he listened to the chunks beside the hole. Clink. Clonk. They were jagged, with flat sides and corners. He turned his piece round and round in his fingers until its edges matched theirs.\n\nThen, with his own hands, he slid the piece home into the gap. The spinning ring gave a gentle pull, and the moving chunks tucked it tight, snug as a tooth back in a mouth. The sag lifted. The beads were back on their string.\n\nOut over the rings rolled the sound they had picked. Deep and round and whole again. Hal let out a long, slow breath. \"Deliver the parcel,\" Bo said, and the star set it gently on the ring's edge, its icy seal still holding.\n\nAll the way home, the sky sealed up behind them. In the garden, Bo tapped the gate with his spoon. Clonk. A loose sound. He tapped the gatepost. Tok. A held-together sound. He stood listening to the two of them, one after the other, in the dark.\n\n[s4b]\nThe gap was drifting, sliding slowly out of reach. Bo pulled the cold, heavy piece from his pocket. He opened his fingers wide and gave it back to the moving ring.\n\nThe piece bumped off one chunk of ice. It bounced off another. Bo held his breath. Then the spinning stream of ice gathered the piece up and carried it along, round and round, until it settled snugly into the gap. The sag lifted. The ring pulled itself tight, all without a drop of glue or a bit of string.\n\nThe note mended and rolled out over the rings, the sound they had picked, whole again. Hal let out a long, slow breath. \"Off it goes,\" Bo said, and the star set the parcel gently on the ring's edge, its icy seal still holding.\n\nAll the way home, the sky sealed up behind them. Bo tapped the star's round shell with his spoon. Bom. A spinning sound, a held-together sound. He tapped it once more and listened to it hum under his hand all the way down to the garden.\n\nRules for every fix:\n- \"find\" is copied EXACTLY from the story, character for character: one whole sentence, or two or three neighbouring sentences in the same paragraph. It must appear only once in its unit. A unit is a segment id (s1, s2a, ...), a choice question (c1, c2), or a micro-interaction unit (m1_prompt, m1_r0, m1_r1, ...).\n- \"replace\" is what goes in its place, in the same voice, about the same length, never more than 12 words longer. Do not add events, people or explanations of what the story means.\n- At most 5 fixes. Change only what is wrong for the reason this pass exists. If nothing is wrong, return an empty list: that is the most common and the best answer.\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"fixes\": [{\"unit\": \"<s1|s2a|...|c1|c2|m1_prompt|m1_r0|...>\", \"kind\": \"unfamiliar_word|unfamiliar_place_or_name\", \"problem\": \"<one plain sentence>\", \"find\": \"<exact text>\", \"replace\": \"<the corrected text>\"}]}\n",
+        "response": "{\"fixes\":[{\"unit\":\"s2\",\"kind\":\"unfamiliar_place_or_name\",\"problem\":\"Mars is a real planet name that needs a quick clue for a young listener.\",\"find\":\"The star tipped and whooshed. Past rusty little Mars they went, a small red dot of a world.\",\"replace\":\"The star tipped and whooshed. Past rusty little Mars, the red planet, they went, a small red dot of a world.\"}]}",
+        "attempts": 1,
+        "elapsed_seconds": 2.0,
+        "error": null
+      },
+      {
+        "kind": "model",
+        "stage": "revise_sound",
+        "label": "5c · revise — sound",
+        "model": "gemini-3.1-pro-preview",
+        "prompt": "You are one of several careful readers who check a children's story before it is recorded. It will be HEARD by a child of 5. Your job in this pass, and your only job, is: how it sounds read aloud. Find the few sentences that read worst aloud (a tongue-twister, a run-on, a line that sounds like a textbook, a sentence a parent would stumble on, an incidental setting image repeated three times with the same wording, or a tacked-on physical-emotion cliché that the scene did not earn) and rewrite only those.\n\nRules for this pass:\n- A rewrite is the same length or shorter, keeps the same meaning and every fact, and keeps the speaker's voice; a child's speech stays a child's speech.\n- No new similes or metaphors unless one replaces a weaker one. No sound-words. No word repeated three times.\n- Leave a sentence alone if it is merely plain. Plain is good. Change only what a parent reading aloud would trip on, an obviously recycled incidental detail, or an unearned melodramatic tag ('her hand only shook a little').\n\nThe listener is 5. Plain sentences are good; only fix what a parent would trip on.\nHow the story is heard: s1, s2, s3, then the question c1, then ONE of s4a or s4b.\n\n--- THE STORY ---\n[s1]\nIn the garden, the evening sky made a little cracking sound, like a sticker peeling off a page. Bo looked up from the grass. A corner of the dark blue sky was lifting, curling back, and behind it shone a deep, starry black.\n\nDown floated a small, round star, no bigger than a wheelbarrow, humming as it came. It had a flat top, and strapped on the top was a brown paper parcel. \"Parcel for Saturn's rings,\" the star said, in a windy little voice. \"Hop on. We must get there before the icy seal melts. Quick!\"\n\nBo grabbed his wooden spoon from the grass and climbed aboard. The star felt warm and buzzy under his feet. \"Wait for me!\" called Hal, who had been fixing the garden gate, and he scrambled up behind just as the star lifted.\n\nThey whooshed up past the roof, past the pale round Moon. Wind rushed in Bo's ears. He held his spoon up high, ready. Somewhere out in that big quiet sky was a sound with his name on it. \"I'm going to find it,\" he said. \"And I'm keeping it.\"\n\n[m1_prompt] (micro-interaction after s1)\nBo's spoon is lifted high, the wind is rushing, and the whole big sky is quiet and waiting. What sound should he listen for out there? Say: \"Bo should listen for a deep bong.\" or \"Bo should listen for a bright ting.\"\n\n[m1_r0] (reaction to option 1 of m1)\n'A deep bong,' Bo whispers. Somewhere out there, something round and cold is waiting to answer.\n\n[m1_r1] (reaction to option 2 of m1)\n'A bright ting!' Bo decides. Somewhere out there, something small and shiny is waiting to answer.\n\n[s2]\nThe star tipped and whooshed. Past rusty little Mars, the red planet, they went, a small red dot of a world. Past enormous Jupiter, striped like a humbug, so big that Bo tipped his head right back to see the top of it.\n\n\"Where will we land on Saturn?\" Bo asked.\n\n\"Nowhere,\" Hal said slowly. \"There's no hard ground on Saturn. It's so light for its size it would float in a bathtub, like your duck.\"\n\nBo's eyes went round. A bath-toy planet! But the star was going too slowly for him. He lifted his spoon and drummed a hurry-up rhythm on the star's shell. Tap-a-tap-a-tap! The star shuddered. It tilted. The parcel's strap slipped loose, and the parcel slid toward the edge.\n\nHal froze. His route plan was broken, and he just stood there, staring, stuck.\n\nBo didn't stop. He stretched out his spoon, hooked the strap with the handle, and pulled. The parcel bumped back safe. Ahead of them, gleaming, rose the wide, shining rings of Saturn.\n\n[m2_prompt] (micro-interaction after s2)\nThe parcel is safe, but the wobble started with Bo's hurry-up drumming, and now there's a funny little knot in his belly. What should Bo do? Say: \"Bo should say his drumming did it.\" or \"Bo should sit quiet and hold his spoon.\"\n\n[m2_r0] (reaction to option 1 of m2)\nBo's voice comes out small: 'My drumming did that.' Hal just nods once, and the knot in Bo's belly loosens.\n\n[m2_r1] (reaction to option 2 of m2)\nBo holds his spoon tight and says nothing yet. Hal's hand rests warm on his shoulder, and the quiet feels all right for now.\n\n[s3]\nThe star settled at the edge of the rings. Above them the stars smeared into long streaks, because Saturn was spinning so fast. One whole day there lasted only about ten hours, and Bo could feel the star turning with Saturn's rings, quick and dizzy.\n\nUp close, the shining band was not one smooth thing at all. It was millions and millions of chunks of ice, tumbling and bumping and bouncing off each other. Bo leaned out and tapped them with his spoon. Clink. Clonk. Ting.\n\nThen one round, smooth piece answered his tap with a {ring_sound}. It was the most wonderful sound Bo had ever heard. \"Mine,\" he whispered. Quick as anything, he slipped the round piece into his pocket.\n\nThe ring near them sagged. Chunks of ice scattered and drifted apart, like beads off a broken string. The deep note of the ring went thin and wobbly. Hal stared at the gap. \"Look at that lean,\" he said quietly, and he could not move.\n\n[c1] (the choice question after s3)\nHal crouches by the wobbling ring and says, slow, \"The piece has to go back. How, do you think?\" Should Bo fit the ice into the gap himself? Say: \"Bo should fit it into the gap.\" Or let the moving ring carry it home? Say: \"Bo should let the ring take it.\"\n\n[s4a]\nBo put his hand in his pocket. The piece of ice was heavy and cold. He pulled it out and held it near the gap, and he listened to the chunks beside the hole. Clink. Clonk. They were jagged, with flat sides and corners. He turned his piece round and round in his fingers until its edges matched theirs.\n\nThen, with his own hands, he slid the piece home into the gap. The spinning ring gave a gentle pull, and the moving chunks tucked it tight, snug as a tooth back in a mouth. The sag lifted. The beads were back on their string.\n\nOut over the rings rolled the sound they had picked. Deep and round and whole again. Hal let out a long, slow breath. \"Deliver the parcel,\" Bo said, and the star set it gently on the ring's edge, its icy seal still holding.\n\nAll the way home, the sky sealed up behind them. In the garden, Bo tapped the gate with his spoon. Clonk. A loose sound. He tapped the gatepost. Tok. A held-together sound. He stood listening to the two of them, one after the other, in the dark.\n\n[s4b]\nThe gap was drifting, sliding slowly out of reach. Bo pulled the cold, heavy piece from his pocket. He opened his fingers wide and gave it back to the moving ring.\n\nThe piece bumped off one chunk of ice. It bounced off another. Bo held his breath. Then the spinning stream of ice gathered the piece up and carried it along, round and round, until it settled snugly into the gap. The sag lifted. The ring pulled itself tight, all without a drop of glue or a bit of string.\n\nThe note mended and rolled out over the rings, the sound they had picked, whole again. Hal let out a long, slow breath. \"Off it goes,\" Bo said, and the star set the parcel gently on the ring's edge, its icy seal still holding.\n\nAll the way home, the sky sealed up behind them. Bo tapped the star's round shell with his spoon. Bom. A spinning sound, a held-together sound. He tapped it once more and listened to it hum under his hand all the way down to the garden.\n\nRules for every fix:\n- \"find\" is copied EXACTLY from the story, character for character: one whole sentence, or two or three neighbouring sentences in the same paragraph. It must appear only once in its unit. A unit is a segment id (s1, s2a, ...), a choice question (c1, c2), or a micro-interaction unit (m1_prompt, m1_r0, m1_r1, ...).\n- \"replace\" is what goes in its place, in the same voice, about the same length, never longer than the original. Do not add events, people or explanations of what the story means.\n- At most 3 fixes. Change only what is wrong for the reason this pass exists. If nothing is wrong, return an empty list: that is the most common and the best answer.\n\nReturn valid JSON only, no prose before or after it, no markdown fences.\nSchema: {\"fixes\": [{\"unit\": \"<s1|s2a|...|c1|c2|m1_prompt|m1_r0|...>\", \"kind\": \"sound\", \"problem\": \"<one plain sentence>\", \"find\": \"<exact text>\", \"replace\": \"<the corrected text>\"}]}\n",
+        "response": "{\n  \"fixes\": [\n    {\n      \"unit\": \"s2\",\n      \"kind\": \"sound\",\n      \"problem\": \"Too many appositives and the repetition of 'red' disrupt the rhythm, making the sentence clunky to read aloud.\",\n      \"find\": \"Past rusty little Mars, the red planet, they went, a small red dot of a world.\",\n      \"replace\": \"Past rusty little Mars they went, a small red dot of a world.\"\n    },\n    {\n      \"unit\": \"s3\",\n      \"kind\": \"sound\",\n      \"problem\": \"Using 'lean' as a noun in this context is awkward and likely to cause a parent to stumble.\",\n      \"find\": \"\\\"Look at that lean,\\\" he said quietly, and he could not move.\",\n      \"replace\": \"\\\"Look at that sag,\\\" he said quietly, and he could not move.\"\n    },\n    {\n      \"unit\": \"s4b\",\n      \"kind\": \"sound\",\n      \"problem\": \"The double commas create a disjointed, stumbling rhythm for reading aloud.\",\n      \"find\": \"The note mended and rolled out over the rings, the sound they had picked, whole again.\",\n      \"replace\": \"The sound they had picked mended and rolled out over the rings, whole again.\"\n    }\n  ]\n}",
+        "attempts": 1,
+        "elapsed_seconds": 43.8,
+        "error": null
+      }
+    ],
+    "plan_reused_from": "catalog_250_plans/97_planets_age5__planonce_hybrid_cast_soul_premise_tournament__k3_v9.json",
+    "soul": {
+      "id": "solitude",
+      "theme_question": "What if I think something nobody else thinks?",
+      "both_true": "Bo hears the world in a way nobody else does, and Hal sees it in a way that is his own too.",
+      "how_it_lives": "In s3, when the ring sags, Hal names what his bridge-eyes see — a gap, a lean — while Bo names what his ears hear: the ring's note gone thin. Bo realizes his sound-way of knowing is real and needed, and that Hal's seeing-way is a different thing of Hal's own.",
+      "why_none": "",
+      "candidates": [
+        "solitude",
+        "courage",
+        "time"
+      ]
+    },
+    "cast_ids": [
+      "bo",
+      "hal"
+    ],
+    "cast_dealt": [
+      "bo",
+      "hal"
+    ],
+    "cast_lead": "bo",
+    "cast_rules": {
+      "seed_key": "cast|knowledge_domain.planets|5|96",
+      "band": "5-6",
+      "region": "space",
+      "topic_labels": [
+        "planets"
+      ],
+      "field_match": {
+        "arlo": "topic",
+        "juno": "region",
+        "bo": "region",
+        "rafi": "region",
+        "suki": "region",
+        "felix": "topic",
+        "noor": "region",
+        "lu": "topic",
+        "tilly": "region"
+      },
+      "lead": {
+        "roll_child": 0.403,
+        "p_child": 1.0,
+        "want_child": true,
+        "min_age_offset": -1,
+        "max_age_offset": 3,
+        "max_age_gap": null,
+        "candidates": {
+          "juno": 2.0,
+          "bo": 2.5,
+          "suki": 2.0,
+          "felix": 5.0
+        },
+        "chosen": "bo",
+        "shelf_excluded": []
+      },
+      "second": {
+        "roll": 0.708,
+        "chosen": null
+      },
+      "local": {
+        "roll": 0.346,
+        "region_locals": [
+          "oz"
+        ],
+        "interest_locals": [],
+        "chosen": null
+      },
+      "fixture": {
+        "roll": 0.916,
+        "chosen": null
+      },
+      "lone_lead_companion": {
+        "candidates": {
+          "arlo": 8.0,
+          "juno": 4.0,
+          "mae": 2.0,
+          "hal": 2.0,
+          "dot": 1.2,
+          "lu": 1.5
+        },
+        "chosen": "hal"
+      },
+      "reused_from_saved_plan": true
+    },
+    "cast_dropped": [],
+    "cast_left_out": [],
+    "keepsake": null,
+    "fixed_names": true,
+    "gates": [
+      {
+        "gate": "whole-story read of every path",
+        "result": "pass",
+        "notes": "0 blocking, 7 warning. [s2] evaluation-ish phrase: 'Ahead of' (usually literal; check it isn't a developmental comparison); [s2] narration heavy: only 33% of sentences carry speech or action; [s3] narration heavy: only 28% of sentences carry speech or action; [s4a] narration heavy: only 30% of sentences carry speech or action; [story] uncommon words: 14 word(s) uncommon for 5-6; check each is shown or explained: starry, wheelbarrow, buzzy, whooshed, humbug, shuddered, gleaming, clink, wobbly, jagged, snug, gatepost, tok, snugly; [m1] indirect micro-interaction prompt: prompt may not unmistakably address the child listener directly; [m2] indirect micro-interaction prompt: prompt may not unmistakably address the child listener directly"
+      }
+    ],
+    "writers_notes": [
+      "[c1] question written with the prose",
+      "[m1] prompt voiced with the prose",
+      "[m2] prompt voiced with the prose",
+      "[s2] evaluation-ish phrase: 'Ahead of' (usually literal; check it isn't a developmental comparison)",
+      "[s2] narration heavy: only 33% of sentences carry speech or action",
+      "[s3] narration heavy: only 28% of sentences carry speech or action",
+      "[s4a] narration heavy: only 30% of sentences carry speech or action",
+      "revise facts: 1 fix(es) applied, 0 refused",
+      "revise hard_words: 1 fix(es) applied, 0 refused",
+      "revise sound: 2 fix(es) applied, 1 refused",
+      "[s2] evaluation-ish phrase: 'Ahead of' (usually literal; check it isn't a developmental comparison)",
+      "[s2] narration heavy: only 33% of sentences carry speech or action",
+      "[s3] narration heavy: only 28% of sentences carry speech or action",
+      "[s4a] narration heavy: only 30% of sentences carry speech or action",
+      "[story] uncommon words: 14 word(s) uncommon for 5-6; check each is shown or explained: starry, wheelbarrow, buzzy, whooshed, humbug, shuddered, gleaming, clink, wobbly, jagged, snug, gatepost, tok, snugly",
+      "[m1] indirect micro-interaction prompt: prompt may not unmistakably address the child listener directly",
+      "[m2] indirect micro-interaction prompt: prompt may not unmistakably address the child listener directly"
+    ],
+    "library_ingest": {
+      "provenance": "pregen_batch",
+      "generator": "kimi-k3",
+      "source_run": "catalog_250_prose",
+      "source_file": "97_planets_age5__planonce_hybrid_cast_soul_premise_tournament__k3_v9.json",
+      "depth": 1,
+      "ingested_at": "2026-12-17T05:51:59Z"
+    }
+  },
+  "depth": 1,
+  "narration": {
+    "zh": {
+      "title": "土星的钟声",
+      "spine": "乘着星星去土星环送包裹的旅程，变成了一块完美冰块的故事——那是小波渴望留下、却必须归还的宝贝。",
+      "slots": {
+        "ring_sound": "低沉的‘咚——’"
+      },
+      "slot_variants": {
+        "ring_sound": {
+          "deep bong": "低沉的‘咚——’",
+          "bright ting": "清脆的‘叮——’"
+        }
+      },
+      "segments": {
+        "s1": "花园里，傍晚的天空传来一声细微的咔嚓声，就像从书页上撕下贴纸一样。小波从草地上抬起头。深蓝色天空的一角正在慢慢掀起、向后卷曲，露出了后面深邃、布满星星的黑色夜空。\n\n一颗圆溜溜的小星星飘了下来，它还没一个独轮手推车大呢，一边飞一边嗡嗡作响。它的头顶平平的，上面系着一个棕色的纸包裹。“送往土星环的包裹，”小星星用像风一样呼呼的声音说，“快跳上来。我们必须在冰封印融化前赶到。快！”\n\n小波从草地上抓起他的木勺，爬了上去。脚下的星星感觉暖烘烘的，还微微颤动。“等等我！”正在修理花园大门的哈尔喊道，就在星星升起的一瞬间，他急忙爬到了小波身后。\n\n他们呼啸着飞过屋顶，飞过苍白圆润的月亮。风在小波耳边呼呼作响。他高高举起勺子，做好了准备。在那片广阔又安静的夜空里，有一个声音正呼唤着他的名字。“我一定要找到它，”他说，“而且我要把它留下来。”",
+        "s2": "星星倾斜着呼啸前行。他们飞过了锈红色的小火星，那是一颗红色的小星球，就像一个红色的小圆点。接着，他们飞过了巨大的木星，它身上有着像薄荷糖一样的条纹，大得让小波必须使劲往后仰头，才能看到它的顶端。\n\n“我们要在土星的哪里着陆呀？”小波问。\n\n“哪里都不着陆，”哈尔慢慢地说，“土星上没有坚硬的陆地。虽然它个头很大，但其实非常轻，要是把它放进浴缸里，它能像你的玩具鸭一样漂起来呢。”\n\n小波眼睛瞪得圆溜溜的。一个像洗澡玩具一样的星球！可是，星星飞得太慢了。他举起勺子，在星星的外壳上敲起了催促的节奏。嗒-嗒-嗒！星星颤抖了一下，倾斜了。包裹的带子松开了，包裹开始往边缘滑去。\n\n哈尔吓得一动不动。他的路线计划被打乱了，他只能呆呆地站在那里，盯着包裹，不知所措。\n\n小波可没有停下。他伸出勺子，用勺柄勾住带子，用力一拉。包裹稳稳地回到了安全的地方。在他们前方，土星那宽阔、闪耀的光环正闪闪发光地升起。",
+        "s3": "星星在光环的边缘停了下来。在他们头顶，星星都拖成了长长的光带，因为土星自转得实在太快了。那里的一整天只有大约十个小时，小波能感觉到星星正随着土星环一起旋转，又快又让人眩晕。\n\n凑近看，这条闪耀的光带根本不是光滑的一整块。它是千千万万块冰块组成的，它们互相翻滚、碰撞、弹开。小波探出身子，用勺子轻轻敲了敲它们。叮。咚。当。\n\n接着，一块圆溜溜、滑溜溜的冰块回应了敲击，发出一声{ring_sound}。这是小波听过最美妙的声音了。“我的了，”他小声说。他手脚飞快，一下子把那块圆冰塞进了口袋里。\n\n他们身旁的光环一下子凹下去一块。冰块四处散开，越飘越远，就像断了线的珠子。光环那深沉的音符变得又细又颤抖。哈尔盯着那个缺口。“看啊，那里塌下去了，”他轻声说，一动也不能动。",
+        "s4a": "小波把手伸进口袋。那块冰沉甸甸、冷冰冰的。他把它拿出来，举到缺口旁边，听着缺口边上其他冰块的声音。叮。咚。那些冰块边缘参差不齐，有平平的侧面，也有尖尖的角。他在手指间把自己的这块冰转来转去，直到它的边缘和旁边的冰块完美契合。\n\n然后，他亲手将这块冰滑回了缺口。旋转的光环轻轻一拉，移动的冰块便把它紧紧地裹住，就像一颗牙齿稳稳地回到了嘴里。塌陷的地方鼓了起来。珠子又回到了线上。\n\n他们刚才听到的声音在光环上回荡开来。那声音再次变得深沉、圆润、完整。哈尔长长地舒了一口气。“送包裹吧，”小波说，星星便把包裹轻轻地放在光环的边缘，上面的冰封印依然完好无损。\n\n在回家的路上，他们身后的天空重新合拢了。回到花园里，小波用勺子敲了敲大门。咚。这是一个松垮垮的声音。他又敲了敲门柱。笃。这是一个紧实的声音。他站在黑暗中，听着这两个声音一前一后地响起。",
+        "s4b": "缺口正慢慢飘走，滑向够不着的地方。小波从口袋里掏出那块寒冷、沉重的冰。他张开五指，把它还给了流动的光环。\n\n那块冰撞在了一块冰上，又从另一块冰上弹开。小波屏住了呼吸。接着，旋转的冰流裹挟着这块冰，带着它转啊转，直到它稳稳地落入缺口中。塌下去的地方升了起来。光环自己拉紧了，不需要一滴胶水，也不需要一根绳子。\n\n他们刚才听到的声音恢复了，在光环上回荡开来，再次变得完整。哈尔长长地舒了一口气。“去吧，”小波说，星星便把包裹轻轻地放在光环的边缘，上面的冰封印依然完好无损。\n\n在回家的路上，他们身后的天空重新合拢了。小波用勺子敲了敲星星圆滚滚的外壳。嗡。这是一个旋转的声音，一个紧密相连的声音。他又敲了一次，听着它在手底下嗡嗡作响，一直伴随着他们落回花园。"
+      },
+      "choice_points": {
+        "c1": "哈尔蹲在摇晃的光环旁，慢慢地说：“这块冰必须放回去。你觉得该怎么做呢？”小波应该自己把冰块放回缺口吗？你可以说：“小波应该自己把它放回缺口。”或者，让流动的光环带它回家？你可以说：“小波应该让光环带走它。”"
+      },
+      "choice_options": {
+        "c1": [
+          {
+            "say_word": "放回去",
+            "spoken_sentence": "小波应该自己把它放回缺口。",
+            "match_keywords": [
+              "放回",
+              "缺口"
+            ],
+            "label": "小波自己把冰块放回缺口"
+          },
+          {
+            "say_word": "让它走",
+            "spoken_sentence": "小波应该让光环带走它。",
+            "match_keywords": [
+              "让",
+              "光环"
+            ],
+            "label": "小波把冰块放手，让光环带走"
+          }
+        ]
+      },
+      "micro_interactions": {
+        "m1": {
+          "prompt": "小波高高举起勺子，风在耳边呼呼吹过，整个夜空都静悄悄地等待着。他该去听什么样的声音呢？你可以说：“小波应该去听低沉的咚咚声。”或者说：“小波应该去听清脆的叮叮声。”",
+          "options": [
+            {
+              "spoken_sentence": "小波应该去听低沉的咚咚声。",
+              "match_keywords": [
+                "低沉",
+                "咚咚"
+              ],
+              "label": "低沉的咚咚声",
+              "reaction": "“低沉的咚咚声，”小波小声说。在夜空的某个地方，一个圆溜溜、冷冰冰的东西正等着回应他。"
+            },
+            {
+              "spoken_sentence": "小波应该去听清脆的叮叮声。",
+              "match_keywords": [
+                "清脆",
+                "叮叮"
+              ],
+              "label": "清脆的叮叮声",
+              "reaction": "“清脆的叮叮声！”小波决定了。在夜空的某个地方，一个亮闪闪、小巧玲珑的东西正等着回应他。"
+            }
+          ]
+        },
+        "m2": {
+          "prompt": "包裹安全了，但刚才的摇晃是因为小波敲鼓催促才引起的，现在他的小肚子有点紧绷绷的。小波该怎么办呢？你可以说：“小波应该承认是自己敲出来的。”或者说：“小波应该安静地坐着，拿好勺子。”",
+          "options": [
+            {
+              "spoken_sentence": "小波应该承认是自己敲出来的。",
+              "match_keywords": [
+                "承认",
+                "敲"
+              ],
+              "label": "小波大声承认错误",
+              "reaction": "小波的声音小小的：“是我敲鼓才变成那样的。”哈尔只是轻轻点了点头，小波肚子里的紧绷感一下子消失了。"
+            },
+            {
+              "spoken_sentence": "小波应该安静地坐着，拿好勺子。",
+              "match_keywords": [
+                "安静",
+                "勺子"
+              ],
+              "label": "小波先保持安静",
+              "reaction": "小波紧紧握着勺子，什么也没说。哈尔温暖的手搭在他的肩膀上，这一刻的安静让他觉得心里踏实多了。"
+            }
+          ]
+        }
+      },
+      "callback_sentences": [
+        {
+          "segment_id": "s3",
+          "slot": "ring_sound",
+          "template": "接着，一块圆溜溜、滑溜溜的冰块回应了敲击，发出一声{ring_sound}。这是小波听过最美妙的声音了。“我的了，”他小声说。他手脚飞快，一下子把那块圆冰塞进了口袋里。",
+          "variants": {
+            "deep bong": "接着，一块圆溜溜、滑溜溜的冰块回应了敲击，发出一声低沉的‘咚——’。这是小波听过最美妙的声音了。“我的了，”他小声说。他手脚飞快，一下子把那块圆冰塞进了口袋里。",
+            "bright ting": "接着，一块圆溜溜、滑溜溜的冰块回应了敲击，发出一声清脆的‘叮——’。这是小波听过最美妙的声音了。“我的了，”他小声说。他手脚飞快，一下子把那块圆冰塞进了口袋里。"
+          }
+        }
+      ],
+      "translator": "translate=vertex/gemini-3.5-flash, revise=openrouter/deepseek/deepseek-v3.2, date=2026-12-17, fixes=20",
+      "revision_meta": {
+        "date": "2026-12-17",
+        "translate_model": "vertex/gemini-3.5-flash",
+        "revise_model": "openrouter/deepseek/deepseek-v3.2",
+        "issues_fixed": 20
+      }
+    },
+    "hi": {
+      "title": "शनि की घंटी",
+      "spine": "शनि के छल्लों तक पार्सल पहुँचाने की यात्रा में बो को बर्फ का एक बहुत प्यारा टुकड़ा मिलता है, जिसे वह अपने पास रखना चाहता है पर उसे वापस लौटाना पड़ता है।",
+      "slots": {
+        "ring_sound": "गहरी 'बोंग' की आवाज़"
+      },
+      "slot_variants": {
+        "ring_sound": {
+          "deep bong": "गहरी 'बोंग' की आवाज़",
+          "bright ting": "सुरीली 'टिंग' की आवाज़"
+        }
+      },
+      "segments": {
+        "s1": "बगीचे में, शाम के आसमान से चटकने की एक हल्की-सी आवाज़ आई, जैसे कोई पन्ने से स्टिकर हटा रहा हो। बो ने घास पर से सिर उठाकर ऊपर देखा। गहरे नीले आसमान का एक कोना ऊपर उठकर पीछे की तरफ मुड़ रहा था, और उसके पीछे तारों से भरा गहरा, काला आसमान चमक रहा था।\n\nनीचे एक छोटा, गोल तारा गुनगुनाता हुआ उतरा, जो एक छोटी हाथ-गाड़ी जितना ही बड़ा था। उसका ऊपरी हिस्सा चपटा था, और उस पर भूरे कागज़ में लिपटा एक पार्सल बँधा था। \"शनि के छल्लों के लिए पार्सल,\" तारे ने हवा जैसी हल्की, सरसराती आवाज़ में कहा। \"जल्दी से ऊपर चढ़ जाओ! हमें बर्फ की सील पिघलने से पहले वहाँ पहुँचना है। जल्दी करो!\"\n\nबो ने घास पर से अपनी लकड़ी की चम्मच उठाई और तारे पर चढ़ गया। तारा उसके पैरों के नीचे गर्म और थरथराता हुआ-सा लग रहा था। \"अरे, मेरे लिए तो रुको!\" हैल ने आवाज़ लगाई, जो बगीचे का फाटक ठीक कर रहा था। जैसे ही तारा ऊपर उठने लगा, वह भी झटपट पीछे चढ़ गया।\n\nवे छत के ऊपर से, पीले-सफेद गोल चाँद के पास से तेज़ी से गुज़रे। बो के कानों में हवा सां-सां कर रही थी। उसने अपनी चम्मच ऊपर उठाई, वह बिल्कुल तैयार था। उस बड़े, शांत आसमान में कहीं न कहीं एक ऐसी आवाज़ थी जिसमें उसका नाम छुपा था। \"मैं उसे ढूँढकर रहूँगा,\" उसने कहा। \"और उसे अपने पास ही रखूँगा।\"",
+        "s2": "तारा थोड़ा झुका और तेज़ी से आगे बढ़ा। वे लाल-लाल छोटे से मंगल ग्रह के पास से गुज़रे, जो आसमान में एक छोटी सी लाल बिंदिया जैसा लग रहा था। फिर वे धारीदार टॉफ़ी जैसे दिखने वाले विशालकाय बृहस्पति के पास से निकले। वह इतना बड़ा था कि उसका ऊपरी हिस्सा देखने के लिए बो को अपना सिर पूरा पीछे झुकाना पड़ा।\n\n\"हम शनि पर कहाँ उतरेंगे?\" बो ने पूछा।\n\n\"कहीं भी नहीं,\" हैल ने धीरे से कहा। \"शनि पर कोई ठोस ज़मीन नहीं है। वह अपने आकार के हिसाब से इतना हल्का है कि पानी के टब में तुम्हारी बत्तख की तरह तैरने लगेगा।\"\n\nबो की आँखें फटी की फटी रह गईं। नहाने के खिलौने जैसा ग्रह! लेकिन तारा उसे बहुत धीरे चलता हुआ लग रहा था। उसने अपनी चम्मच उठाई और तारे की खोल पर जल्दी-जल्दी चलने की ताल बजाने लगा। टप-टप-टप! तारा काँप उठा। वह एक तरफ झुक गया। पार्सल की पट्टी ढीली हो गई और पार्सल किनारे की तरफ फिसलने लगा।\n\nहैल एकदम सुन्न रह गया। उसका बनाया रास्ता गड़बड़ा गया था, और वह बस वहीं खड़ा-खड़ा देखता रह गया, जैसे उसके पैर जम गए हों।\n\nबो रुका नहीं। उसने अपनी चम्मच आगे बढ़ाई, उसके हैंडल से पट्टी को फँसाया और अपनी तरफ खींच लिया। पार्सल वापस सुरक्षित जगह पर आ गया। उनके ठीक सामने, शनि के चौड़े और चमकदार छल्ले जगमगा रहे थे।",
+        "s3": "तारा छल्लों के किनारे पर जाकर रुक गया। उनके ऊपर के तारे लंबी-लंबी लकीरों जैसे खिंचे हुए दिख रहे थे, क्योंकि शनि बहुत तेज़ी से घूम रहा था। वहाँ का पूरा एक दिन सिर्फ दस घंटे का होता है, और बो महसूस कर सकता था कि तारा भी शनि के छल्लों के साथ घूम रहा है—तेज़ और सिर चकराने वाला।\n\nपास से देखने पर, वह चमकदार पट्टी कोई एक समतल चीज़ नहीं थी। वहाँ बर्फ के लाखों-करोड़ों टुकड़े थे, जो आपस में टकराते, लुढ़कते और उछल रहे थे। बो ने आगे झुककर अपनी चम्मच से उन्हें थपथपाया। क्लिंग। क्लॉन्क। टिंग।\n\nतभी एक गोल, चिकने टुकड़े ने उसकी थपकी का जवाब एक {ring_sound} से दिया। यह बो की सुनी हुई सबसे प्यारी आवाज़ थी। \"यह मेरा है,\" वह फुसफुसाया। और उसने फुर्ती से उस गोल टुकड़े को अपनी जेब में डाल लिया।\n\nउनके पास वाला छल्ला नीचे की तरफ झुक गया। बर्फ के टुकड़े बिखरकर दूर होने लगे, जैसे टूटी हुई माला से मोती बिखर जाते हैं। छल्ले का वह गहरा सुर अब कमज़ोर और लड़खड़ाता हुआ लगने लगा। हैल उस खाली जगह को देखता रह गया। \"देखो, वह हिस्सा कैसे झुक गया है,\" उसने धीरे से कहा, और वह अपनी जगह से हिल भी नहीं सका।",
+        "s4a": "बो ने अपनी जेब में हाथ डाला। बर्फ का वह टुकड़ा भारी और ठंडा था। उसने उसे बाहर निकाला और खाली जगह के पास ले गया, और वहाँ बचे हुए टुकड़ों की आवाज़ सुनने लगा। क्लिंग। क्लॉन्क। वे टुकड़े नुकीले और चपटे कोनों वाले थे। उसने अपने टुकड़े को उँगलियों में गोल-गोल घुमाया, जब तक कि उसके कोने बाकी टुकड़ों से ठीक से मिल नहीं गए।\n\nफिर, उसने अपने हाथों से उस टुकड़े को वापस खाली जगह में बिठा दिया। घूमते हुए छल्ले ने उसे धीरे से खींचा, और चलते हुए टुकड़ों ने उसे ऐसे कसकर जकड़ लिया जैसे मुँह में कोई दाँत अपनी जगह बैठ जाता है। झुका हुआ हिस्सा वापस ऊपर उठ गया। मोती वापस अपनी माला में पिरो दिए गए थे।\n\nउनकी चुनी हुई आवाज़ फिर से छल्लों के ऊपर गूँज उठी। गहरी, गोल और फिर से पूरी। हैल ने चैन की लंबी साँस ली। \"पार्सल पहुँचा दो,\" बो ने कहा, और तारे ने पार्सल को छल्ले के किनारे पर धीरे से रख दिया, उसकी बर्फ की सील अभी भी जमी हुई थी।\n\nघर वापस आते समय, आसमान उनके पीछे-पीछे बंद होता गया। बगीचे में पहुँचकर, बो ने अपनी चम्मच से फाटक को थपथपाया। क्लॉन्क। एक ढीली-सी आवाज़। फिर उसने खंभे को थपथपाया। टॉक। एक मज़बूत, जुड़े हुए हिस्से की आवाज़। वह अंधेरे में खड़ा होकर एक के बाद एक, दोनों आवाज़ों को ध्यान से सुनता रहा।",
+        "s4b": "वह खाली जगह धीरे-धीरे खिसककर दूर जा रही थी। बो ने अपनी जेब से उस ठंडे, भारी टुकड़े को निकाला। उसने अपनी उँगलियाँ खोलीं और उसे घूमते हुए छल्ले में वापस छोड़ दिया।\n\nवह टुकड़ा बर्फ के एक टुकड़े से टकराया। फिर दूसरे से उछला। बो ने अपनी साँस रोक ली। तभी बर्फ की घूमती हुई धारा ने उस टुकड़े को समेट लिया और आगे ले गई, जब तक कि वह खाली जगह में ठीक से बैठ नहीं गया। झुका हुआ हिस्सा वापस ऊपर उठ गया। छल्ला अपने आप कस गया, बिना किसी गोंद या धागे के।\n\nउनकी चुनी हुई आवाज़ फिर से सुधर गई और छल्लों के ऊपर गूँज उठी, बिल्कुल पहले जैसी पूरी। हैल ने चैन की लंबी साँस ली। \"लो, यह चला गया,\" बो ने कहा, और तारे ने पार्सल को छल्ले के किनारे पर धीरे से रख दिया, उसकी बर्फ की सील अभी भी जमी हुई थी।\n\nघर वापस आते समय, आसमान उनके पीछे-पीछे बंद होता गया। बो ने अपनी चम्मच से तारे की गोल खोल को थपथपाया। बॉम। एक घूमती हुई आवाज़, एक जुड़े हुए हिस्से की आवाज़। उसने उसे एक बार और थपथपाया और बगीचे में पहुँचने तक अपने हाथ के नीचे उसकी गुनगुनाहट को महसूस करता रहा।"
+      },
+      "choice_points": {
+        "c1": "हैल डगमगाते हुए छल्ले के पास बैठ गया और धीरे से बोला, \"इस टुकड़े को वापस जाना होगा। तुम्हें क्या लगता है, कैसे?\" क्या बो को खुद उस बर्फ को खाली जगह में बिठाना चाहिए? कहें: \"बो को इसे खाली जगह में बिठाना चाहिए।\" या घूमते हुए छल्ले को ही इसे ले जाने देना चाहिए? कहें: \"बो को छल्ले को इसे ले जाने देना चाहिए।\""
+      },
+      "choice_options": {
+        "c1": [
+          {
+            "say_word": "बिठाना",
+            "spoken_sentence": "बो को इसे खाली जगह में बिठाना चाहिए।",
+            "match_keywords": [
+              "बिठाना",
+              "जगह"
+            ],
+            "label": "बो खुद बर्फ को खाली जगह में रखता है"
+          },
+          {
+            "say_word": "छोड़ देना",
+            "spoken_sentence": "बो को छल्ले को इसे ले जाने देना चाहिए।",
+            "match_keywords": [
+              "छल्ले",
+              "जाने"
+            ],
+            "label": "बो बर्फ को घूमते हुए छल्ले में छोड़ देता है"
+          }
+        ]
+      },
+      "micro_interactions": {
+        "m1": {
+          "prompt": "बो की चम्मच ऊपर उठी हुई है, हवा तेज़ी से चल रही है, और पूरा बड़ा आसमान शांत होकर इंतज़ार कर रहा है। उसे वहाँ किस आवाज़ को सुनना चाहिए? कहें: \"बो को गहरी 'बोंग' की आवाज़ सुननी चाहिए।\" या \"बो को सुरीली 'टिंग' की आवाज़ सुननी चाहिए।\"",
+          "options": [
+            {
+              "spoken_sentence": "बो को गहरी 'बोंग' की आवाज़ सुननी चाहिए।",
+              "match_keywords": [
+                "गहरी",
+                "बोंग"
+              ],
+              "label": "एक गहरी बोंग",
+              "reaction": "\"एक गहरी बोंग की आवाज़,\" बो फुसफुसाया। वहाँ बाहर कहीं, कोई गोल और ठंडी चीज़ जवाब देने के लिए इंतज़ार कर रही है।"
+            },
+            {
+              "spoken_sentence": "बो को सुरीली 'टिंग' की आवाज़ सुननी चाहिए।",
+              "match_keywords": [
+                "सुरीली",
+                "टिंग"
+              ],
+              "label": "एक सुरीली टिंग",
+              "reaction": "\"एक सुरीली टिंग की आवाज़!\" बो ने तय किया। वहाँ बाहर कहीं, कोई छोटी और चमकदार चीज़ जवाब देने के लिए इंतज़ार कर रही है।"
+            }
+          ]
+        },
+        "m2": {
+          "prompt": "पार्सल तो सुरक्षित है, लेकिन यह गड़बड़ी बो के जल्दी-जल्दी बजाने की वजह से शुरू हुई थी, और अब उसके पेट में एक अजीब सी घबराहट हो रही है। बो को क्या करना चाहिए? कहें: \"बो को बताना चाहिए कि यह उसके बजाने की वजह से हुआ।\" या \"बो को चुपचाप बैठकर अपनी चम्मच पकड़नी चाहिए।\"",
+          "options": [
+            {
+              "spoken_sentence": "बो को बताना चाहिए कि यह उसके बजाने की वजह से हुआ।",
+              "match_keywords": [
+                "बताना",
+                "बजाने"
+              ],
+              "label": "बो खुद अपनी बात मान लेता है",
+              "reaction": "बो की आवाज़ बहुत धीमी निकली: \"यह मेरे बजाने की वजह से हुआ।\" हैल ने बस एक बार सिर हिलाया, और बो के पेट की घबराहट दूर हो गई।"
+            },
+            {
+              "spoken_sentence": "बो को चुपचाप बैठकर अपनी चम्मच पकड़नी चाहिए।",
+              "match_keywords": [
+                "चुपचाप",
+                "चम्मच"
+              ],
+              "label": "बो अभी के लिए चुप रहता है",
+              "reaction": "बो ने अपनी चम्मच को कसकर पकड़ लिया और अभी कुछ नहीं कहा। हैल का हाथ उसके कंधे पर प्यार से टिका हुआ था, और अभी के लिए वह खामोशी अच्छी लग रही थी।"
+            }
+          ]
+        }
+      },
+      "callback_sentences": [
+        {
+          "segment_id": "s3",
+          "slot": "ring_sound",
+          "template": "तभी एक गोल, चिकने टुकड़े ने उसकी थपकी का जवाब एक {ring_sound} से दिया। यह बो की सुनी हुई सबसे प्यारी आवाज़ थी। \"यह मेरा है,\" वह फुसफुसाया। और उसने फुर्ती से उस गोल टुकड़े को अपनी जेब में डाल लिया।",
+          "variants": {
+            "deep bong": "तभी एक गोल, चिकने टुकड़े ने उसकी थपकी का जवाब एक गहरी 'बोंग' की आवाज़ से दिया। यह बो की सुनी हुई सबसे प्यारी आवाज़ थी। \"यह मेरा है,\" वह फुसफुसाया। और उसने फुर्ती से उस गोल टुकड़े को अपनी जेब में डाल लिया।",
+            "bright ting": "तभी एक गोल, चिकने टुकड़े ने उसकी थपकी का जवाब एक सुरीली 'टिंग' की आवाज़ से दिया। यह बो की सुनी हुई सबसे प्यारी आवाज़ थी। \"यह मेरा है,\" वह फुसफुसाया। और उसने फुर्ती से उस गोल टुकड़े को अपनी जेब में डाल लिया।"
+          }
+        }
+      ],
+      "translator": "translate=vertex/gemini-3.5-flash, revise=vertex/gemini-3.5-flash, date=2026-12-18, fixes=6",
+      "revision_meta": {
+        "date": "2026-12-18",
+        "translate_model": "vertex/gemini-3.5-flash",
+        "revise_model": "vertex/gemini-3.5-flash",
+        "issues_fixed": 6
+      }
+    },
+    "es": {
+      "title": "La campana de Saturno",
+      "spine": "Un viaje para entregar un paquete en los anillos de Saturno se convierte en la historia de un trozo de hielo perfecto que Bo desea conservar, pero que debe devolver.",
+      "slots": {
+        "ring_sound": "profundo bong"
+      },
+      "slot_variants": {
+        "ring_sound": {
+          "deep bong": "profundo bong",
+          "bright ting": "brillante clinc"
+        }
+      },
+      "segments": {
+        "s1": "En el jardín, el cielo del atardecer hizo un pequeño chasquido, como una calcomanía cuando se despega de una hoja. Bo levantó la vista del césped. Una esquina del cielo azul oscuro se estaba levantando, doblándose hacia atrás, y detrás de ella brillaba un fondo negro, profundo y estrellado.\n\nFlotando hacia abajo llegó una estrella pequeña y redonda, no más grande que una carretilla, zumbando al bajar. Tenía la parte superior plana y, sujeta con una correa, llevaba un paquete de papel marrón. —Paquete para los anillos de Saturno —dijo la estrella, con una vocecita que sonaba a viento—. Sube. Debemos llegar antes de que el sello de hielo se derrita. ¡Rápido!\n\nBo agarró su cuchara de madera del césped y subió a bordo. La estrella se sentía tibia y vibrante bajo sus pies. —¡Espérame! —gritó Hal, que había estado arreglando el portón del jardín, y subió a toda prisa detrás de él justo cuando la estrella se elevaba.\n\nSubieron zumbando por encima del techo, dejando atrás la pálida y redonda Luna. El viento soplaba con fuerza en los oídos de Bo. Sostuvo su cuchara en alto, listo. En algún lugar de ese enorme y silencioso cielo había un sonido que llevaba su nombre. —Voy a encontrarlo —dijo—. Y me lo voy a quedar.",
+        "s2": "La estrella se inclinó y salió disparada. Pasaron de largo por el pequeño y oxidado Marte, el planeta rojo, un pequeño punto rojo en el espacio. Pasaron por el enorme Júpiter, con rayas como un caramelo de menta, tan grande que Bo tuvo que echar la cabeza completamente hacia atrás para ver la parte más alta.\n\n—¿Dónde vamos a aterrizar en Saturno? —preguntó Bo.\n\n—En ninguna parte —dijo Hal lentamente—. No hay suelo firme en Saturno. Es tan ligero para su tamaño que flotaría en una bañera, como tu patito.\n\nA Bo se le abrieron los ojos de par en par. ¡Un planeta de juguete para el baño! Pero la estrella iba demasiado despacio para él. Levantó su cuchara y tamborileó un ritmo rápido sobre el caparazón de la estrella. ¡Taca-taca-tap! La estrella se estremeció. Se inclinó. La correa del paquete se soltó y el paquete se deslizó hacia el borde.\n\nHal se quedó helado. Su plan de ruta se había arruinado, y se quedó allí de pie, mirando, paralizado.\n\nBo no se detuvo. Estiró su cuchara, enganchó la correa con el mango y tiró de ella. El paquete volvió a quedar a salvo con un golpe seco. Frente a ellos, relucientes, se elevaban los amplios y brillantes anillos de Saturno.",
+        "s3": "La estrella se detuvo al borde de los anillos. Arriba, las estrellas se estiraban en largas líneas borrosas, porque Saturno giraba muy rápido. Un día entero allí duraba solo unas diez horas, y Bo podía sentir cómo la estrella daba vueltas con los anillos de Saturno, rápido, haciéndolo sentir mareado.\n\nDe cerca, la banda brillante no era para nada una superficie lisa. Eran millones y millones de pedazos de hielo, dando vueltas, chocando y rebotando unos contra otros. Bo se asomó y los golpeó suavemente con su cuchara. Clinc. Clonc. Tinc.\n\nEntonces, una pieza redonda y lisa respondió a su golpe con un {ring_sound}. Era el sonido más maravilloso que Bo había escuchado jamás. —Mío —susurró. En un abrir y cerrar de ojos, guardó la pieza redonda en su bolsillo.\n\nEl anillo cerca de ellos se hundió. Los pedazos de hielo se dispersaron y se alejaron, como las cuentas de un collar roto. La nota profunda del anillo se volvió débil y temblorosa. Hal se quedó mirando el hueco. —Mira cómo se ha hundido —dijo en voz baja, sin poder moverse.",
+        "s4a": "Bo metió la mano en el bolsillo. El trozo de hielo se sentía pesado y frío. Lo sacó y lo sostuvo cerca del hueco, y escuchó los pedazos que estaban al lado del vacío. Clinc. Clonc. Eran irregulares, con lados planos y esquinas. Hizo girar la pieza entre sus dedos una y otra vez hasta que sus bordes encajaron con los otros.\n\nEntonces, con sus propias manos, deslizó la pieza de vuelta en el hueco. El anillo giratorio dio un suave tirón y los pedazos en movimiento la acomodaron bien, tan ajustada como un diente en la boca. El hundimiento se enderezó. Las cuentas volvieron a su hilo.\n\nEl sonido que habían elegido resonó por encima de los anillos, profundo, redondo y completo otra vez. Hal dejó escapar un suspiro largo y lento. —Entreguemos el paquete —dijo Bo, y la estrella lo colocó con cuidado en el borde del anillo, con su sello de hielo aún intacto.\n\nDurante todo el camino de regreso, el cielo se cerró detrás de ellos. En el jardín, Bo golpeó el portón con su cuchara. Clonc. Un sonido suelto. Golpeó el poste del portón. Toc. Un sonido firme. Se quedó escuchando los dos, uno tras otro, en la oscuridad.",
+        "s4b": "El hueco se iba alejando, deslizándose lentamente fuera de su alcance. Bo sacó el trozo frío y pesado de su bolsillo. Abrió bien los dedos y lo devolvió al anillo en movimiento.\n\nLa pieza rebotó contra un pedazo de hielo. Rebotó en otro. Bo contuvo el aliento. Entonces, la corriente giratoria de hielo recogió la pieza y la llevó consigo, dando vueltas y vueltas, hasta que se acomodó perfectamente en el hueco. El hundimiento se enderezó. El anillo se tensó por completo, todo sin una gota de pegamento ni un trozo de cuerda.\n\nEl sonido que habían elegido se restauró y resonó por encima de los anillos, completo otra vez. Hal dejó escapar un suspiro largo y lento. —Ahí va —dijo Bo, y la estrella colocó el paquete con cuidado en el borde del anillo, con su sello de hielo aún intacto.\n\nDurante todo el camino de regreso, el cielo se cerró detrás de ellos. Bo golpeó el caparazón redondo de la estrella con su cuchara. Bom. Un sonido giratorio, un sonido firme. Lo golpeó una vez más y escuchó cómo zumbaba bajo su mano durante todo el camino de regreso al jardín."
+      },
+      "choice_points": {
+        "c1": "Hal se agacha junto al anillo tembloroso y dice despacio: —La pieza tiene que volver a su lugar. ¿Cómo crees que deberíamos hacerlo? ¿Debería Bo acomodar el hielo en el hueco él mismo? Di: «Bo debería acomodarlo en el hueco». ¿O dejar que el anillo en movimiento se lo lleve? Di: «Bo debería dejar que el anillo se lo lleve»."
+      },
+      "choice_options": {
+        "c1": [
+          {
+            "say_word": "Acomodarlo",
+            "spoken_sentence": "Bo debería acomodarlo en el hueco.",
+            "match_keywords": [
+              "acomodarlo",
+              "hueco"
+            ],
+            "label": "Bo coloca el hielo en el hueco él mismo"
+          },
+          {
+            "say_word": "Dejarlo",
+            "spoken_sentence": "Bo debería dejar que el anillo se lo lleve.",
+            "match_keywords": [
+              "dejar",
+              "anillo"
+            ],
+            "label": "Bo suelta el hielo en el anillo en movimiento"
+          }
+        ]
+      },
+      "micro_interactions": {
+        "m1": {
+          "prompt": "La cuchara de Bo está en alto, el viento sopla con fuerza y todo el inmenso cielo espera en silencio. ¿Qué sonido debería buscar allá afuera? Di: «Bo debería buscar un profundo bong» o «Bo debería buscar un brillante clinc».",
+          "options": [
+            {
+              "spoken_sentence": "Bo debería buscar un profundo bong.",
+              "match_keywords": [
+                "profundo",
+                "bong"
+              ],
+              "label": "un profundo bong",
+              "reaction": "—Un profundo bong —susurra Bo. En algún lugar allá afuera, algo redondo y frío espera para responder."
+            },
+            {
+              "spoken_sentence": "Bo debería buscar un brillante clinc.",
+              "match_keywords": [
+                "brillante",
+                "clinc"
+              ],
+              "label": "un brillante clinc",
+              "reaction": "—¡Un brillante clinc! —decide Bo. En algún lugar allá afuera, algo pequeño y brillante espera para responder."
+            }
+          ]
+        },
+        "m2": {
+          "prompt": "El paquete está a salvo, pero el tambaleo comenzó cuando Bo tocó ese ritmo apresurado, y ahora siente un nudo extraño en la pancita. ¿Qué debería hacer Bo? Di: «Bo debería decir que fue por tocar el tambor» o «Bo debería quedarse callado y sostener su cuchara».",
+          "options": [
+            {
+              "spoken_sentence": "Bo debería decir que fue por tocar el tambor.",
+              "match_keywords": [
+                "tambor",
+                "decir"
+              ],
+              "label": "Bo admite lo que hizo en voz alta",
+              "reaction": "La voz de Bo suena pequeñita: —Fui yo por tocar el tambor. Hal solo asiente una vez, y el nudo en la pancita de Bo se deshace."
+            },
+            {
+              "spoken_sentence": "Bo debería quedarse callado y sostener su cuchara.",
+              "match_keywords": [
+                "callado",
+                "cuchara"
+              ],
+              "label": "Bo se queda callado por ahora",
+              "reaction": "Bo sostiene su cuchara con fuerza y no dice nada por ahora. La mano de Hal se apoya tibia sobre su hombro, y el silencio se siente bien por el momento."
+            }
+          ]
+        }
+      },
+      "callback_sentences": [
+        {
+          "segment_id": "s3",
+          "slot": "ring_sound",
+          "template": "Entonces, una pieza redonda y lisa respondió a su golpe con un {ring_sound}. Era el sonido más maravilloso que Bo había escuchado jamás. —Mío —susurró. En un abrir y cerrar de ojos, guardó la pieza redonda en su bolsillo.",
+          "variants": {
+            "deep bong": "Entonces, una pieza redonda y lisa respondió a su golpe con un profundo bong. Era el sonido más maravilloso que Bo había escuchado jamás. —Mío —susurró. En un abrir y cerrar de ojos, guardó la pieza redonda en su bolsillo.",
+            "bright ting": "Entonces, una pieza redonda y lisa respondió a su golpe con un brillante clinc. Era el sonido más maravilloso que Bo había escuchado jamás. —Mío —susurró. En un abrir y cerrar de ojos, guardó la pieza redonda en su bolsillo."
+          }
+        }
+      ],
+      "translator": "translate=vertex/gemini-3.5-flash, revise=vertex/gemini-3.5-flash, date=2026-12-18, fixes=17",
+      "revision_meta": {
+        "date": "2026-12-18",
+        "translate_model": "vertex/gemini-3.5-flash",
+        "revise_model": "vertex/gemini-3.5-flash",
+        "issues_fixed": 17
+      }
+    }
+  },
+  "cover_direction": {
+    "scene": "A beautifully stylized Saturn with its iconic wide rings in warm gold and cream, accompanied by a single tiny, sparkling ice crystal floating near the outer ring's edge.",
+    "mood": "Curious, wondrous, and warm; soft and inviting with a gentle cosmic glow, completely free of dark space, scary voids, or complex background clutter.",
+    "topic_only": true,
+    "derived_by": "gemini-3.5-flash-plan-topic-first"
+  }
+}
