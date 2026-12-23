@@ -19,6 +19,7 @@ that get copied there.
 
 from __future__ import annotations
 
+import hashlib
 import json
 import math
 import sys
@@ -33,6 +34,7 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 OUT_DIR = REPO_ROOT / "story_definitions" / "preview" / "pilot_site"
 EXPLORER_HTML = REPO_ROOT / "story_definitions" / "preview" / "story_explorer.html"
 AUDIO_MANIFEST = REPO_ROOT / "story_definitions" / "audio_manifest.json"
+AUDIO_ALIGNMENTS = REPO_ROOT / "story_definitions" / "audio_alignments.json"
 MEDIA_MANIFEST = REPO_ROOT / "story_definitions" / "media_manifest.json"
 PARENT_DESCRIPTIONS = REPO_ROOT / "story_definitions" / "parent_descriptions.json"
 
@@ -69,8 +71,18 @@ def load_audio_manifest() -> dict[str, Any]:
         return json.load(f)
 
 
+def load_audio_alignments() -> dict[str, Any]:
+    """Offline forced-alignment keyframes from align_story_audio.py, or {}."""
+    if not AUDIO_ALIGNMENTS.is_file():
+        return {}
+    with open(AUDIO_ALIGNMENTS, encoding="utf-8") as f:
+        return json.load(f)
+
+
 def story_audio_field(
-    story: dict[str, Any], manifest_entry: dict[str, Any]
+    story: dict[str, Any],
+    manifest_entry: dict[str, Any],
+    story_alignments: dict[str, Any] | None = None,
 ) -> dict[str, Any] | None:
     """The parent-facing `audio` field for one voiced story, or None when the
     story cannot be stamped: either it has no English track at all (voice it),
@@ -103,6 +115,7 @@ def story_audio_field(
             f"python scripts/generate_story_audio.py --stories {short_id}"
         )
         return None
+    en_alignments = (story_alignments or {}).get("en") or {}
     stamped_segments: dict[str, list[dict[str, Any]]] = {}
     for unit_id, prose in unit_prose.items():
         chunks = story_audio_chunks.paragraph_chunks(prose)
@@ -124,6 +137,10 @@ def story_audio_field(
                     story_audio_chunks.declared_slot_tokens(chunk_text, slots)
                 ),
             }
+            if chunk_entry["file"] in en_alignments:
+                t_points = en_alignments[chunk_entry["file"]].get("t")
+                if t_points:
+                    stamped["t"] = t_points
             finite = story_audio_chunks.finite_chunk_slot(chunk_text, slots)
             if finite is not None:
                 slot_name, allowed_values = finite
@@ -140,6 +157,14 @@ def story_audio_field(
                 stamped["variants"] = {
                     val: manifest_variants[val] for val in allowed_values
                 }
+                variant_t = {
+                    val: en_alignments[manifest_variants[val]]["t"]
+                    for val in allowed_values
+                    if manifest_variants[val] in en_alignments
+                    and en_alignments[manifest_variants[val]].get("t")
+                }
+                if variant_t:
+                    stamped["variant_t"] = variant_t
             stamped_chunks.append(stamped)
         stamped_segments[unit_id] = stamped_chunks
     audio_field = {
@@ -176,6 +201,7 @@ def build_parent_data(stories: list[dict[str, Any]]) -> dict[str, Any]:
     registry = bse.load_default_registry()
     descriptions = load_parent_descriptions()
     audio_manifest = load_audio_manifest()
+    audio_alignments = load_audio_alignments()
     topics: dict[str, str] = {}
     out_stories: list[dict[str, Any]] = []
     for story in sorted(stories, key=lambda s: (s["title"])):
@@ -216,15 +242,21 @@ def build_parent_data(stories: list[dict[str, Any]]) -> dict[str, Any]:
             for name, slot in story["slots"].items()
         }
         ingested_at = story_lifecycle.story_ingested_at(story)
+        description = (
+            descriptions.get(story["id"])
+            or (story.get("blurb") or "").strip()
+            or (story.get("spine") or "").strip()
+        )
         parent_story = {
             "id": story["id"],
             "title": story["title"],
-            **({"description": descriptions[story["id"]]} if story["id"] in descriptions else {}),
+            **({"description": description} if description else {}),
             "age_band": story["age_band"],
             "topic": topic_id,
             "depth": story["depth"],
             **({"ingested_at": ingested_at} if ingested_at else {}),
             **({"shape": story["shape"]} if story.get("shape") else {}),
+            **({"pattern": story["pattern"]} if story.get("pattern") else {}),
             "minutes": _reading_minutes(story),
             "start": story["start_segment"],
             "segments": segments,
@@ -242,7 +274,7 @@ def build_parent_data(stories: list[dict[str, Any]]) -> dict[str, Any]:
                     k: v
                     for k, v in lang_data.items()
                     if k in (
-                        "title", "spine", "segments", "choice_points",
+                        "title", "spine", "blurb", "segments", "choice_points",
                         "choice_options", "micro_interactions", "slots",
                         "slot_variants", "callback_sentences",
                     )
@@ -253,7 +285,9 @@ def build_parent_data(stories: list[dict[str, Any]]) -> dict[str, Any]:
                 parent_story["narration"] = parent_narration
         if story["id"] in audio_manifest:
             entry = audio_manifest[story["id"]]
-            audio_field = story_audio_field(story, entry)
+            audio_field = story_audio_field(
+                story, entry, audio_alignments.get(story["id"])
+            )
             if audio_field is not None:
                 parent_story["audio"] = audio_field
                 # Languages this story can be HEARD in. Alternate narration
@@ -677,6 +711,74 @@ def split_explorer() -> None:
     (out / "index.html").write_text("".join(parts), encoding="utf-8")
 
 
+CONTENT_HASH_LENGTH = 8
+
+
+def _minified_json(payload: Any) -> str:
+    """Compact JSON with no extraneous whitespace for fast mobile downloads."""
+    return json.dumps(payload, ensure_ascii=False, separators=(",", ":"))
+
+
+def _content_hash(text: str) -> str:
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()[:CONTENT_HASH_LENGTH]
+
+
+def build_parent_index(
+    data: dict[str, Any],
+) -> tuple[dict[str, Any], dict[str, str]]:
+    """Split the full parent payload into a lightweight map/shelf index plus
+    per-story JSON strings for lazy on-demand loading in the reader.
+
+    The index keeps only the metadata needed by the Map, Shelf, search, and
+    language badges (~160 KB total instead of 8+ MB), plus a per-story content
+    hash (`v`) for cache-busted lazy fetches of `/pilot/data/stories/<id>.json`.
+    """
+    index_stories: list[dict[str, Any]] = []
+    story_files: dict[str, str] = {}
+    for story in data["stories"]:
+        story_text = _minified_json(story)
+        story_hash = _content_hash(story_text)
+        story_files[story["id"]] = story_text
+        slim_narration: dict[str, dict[str, str]] = {}
+        for lang_code, lang_data in (story.get("narration") or {}).items():
+            if not isinstance(lang_data, dict):
+                continue
+            slim_lang = {
+                key: lang_data[key]
+                for key in ("title", "blurb", "spine")
+                if isinstance(lang_data.get(key), str) and lang_data[key]
+            }
+            # Preserve presence of text-only translations even if title/spine fell back.
+            slim_narration[lang_code] = slim_lang
+        entry: dict[str, Any] = {
+            "id": story["id"],
+            "title": story["title"],
+            **({"description": story["description"]} if story.get("description") else {}),
+            "age_band": story["age_band"],
+            "topic": story["topic"],
+            "depth": story["depth"],
+            **({"ingested_at": story["ingested_at"]} if story.get("ingested_at") else {}),
+            **({"shape": story["shape"]} if story.get("shape") else {}),
+            **({"pattern": story["pattern"]} if story.get("pattern") else {}),
+            "minutes": story["minutes"],
+            "choice_count": len(story.get("choices") or {})
+            + len(story.get("micro_interactions") or []),
+            "has_audio": "audio" in story,
+            **({"audio_langs": story["audio_langs"]} if story.get("audio_langs") else {}),
+            **({"narration": slim_narration} if slim_narration else {}),
+            "v": story_hash,
+        }
+        index_stories.append(entry)
+    catalog_hash = _content_hash(_minified_json(index_stories))
+    index_payload = {
+        "version": catalog_hash,
+        "topics": data["topics"],
+        "stories": index_stories,
+        "graph": data["graph"],
+    }
+    return index_payload, story_files
+
+
 def main() -> int:
     # Rebuild the explorer first so the split copy is never stale.
     if bse.main() != 0:
@@ -685,9 +787,22 @@ def main() -> int:
     data = build_parent_data(stories)
     out = OUT_DIR / "data"
     out.mkdir(parents=True, exist_ok=True)
-    (out / "stories.json").write_text(
-        json.dumps(data, ensure_ascii=False), encoding="utf-8"
-    )
+    full_text = _minified_json(data)
+    (out / "stories.json").write_text(full_text, encoding="utf-8")
+
+    index_payload, story_files = build_parent_index(data)
+    index_text = _minified_json(index_payload)
+    (out / "stories-index.json").write_text(index_text, encoding="utf-8")
+
+    stories_dir = out / "stories"
+    stories_dir.mkdir(parents=True, exist_ok=True)
+    expected_names = {f"{story_id}.json" for story_id in story_files}
+    for existing in list(stories_dir.glob("*.json")):
+        if existing.name not in expected_names:
+            existing.unlink()
+    for story_id, story_text in story_files.items():
+        (stories_dir / f"{story_id}.json").write_text(story_text, encoding="utf-8")
+
     split_explorer()
     n = len(data["stories"])
     t = len(data["topics"])
@@ -703,7 +818,12 @@ def main() -> int:
                 f"note: {len(uncovered_voiced)} active voiced story(ies) have no cover in "
                 f"{MEDIA_MANIFEST.name} (e.g. {uncovered_voiced[0]})"
             )
-    print(f"wrote pilot_site: {n} stories ({voiced} voiced), {t} topics -> {OUT_DIR}")
+    index_kb = len(index_text.encode("utf-8")) / 1024.0
+    full_mb = len(full_text.encode("utf-8")) / (1024.0 * 1024.0)
+    print(
+        f"wrote pilot_site: {n} stories ({voiced} voiced), {t} topics "
+        f"[index {index_kb:.1f} KB, {len(story_files)} per-story files, full {full_mb:.2f} MB] -> {OUT_DIR}"
+    )
     return 0
 
 
